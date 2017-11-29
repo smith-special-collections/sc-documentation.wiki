@@ -109,16 +109,23 @@ This section is used to link the accession to an existing College Archives class
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Certainty | Provide a meaningful title for the documentation being associated with the accession. | Monetary appraisal of Jane Fox manuscripts | Y (if published) |
-| Certainty | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | Y (if published) |
+| Title | Provide a meaningful title for the documentation being associated with the accession. | Monetary appraisal of Jane Fox manuscripts | Y (if published) |
+| Location | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | Y (if published) |
 | Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  | N |
 
 ## Rights statements sub-record
 The rights statement sub-record is used for recording information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items. Rights statements sub-records are typically associated with a resource, but individual accessions may have have specific statements....
 
+The fields in
+
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Certainty | N | Monetary | N |
+| Rights type | N | Enter the basis for the rights statement being made: intellectual property (copyright, patent, trademark); license (donor agreement); legal statues (FERPA, HIPAA, etc.); or institutional policy. |  | N |
+
+### Copyright rights type
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
 | Certainty | N | Monetary | N |
 | Certainty | N | Monetary | N |
 
