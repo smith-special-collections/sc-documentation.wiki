@@ -14,6 +14,6 @@ IMG HERE
    * [Navigating a record template](https://github.com/smith-special-collections/sc-documentation/wiki/Navigating-a-record-template)
 
 4. Search: For keyword and advanced searching.
-   * [Search from search boxes and browse page]()
-   * Search tips
+   * [Search from home and browse pages](https://github.com/smith-special-collections/sc-documentation/wiki/Search-from-home-and-browse-pages)
+   * [Search tips]
 
