@@ -2,7 +2,7 @@
 
 The ArchivesSpace homepage is divided into 4 zones.
 
-IMG HERE
+[[ https://drive.google.com/open?id=1apKBunV6niAvDgZZVLIPsHi1MoicMPyX | height = 100px ]]
 
 1. Repository and application management: For identifying and selecting repositories, identifying users, and configuring repository preferences.
 
