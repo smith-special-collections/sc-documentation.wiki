@@ -1,7 +1,10 @@
 # Required
-Required fields in an accession record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that some 
+Required fields in an accession record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
 
 ## Basic Information sub-record
+The basic information section of an ArchivesSpace accession record allows staff to document key information about the nature, scope, and access to the newly acquired material.
+
+
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Title | Enter a devised title that describes/identifies the materials and their creator(s) or collectors. Refer to [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) for additional guidance. | Women's Action for New Directions publications and speech notes | Y |
@@ -17,13 +20,40 @@ Required fields in an accession record are a mix of fields that are required by 
 | Access restrictions? | Check this box if there are restrictions on access to part or all of the accession. | | Y |
 | Access restrictions note | Enter information about restrictions to patron access of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. specified in gift agreement or by records management policy; imposed internally because of sensitive data or preservation reasons; imposed because of HIPAA law. This field may also be used when there are conditions governing the physical or technical access of materials. Refer to [DACS 4.1](https://www2.archivists.org/standards/DACS/part_I/chapter_4/1_conditions_governing_access) for additional guidance on general conditions governing access; [DACS 4.2](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access) on physical access; and [DACS 4.3](https://www2.archivists.org/standards/DACS/part_I/chapter_4/3_technical_access) on technical access. | Correspondence in box 3 have been restricted by the donor until January 1, 2025. _**Or**_ Original audiovisual materials exist but are restricted. Researchers may access research access copies instead. | Y |
 | Use restrictions? | Check this box if there are restrictions that hinder a researcher's use of part or all of the accession. | | Y |
-| Use restrictions note | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. Refer to [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) for additional guidance. | Copyright has | Y |
+| Use restrictions note | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. Refer to [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) for additional guidance. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. | Y |
 
 ## Dates sub-record
-| Field | Description | Example | PUI |
-| Field | Description | Example | PUI |
-| Field | Description | Example | PUI |
-| Field | Description | Example | PUI |
+The dates sub-record identifies and records the date(s) that pertain to the creation, assembly, accumulation, and/or maintenance and use of the materials being described. Special Collections staff are required, at minimum, to enter the dates of creation for the materials described, though other types of dates may be recorded.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Label | Choose 'Creation' from the menu to enter the single date or inclusive range of dates during which the materials in the accession were created. | | Y |
+| Expression | Enter a natural language date expression. Dates should be formatted as specified in [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date). If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April-2009 | Y |
+| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates, which is typically what will be used in Special Collections, or Bulk Dates, as is appropriate. | | N |
+| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
+
+## Extents sub-record
+This sub-record is used for recording the magnitude (items, volume, or containers) of the described materials. Special Collections staff are required, at minimum, to enter an extents sub-record describing the whole of the accession.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Portion | Specify whether the extent statement describes the whole or part of a given accession. In the extents sub-record, extent information will typically describe accessions as a whole, e.g. 3 linear feet. In these cases, choose ‘Whole.’ However, extents can be described in parts in multiple extent sub-records, e.g. one record describing digital records -- 53 Gigabytes; one record describing AV materials -- 4 cassettes; and one record describing analog records -- 1 linear foot. In these cases, choose ‘Part’ for each extent sub-record. | | Y |
+| Number | Enter the numeric value of the extent. | **3** linear feet | Y |
+| Type | Choose the extent type that best represents the accession materials described.  | 3 **linear feet** | Y |
+
+## Agents Links
+Agent records must be entered for both the agent(s) that created the materials in the accession and the agent(s) that donated or transferred the materials to Special Collections.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Role | Agent records must be entered for both the agent that created the record and the agent that donated or transferred the materials to Special Collections. Agents that created the materials in the accession should be given the designation 'Creator'. Agents that donated or transferred materials to Special Collections should be given the designation 'Source'. | | N |
+| Label | Choose | adfa | Y |
+| Label | Choose | adfa | Y |
+| Label | Choose | adfa | Y |
+| Label | Choose | adfa | Y |
+
+![accession-agent-links](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-agent-links.png)
+
 
 # Recommended
 | Field | Description | Example | PUI* |
@@ -35,6 +65,26 @@ Required fields in an accession record are a mix of fields that are required by 
 | Field | Description | Example | PUI |
 | Field | Description | Example | PUI |
 
+## Dates sub-record
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | Y |
+
+## Extents sub-record
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Container summary | Record the amounts and container types housing the materials described in the accession record. The container summary should be about physical containers and not intellectual content of the materials. Refer to [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) for additional guidance. | 10 record cartons, 3 oversize folders | Y |
+
+
 # Other
+## Agents Links
+Agents with the designation of subject enhance an accession record but are not required or recommended.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Role | Agents that created the materials in the accession should be given the designation 'Creator'. | | N |
+| Role | Agents that created the materials in the accession should be given the designation 'Creator'. | | Y |
 
 *PUI = Public User Interface. 
