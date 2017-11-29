@@ -7,5 +7,4 @@
   * Subject records
   * Agent records
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
-* Accessioning workflow
 
