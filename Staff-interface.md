@@ -15,5 +15,5 @@ IMG HERE
 
 4. Search: For keyword and advanced searching.
    * [Search from home and browse pages](https://github.com/smith-special-collections/sc-documentation/wiki/Search-from-home-and-browse-pages)
-   * [Search tips]
+   * [Search tips](https://github.com/smith-special-collections/sc-documentation/wiki/Search-tips)
 
