@@ -7,7 +7,7 @@ Information in an accession record can also be transferred into two types of rec
 
 
 # Table of contents
-* Accession record creation and management
-* Accession record fields
-* Linked records
-* ArchivesSpace accessioning workflow
+* [Accession record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Creation-and-Management)
+* [Accession record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields)
+* [Linked records](
+* [ArchivesSpace accessioning workflow]
