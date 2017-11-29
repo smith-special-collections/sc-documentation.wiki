@@ -1,7 +1,7 @@
 # Required
 Required fields in an accession record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
 
-## Basic Information sub-record
+## Basic information sub-record
 The basic information section of an ArchivesSpace accession record allows staff to document key information about the nature, scope, and access to the newly acquired material.
 
 
@@ -51,6 +51,29 @@ Agent records must be entered for both the agent(s) that created the materials i
 
 ![accession-agent-links](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-agent-links.png)
 
+## Related resources sub-record
+This section is used to link the accession to one or more related, _existing_ resource records. When spawning a resource record from the accession record, the related resource will be automatically entered.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Resource | Type the resource title into the box and the field will autocomplete, or choose to Browse to select a resource using the browse function.  | | N |
+
+## Instances sub-record
+
+### Container instance
+The container instance sub-record links the accession record to information about the accession's physical containers and their locations. 
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Type | Enter ‘mixed materials.’  | | N |
+| Top container | To create a top container, follow instructions in the section on [container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records). |   | | N |
+
+### Digital object instance
+The digital object instance sub-record links the accession record to information about its related digital object(s) and their location. The digital object instance sub-record describes the accession's digital object in aggregate.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Digital object | To create a digital object record, follow instructions in the section on [digital objects](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). | | N |
 
 # Recommended
 | Field | Description | Example | PUI* |
