@@ -1,7 +1,7 @@
 # Create
 1. On the main toolbar of the ArchivesSpace homepage, click Create, then select Accession.
 
-IMG HERE
+![accession-create](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-create.png)
 
 2. Enter data in the SC required fields to create an accession record.
 
@@ -14,7 +14,7 @@ After the required information about an accession has been entered, you can cont
 
 2. Enter the accession record in edit mode.
 
-IMG HERE
+![accession-edit](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-edit.png)
 
 3. Enter additional data into accession record, and click Save Accession.
 
@@ -25,9 +25,17 @@ Only staff with permission to suppress records have the ability to do so. Suppre
 
 2. Enter the accession record in either view or edit mode.
 
-3. _To suppress the record:_ On the record toolbar, select the button Suppress. You will be asked to confirm the suppression of the record. Select Suppress. _To unsuppress the record:_ On the record toolbar, select the button Suppress. You will be asked to confirm the unsuppression of the record. Select Unsuppress.
+3. _**To suppress the record:**_ On the record toolbar, select the button Suppress. You will be asked to confirm the suppression of the record. Select Suppress. 
 
-IMGS HERE
+![accession-suppress](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-suppress.png)
+
+![accession-suppress-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-suppress-confirm.png)
+
+_**To unsuppress the record:**_ On the record toolbar, select the button Suppress. You will be asked to confirm the unsuppression of the record. Select Unsuppress.
+
+![accession-unsuppress](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-unsuppress.png)
+
+![accession-unsuppress-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-unsuppress-confirm.png)
 
 # Delete
 Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database.
@@ -38,4 +46,6 @@ Only staff with permission to delete records have the ability to do so. Deleted 
 
 3. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record. Select Delete Records.
 
-IMG HERE
+![accession-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-delete.png)
+
+![accession-delete-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-delete-confirm.png)
