@@ -1,0 +1,5 @@
+| Code | Roles | Permissions | Associated positions and repositories |
+| ------------- | ------------- | ------------- | ------------- |
+| repository- managers | Manage a repository (manage locations, user groups, department codes, user access) | Manage this repository (change groups and other settings) | All repositories: Head of SC technical  services, metadata archivist |
+| transfer- contents  | Transfer the entire contents of a repository | Transfer the entire contents of a repository | All repositories: Head of SC technical  services, metadata archivist |
+| transfer- major-records | Transfer major record types between repositories | Transfer the entire contents of a repository |* All repositories: Head of SC technical  services, metadata archivist / CA: College archivist  / MRBC: Curator of rare books / SSC: SSC archivist |
