@@ -6,5 +6,6 @@
   * Container records
   * Subject records
   * Agent records
+  * Accession records
 * Accessioning workflow
 
