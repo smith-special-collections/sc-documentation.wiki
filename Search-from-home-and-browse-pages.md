@@ -1,0 +1,1 @@
+There are two options for searching from the repository’s home screen: keyword and advanced search. The search you conduct is limited to the records of the repository you are in. For example, if you are in the College Archives repository, your search will only bring up records for College Archives resources, accessions, agents, etc.
