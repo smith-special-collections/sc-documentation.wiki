@@ -47,10 +47,7 @@ Agent records must be entered for both the agent(s) that created the materials i
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Role | Agent records must be entered for both the agent that created the record and the agent that donated or transferred the materials to Special Collections. Agents that created the materials in the accession should be given the designation 'Creator'. Agents that donated or transferred materials to Special Collections should be given the designation 'Source'. | | N |
-| Label | Choose | adfa | Y |
-| Label | Choose | adfa | Y |
-| Label | Choose | adfa | Y |
-| Label | Choose | adfa | Y |
+| Agents | Enter the agent associated with the designated role of creator or source. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). Refer to [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) for additional guidance on formatting and recording names | adfa | N |
 
 ![accession-agent-links](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-agent-links.png)
 
