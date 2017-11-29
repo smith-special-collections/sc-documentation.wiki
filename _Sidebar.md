@@ -3,9 +3,10 @@
   * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
   * Levels of description
   * Location records
-  * Container records
+  * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
   * Subject records
   * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
+  * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
 * Description 
   * Conditions governing access and use
