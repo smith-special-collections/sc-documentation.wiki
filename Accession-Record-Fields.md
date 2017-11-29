@@ -19,8 +19,6 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Acquisition type | Indicate whether the acquisition is a 1) deposit: materials that were placed in SC without transfer of title; 2) gift: materials gifted to SC; 3) purchase: materials that were purchased by or for SC; 4) transfer: materials transferred from other Smith College departments. | Smith college-wide committee records would be designated with the type 'transfer'. | N |
 | Access restrictions? | Check this box if there are restrictions on access to part or all of the accession. | | N |
 | Access restrictions note: [DACS 4.1](https://www2.archivists.org/standards/DACS/part_I/chapter_4/1_conditions_governing_access), [DACS 4.2](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access), [DACS 4.3](https://www2.archivists.org/standards/DACS/part_I/chapter_4/3_technical_access) | Enter information about restrictions to patron access of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. specified in gift agreement or by records management policy; imposed internally because of sensitive data or preservation reasons; imposed because of HIPAA law. This field may also be used when there are conditions governing the physical or technical access of materials. | Correspondence in box 3 have been restricted by the donor until January 1, 2025. _**Or**_ Original audiovisual materials exist but are restricted. Researchers may access research access copies instead. | Y |
-| Use restrictions? | Check this box if there are restrictions that hinder a researcher's use of part or all of the accession. | | N |
-| Use restrictions note: [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. | Y |
 
 ## Dates sub-record
 The dates sub-record identifies and records the date(s) that pertain to the creation, assembly, accumulation, and/or maintenance and use of the materials being described. Special Collections staff are required, at minimum, to enter the dates of creation for the materials described, though other types of dates may be recorded.
@@ -86,13 +84,14 @@ This section is used to link the accession to an existing College Archives class
 
 
 # Recommended
+
+## Basic information sub-record
+
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Condition description: [DACS 4.2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access) | Record any conservation issues or preservation concerns related to materials in this accession. This pertains to any material type: analog, digital, etc. Information should be specific, indicating the location of the concerned materials, the nature, severity, and extent of the problem. | Example | PUI |
-| Use restrictions? | Check this box if there are restrictions on use of part or all of the accession. | | Y |
-| Use restrictions note | Description | Example | PUI |
-| Field | Description | Example | PUI |
-| Field | Description | Example | PUI |
+| Condition description: [DACS 4.2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access) | Record any conservation issues or preservation concerns related to materials in this accession. This pertains to any material type: analog, digital, etc. Information should be specific, indicating the location of the concerned materials, the nature, severity, and extent of the problem. | Example | N |
+| Use restrictions? | Check this box if there are restrictions that hinder a researcher's use of part or all of the accession. | | N |
+| Use restrictions note: [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. | Y |
 
 ## Dates sub-record
 
@@ -106,14 +105,21 @@ This section is used to link the accession to an existing College Archives class
 | ------------- | ------------- | ------------- | ------------- |
 | Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the accession record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
 
-
-# Other
-## Agents Links
-Agents with the designation of subject enhance an accession record but are not required or recommended.
+## External documents sub-record
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Role | Agents that created the materials in the accession should be given the designation 'Creator'. | | N |
-| Role | Agents that created the materials in the accession should be given the designation 'Creator'. | | Y |
+| Certainty | Provide a meaningful title for the documentation being associated with the accession. | Monetary appraisal of Jane Fox manuscripts | Y (if published) |
+| Certainty | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | Y (if published) |
+| Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  | N |
+
+## Rights statements sub-record
+The rights statement sub-record is used for recording information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items. Rights statements sub-records are typically associated with a resource, but individual accessions may have have specific statements....
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Certainty | N | Monetary | N |
+| Certainty | N | Monetary | N |
+| Certainty | N | Monetary | N |
 
 *PUI = Public User Interface. 
