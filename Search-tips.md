@@ -1,4 +1,4 @@
-The Apache Lucene wiki has a [page for more conducting advanced search queries](http://lucene.apache.org/core/3_5_0/queryparsersyntax.html) and is a great resource for Special Collections staff. Examples from this linked page are shared below:
+The Apache Lucene wiki has a [page for conducting more advanced search queries](http://lucene.apache.org/core/3_5_0/queryparsersyntax.html) and is a great resource for Special Collections staff. Examples from this linked page are shared below:
 
 # Wildcard Searches
 Lucene supports single and multiple character wildcard searches within single terms (not within phrase queries).
