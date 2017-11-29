@@ -5,7 +5,7 @@
   * Location records
   * Container records
   * Subject records
-  * Agent records
+  * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
 * Description 
   * Conditions governing access and use
