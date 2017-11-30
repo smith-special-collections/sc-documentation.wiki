@@ -105,6 +105,16 @@ This section is used to link the accession to an existing College Archives class
 | ------------- | ------------- | ------------- | ------------- |
 | Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the accession record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
 
+## Subjects sub-record
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+
+## Agent links sub-record
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+
 ## External documents sub-record
 
 | Field | Description | Example | PUI* |
