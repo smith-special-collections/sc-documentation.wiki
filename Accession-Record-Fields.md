@@ -19,6 +19,8 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Acquisition type | Indicate whether the acquisition is a 1) deposit: materials that were placed in SC without transfer of title; 2) gift: materials gifted to SC; 3) purchase: materials that were purchased by or for SC; 4) transfer: materials transferred from other Smith College departments. | Smith college-wide committee records would be designated with the type 'transfer'. | N |
 | Access restrictions? | Check this box if there are restrictions on access to part or all of the accession. | | N |
 | Access restrictions note: [DACS 4.1](https://www2.archivists.org/standards/DACS/part_I/chapter_4/1_conditions_governing_access), [DACS 4.2](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access), [DACS 4.3](https://www2.archivists.org/standards/DACS/part_I/chapter_4/3_technical_access) | Enter information about restrictions to patron access of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. specified in gift agreement or by records management policy; imposed internally because of sensitive data or preservation reasons; imposed because of HIPAA law. This field may also be used when there are conditions governing the physical or technical access of materials. | Correspondence in box 3 have been restricted by the donor until January 1, 2025. _**Or**_ Original audiovisual materials exist but are restricted. Researchers may access research access copies instead. | Y |
+| Use restrictions? | Check this box if there are restrictions that hinder a researcher's use of part or all of the accession. | | N |
+| Use restrictions note: [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. | Y |
 
 ## Dates sub-record
 The dates sub-record identifies and records the date(s) that pertain to the creation, assembly, accumulation, and/or maintenance and use of the materials being described. Special Collections staff are required, at minimum, to enter the dates of creation for the materials described, though other types of dates may be recorded.
@@ -90,8 +92,6 @@ This section is used to link the accession to an existing College Archives class
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Condition description: [DACS 4.2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access) | Record any conservation issues or preservation concerns related to materials in this accession. This pertains to any material type: analog, digital, etc. Information should be specific, indicating the location of the concerned materials, the nature, severity, and extent of the problem. | Example | N |
-| Use restrictions? | Check this box if there are restrictions that hinder a researcher's use of part or all of the accession. | | N |
-| Use restrictions note: [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. | Y |
 
 ## Dates sub-record
 
@@ -126,7 +126,11 @@ The fields in
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Certainty | N | Monetary | N |
-| Certainty | N | Monetary | N |
+| Certainty | N | N | N |
+| Certainty | N | N | N |
+
+
+
+***
 
 *PUI = Public User Interface. 
