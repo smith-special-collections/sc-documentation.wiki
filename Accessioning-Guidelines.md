@@ -1,0 +1,1 @@
+Guidelines for mandatory and optional activities in the accessioning process.
