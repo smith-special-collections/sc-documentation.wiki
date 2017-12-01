@@ -10,5 +10,5 @@
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
 * Description 
   * Conditions governing access and use
-* [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-guidelines)
+* [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
   * [Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Workflow)
