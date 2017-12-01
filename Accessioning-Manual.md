@@ -2,4 +2,4 @@ The pages under this heading include requirements and guidelines for the accessi
 
 At the end of the accessioning process, newly acquired materials are documented, minimally processed, and available for researcher use in accordance with any required restrictions.
 
-These pages are supplemented by the [guidelines for using the ArchivesSpace application](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) and [entering metadata](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields) in it.
+These pages are supplemented by the [guidelines for using the ArchivesSpace application](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) and [instructions for creating metadata](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields) in it.
