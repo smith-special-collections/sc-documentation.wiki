@@ -1,7 +1,5 @@
 The accessioning process begins and ends with the collection steward. The collection steward, the accessioning archivist and/or the digital preservation archivist, and the head of technical services for special collections all have responsibilities in this process.
 
-For the purposes of this workflow and guide, accessioning is defined as beginning with the transfer of legal ownership of the the materials, and culminates with the library having both intellectual and physical/digital control over the accession, as well as online, publicly-accessible description of the materials acquired.
-
 1. Before Special Collections takes possession of any newly acquired materials, whether physical or digital, the collection steward must have a completed deed of gift (if donation), transmittal form (for Smith College records), or receipt for sale (if purchase). Exceptions may be made in the very rare cases where property is effectively abandoned with us by an anonymous person and the collection steward wishes to add it to the collection. Whenever a source can be identified, though, a deed of gift should be sought.
 
 2. Once this documentation of ownership is in hand, the collection steward begins the accessioning process by creating a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) that documents information they are in a privileged position to know.
