@@ -1,1 +1,3 @@
-Guidelines for mandatory and optional activities in the accessioning process.
+The pages under this heading include requirements and guidelines for the accessioning processes, which for this purpose is defined as beginning with the transfer of legal ownership of newly acquired materials to the Smith libraries, and culminates with the libraries having both intellectual and physical/digital control over the materials, as well as online, publicly-accessible description. 
+
+At the end of this process, newly acquired materials are documented, minimally processed, and available for researcher use in accordance with any required restrictions.
