@@ -1,2 +1,0 @@
-![accessioning-workflow-swimlane_20171003](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accessioning-workflow-swimlane_20171003.png)
-[Accessioning workflow swimlane (DRAFT 2017-11-03)](https://drive.google.com/open?id=0B2ISLM8UEvpYdDdPdjZ1OVpGMDA)
