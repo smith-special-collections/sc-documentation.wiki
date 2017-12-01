@@ -1,6 +1,8 @@
 ArchivesSpace is our system of record for information about accessions.
 
-The following chart shows which fields in an accession record must be filled in before an accession is considered complete. Although the collection steward may choose to add any of the information prior to handing off to the accessioning archivist, there are a few fields that are required to be completed prior to this step, as indicated below.
+The following chart shows which fields in an accession record must be filled in before an accession is considered complete. Although the collection steward may choose to add any of the information prior to handing off to the accessioning archivist, there are a few fields that are required to be completed prior to this step, as indicated below. 
+
+The term "Accessioning Archivist" below is used to refer to the archivist who is responsible for accessioning the materials. For fully digital accessions, this will be the Digital Preservation Archivist, while for fully non-digital accessions, it will be the Accessioning Archivist, and for mixed collections it will be a combination of both.
 
 See the [guidance on creating ArchivesSpace accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields) for specific guidance on creating content for each of these fields.
 
@@ -10,5 +12,23 @@ See the [guidance on creating ArchivesSpace accession records](https://github.co
 | Title  | Accessioning Archivist  | Mandatory  |   |   
 | Identifier  | Collection Steward  | Mandatory  |   |   
 | Accession Date  | Accessioning Archivist  | Mandatory  | ArchivesSpace will not allow the Collection Steward to save a new accession record without entering something in this field. However, it is the Accessioning Archivist's responsibility to ensure this field is updated with an accurate accession date.   |  
-| Content Description | Accessioning Archivist| | |
+| Content Description | Accessioning Archivist| Mandatory | |
+| Disposition | Accessioning Archivist | Mandatory if entire accession does not become part of the same resource | | Provenance | Collection Steward | Optional but strongly encouraged| |
+| Retention Rule | Collection Steward | Mandatory for records of Smith College | |
+| Acquisition Type | Collection Steward | Mandatory | | 
+| Access Restrictions Check Box and Note | Accessioning Archivist | Mandatory | If there are no restrictions, this must be affirmatively stated|
+| Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory | If there are no restrictions, this must be affirmatively stated |
+| Creation Dates | Accessioning Archivist | Mandatory | |
+| Extent | Accessioning Archivist | Mandatory | |
+| Agent: Source | Collection Steward | Mandatory | |
+| Agent: Creator | Accessioning Archivist | Mandatory | |
+| Agent: Subject | Accessioning Archivist | Mandatory if different than the creator | |
+| Related Resources | Accessioning Archivist | Mandatory | |
+| Instances | Accessioning Archivist | Mandatory for non-digital accessions or portions | This should be entered as soon as possible in the process so that locations during accessioning can be tracked |
+| Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions | |
+| Condition Description | Accessioning Archivist | Mandatory if there are any preservation concerns related to condition upon receipt | |
+| Subjects | Accessioning Archivist | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
+
+
+
  	
