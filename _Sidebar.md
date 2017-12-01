@@ -12,3 +12,4 @@
   * Conditions governing access and use
 * [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
   * [Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Workflow)
+  * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
