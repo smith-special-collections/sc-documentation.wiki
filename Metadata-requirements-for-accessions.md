@@ -20,7 +20,7 @@ See the [guidance on creating ArchivesSpace accession records](https://github.co
 | Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory | If there are no restrictions, this must be affirmatively stated |
 | Creation Dates | Accessioning Archivist | Mandatory | |
 | Extent | Accessioning Archivist | Mandatory | |
-| **Agent: Source** | **Collection Steward** | **Mandatory* | |
+| **Agent: Source** | **Collection Steward** | **Mandatory** | |
 | Agent: Creator | Accessioning Archivist | Mandatory | |
 | Agent: Subject | Accessioning Archivist | Mandatory if different than the creator | |
 | Related Resources | Accessioning Archivist | Mandatory | |
