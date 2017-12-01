@@ -1,4 +1,4 @@
-* [Home]
+* [Home](https://github.com/smith-special-collections/sc-documentation/wiki/Home)
 * [ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/ArchivesSpace-manual)
   * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
   * Levels of description
