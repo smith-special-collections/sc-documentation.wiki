@@ -13,6 +13,7 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Identifier component 3 | In component 3, enter the next sequential four-digit number for the calendar year's accessions. This four digit number will restart at 0001 at the beginning of the calendar year. | The 83rd accession for 2017: 2017-A-**0083** | Y |
 | Accession date | The accession date represents the date when the materials were received. When you create a new accession, this field is automatically filled with the current date. It may be edited to reflect the actual date of accession, as needed, by using the calendar drop-down or by entering the date using the format YYYY-MM-DD. Only one date can be entered in this field. | 2014-03-17 | Y |
 | Content description: [DACS 3.1](https://www2.archivists.org/standards/DACS/part_I/chapter_3/1_scope_and_content) | Record the nature and scope of the accession. This description can also include format types and contextual information, such as information about creators and the functions from which these materials were created. | This accession is comprised of letters and journals kept by Parker McCollester, while serving in France with the AEF during WWI, and by Dorothea (Dorna) de Forest Baldwin McCollester, while she served in the American Red Cross in France during WWI. | Y |
+| Condition description: [DACS 4.2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access) | Record any conservation issues or preservation concerns related to materials in this accession. This pertains to any material type: analog, digital, etc. Information should be specific, indicating the location of the concerned materials, the nature, severity, and extent of the problem. | Dorna McCollester’s 1918 diary has water damage and is falling apart from the damage and family use. | N |
 | Disposition: [DACS 5.3](https://www2.archivists.org/standards/DACS/part_I/chapter_5/3_appraisal_destruction_and_scheduling_information) | Enter decisions, if any, about assigning the accession materials to multiple different resources. | Books were separated and assigned to the Mortimer Rare Book Collection. | N |
 | Provenance: [DACS 5.1](https://www2.archivists.org/standards/DACS/part_I/chapter_5/1_custodial_history) | Provide source information about the accession, such as custodial history or information pertaining to the acquisition or transfer of materials to Special collections. | Example | Y |
 | Retention rule: [DACS 5.3](https://www2.archivists.org/standards/DACS/part_I/chapter_5/3_appraisal_destruction_and_scheduling_information) | Enter the rationale for appraisal decisions, destruction actions, and disposition schedules that are relevant to the understanding and use of the materials being described. | As mandated in the Smith College Records Management Policy, records must be retained permanently by College Archives. | N |
@@ -31,6 +32,10 @@ The dates sub-record identifies and records the date(s) that pertain to the crea
 | Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April-2009 | Y |
 | Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates, which is typically what will be used in Special Collections, or Bulk Dates, as is appropriate. | | N |
 | Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | Y |
+
 
 ## Extents sub-record
 This sub-record is used for recording the magnitude (items, volume, or containers) of the described materials. Special Collections staff are required, at minimum, to enter an extents sub-record describing the whole of the accession.
@@ -40,6 +45,7 @@ This sub-record is used for recording the magnitude (items, volume, or container
 | Portion | Specify whether the extent statement describes the whole or part of a given accession. In the extents sub-record, extent information will typically describe accessions as a whole, e.g. 3 linear feet. In these cases, choose ‘Whole.’ However, extents can be described in parts in multiple extent sub-records, e.g. one record describing digital records -- 53 Gigabytes; one record describing AV materials -- 4 cassettes; and one record describing analog records -- 1 linear foot. In these cases, choose ‘Part’ for each extent sub-record. | | Y |
 | Number | Enter the numeric value of the extent. | **3** linear feet | Y |
 | Type | Choose the extent type that best represents the accession materials described.  | 3 **linear feet** | Y |
+| Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the accession record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
 
 ## Agents Links
 Agent records must be entered for both the agent(s) that created the materials in the accession and the agent(s) that donated or transferred the materials to Special Collections. Agents that are the subject of an accession are also required, if the agents are different than the creator.
@@ -99,21 +105,10 @@ This section is used to link the accession to an existing College Archives class
 
 ## Basic information sub-record
 
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Condition description: [DACS 4.2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access) | Record any conservation issues or preservation concerns related to materials in this accession. This pertains to any material type: analog, digital, etc. Information should be specific, indicating the location of the concerned materials, the nature, severity, and extent of the problem. | Example | N |
+
 
 ## Dates sub-record
 
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | Y |
-
-## Extents sub-record
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the accession record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
 
 
 ## External documents sub-record
