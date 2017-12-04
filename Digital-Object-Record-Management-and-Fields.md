@@ -15,14 +15,14 @@
 
 # Fields
 
-##Basic information sub-record
+## Basic information sub-record
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Title | Description | Example | PUI |
 | Identifier | Description | Example | PUI |
 
-##File versions sub-record
+## File versions sub-record
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
