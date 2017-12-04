@@ -27,18 +27,19 @@ As with container instances, top containers must be created within the accession
 4. Click Create and Link to Top Container. If any required information is missing, you will be prompted to enter the information, in order to save the record.
  
 # Enter Existing Top Container in Container Instance
+There are two methods for linking existing top container records to a container instance.
 
-1. In the container instance, either 
-
-   1a. Type to search existing and available top container records associated with the accession or resource record.*
+1. Type to search existing and available top container records associated with the accession or resource record.*
 
 ![container-type-ahead-search](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-type-ahead-search.png)
 
-   1b. Select the arrow on the Top Container field and choose Browse.
-       * In the search form, enter terms to search for top containers associated with the accession or resource record.
-       * Click Search.
-       * Select the top container to associate with the container instance record.
-       * Click Link to Top Containers.
+OR
+
+1. Select the arrow on the Top Container field and choose Browse.
+    1. In the search form, enter terms to search for top containers associated with the accession or resource record.
+    2. Click Search.
+    3. Select the top container to associate with the container instance record.
+    4. Click Link to Top Containers.
 
 ![container-browse-existing-containers](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-browse-existing-containers.png)
 
@@ -47,8 +48,38 @@ As with container instances, top containers must be created within the accession
 4. Click Save _Record Type_. If any required information is missing, you will be prompted to enter the information, in order to save the record.
 
 # Enhance
-* 
+These steps are for updating a single top container record. To update top containers in bulk, see the Manage in Bulk section below.
+
+1. Open the accession, resource, or archival object record with the top container record you would like to edit. Navigate to the Instances sub-record.
+
+2. Click on the top container record in blue. Select View. This will take you to the top container's record page.
+
+![container-enter-top-container-record](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-enter-top-container-record.png)
+
+3. Select Edit to edit the top container record.
+
+![container-edit-top-container](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-edit-top-container.png)
+
+4. Add or update information in the top container record.
+
+5. Click Save Top Container.
 
 # Manage in Bulk
+Bulk operations can be performed on top container records, such as updating ILS holding IDs, container profiles, and locations. Other bulk operations include doing rapid barcode entry and deleting top containers.
 
-# Delete
+1. To manage top containers, choose the gear icon next to the repository name. Choose Manage Top Containers.
+
+![containers-bulk-manage-gear](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/containers-bulk-manage-gear.png)
+
+2. In the search form, choose one of the fields to enter a term to search for top containers associated with the accession or resource record. Use the typeahead to enter the term, or select the down arrow on the field and choose Browse to browse for relevant records. Select search.
+
+![containers-bulk-manage-search](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/containers-bulk-manage-search.png)
+
+3. The matching results will appear at the bottom of the page. Select the top containers you would like to perform bulk operations on, then click on the Bulk Operations button at the top or bottom of the matching results section.
+
+![containers-bulk-manage-operations](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/containers-bulk-manage-operations.png)
+
+4. Choose the bulk operation you would like to perform. 
+
+# Delete 
+
