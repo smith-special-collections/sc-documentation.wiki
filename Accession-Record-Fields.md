@@ -1,5 +1,5 @@
-# Required
-Required fields in an accession record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
+# Mandatory
+Mandatory fields in an accession record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
 
 ## Basic information sub-record
 The basic information section of an ArchivesSpace accession record allows staff to document key information about the nature, scope, and access to the newly acquired material.
@@ -42,11 +42,12 @@ This sub-record is used for recording the magnitude (items, volume, or container
 | Type | Choose the extent type that best represents the accession materials described.  | 3 **linear feet** | Y |
 
 ## Agents Links
-Agent records must be entered for both the agent(s) that created the materials in the accession and the agent(s) that donated or transferred the materials to Special Collections.
+Agent records must be entered for both the agent(s) that created the materials in the accession and the agent(s) that donated or transferred the materials to Special Collections. Agents that are the subject of an accession are also required, if the agents are different than the creator.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Role | Agent records must be entered for both the agent that created the record and the agent that donated or transferred the materials to Special Collections. Agents that created the materials in the accession should be given the designation 'Creator'. Agents that donated or transferred materials to Special Collections should be given the designation 'Source'. | | N |
+| Relator | The relator term specifies the role the agent has played in relation to the materials. This field should only be used for certain roles. See the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records) for occasions when this field should be used and what terms are allowed. | 'Interviewee' for an oral history narrator | N |
 | Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the designated role of creator or source. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). | | N |
 
 ![accession-agent-links](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-agent-links.png)
@@ -56,7 +57,15 @@ This section is used to link the accession to one or more related, _existing_ re
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Resource | Type the resource title into the box and the field will autocomplete, or choose to Browse to select a resource using the browse function.  | | N |
+| Resource | Type the resource title into the box and the field will autocomplete, or choose to Browse to select a resource using the browse function. |  | N |
+
+
+## Subjects sub-record
+This section is used to link the accession subject records that describe and provide context to the materials in the accession. Subjects provide an access point for staff and researchers to the materials they would like to access.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Subjects | If the subject already exists in ArchivesSpace, type the subject into the box and the field will autocomplete or choose to Browse to select an subject using the browse function. If the subject doesn’t exist, follow instructions for creating an agent in the section on [subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records). |  | Y |
 
 ## Instances sub-record
 
@@ -67,6 +76,7 @@ The container instance sub-record links the accession record to information abou
 | ------------- | ------------- | ------------- | ------------- |
 | Type | Enter ‘mixed materials.’  | | N |
 | Top container | To create a top container, follow instructions in the section on [container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records). |   | | Y |
+
 
 ### Digital object instance
 The digital object instance sub-record links the accession record to information about its related digital object(s) and their location. The digital object instance sub-record describes the accession's digital object in aggregate.
@@ -105,15 +115,6 @@ This section is used to link the accession to an existing College Archives class
 | ------------- | ------------- | ------------- | ------------- |
 | Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the accession record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
 
-## Subjects sub-record
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-
-## Agent links sub-record
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
 
 ## External documents sub-record
 
