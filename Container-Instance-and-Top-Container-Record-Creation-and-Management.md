@@ -5,7 +5,7 @@
 
 [Enter Existing Top Container in Container Instance](#enter-existing-top-container-in-container-instance)
 
-[Enhance](#enhance)
+[Edit](#edit)
 
 [Manage in Bulk](#manage-in-bulk)
 
@@ -61,7 +61,7 @@ OR
 
 4. Click Save _Record Type_. If any required information is missing, you will be prompted to enter the information, in order to save the record.
 
-# Enhance
+# Edit
 These steps are for updating a single top container record. To update top containers in bulk, see the Manage in Bulk section below.
 
 1. Open the accession, resource, or archival object record with the top container record you would like to edit. Navigate to the Instances sub-record.
