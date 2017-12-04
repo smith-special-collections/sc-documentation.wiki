@@ -32,8 +32,6 @@ The dates sub-record identifies and records the date(s) that pertain to the crea
 | Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April-2009 | Y |
 | Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates, which is typically what will be used in Special Collections, or Bulk Dates, as is appropriate. | | N |
 | Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
 | Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | Y |
 
 
