@@ -1,3 +1,4 @@
+# Page Table of Contents
 [Mandatory](#mandatory)
 - [Basic information sub-record](#basic-information-sub-record)
 - [Dates sub-record](#dates-sub-record)
