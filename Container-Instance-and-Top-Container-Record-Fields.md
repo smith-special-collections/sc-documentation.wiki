@@ -45,3 +45,5 @@
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Note | Enter any additional information about this container instance and its relation to this location. | This container was housed but not previously assigned a designated shelf in this location. | N |
+
+*PUI = Public User Interface
