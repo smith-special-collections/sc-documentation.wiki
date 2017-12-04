@@ -16,13 +16,13 @@ Digital object records must be created within the accession, resource, or archiv
 
 3. Select Add Digital Object on the top right of the sub-record section.
 
-
+![digital-object-add-instance](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/digital-object-add-instance.png)
 
 4. In the container instance, select the arrow on the Digital Object field.
 
 5. Then select Create. An empty digital object record will open in a pop-up window.
 
-
+![digital-object-record-template](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/digital-object-record-template.png)
 
 6. Enter data in the mandatory fields to create top container record.
 
