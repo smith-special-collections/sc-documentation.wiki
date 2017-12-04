@@ -1,3 +1,6 @@
+# What is a container instance?
+A container instance links an accession, resource, or archival object to the containers (i.e. top container, child or grandchild containers) within which the materials are housed. There may be one or many container instances linked to an accession, resource, or archival object record.
+
 # What is a top container?
 A top container is the highest level container in which archival materials are housed. Top containers can be boxes, cartons, flat file folders, etc. Top containers may have other containers -- child or grandchild containers -- housed within them. For example, a top container could be a box, and it can have folders, which are child containers.
 
@@ -9,5 +12,5 @@ Top containers and the records associated with top containers enable us to have 
 ![container-calculate-extent](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-calculate-extent.png)
 
 # Table of contents
-* [Container record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Creation-and-Management)
-* [Container record fields]()
+* [Container Instance and Top Container Record Creation and Management](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance-and-Top-Container-Record-Creation-and-Management)
+* [Container instance and top container record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Container-instance-and-top-container-record-fields)
