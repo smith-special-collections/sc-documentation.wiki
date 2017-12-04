@@ -9,5 +9,5 @@ Top containers and the records associated with top containers enable us to have 
 ![container-calculate-extent](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-calculate-extent.png)
 
 # Table of contents
-* [Container record creation and management]()
+* [Container record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Creation-and-Management)
 * [Container record fields]()
