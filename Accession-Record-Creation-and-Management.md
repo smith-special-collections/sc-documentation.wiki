@@ -40,7 +40,7 @@ Only staff with permission to suppress records have the ability to do so. Suppre
 
 ![accession-suppress-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-suppress-confirm.png)
 
-_**To unsuppress the record:**_ On the record toolbar, select the button Unsuppress. You will be asked to confirm the unsuppression of the record. Select Unsuppress.
+4. _**To unsuppress the record:**_ On the record toolbar, select the button Unsuppress. You will be asked to confirm the unsuppression of the record. Select Unsuppress.
 
 ![accession-unsuppress](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-unsuppress.png)
 
