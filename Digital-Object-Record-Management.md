@@ -7,7 +7,6 @@
 
 [Delete](#delete)
 
-[Fields](#fields)
 
 # Create
 Digital object records must be created within the accession, resource, or archival object component record to which it is associated. While they can be created from the Create list on the homepage toolbar, there is not a means to easily affiliate and link the digital object record to an accession, resource, or archival object component record, as well as provide context about the digital object.
@@ -78,19 +77,3 @@ Only staff with permission to delete records have the ability to do so. Deleted 
 
 ![digital-object-delete-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/digital-object-delete-confirm.png)
 
-# Fields
-
-## Basic information sub-record
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Title | The title of the digital object record should carry over the title of the archival object record to which it is attached. | Kate Pearson interview with Jodi Schmidt (title for archival object and digital object records) | Y |
-| Identifier | Enter an identifier that uniquely identifies the digital object as a whole. | smith_ca_80-07_b3036_f019_002 | N |
-
-## File versions sub-record
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| File URI | Enter an identifier for the digital object that is accessible on the web or in a file directory. | https://compass.fivecolleges.edu/object/smith:731 | Y |
-
-*PUI = public user interface
