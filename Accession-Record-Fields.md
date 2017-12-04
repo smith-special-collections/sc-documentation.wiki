@@ -1,18 +1,18 @@
 [Mandatory](#mandatory)
-- [Basic information sub-record](##basic-information-sub-record)
-- [Dates sub-record](##dates-sub-record)
-- [Extents sub-record](##extents-sub-record)
-- [Agent links sub-record](##agent-links-sub-record)
-- [Related resources sub-record](##related-resources-sub-record)
-- [Subjects sub-record](##subjects-sub-record)
-- [Instances sub-record](##instances-sub-record)
-  - [Container instance](###container-instance)
-  - [Digital object instance](###digital-object-instance)
-- [Classifications sub-record](##classifications-sub-record)
+- [Basic information sub-record](#basic-information-sub-record)
+- [Dates sub-record](#dates-sub-record)
+- [Extents sub-record](#extents-sub-record)
+- [Agent links sub-record](#agent-links-sub-record)
+- [Related resources sub-record](#related-resources-sub-record)
+- [Subjects sub-record](#subjects-sub-record)
+- [Instances sub-record](#instances-sub-record)
+  - [Container instance](#container-instance)
+  - [Digital object instance](#digital-object-instance)
+- [Classifications sub-record](#classifications-sub-record)
 
 [Optional](#optional)
-- [External documents sub-record](##external-documents-sub-record)
-- [Rights statements sub-record](##rights-statements-sub-record)
+- [External documents sub-record](#external-documents-sub-record)
+- [Rights statements sub-record](#rights-statements-sub-record)
 
 # Mandatory
 Mandatory fields in an accession record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
@@ -61,7 +61,7 @@ This sub-record is used for recording the magnitude (items, volume, or container
 | Type | Choose the extent type that best represents the accession materials described.  | 3 **linear feet** | Y |
 | Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the accession record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
 
-## Agents links sub-record
+## Agent links sub-record
 Agent records must be entered for both the agent(s) that created the materials in the accession and the agent(s) that donated or transferred the materials to Special Collections. Agents that are the subject of an accession are also required, if the agents are different than the creator.
 
 | Field | Description | Example | PUI* |
