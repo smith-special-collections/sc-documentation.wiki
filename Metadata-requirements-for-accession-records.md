@@ -28,6 +28,7 @@ See the [guidance on creating ArchivesSpace accession records](https://github.co
 | Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions | |
 | Condition Description | Accessioning Archivist | Mandatory if there are any preservation concerns related to condition upon receipt | |
 | Subjects | Accessioning Archivist | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
+| **Classification** | **Collection Steward** | **Mandatory** | **Used for CA materials only** |
 
 
 
