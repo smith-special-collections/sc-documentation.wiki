@@ -14,7 +14,7 @@ See the [guidance on creating ArchivesSpace accession records](https://github.co
 | Accession Date  | Accessioning Archivist  | Mandatory  | ArchivesSpace will not allow the Collection Steward to save a new accession record without entering something in this field. However, it is the Accessioning Archivist's responsibility to ensure this field is updated with an accurate accession date.   |  
 | Content Description | Accessioning Archivist| Mandatory | |
 | Disposition | Accessioning Archivist | Mandatory if entire accession does not become part of the same resource | | **Provenance** | **Collection Steward** | **Optional but strongly encouraged**| |
-| **Retention Rule** | **Collection Steward** | **Mandatory for records of Smith College** | |
+| **Retention Rule** | **Collection Steward** | **Mandatory for records of Smith College covered by the records retention policy, strongly encouraged for all others** | |
 | **Acquisition Type** | **Collection Steward** | **Mandatory** | | 
 | Access Restrictions Check Box and Note | Accessioning Archivist | Mandatory | If there are no restrictions, this must be affirmatively stated|
 | Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory | If there are no restrictions, this must be affirmatively stated |
