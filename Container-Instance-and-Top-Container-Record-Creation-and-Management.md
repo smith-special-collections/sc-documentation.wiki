@@ -21,7 +21,7 @@ Container instances must be created within the accession, resource, or archival 
 
 ![container-add-container-instance](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-add-container-instance.png)
 
-3. Enter data in the SC mandatory fields to create a container instance.
+3. Enter data in the mandatory fields to create a container instance.
 
 4. Click Save _Record Type_. If any required information is missing, you will be prompted to enter the information, in order to save the record.
 
@@ -34,7 +34,7 @@ As with container instances, top containers must be created within the accession
 
 ![container-create-top-container](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-create-top-container.png)
 
-3. Enter data in the SC mandatory fields to create top container record.
+3. Enter data in the mandatory fields to create top container record.
 
 ![container-record-template](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-record-template.png)
 
