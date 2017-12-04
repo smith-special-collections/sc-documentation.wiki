@@ -1,14 +1,15 @@
-[Create Container Instance](#Header1)
+# Page Table of Contents
+[Create Container Instance](#create-container-instance)
 
-[Create Top Container in Container Instance](#Header2)
+[Create Top Container in Container Instance](#create-top-container-in-container-instance)
 
-[Enter Existing Top Container in Container Instance](#Header3)
+[Enter Existing Top Container in Container Instance](#enter-existing-top-container-in-container-instance)
 
-[Enhance](#Header4)
+[Enhance](#enhance)
 
-[Manage in Bulk](#Header5)
+[Manage in Bulk](#manage-in-bulk)
 
-[Delete](#Header6)
+[Delete](#delete)
 
 
 # Create Container Instance
@@ -95,4 +96,14 @@ Bulk operations can be performed on top container records, such as updating ILS 
 4. Choose the bulk operation you would like to perform. 
 
 # Delete 
+Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database. To delete one or many top container records, you may do so via Manage Top Containers, as directed above. Or, to delete a single top container record, use the following steps:
 
+1. Open the accession, resource, or archival object record with the top container record you would like to edit. Navigate to the Instances sub-record.
+
+2. Click on the top container record in blue. Select View to go to the top container's record page.
+
+3. On the top right of the top container's record page, select Delete. You will be asked to confirm the deletion of the record. Select Delete. 
+
+![containers-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/containers-delete.png)
+
+![containers-delete-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/containers-delete-confrim.png)
