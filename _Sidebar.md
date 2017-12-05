@@ -1,12 +1,13 @@
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
 * [ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/ArchivesSpace-manual)
   * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
-  * Location records
+  * [Location records]()
   * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
-  * Subject records
+  * [Subject records]()
   * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
+  * [Resource records]()
 * Description 
   * Levels of description
   * Conditions governing access and use
