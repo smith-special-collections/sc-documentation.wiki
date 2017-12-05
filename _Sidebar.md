@@ -15,4 +15,4 @@
   * [Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Workflow)
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
-* [Reading Room Manual]()
+* [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
