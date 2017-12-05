@@ -1,7 +1,6 @@
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
 * [ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/ArchivesSpace-manual)
   * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
-  * Levels of description
   * Location records
   * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
   * Subject records
@@ -9,6 +8,7 @@
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
 * Description 
+  * Levels of description
   * Conditions governing access and use
 * [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
   * [Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Workflow)
