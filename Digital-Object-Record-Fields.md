@@ -1,0 +1,28 @@
+# Page Table of Contents
+
+[Container instance sub-record: Mandatory](#container-instance-sub-record-mandatory)
+
+[Digital object record: Mandatory](#digital-object-record-mandatory)
+
+
+# Container instance sub-record: Mandatory
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Digital Object | Enter the digital object associated with the accession, resource, or archival object record. If the digital object record already exists in ArchivesSpace, type the digital object title into the box and the field will autocomplete or choose to Browse to select a digital object record using the browse function. If the digital object record doesn’t exist, follow instructions for creating a digital object record in the section on [digital object record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Object-Record-Creation-and-Management) and the section below for how to enter data appropriately into a digital object record. |  | Y |
+
+# Digital object record: Mandatory
+
+## Basic information sub-record
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Title | The title of the digital object record should carry over the title of the archival object record to which it is attached. | Kate Pearson interview with Jodi Schmidt (title for archival object and digital object records) | Y |
+| Identifier | Enter an identifier that uniquely identifies the digital object as a whole. | smith_ca_80-07_b3036_f019_002 | N |
+
+## File versions sub-record
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| File URI | Enter an identifier for the digital object that is accessible on the web or in a file directory. | https://compass.fivecolleges.edu/object/smith:731 | Y |
+
+*PUI = public user interface
