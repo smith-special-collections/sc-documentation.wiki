@@ -1,0 +1,1 @@
+Placeholder for guidelines around local expectations for what will appear in scope and content notes, as well as citations to DACS and examples.
