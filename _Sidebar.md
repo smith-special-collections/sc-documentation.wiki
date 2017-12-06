@@ -8,11 +8,11 @@
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
   * [Resource records]()
-* Description 
-  * Levels of description
-  * Conditions governing access and use
 * [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
   * [Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Workflow)
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
+* [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
+  * Levels of description
+  * Conditions governing access and use
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
