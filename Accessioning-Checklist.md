@@ -39,3 +39,10 @@ After the first work by the Collection Steward, activities will not necessarily 
      * Subjects
           * Mandatory genre/form terms for specific formats
           * Others as useful
+* Accessioning Archivist or a student working under her direct supervision finalizes the physical elements of accessioning by:
+     * Labeling boxes with the following information: [to be filled in]
+     * Barcoding boxes, and adding barcodes to ArchivesSpace
+     * Updating locations in ArchivesSpace
+* Accessioning Archivist notifies Head of Technical Services and the Collection Steward that the accession is complete.
+* [Future: Accessioning archivist produces monthly ASpace reports for staff on recent accessions]
+
