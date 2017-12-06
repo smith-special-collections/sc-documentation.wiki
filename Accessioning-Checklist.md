@@ -39,6 +39,7 @@ After the first work by the Collection Steward, activities will not necessarily 
      * Subjects
           * Mandatory genre/form terms for specific formats
           * Others as useful
+* Accessioning Archivist creates user-facing description in the resources module of ArchivesSpace [insert details or link]
 * Accessioning Archivist or a student working under her direct supervision finalizes the physical elements of accessioning by:
      * Labeling boxes with the following information: [to be filled in]
      * Barcoding boxes, and adding barcodes to ArchivesSpace
