@@ -3,6 +3,8 @@ Location records describe physical space for storing archival materials, such as
 
 Location records use a coordinate system to represent a repository’s storage space. A coordinate may be a range, shelf, or flat file storage number. Up to three coordinates may be entered for each location. 
 
+# What is a location profile record?
+
 # Table of contents
-* [Location records management]()
+* [Location record creation and management]()
 * [Location record fields]()
