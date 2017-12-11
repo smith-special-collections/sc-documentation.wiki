@@ -105,6 +105,46 @@ This section is used to link the resource to subject records that describe and p
 | ------------- | ------------- | ------------- | ------------- |
 | Subjects | If the subject already exists in ArchivesSpace, type the subject into the box and the field will autocomplete or choose to Browse to select an subject using the browse function. If the subject doesn’t exist, follow instructions for creating an agent in the section on [subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records). |  | Y |
 
+## Notes sub-record
+Notes extend the description of the archival resource, providing additional context about the access, use, custody, stewardship, and aboutness of the resource. There are 29 different note types that may be used to describe a resource.
+
+Notes can appear at the collection-level, as well as at narrower levels of arrangement, such as series, subseries, file, and item level. Notes at narrower levels of arrangement should not repeat what is recorded at the collection level, but, instead, should provide greater detail about the materials contained at the level described. For example, in the Women of Rock Oral History Project oral histories, the conditions governing use element has the following description at the collection level:
+
+* _Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College._
+
+At narrower levels of arrangement, for this specific collection at the item level, a more detailed conditions governing use statement is given for each oral history:
+
+* _Copyright to this oral history is owned by Tracy Bonham until 2025; after that time, copyright will transfer to Smith College._
+
+This gives Special Collections greater intellectual control over the item and provides the end user with relevant information at the level of description they are interested.
+
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Note type | Indicate the type of note that will be used to provide description of the materials in the resource. | Scope and Contents  | Y |
+| Type | Indicate the type of note that will be used to provide description of the materials in the resource. This should be carried over from the Note Type field. | Scope and Contents  | Y |
+| Publish? | Indicate if the note should be published and made accessible to researchers. There are two publish check boxes. Check both, if note should be published. |  | N |
+| Content | Enter the content of the note. Refer to the section on note content below for more guidance on creating specific notes. |  | Y |
+
+### Note content
+| Field | Description | Example |
+| Appraisal: [DACS 5.3](https://www2.archivists.org/standards/DACS/part_I/chapter_5/3_appraisal_destruction_and_scheduling_information) | If appraisal has been undertaken, explain the criteria and rationale for appraisal decisions, particularly if retention or disposal of materials affect the interpretation and use of the archival resource. Indicate the authority and rule that brought to bear on appraisal decisions, such as a retention schedule, as well as the date on which the appraisal was undertaken. This note can also be used to describe originals that have been destroyed, such as with the originals used to create the YWCA microfilm. | Under the College's records management policy, the project records were to be retained until the project has been completed. The project has now been completed, and the records have been evaluated by the College Archivist using the Special Collections criteria for appraising collections. Project reports and conceptual documents will be retained for permanent retention. |
+| Arrangement: [DACS 3.2](https://www2.archivists.org/standards/DACS/part_I/chapter_3/2_system_of_arrangement) | Describe the current organization of the collection. This note does not entail information about rearrangement of materials or maintenance of original order, which would be described in the Processing Information note. | The records are arranged in three series, two of which maintain the original organizational structure of the Executive Education Office. The contents of series 3 are arranged alphabetically. |
+| Administrative/biographical history: [DACS 2.7](https://www2.archivists.org/standards/DACS/part_I/chapter_2/7_administrative_biographical_history) | Describe the relationship of the creators to the archival materials, by providing information about the context in which those materials were created. Administrative or biographical histories of an organization, family, or individual should be entered in the biographical/historical note of the respective agent record. | In 1992, Diane (Dee) Mosbacher founded Woman Vision to counteract the misleading media campaign on LGBT issues conducted by the Republican Party and which was the focus of the 1992 Republican National Convention.  Woman Vision used diversity trainings, lectures, and other educational outreach programs through documentaries and film to encourage people to abandon homophobia and improve the lives of LGBT individuals. |
+| Conditions governing access: [DACS 4.1](https://www2.archivists.org/standards/DACS/part_I/chapter_4/1_conditions_governing_access), [DACS 4.2](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access), [DACS 4.3](https://www2.archivists.org/standards/DACS/part_I/chapter_4/3_technical_access) | Enter information about restrictions to patron access of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. specified in gift agreement or by records management policy; imposed internally because of sensitive data or preservation reasons; imposed because of HIPAA law. This field may also be used when there are conditions governing the physical or technical access of materials. | Original audiovisual materials exist but are restricted. Researchers may access research access copies instead.  |
+| Conditions governing use: [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. |
+| Custodial history: [DACS 5.1](https://www2.archivists.org/standards/DACS/part_I/chapter_5/1_custodial_history) | Provide information on the history of ownership or custody of the materials, such as transfers between different stewards of the materials. This does not include indicating the source from whom Special Collections acquired the materials. | The photographs in this collection were assembled by June Johnson Helle, with additions from her mother, Martha Plath Johnson, and her aunt, Frieda Plath Heinrichs, who were sisters of Otto Emil Plath. Some of the photographs were originally sent by Aurelia Plath to her sister-in-laws Frieda Plath Heinrichs and Martha Plath Johnson. June Johnson Helle served as executor for the personal belongings of her mother and aunt Frieda Plath Heinrichs. |
+| Immediate source of acquisition: [DACS 5.2}(https://www2.archivists.org/standards/DACS/part_I/chapter_5/2_immediate_source_of_acquisition) | Identify the source from whom Special Collections acquired the materials, as well as the date, method of acquisition, and other relevant information. If the source prefers to remain confidential, do not check the Publish? box. | Materials in this resource were purchased between 1979 and 1987 with funds of the McConnell-Bohning Bequest from various manuscript dealers. |
+| Note | If | field  |
+| Note | If | field  |
+| Note | If | field  |
+| Note | If | field  |
+| Note | If | field  |
+| Note | If | field  |
+| Note | If | field  |
+| Note | If | field  |
+
+
 ***
 
 
@@ -119,3 +159,12 @@ The basic information section of an ArchivesSpace resource record allows staff t
 | Title | Enter | example | Y |
 | Title | Enter | example | Y |
 | Title | Enter | example | Y |
+
+## Notes sub-record
+### Note content
+| Existence and location of copies: [DACS 6.2](https://www2.archivists.org/standards/DACS/part_I/chapter_6/2_existence_and_location_of_copies) | Describe the existence, location, and availability of copies or reproductions of the materials being described when they are available for use in Special Collections or are available electronically. | Microfilm copies are available via interlibrary loan. |
+| Existence and location of originals: [DACS 6.1](https://www2.archivists.org/standards/DACS/part_I/chapter_6/1_existence_and_location_of_originals) | Describe the existence, location, and availability of originals, when the materials being described in the resource record consist of copies and the originals are not held by the repository. | field  |
+| Note | If | field  |
+| Note | If | field  |
+| Note | If | field  |
+| Note | If | field  |
