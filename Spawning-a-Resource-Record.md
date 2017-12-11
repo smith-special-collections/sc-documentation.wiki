@@ -1,6 +1,8 @@
 # Page Table of Contents
 [What is spawning a resource record?](#what-is-spawning-a-resource-record)
+
 [Mapping of Accession to Spawned Resource Record Fields](#mapping-of-accession-to-spawned-resource-record-fields)
+
 [Spawn](#spawn)
 
 # What is spawning a resource record?
@@ -22,9 +24,7 @@ Any edits to the spawned resource record do not change the accession record from
 | Rights sub-record | Rights sub-record |
 | Subjects | Subjects |
 | Agent links | Agent links |
-| Title | Enter |
-| Title | Enter |
-| Title | Enter |
+
 
 # Spawn
 1. In the accession record from which you want to spawn a new resource record, choose Spawn from the record toolbar.
