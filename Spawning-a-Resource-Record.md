@@ -1,5 +1,7 @@
 # Page Table of Contents
 [What is spawning a resource record?](#what-is-spawning-a-resource-record)
+[Mapping of Accession to Spawned Resource Record Fields](#mapping-of-accession-to-spawned-resource-record-fields)
+[Spawn](#spawn)
 
 # What is spawning a resource record?
 A new resource record can be spawned from an accession record, whereby some of the description in the accession record is transferred into the newly created resource record. A single accession record can spawn two or more Resource records, provided each spawned resource has a unique identifier. An example of this is an accession, which might be be separated into multiple subject collections. 
