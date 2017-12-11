@@ -7,7 +7,7 @@
   * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
-  * [Resource records]()
+  * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
 * [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
   * [Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Workflow)
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
