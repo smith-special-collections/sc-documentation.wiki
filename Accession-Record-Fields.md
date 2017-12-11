@@ -82,7 +82,7 @@ This section is used to link the accession to one or more related, _existing_ re
 
 
 ## Subjects sub-record
-This section is used to link the accession subject records that describe and provide context to the materials in the accession. Subjects provide an access point for staff and researchers to the materials they would like to access.
+This section is used to link the accession to subject records that describe and provide context to the materials in the accession. Subjects provide an access point for staff and researchers to the materials they would like to access.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
