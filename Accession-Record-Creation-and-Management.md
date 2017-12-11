@@ -12,12 +12,12 @@
 
 ![accession-create](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-create.png)
 
-2. Enter data in the SC required fields to create an accession record.
+2. Enter data in the mandatory fields to create an accession record.
 
 3. Click Save Accession. If any required information is missing, you will be prompted to enter the information, in order to save the record.
 
 # Edit
-After the required information about an accession has been entered, you can continue to describe the accession using additional fields in each of the sub-records in the accession record. These fields may be those that are noted as recommended on the [Accession Record Fields](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields) page or other available fields that are neither required nor recommended for Smith accession records.
+After the required information about an accession has been entered, you can continue to describe the accession using additional fields in each of the sub-records in the accession record. These fields may be those that are noted as optional on the [Accession Record Fields](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields) page or other available fields that are neither mandatory nor optional for Smith accession records.
 
 1. Search or browse to find accession record to edit. 
 
