@@ -66,6 +66,17 @@ Agent records must be entered for both the agent(s) that created the materials i
 | Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the designated role of creator or source. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). | | Y, if subject |
 
 
+## Finding aid data sub-record
+Finding aid data 
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| EAD ID | Enter an identifier for the EAD to be exported from ArchivesSpace. This identifier will serve as its filename and must be unique within the repository. | manoscmr1 | N |
+| Title | Enter | example | Y |
+| Title | Enter | example | Y |
+| Title | Enter | example | Y |
+| Title | Enter | example | Y |
+
 ***
 
 
