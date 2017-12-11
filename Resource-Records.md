@@ -5,5 +5,6 @@ Resource records may also be linked to and comprised of other types of ArchivesS
 
 # Table of contents
 * [Resource record creation and management]()
+* [Spawning a resource record]()
 * [Resource record fields]()
 * [Linked records]()
