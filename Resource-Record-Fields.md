@@ -145,10 +145,34 @@ This gives Special Collections greater intellectual control over the item and pr
 | Scope and content: [DACS 3.1](https://www2.archivists.org/standards/DACS/part_I/chapter_3/1_scope_and_content) | Record the nature and scope of the accession. This description can also include format types and contextual information -- such as information about creators and the functions from which these materials were created. | The Patsy T. Mink papers are primarily comprised of materials related to her professional and public life. The bulk of the papers date from 1965 to 1975 and focus on Mink's first tenure as a member of the U.S. Congress. Major topics found throughout these papers, though mostly in her speeches, include education; the status of women; election, tax and governmental reform; women in politics; foreign relations with Vietnam and China; labor unions and reform; the armed forces and national defense; and minority rights. |
 | Separated materials: [DACS 6.3](https://www2.archivists.org/standards/DACS/part_I/chapter_6/3_related_archival_materials) | If materials associated by provenance to the described materials have been physically separated, indicate the occurrence in this field. This may entail materials being moved to another collecting unit or collection. For example, if a unit of books is transferred from the SSC to the MRBC, the separation of the books from the collection would be indicated in the separated materials note. If separated materials are returned to the donor or destroyed, enter that information in the deaccession sub-record. | Pulp fiction has been separated from the Miscellaneous Manuscripts collection and has been transferred to the Mortimer Rare Book Collection. |
 
+**## Rights statements sub-record**
+The rights statement sub-record is used for recording internal information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items and can be paired with conditions governing access and use notes. 
+
+The fields in
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Rights type | Enter the basis for the rights statement being made: intellectual property (copyright, patent, trademark); license (donor agreement); legal statues (FERPA, HIPAA, etc.); or institutional policy. |  | N |
+
+### Copyright rights type
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Status | Enter the copyright status of the materials being described. | Copyrighted | N |
+| Jurisdiction | Enter the country whose copyright laws apply. | United States | N |
+| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
+| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
+
+**Notes**
+| Note type  |  Indicate the type of note that will be used to provide description of the materials in the resource. The Materials note type should be used to describe the materials for which the rights statement applies, particularly if it is a specific subset of a larger aggregation. The Additional note type should be used for any additional notes about the rights statement. | Additional Information | N |
+| Content | Enter the content of the note.  | N | N |
+| Certainty | N | N | N |
+
+
 ## Instances sub-record
 
 ### Container instance
-The container instance sub-record links the accession record to information about the accession's physical containers and their locations. 
+The container instance sub-record links the resource record to information about the resource's physical containers and their locations. 
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -157,14 +181,14 @@ The container instance sub-record links the accession record to information abou
 
 
 ### Digital object instance
-The digital object instance sub-record links the accession record to information about its related digital object(s) and their location. The digital object instance sub-record describes the accession's digital object in aggregate.
+The digital object instance sub-record links the resource record to information about its related digital object(s) and their location. The digital object instance sub-record describes the resource's digital object in aggregate.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Digital object | To create a digital object record, follow instructions in the section on [digital objects](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). | | Y |
 
 ## Classifications sub-record
-This section is used to link the accession to an existing College Archives classification, to which the accession is related, e.g. an accession of the Student Government Association would be linked to the classification for the SGA (080.11).
+This section is used to link the resource to an existing College Archives classification, to which the resource is related, e.g. a resource for the Student Government Association would be linked to the classification for the SGA (080.11).
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -190,7 +214,12 @@ The basic information section of an ArchivesSpace resource record allows staff t
 ### Note content
 | Existence and location of copies: [DACS 6.2](https://www2.archivists.org/standards/DACS/part_I/chapter_6/2_existence_and_location_of_copies) | Describe the existence, location, and availability of copies or reproductions of the materials being described when they are available for use in Special Collections or are available electronically. | Microfilm copies are available via interlibrary loan. |
 | Existence and location of originals: [DACS 6.1](https://www2.archivists.org/standards/DACS/part_I/chapter_6/1_existence_and_location_of_originals) | Describe the existence, location, and availability of originals, when the materials being described in the resource record consist of copies and the originals are not held by the repository. | Original photographs have been retained by the Office of College Relations. |
-| Note | If | field  |
-| Note | If | field  |
-| Note | If | field  |
-| Note | If | field  |
+
+
+## External documents sub-record
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Title | Provide a meaningful title for the documentation being associated with the accession. | Monetary appraisal of Jane Fox manuscripts | Y (if published) |
+| Location | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | Y (if published) |
+| Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  | N |
