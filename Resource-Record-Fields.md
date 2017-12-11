@@ -76,6 +76,7 @@ The finding aid data sub-record provides administrative information about a find
 
 ## Revision statements sub-record
 This sub-record is used to indicate revisions made to a finding aid or resource description.
+
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Revision date | Enter the date the revision took place. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2017-07-26 | N |
@@ -140,6 +141,31 @@ This gives Special Collections greater intellectual control over the item and pr
 | Related materials: [DACS 6.3](https://www2.archivists.org/standards/DACS/part_I/chapter_6/3_related_archival_materials) | Indicate the existence and location of materials that are closely related to the materials being described by provenance, activity, or subject matter. These may be materials that are also located in Special Collections or held by other archival repositories. | Records related to Boden Sandstrom's career at the University of Maryland are housed at the Michelle Smith Performing Arts Library at the University of Maryland. |
 | Scope and content: [DACS 3.1](https://www2.archivists.org/standards/DACS/part_I/chapter_3/1_scope_and_content) | Record the nature and scope of the accession. This description can also include format types and contextual information -- such as information about creators and the functions from which these materials were created. | The Patsy T. Mink papers are primarily comprised of materials related to her professional and public life. The bulk of the papers date from 1965 to 1975 and focus on Mink's first tenure as a member of the U.S. Congress. Major topics found throughout these papers, though mostly in her speeches, include education; the status of women; election, tax and governmental reform; women in politics; foreign relations with Vietnam and China; labor unions and reform; the armed forces and national defense; and minority rights. |
 | Separated materials: [DACS 6.3](https://www2.archivists.org/standards/DACS/part_I/chapter_6/3_related_archival_materials) | If materials associated by provenance to the described materials have been physically separated, indicate the occurrence in this field. This may entail materials being moved to another collecting unit or collection. For example, if a unit of books is transferred from the SSC to the MRBC, the separation of the books from the collection would be indicated in the separated materials note. If separated materials are returned to the donor or destroyed, enter that information in the deaccession sub-record. | Pulp fiction has been separated from the Miscellaneous Manuscripts collection and has been transferred to the Mortimer Rare Book Collection. |
+
+## Instances sub-record
+
+### Container instance
+The container instance sub-record links the accession record to information about the accession's physical containers and their locations. 
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Type | Enter ‘mixed materials.’  | | N |
+| Top container | To create a top container, follow instructions in the section on [container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records). |   | | Y |
+
+
+### Digital object instance
+The digital object instance sub-record links the accession record to information about its related digital object(s) and their location. The digital object instance sub-record describes the accession's digital object in aggregate.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Digital object | To create a digital object record, follow instructions in the section on [digital objects](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). | | Y |
+
+## Classifications sub-record
+This section is used to link the accession to an existing College Archives classification, to which the accession is related, e.g. an accession of the Student Government Association would be linked to the classification for the SGA (080.11).
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Classifications | Type the classification title into the box and the field will autocomplete, or choose to Browse to select a classification using the browse function.  | | Y |
 
 
 ***
