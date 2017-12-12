@@ -19,7 +19,7 @@ Purchases of rare book materials that need to be cataloged in the ILS go through
       * Agent-Source link
       * Agent-Creator link that matches cataloging in ILS
       * Bibliographic Record ID
-   * [Physically preparing] (https://docs.google.com/a/smith.edu/document/d/1-pfFTP1oJT11uVdVN9g5qCKwqDsOV-yNBA10s4qSFss/edit?usp=sharing)the item, which consists of the following:
+   * [Physically preparing](https://docs.google.com/a/smith.edu/document/d/1-pfFTP1oJT11uVdVN9g5qCKwqDsOV-yNBA10s4qSFss/edit?usp=sharing) the item, which consists of the following:
       * Preparing one book tag for each volume
       * Finding, selecting, and attaching a bookplate
    * Shelving the item in its final location
