@@ -30,7 +30,7 @@ The term "Accessioning Archivist" below is used to refer to the archivist who is
 | Subjects | Accessioning Archivist | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
 | **Classification** | **Collection Steward** | **Mandatory** | **Used for CA materials only** |
 
-## Requirements for Accessions of Archival and Manuscript Materials
+## Requirements for Accessions of Materials Cataloged in ILS
 | ArchivesSpace Field  | Who Responsible  | Mandatory/Optional  | Notes  |
 |---|---|---|---|
 | Title  | Accessioning Archivist  | Mandatory  | Must be identical to title in ILS  |   
