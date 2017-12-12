@@ -14,4 +14,4 @@ Purchases of rare book materials that need to be cataloged in the ILS go through
    * Shelving the item in its final location
    * Notifying the Steward when the item is cataloged and shelved
    
-
+![Swimlane diagram of acquisitions workflow for rare book purchases](sc-documentation/aspace-manual-images/acquisitions-workflow-rare-book-purchases.png)
