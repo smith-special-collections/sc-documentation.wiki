@@ -9,7 +9,7 @@
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
   * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
 * [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
-  * [Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Workflow)
+  * [Accessioning Workflow for Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Workflow)
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
 * [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
