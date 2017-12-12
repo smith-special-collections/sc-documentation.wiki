@@ -1,6 +1,6 @@
 ArchivesSpace is our system of record for information about accessions. See the [guidance on creating ArchivesSpace accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields) for specific instructions for creating content for each of these fields.
 
-The following charts shows which fields in an accession record must be filled in before an accession is considered complete, depending on whether it is an accession consisting of a rare book purchase, or an accession consisting of archival or manuscript materials. 
+The following charts shows which fields in an accession record must be filled in before an accession is considered complete, depending on whether it is an accession consisting of a rare book purchase, or an [accession consisting of archival or manuscript materials](#Requirements-for-Accessions-of-Archival-and-Manuscript-Materials). 
 
 Although the collection steward may choose to add any of the information prior to handing off to the accessioning archivist, there are a few required fields that the collection steward is responsible for. These fields are in **bold** below.
 
