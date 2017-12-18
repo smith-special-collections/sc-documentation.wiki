@@ -65,7 +65,7 @@ Only staff with permission to suppress records have the ability to do so. Suppre
 ![digital-object-unsuppress-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/digital-object-unsuppress-confirm.png)
 
 # Delete
-Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database. 
+Deleted records are permanently removed from the database. 
 
 1. Open the accession, resource, or archival object record with the digital object record you would like to edit. Navigate to the Instances sub-record.
 
