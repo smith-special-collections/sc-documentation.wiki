@@ -47,7 +47,7 @@ Only staff with permission to suppress records have the ability to do so. Suppre
 ![accession-unsuppress-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-unsuppress-confirm.png)
 
 # Delete
-Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database.
+Deleted records are permanently removed from the database.
 
 1. Search or browse to find accession record to suppress / unsuppress. 
 
