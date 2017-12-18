@@ -14,8 +14,7 @@
 
 
 # Create classification
-
-Classification records are the root classification, under which classification terms exist. Within College Archives, classification records would be designated for record groups, e.g. 024. Smith College grounds.  
+Classification records are the root classification, under which classification terms exist. Within College Archives, classification records would be designated for record groups, e.g. 024. Smith College grounds. 
 
 1. On the main toolbar of the ArchivesSpace homepage, click Create, then select Classification.
 
@@ -71,7 +70,7 @@ Classification terms are the children of classification records. Within College 
 4. Enter additional data into classification term, and click Save Classification Term.
 
 # Delete
-Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database. If a classification is deleted, all classification terms associated with it will also be removed.
+Deleted records are permanently removed from the database. If a classification is deleted, all classification terms associated with it will also be removed.
 
 1. Search or browse to find the classification to delete. If a classification term is to be deleted, first search or browse for the classification, under which it exists.
 
