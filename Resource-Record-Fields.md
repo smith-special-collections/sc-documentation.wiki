@@ -237,7 +237,7 @@ The deaccession sub-record is comprised of information about materials that may 
 | Disposition | Indicate what was done with the deaccessioned materials. | Materials were returned to donor. | N |
 | Notification given? | Indicate whether or not the donor has been notified of the deaccessioning of the materials. |  | N |
 
-**Deaccession date**
+### Deaccession date
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
