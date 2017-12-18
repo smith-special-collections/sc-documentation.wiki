@@ -11,6 +11,9 @@ Top containers and the records associated with top containers enable us to have 
 
 ![container-calculate-extent](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-calculate-extent.png)
 
+# What is a container profile?
+A container profile allows us to specify the kind of containers being used to house materials. As described above, when a container profiles is a associated with a top container, staff are able to utilize the extent calculator and automatically create extent sub-records and, when paired with location profile records, determine where there is shelf space to fit a container in a repository.
+
 # Table of contents
-* [Container instance and top container record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance-and-Top-Container-Record-Creation-and-Management)
-* [Container instance and top container record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Container-instance-and-top-container-record-fields)
+* [Container record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Creation-and-Management)
+* [Container record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Fields)
