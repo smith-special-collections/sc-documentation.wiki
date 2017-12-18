@@ -145,7 +145,7 @@ This gives Special Collections greater intellectual control over the item and pr
 | Scope and content: [DACS 3.1](https://www2.archivists.org/standards/DACS/part_I/chapter_3/1_scope_and_content) | Record the nature and scope of the accession. This description can also include format types and contextual information -- such as information about creators and the functions from which these materials were created. | The Patsy T. Mink papers are primarily comprised of materials related to her professional and public life. The bulk of the papers date from 1965 to 1975 and focus on Mink's first tenure as a member of the U.S. Congress. Major topics found throughout these papers, though mostly in her speeches, include education; the status of women; election, tax and governmental reform; women in politics; foreign relations with Vietnam and China; labor unions and reform; the armed forces and national defense; and minority rights. |
 | Separated materials: [DACS 6.3](https://www2.archivists.org/standards/DACS/part_I/chapter_6/3_related_archival_materials) | If materials associated by provenance to the described materials have been physically separated, indicate the occurrence in this field. This may entail materials being moved to another collecting unit or collection. For example, if a unit of books is transferred from the SSC to the MRBC, the separation of the books from the collection would be indicated in the separated materials note. If separated materials are returned to the donor or destroyed, enter that information in the deaccession sub-record. | Pulp fiction has been separated from the Miscellaneous Manuscripts collection and has been transferred to the Mortimer Rare Book Collection. |
 
-**## Rights statements sub-record**
+## Rights statements sub-record
 The rights statement sub-record is used for recording internal information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items and can be paired with conditions governing access and use notes. 
 
 The fields in
@@ -163,10 +163,37 @@ The fields in
 | Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
 | End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
 
+### License rights type
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| License terms | Enter the permissions granted in the license, e.g. deed of gift, that are not noted elsewhere in the resource record. | The donor has requested that records that Special Collections does not wish to retain permanently and physical media used to transfer electronic records should be returned to the donor. | N |
+| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
+| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
+
+### Statute rights type
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Statute citation | Enter a citation, URI, or other reference to the statute related to this rights statement. | Family Education Rights and Privacy Act (20 U.S.C. § 1232g; 34 CFR Part 99) | N |
+| Jurisdiction | Enter the country enacting the statute. | United States | N |
+| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
+| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
+
 **Notes**
-| Note type  |  Indicate the type of note that will be used to provide description of the materials in the resource. The Materials note type should be used to describe the materials for which the rights statement applies, particularly if it is a specific subset of a larger aggregation. The Additional note type should be used for any additional notes about the rights statement. | Additional Information | N |
-| Content | Enter the content of the note.  | N | N |
-| Certainty | N | N | N |
+This sub-record field outline applies to all right statement types.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Note type | Indicate the type of note that will be used to provide description of the materials in the resource. The Additional note type should be used for any additional notes about the rights statement. The Materials note type should be used to describe the materials for which the rights statement applies, particularly if it is a specific subset of a larger aggregation. |  | N |
+| Content | Enter the content of the note.  | Donor has transferred, conveyed, and assigned to the public domain all intellectual property rights the donor controls and/or owns in the materials. Transfer of rights should be marked by a Creative Commons CC0 license. | N |
+
+**Agent links**
+This sub-record field outline applies to all right statement types.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the rights statement chosen. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). |  | N |
 
 
 ## Instances sub-record
@@ -187,6 +214,29 @@ The digital object instance sub-record links the resource record to information 
 | ------------- | ------------- | ------------- | ------------- |
 | Digital object | To create a digital object record, follow instructions in the section on [digital objects](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). | | Y |
 
+
+## Deaccessions sub-record
+The deaccession sub-record is comprised of information about materials that may have been separated, returned to the donor, or transferred to another institution.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Portion | Specify whether the deaccession extent statement relates to the whole or part of a given resource record. | If the entirety of the resource was deaccessioned, use the value ‘whole’. | N |
+| Description | Describe what materials have been deaccessioned from the resource. Be as specific as possible, in case this decision needs to be referenced at a later date.  | Donor's medical records | N |
+| Reason | Describe why these materials are being deaccessioned. Did it not fit within the scope of Special Collections’ collecting plan? Do these materials fit better at another institution? Are these materials that the donor did not mean to donate to Special Collections? Are these materials that the donor should not have donated? | These records contain protected health information and is not within the scope of materials that were meant to be transferred to Special Collections.  | N |
+| Disposition | Indicate what was done with the deaccessioned materials. | Materials were returned to donor. | N |
+| Notification given? | Indicate whether or not the donor has been notified of the deaccessioning of the materials. |  | N |
+
+**Deaccession date**
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Label | Choose 'Deaccession' from the menu to enter the single date or inclusive range of dates during which the materials in the resource were deaccessioned. | | Y |
+| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April 24 | Y |
+| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates or Bulk Dates, as is appropriate. | | N |
+| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
+| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | Y |
+
+
 ## Classifications sub-record
 This section is used to link the resource to an existing College Archives classification, to which the resource is related, e.g. a resource for the Student Government Association would be linked to the classification for the SGA (080.11).
 
@@ -200,23 +250,18 @@ This section is used to link the resource to an existing College Archives classi
 
 # Optional
 
-## Basic information sub-record
-The basic information section of an ArchivesSpace resource record allows staff to document key information about the nature, scope, and access to the collection material.
+## Notes sub-record
+
+### Note content
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Repository processing note | Enter | example | Y |
-| Title | Enter | example | Y |
-| Title | Enter | example | Y |
-| Title | Enter | example | Y |
-
-## Notes sub-record
-### Note content
-| Existence and location of copies: [DACS 6.2](https://www2.archivists.org/standards/DACS/part_I/chapter_6/2_existence_and_location_of_copies) | Describe the existence, location, and availability of copies or reproductions of the materials being described when they are available for use in Special Collections or are available electronically. | Microfilm copies are available via interlibrary loan. |
-| Existence and location of originals: [DACS 6.1](https://www2.archivists.org/standards/DACS/part_I/chapter_6/1_existence_and_location_of_originals) | Describe the existence, location, and availability of originals, when the materials being described in the resource record consist of copies and the originals are not held by the repository. | Original photographs have been retained by the Office of College Relations. |
+| Existence and location of copies: [DACS 6.2](https://www2.archivists.org/standards/DACS/part_I/chapter_6/2_existence_and_location_of_copies) | Describe the existence, location, and availability of copies or reproductions of the materials being described when they are available for use in Special Collections or are available electronically. | Microfilm copies are available via interlibrary loan. | Y |
+| Existence and location of originals: [DACS 6.1](https://www2.archivists.org/standards/DACS/part_I/chapter_6/1_existence_and_location_of_originals) | Describe the existence, location, and availability of originals, when the materials being described in the resource record consist of copies and the originals are not held by the repository. | Original photographs have been retained by the Office of College Relations. | | Y |
 
 
 ## External documents sub-record
+If there is documentation that accompanies the resource, enter it here. The kinds of external documents that might be associated with a resource include donor files, processing plans, etc.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
