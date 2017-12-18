@@ -147,6 +147,7 @@ Only staff with permission to delete records have the ability to do so. Deleted 
 ![containers-delete-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/containers-delete-confrim.png)
 
 # Delete container profile
+Deleted records are permanently removed from the database.
 
 1. Under the System drop-down menu, choose Manage Container Profiles.
 
