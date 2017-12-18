@@ -7,9 +7,9 @@
 
 [Enter existing top container in container instance](#enter-existing-top-container-in-container-instance)
 
-[Edit top containers](#edit)
+[Edit top container](#edit-top-container)
 
-[Manage top containers in bulk](#manage-in-bulk)
+[Manage top containers in bulk](#manage-top-containers-in-bulk)
 
 [Edit container profile](#edit-container-profile)
 
@@ -100,7 +100,7 @@ These steps are for updating a single top container record. To update top contai
 
 5. Click Save Top Container.
 
-# Manage in top containers in bulk
+# Manage top containers in bulk
 Bulk operations can be performed on top container records, such as updating ILS holding IDs, container profiles, and locations. Other bulk operations include doing rapid barcode entry and deleting top containers.
 
 1. To manage top containers, choose the gear icon next to the repository name. Choose Manage Top Containers.
