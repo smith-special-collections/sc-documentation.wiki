@@ -14,6 +14,11 @@
 [Optional](#optional)
 - [External documents sub-record](#external-documents-sub-record)
 - [Rights statements sub-record](#rights-statements-sub-record)
+  - [Copyright rights type](#copyright-rights-type)
+  - [License rights type](#license-rights-type)
+  - [Statute rights type](#statute-rights-type)
+  - [Rights statement notes](#rights-statement-notes)
+  - [Rights statement agent links](#rights-statement-agent-links)
 
 # Mandatory
 Mandatory fields in an accession record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
@@ -127,22 +132,56 @@ This section is used to link the accession to an existing College Archives class
 | Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  | N |
 
 ## Rights statements sub-record
-The rights statement sub-record is used for recording information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items. Rights statements sub-records are typically associated with a resource, but individual accessions may have have specific statements....
+The rights statement sub-record is used for recording internal information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items and can be paired with conditions governing access and use notes. 
 
 The fields in
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Rights type | N | Enter the basis for the rights statement being made: intellectual property (copyright, patent, trademark); license (donor agreement); legal statues (FERPA, HIPAA, etc.); or institutional policy. |  | N |
+| Rights type | Enter the basis for the rights statement being made: intellectual property (copyright, patent, trademark); license (donor agreement); legal statues (FERPA, HIPAA, etc.); or institutional policy. |  | N |
 
 ### Copyright rights type
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Certainty | N | N | N |
-| Certainty | N | N | N |
+| Status | Enter the copyright status of the materials being described. | Copyrighted | N |
+| Jurisdiction | Enter the country whose copyright laws apply. | United States | N |
+| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
+| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
 
+### License rights type
 
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| License terms | Enter the permissions granted in the license, e.g. deed of gift, that are not noted elsewhere in the resource record. | The donor has requested that records that Special Collections does not wish to retain permanently and physical media used to transfer electronic records should be returned to the donor. | N |
+| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
+| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
+
+### Statute rights type
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Statute citation | Enter a citation, URI, or other reference to the statute related to this rights statement. | Family Education Rights and Privacy Act (20 U.S.C. § 1232g; 34 CFR Part 99) | N |
+| Jurisdiction | Enter the country enacting the statute. | United States | N |
+| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
+| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
+
+### Rights statement notes
+
+This sub-record field outline applies to all right statement types.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Note type | Indicate the type of note that will be used to provide description of the materials in the resource. The Additional note type should be used for any additional notes about the rights statement. The Materials note type should be used to describe the materials for which the rights statement applies, particularly if it is a specific subset of a larger aggregation. |  | N |
+| Content | Enter the content of the note.  | Donor has transferred, conveyed, and assigned to the public domain all intellectual property rights the donor controls and/or owns in the materials. Transfer of rights should be marked by a Creative Commons CC0 license. | N |
+
+### Rights statement agent links
+
+This sub-record field outline applies to all right statement types.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the rights statement chosen. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). |  | N |
 
 ***
 
