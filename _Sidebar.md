@@ -3,7 +3,7 @@
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
   * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
   * [Assessment records]()
-  * [Classification records]()
+  * [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
   * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Location records]()
