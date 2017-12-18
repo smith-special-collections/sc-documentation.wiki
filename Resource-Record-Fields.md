@@ -10,14 +10,23 @@
 - [Subjects sub-record](#subjects-sub-record)
 - [Notes sub-record](#notes-sub-record)
   - [Note content](#note-content)
+- [Rights statements sub-record](#rights-statements-sub-record)
+  - [Copyright rights type](#copyright-rights-type)
+  - [License rights type](#license-rights-type)
+  - [Statute rights type](#statute-rights-type)
+  - [Rights statement notes](#rights-statement-notes)
+  - [Rights statement agent links](#rights-statement-agent-links)
 - [Instances sub-record](#instances-sub-record)
   - [Container instance](#container-instance)
   - [Digital object instance](#digital-object-instance)
+- [Deaccessions sub-record](#deaccessions-sub-record)
+  - [Deaccession date](#deaccession-date)
 - [Classifications sub-record](#classifications-sub-record)
 
 [Optional](#optional)
+- [Notes sub-record](#notes-sub-record)
+  - [Note content](#note-content)
 - [External documents sub-record](#external-documents-sub-record)
-- [Rights statements sub-record](#rights-statements-sub-record)
 
 # Mandatory
 Mandatory fields in a resource record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
@@ -180,7 +189,8 @@ The fields in
 | Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
 | End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
 
-**Notes**
+**Rights statement notes**
+
 This sub-record field outline applies to all right statement types.
 
 | Field | Description | Example | PUI* |
@@ -188,7 +198,8 @@ This sub-record field outline applies to all right statement types.
 | Note type | Indicate the type of note that will be used to provide description of the materials in the resource. The Additional note type should be used for any additional notes about the rights statement. The Materials note type should be used to describe the materials for which the rights statement applies, particularly if it is a specific subset of a larger aggregation. |  | N |
 | Content | Enter the content of the note.  | Donor has transferred, conveyed, and assigned to the public domain all intellectual property rights the donor controls and/or owns in the materials. Transfer of rights should be marked by a Creative Commons CC0 license. | N |
 
-**Agent links**
+**Rights statement agent links**
+
 This sub-record field outline applies to all right statement types.
 
 | Field | Description | Example | PUI* |
