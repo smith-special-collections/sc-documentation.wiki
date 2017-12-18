@@ -148,11 +148,13 @@ Only staff with permission to delete records have the ability to do so. Deleted 
 
 # Delete container profile
 
-1. Search or browse to find the container profile record to edit.
+1. Under the System drop-down menu, choose Manage Container Profiles.
 
-2. Enter the container profile record in view or edit mode.
+2. Search or browse to find the container profile record to edit.
 
-3. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record. Select Delete Records.
+3. Enter the container profile record in view or edit mode.
+
+4. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record. Select Delete Records.
 
 ![container-profile-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-delete.png)
 
