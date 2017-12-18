@@ -1,15 +1,22 @@
 # Page Table of Contents
 
-[Container instance sub-record: Mandatory](#container-instance-sub-record-mandatory)
+[Container instance sub-record](#container-instance-sub-record)
+  - [Mandatory: container instance](#mandatory-container-instance)
 
-[Top container record: Mandatory](#top-container-record-mandatory)
+[Container profile record](#container-profile-record)
+  - [Mandatory: container profile](#mandatory-container-profile)
+  - [Optional: container profile](#optional-container-profile)
 
-[Top container record: Optional](#top-container-record-optional)
+[Top container record](#top-container-record)
+  - [Mandatory: top container](#mandatory-top-container)
+  - [Optional: top container](#optional-top-container)
 
 
 ***
 
-# Container instance sub-record: Mandatory
+# Container instance sub-record
+
+## Mandatory: container instance
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -20,7 +27,33 @@
 | Grandchild Type | If any grandchild containers, choose the type value that best describes the third-level of container within the top container. In some cases, there may not be a grandchild container to associate with a top container. In some cases, this field and the next can be used to indicate, for example, an object within a child container within the top container. | Object | Y |
 | Grandchild Indicator | If any child containers, enter the number that identifies this child within the top container. Bulk ranges are okay to enter into this field. | 3 for object 3 | Y |
 
-# Top container record: Mandatory
+
+# Container profile record
+
+## Mandatory: container profile
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Name | Enter the name of the container profile. Container profile names must be unique, so, for containers with the same name, include the dimensions in the name formatted as depth x height x width within parentheses. See example for formatting. | Flat box (16d x 3h x 20w) | N |
+| Dimension units | Specify the unit of measurement for dimensions. Enter inches. | Inches | N |
+| Extent dimension | Indicate the dimension used for calculating and stating the extent dimension of the materials in the container. The extent calculator uses this value to help determine extent of a resource or accession. Enter width.  | Width | N |
+| Depth | Enter the depth of the container. This is the measurement of the container from the front of the container on the shelf to the back. | 16 | N |
+| Height | Enter the height of the container. This is the measurement of the container from the bottom of the container on the shelf to the top. | 3 | N |
+| Width | Enter the width of the container. This is the measurement of the container from the right side of the container on the shelf to the left side. | 20 | N |
+
+## Optional: container profile
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| URL | Provide a link for an external description of the container or to the vendor from which the specific container can be obtained. | http://www.hollingermetaledge.com/modules/store/index.html?dept=1&cat=349&cart=1513626635651278 | N |
+| Stacking limit | Indicate how many of the described containers can be stacked on top of one another. This number must be a whole, positive integer. | 3 | N |
+
+
+# Top container record
+
+## Mandatory: top container
+
+### Basic information sub-record
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -29,7 +62,7 @@
 | Indicator | Enter the number that identifies the container. | 1 for Box 1 | Y |
 | Barcode | (Barcodes are not currently being assigned. This field may currently be used for the unique ID associated with containers for the 2017 move to Young.) Record the barcode that uniquely identifies this container. | b00034 | Y |
 
-## Locations sub-record
+### Locations sub-record
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -38,7 +71,7 @@
 | End date | This field should be used for location sub-records with the status Previous. Enter the date when the materials were last housed in this location. Use ISO 8601 formatting for the date in this field: YYYY-MM-DD. | 2017-05-13 | N |
 | Location | If a location already exists, use the typeahead or browse to find the appropriate location to associate with the top container. If a location does not exist, consult with the Head of SC Technical Services or the Metadata and Technical Services Archivist to propose that a new location be added. | Young Library, 2, 219 [Range: 1, Section: A, Shelf: 1] | N |
 
-# Top container record: Optional
+## Optional: top container
 
 ## Locations sub-record
 
