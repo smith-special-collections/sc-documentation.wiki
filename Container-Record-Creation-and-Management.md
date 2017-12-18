@@ -58,7 +58,7 @@ As with container instances, top containers must be created within the accession
 
 ![container-profile-create](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-create.png)
 
-3. Enter data in the mandatory fields to create a container instance.
+3. Enter data in the mandatory fields to create a container profile record.
 
 4. Click Save Container Profile. If any required information is missing, you will be prompted to enter the information, in order to save the record.
  
