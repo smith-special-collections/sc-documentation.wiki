@@ -189,7 +189,7 @@ The fields in
 | Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
 | End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
 
-**Rights statement notes**
+### Rights statement notes
 
 This sub-record field outline applies to all right statement types.
 
@@ -198,7 +198,7 @@ This sub-record field outline applies to all right statement types.
 | Note type | Indicate the type of note that will be used to provide description of the materials in the resource. The Additional note type should be used for any additional notes about the rights statement. The Materials note type should be used to describe the materials for which the rights statement applies, particularly if it is a specific subset of a larger aggregation. |  | N |
 | Content | Enter the content of the note.  | Donor has transferred, conveyed, and assigned to the public domain all intellectual property rights the donor controls and/or owns in the materials. Transfer of rights should be marked by a Creative Commons CC0 license. | N |
 
-**Rights statement agent links**
+### Rights statement agent links
 
 This sub-record field outline applies to all right statement types.
 
