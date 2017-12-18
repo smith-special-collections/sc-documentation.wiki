@@ -10,6 +10,7 @@ Historically in the SSC, periodicals received along with donations of manuscript
    * Date ranges held
    * Volume and issue numbers held
    * Author and/or publisher as a related Agent record, if known. We are looking here for information that would tie this to other collections in our holdings, or otherwise provide meaningful points of access. No one is going to be looking for _Teen Vogue_ because it is published by Conde Nast, so we probably won't add Conde Nast as the publisher in that case. However, if we have the newsletter of a particular organization, or a magazine that was associated with a specific activist, it is very important that we do make that association explicit.
-   * A historical note to explain the context of the publication, if it is not well known or obvious, e.g., "Living was the semi-annual literary magazine produced by the Women's Spiritual Cooperative of Bangor from approximately 1985 to 2010."
+   * A historical note to explain the context of the publication, if it is not well known or obvious, e.g., "_Living_ was the semi-annual literary magazine produced by the Women's Spiritual Cooperative of Bangor from approximately 1985 to 2010."
+* The practice of inter-filing periodicals in order to retain alphabetical order between boxes will no longer be continued. New acquisitions can be added to a box with a new box number, but continue to be described in an alphabetical list.
 
 A future retrospective project to properly catalog the contents of the Periodicals Collection is on the horizon, but not currently prioritized for resources.
