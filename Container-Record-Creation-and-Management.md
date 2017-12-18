@@ -1,18 +1,18 @@
 # Page Table of Contents
-[Create Container Instance](#create-container-instance)
+[Create container instance](#create-container-instance)
 
-[Create Top Container in Container Instance](#create-top-container-in-container-instance)
+[Create top container in container instance](#create-top-container-in-container-instance)
 
-[Enter Existing Top Container in Container Instance](#enter-existing-top-container-in-container-instance)
+[Enter existing top container in container instance](#enter-existing-top-container-in-container-instance)
 
-[Edit](#edit)
+[Edit top containers](#edit)
 
-[Manage in Bulk](#manage-in-bulk)
+[Manage top containers in bulk](#manage-in-bulk)
 
-[Delete](#delete)
+[Delete top containers](#delete)
 
 
-# Create Container Instance
+# Create container instance
 Container instances must be created within the accession, resource, or archival object component record to which it is associated. They cannot be created from the Create list on the homepage toolbar. Instances should be added at the level of description to which they are appropriate.
 
 1. Enter the accession, resource, or archival object component record that you would like to add a container instance to. Open it in edit mode.
@@ -25,7 +25,7 @@ Container instances must be created within the accession, resource, or archival 
 
 4. Click Save _Record Type_. If any required information is missing, you will be prompted to enter the information, in order to save the record.
 
-# Create Top Container in Container Instance
+# Create top container in container instance
 As with container instances, top containers must be created within the accession, resource, or archival object component record to which it is associated. They cannot be created from the Create list on the homepage toolbar. Top containers should be added at the level of description to which they are appropriate.
 
 1. In the container instance, select the arrow on the Top Container field. 
@@ -40,7 +40,7 @@ As with container instances, top containers must be created within the accession
 
 4. Click Create and Link to Top Container. If any required information is missing, you will be prompted to enter the information, in order to save the record.
  
-# Enter Existing Top Container in Container Instance
+# Enter existing top container in container instance
 There are two methods for linking existing top container records to a container instance.
 
 1. Type to search existing and available top container records associated with the accession or resource record.*
@@ -61,7 +61,7 @@ OR
 
 4. Click Save _Record Type_. If any required information is missing, you will be prompted to enter the information, in order to save the record.
 
-# Edit
+# Edit top container
 These steps are for updating a single top container record. To update top containers in bulk, see the Manage in Bulk section below.
 
 1. Open the accession, resource, or archival object record with the top container record you would like to edit. Navigate to the Instances sub-record.
@@ -78,7 +78,7 @@ These steps are for updating a single top container record. To update top contai
 
 5. Click Save Top Container.
 
-# Manage in Bulk
+# Manage in top containers in bulk
 Bulk operations can be performed on top container records, such as updating ILS holding IDs, container profiles, and locations. Other bulk operations include doing rapid barcode entry and deleting top containers.
 
 1. To manage top containers, choose the gear icon next to the repository name. Choose Manage Top Containers.
@@ -95,7 +95,7 @@ Bulk operations can be performed on top container records, such as updating ILS 
 
 4. Choose the bulk operation you would like to perform. 
 
-# Delete 
+# Delete top containers
 Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database. To delete one or many top container records, you may do so via Manage Top Containers, as directed above. Or, to delete a single top container record, use the following steps:
 
 1. Open the accession, resource, or archival object record with the top container record you would like to edit. Navigate to the Instances sub-record.
