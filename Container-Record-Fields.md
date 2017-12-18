@@ -45,7 +45,7 @@
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| URL | Provide a link for an external description of the container or to the vendor from which the specific container can be obtained. | http://www.hollingermetaledge.com/modules/store/index.html?dept=1&cat=349&cart=1513626635651278 | N |
+| URL | Provide a link for an external description of the container or to the vendor from which the specific container can be obtained. | https://www.universityproducts.com/heavy-duty-roll-storage-tubes.html | N |
 | Stacking limit | Indicate how many of the described containers can be stacked on top of one another. This number must be a whole, positive integer. | 3 | N |
 
 
