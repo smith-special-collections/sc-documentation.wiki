@@ -157,8 +157,6 @@ This gives Special Collections greater intellectual control over the item and pr
 ## Rights statements sub-record
 The rights statement sub-record is used for recording internal information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items and can be paired with conditions governing access and use notes. 
 
-The fields in
-
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Rights type | Enter the basis for the rights statement being made: intellectual property (copyright, patent, trademark); license (donor agreement); legal statues (FERPA, HIPAA, etc.); or institutional policy. |  | N |
@@ -279,3 +277,7 @@ If there is documentation that accompanies the resource, enter it here. The kind
 | Title | Provide a meaningful title for the documentation being associated with the accession. | Monetary appraisal of Jane Fox manuscripts | Y (if published) |
 | Location | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | Y (if published) |
 | Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  | N |
+
+***
+
+*PUI = Public User Interface. 
