@@ -70,22 +70,6 @@ Classification terms are the children of classification records. Within College 
 
 4. Enter additional data into classification term, and click Save Classification Term.
 
-
-# Link records to classification term
-
-Staff can link classification and classification terms to accession, digital object, and resource records via the Classification sub-record in their record form, or staff can link the records from the classification or classification term records. The instructions below are for the latter. 
-
-1. Enter the classification or classification term record, from which the accession, digital object, or resource record link will be made, in edit mode.
-
-2. In the Record Links sub-record, select Add Record Link.
-
-![classification-add-record-link](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/classification-add-record-link.png)
-
-3. In the Record field, use the typeahead or browse to find the appropriate accession, digital object, or resource record to link to the classification or classification term.
-
-4. Click Save Classification or Save Classification Term.
-
-
 # Delete
 Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database. If a classification is deleted, all classification terms associated with it will also be removed.
 
