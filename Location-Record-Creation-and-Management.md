@@ -1,7 +1,7 @@
 # Page Table of Contents
 [Create single location record](#create-single-location-record)
 
-[Create batch location records](#create-batch-location-records]
+[Create batch location records](#create-batch-location-records)
 
 [Create location profile record](#create-location-profile-record)
 
