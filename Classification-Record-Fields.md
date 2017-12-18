@@ -33,3 +33,7 @@
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Description | Define the classification term or provide additional information about it, such as name/title changes over time. | The Conway Innovation & Entrepreneurship Center was formerly the Women & Financial Independence Program. | Y |
+
+***
+
+*PUI = Public User Interface. 
