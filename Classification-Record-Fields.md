@@ -4,7 +4,7 @@
 - [Record links sub-record](#record-links-sub-record)
 
 [Optional](#optional)
-- [Basic information sub-record](#basic-information-sub-record)
+- [Basic information sub-record (optional)](#basic-information-sub-record-optional)
 
 
 # Mandatory
@@ -28,7 +28,7 @@
 
 # Optional
 
-## Basic information sub-record
+## Basic information sub-record (optional)
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
