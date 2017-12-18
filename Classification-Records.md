@@ -6,5 +6,5 @@ Classifications are displayed in a tree structure. In Special Collections, the r
 
 # Table of contents
 
-* Classification record creation and management
-* Classification record fields
+* [Classification record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Record-Creation-and-Management)
+* [Classification record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Record-Fields)
