@@ -3,13 +3,21 @@
 
 [Create top container in container instance](#create-top-container-in-container-instance)
 
+[Create container profile](#create-container-profile)
+
 [Enter existing top container in container instance](#enter-existing-top-container-in-container-instance)
 
 [Edit top containers](#edit)
 
 [Manage top containers in bulk](#manage-in-bulk)
 
-[Delete top containers](#delete)
+[Edit container profile](#edit-container profile)
+
+[Delete top containers](#delete-top-containers)
+
+[Delete container profile](#delete-container-profile)
+
+***
 
 
 # Create container instance
@@ -39,6 +47,20 @@ As with container instances, top containers must be created within the accession
 ![container-record-template](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-record-template.png)
 
 4. Click Create and Link to Top Container. If any required information is missing, you will be prompted to enter the information, in order to save the record.
+
+# Create container profile
+
+1. Under the System drop-down menu, choose Manage Container Profiles.
+
+![container-profile-manage](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-manage.png)
+
+2. At the top right of the results page, choose Create Container Profile. 
+
+![container-profile-create](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-create.png)
+
+3. Enter data in the mandatory fields to create a container instance.
+
+4. Click Save Container Profile. If any required information is missing, you will be prompted to enter the information, in order to save the record.
  
 # Enter existing top container in container instance
 There are two methods for linking existing top container records to a container instance.
@@ -95,6 +117,22 @@ Bulk operations can be performed on top container records, such as updating ILS 
 
 4. Choose the bulk operation you would like to perform. 
 
+
+# Edit container profile
+
+1. Under the System drop-down menu, choose Manage Container Profiles.
+
+![container-profile-manage](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-manage.png)
+
+2. Search or browse to find the container profile record to edit.
+
+3. Enter the container profile record in edit mode.
+
+![container-profile-edit](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-edit.png)
+
+3. Enter additional data into the container profile record, and click Save Container Profile.
+
+
 # Delete top containers
 Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database. To delete one or many top container records, you may do so via Manage Top Containers, as directed above. Or, to delete a single top container record, use the following steps:
 
@@ -107,3 +145,15 @@ Only staff with permission to delete records have the ability to do so. Deleted 
 ![containers-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/containers-delete.png)
 
 ![containers-delete-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/containers-delete-confrim.png)
+
+# Delete container profile
+
+1. Search or browse to find the container profile record to edit.
+
+2. Enter the container profile record in view or edit mode.
+
+3. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record. Select Delete Records.
+
+![container-profile-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-delete.png)
+
+![container-profile-delete-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-delete-confirm.png)
