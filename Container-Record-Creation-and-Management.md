@@ -11,7 +11,7 @@
 
 [Manage top containers in bulk](#manage-in-bulk)
 
-[Edit container profile](#edit-container profile)
+[Edit container profile](#edit-container-profile)
 
 [Delete top containers](#delete-top-containers)
 
