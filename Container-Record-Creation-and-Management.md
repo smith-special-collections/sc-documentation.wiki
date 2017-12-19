@@ -155,7 +155,7 @@ Deleted records are permanently removed from the database.
 
 3. Enter the container profile record in view or edit mode.
 
-4. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record. Select Delete Records.
+4. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record. Select Delete.
 
 ![container-profile-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/container-profile-delete.png)
 
