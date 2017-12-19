@@ -10,7 +10,7 @@
   * [Repository records](https://github.com/smith-special-collections/sc-documentation/wiki/Repository-Records)
   * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
   * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
-  * [Subject records]()
+  * [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
 * [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
   * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
   * [Workflow for Accessioning Rare Book Purchases](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Rare-Book-Purchases)
