@@ -4,7 +4,9 @@ Location records describe physical space for storing archival materials, such as
 Location records use a coordinate system to represent a repository’s storage space. A coordinate may be a range, shelf, or flat file storage number. Up to three coordinates may be entered for each location. 
 
 # What is a location profile record?
-A location profile defines the physical dimensions and capacity of a repository's locations. They can be associated with a location's record in ArchivesSpace. A location profile, when paired with a container profile, can be utilized to determine where there are open and appropriate spaces for top containers to be housed through the space calculator.
+A location profile defines the physical dimensions and capacity of a repository's locations. These records could provide a dimension profile of shelves, flat file drawers, etc. They can be associated with location records in ArchivesSpace. A location profile, when paired with a container profile, can be utilized to determine where there are open and appropriate spaces for top containers to be housed through the space calculator.
+
+![location-record](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/location-record.png)
 
 # Table of contents
 * [Location record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Location-Record-Creation-and-Management)
