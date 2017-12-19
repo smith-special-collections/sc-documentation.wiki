@@ -1,10 +1,10 @@
 # Page table of contents
 
 [Location record](#location-record)
-  - [Mandatory: single location](#mandatory-single-location)
-  - [Optional: single location](#optional-single-location)
-  - [Mandatory: batch locations](#mandatory-batch-locations)
-  - [Optional: batch locations](#optional-batch-locations)
+  - [Mandatory: location](#mandatory-location)
+  - [Optional: location](#optional-location)
+  - [Mandatory: single location coordinates](#mandatory-single-location-coordinates)
+  - [Mandatory: batch location coordinates](#mandatory-batch-location-coordinates)
 
 [Location profile record](#location-profile-record)
   - [Mandatory: location profile](#mandatory-location-profile)
@@ -15,7 +15,7 @@
 
 # Location record
 
-## Mandatory: single location
+## Mandatory: location
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -23,15 +23,9 @@
 | Floor | Enter the floor on which a location exists. | 2 | N |
 | Room | Enter the room number in which a location exists. Room numbers should be used as they are assigned on room number plaques. This should be a numeric character. | 219 | N |
 | Area | Enter the area in which a location exists. This should only be used for West Street locations. | Stacks | N |
-| Coordinate label 1 | Enter a label for this primary location coordinate. | Range **OR** Flat file cabinet **OR** Microfilm cabinet | N |
-| Coordinate indicator 1 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 1. | Examples from combined values from these two fields: Range _**1**_ **OR** Flat file cabinet _**14**_ | N |
-| Coordinate label 2 | Enter a label for this secondary location coordinate. | Section **OR** Drawer | N |
-| Coordinate indicator 2 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 2. | Examples from combined values from these two fields: Section _**A**_ **OR** Drawer _**2**_ | N |
-| Coordinate label 3 | Enter a label for this tertiary location coordinate. | Shelf | N |
-| Coordinate indicator 3 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 3. | Examples from combined values from these two fields: Shelf _**7**_ | N |
 | Location profile | Identify the location profile associated with the location. If a location profile already exists, use the typeahead or browse to find the appropriate container profile to associate with the top container. If a location profile does not exist, consult with the Head of SC Technical Services or the Metadata and Technical Services Archivist to propose that a new profile be added. | Standard stack shelf [12d, 16h, 35w Inches] | N |
 
-## Optional: single location
+## Optional: location
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -39,23 +33,30 @@
 | Function Type | Indicate whether the location has a special purpose. | Arrivals | N |
 
 
-## Mandatory: batch locations
+## Mandatory: single location coordinates
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Name | Specify | Mixed | N |
-| Name | Specify | Mixed | N |
-| Name | Specify | Mixed | N |
-| Name | Specify | Mixed | N |
+| Coordinate label 1 | Enter a label for this primary location coordinate. | Range **OR** Flat file cabinet **OR** Microfilm cabinet | N |
+| Coordinate indicator 1 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 1. | Examples from combined values from these two fields: Range _**1**_ **OR** Flat file cabinet _**14**_ | N |
+| Coordinate label 2 | Enter a label for this secondary location coordinate. | Section **OR** Drawer | N |
+| Coordinate indicator 2 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 2. | Examples from combined values from these two fields: Section _**A**_ **OR** Drawer _**2**_ | N |
+| Coordinate label 3 | Enter a label for this tertiary location coordinate. | Shelf | N |
+| Coordinate indicator 3 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 3. | Examples from combined values from these two fields: Shelf _**7**_ | N |
 
-## Optional: batch locations
+## Mandatory: batch location coordinates
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Name | Specify | Mixed | N |
-| Name | Specify | Mixed | N |
-| Name | Specify | Mixed | N |
-| Name | Specify | Mixed | N |
+| Coordinate range 1 label | Enter a label for this primary location coordinate. |  Range **OR** Flat file cabinet **OR** Microfilm cabinet | N |
+| Coordinate range 1 start | Enter the number that begins the coordinate range 1 and uniquely identifies this location. | Range _**1**_-4 | N |
+| Coordinate range 1 end | Enter the number that ends the coordinate range 1 and uniquely identifies this location. | Range 1-_**4**_ | N |
+| Coordinate range 2 label | Enter a label for this secondary location coordinate. | Section **OR** Drawer | N |
+| Coordinate range 2 start | Enter the number that begins the coordinate range 2 and uniquely identifies this location. | Section _**A**_-F | N |
+| Coordinate range 2 end | Enter the number that ends the coordinate range 2 and uniquely identifies this location. | Section A-_**F**_ | N |
+| Coordinate range 3 label | Enter a label for this tertiary location coordinate. | Shelf | N |
+| Coordinate range 3 start | Enter the number that begins the coordinate range 3 and uniquely identifies this location. | Shelf _**1**_-7 | N |
+| Coordinate range 3 end | Enter the number that ends the coordinate range 3 and uniquely identifies this location. | Shelf 1-_**7**_ | N |
 
 # Location profile record
 
