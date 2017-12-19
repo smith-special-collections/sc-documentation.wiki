@@ -10,6 +10,7 @@
   - [Container instance](#container-instance)
   - [Digital object instance](#digital-object-instance)
 - [Classifications sub-record](#classifications-sub-record)
+- [Deaccession sub-record](#deaccession-sub-record)
 
 [Optional](#optional)
 - [External documents sub-record](#external-documents-sub-record)
@@ -117,6 +118,22 @@ This section is used to link the accession to an existing College Archives class
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Classifications | Type the classification title into the box and the field will autocomplete, or choose to Browse to select a classification using the browse function.  | | Y |
+
+
+## Deaccession sub-record
+This section is mandatory when previously-accessioned material is [deaccessioned](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions). 
+
+| Field | Description | Instructions on Use |
+| ------------- | ------------- | ------------- |
+| Portion | Options are "Whole" or "Part" | Use “whole” if the entire accession is being deaccessioned at this time. Use “part” if anything less than the entire accession is being deaccessioned at this time. If an entire accession is deaccessioned at more than one time (e.g., part returned to the donor immediately, part destroyed 20 years later), there should be one “part” deaccession record for each action. |
+| Description | | Describe the materials being deaccessioned with sufficient specificity so that it is clear what has been removed from the repository |
+| Reason | | Describe the reason the materials are being deaccessioned **and** the reason the disposition method being used was chosen (e.g., in accordance with deed of gift) |
+| Disposition | | Transfer (must include where it was transferred to), Disposal (non-secure), Destruction (secure/shredding) |
+| Date sub-record | | Must be a single date, the date on which the disposition was carried out |
+| Extent sub-record | | Complete in accordance with guidelines on using this sub-record for other areas of the repository |
+
+
+
 
 ***
 
