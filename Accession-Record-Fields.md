@@ -129,8 +129,8 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 | Description | | Describe the materials being deaccessioned with sufficient specificity so that it is clear what has been removed from the repository |
 | Reason | | Describe the reason the materials are being deaccessioned **and** the reason the disposition method being used was chosen (e.g., in accordance with deed of gift) |
 | Disposition | | Transfer (must include where it was transferred to), Disposal (non-secure), Destruction (secure/shredding) |
-| Date sub-record | | Must be a single date, the date on which the disposition was carried out |
-| Extent sub-record | | Complete in accordance with guidelines on using this sub-record for other areas of the repository |
+| [Date sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#dates-sub-record) | | Must be a single date, the date on which the disposition was carried out |
+| [Extent sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#extents-sub-record) | | Record the extent of the materials deaccessioned |
 
 
 
