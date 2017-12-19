@@ -134,7 +134,7 @@ Bulk operations can be performed on top container records, such as updating ILS 
 
 
 # Delete top containers
-Only staff with permission to delete records have the ability to do so. Deleted records are permanently removed from the database. To delete one or many top container records, you may do so via Manage Top Containers, as directed above. Or, to delete a single top container record, use the following steps:
+Deleted records are permanently removed from the database. To delete one or many top container records, you may do so via Manage Top Containers, as directed above. Or, to delete a single top container record, use the following steps:
 
 1. Open the accession, resource, or archival object record with the top container record you would like to edit. Navigate to the Instances sub-record.
 
