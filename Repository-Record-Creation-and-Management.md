@@ -3,8 +3,6 @@
 
 [Edit](#edit)
 
-[Suppress and Unsuppress](#suppress-and-unsuppress)
-
 [Delete](#delete)
 
 
@@ -14,11 +12,11 @@
 
 1. Under the System drop-down menu, choose Manage Repositories.
 
-IMG HERE
+![repositories-manage](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/repositories-manage.png)
 
 2. At the top right of the results page, choose Create Repository.
 
-IMG HERE
+![repositories-create](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/repositories-create.png)
 
 3. Enter data in the mandatory fields to create a repository record.
 
@@ -32,11 +30,14 @@ IMG HERE
 
 3. Enter the repository record in edit mode.
 
-IMG HERE
+![repositories-edit](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/repositories-edit.png)
 
 4. Enter additional data into the repository record, and click Save Repository.
 
 # Delete
+Deleted records are permanently removed from the database. When deleting a repository record, all records within the repository are also permanently removed. A repository cannot be deleted when it is selected.
+
+![repositories-selected](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/repositories-selected.png)
 
 1. Under the System drop-down menu, choose Manage Repositories.
 
@@ -44,7 +45,8 @@ IMG HERE
 
 3. Enter the repository record in edit mode.
 
-4. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record and enter in a. Select Delete.
+4. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record and enter in a text for further confirmation. Select Delete.
 
-IMG HERE
-IMG HERE
+![repositories-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/repositories-delete.png)
+
+![repositories-delete-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/repositories-delete-confirm.png)
