@@ -20,6 +20,7 @@
   * Levels of description
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
   * [Conditions Governing Use](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
+  * [Documenting Deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
   * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
