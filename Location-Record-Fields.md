@@ -8,7 +8,6 @@
 
 [Location profile record](#location-profile-record)
   - [Mandatory: location profile](#mandatory-location-profile)
-  - [Optional: location profile](#optional-location-profile)
 
 
 ***
@@ -38,11 +37,13 @@
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Coordinate label 1 | Enter a label for this primary location coordinate. | Range **OR** Flat file cabinet **OR** Microfilm cabinet | N |
-| Coordinate indicator 1 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 1. | Examples from combined values from these two fields: Range _**1**_ **OR** Flat file cabinet _**14**_ | N |
+| Coordinate indicator 1 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 1. | Range _**1**_ **OR** Flat file cabinet _**14**_ | N |
 | Coordinate label 2 | Enter a label for this secondary location coordinate. | Section **OR** Drawer | N |
-| Coordinate indicator 2 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 2. | Examples from combined values from these two fields: Section _**A**_ **OR** Drawer _**2**_ | N |
+| Coordinate indicator 2 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 2. | Section _**A**_ **OR** Drawer _**2**_ | N |
 | Coordinate label 3 | Enter a label for this tertiary location coordinate. | Shelf | N |
-| Coordinate indicator 3 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 3. | Examples from combined values from these two fields: Shelf _**7**_ | N |
+| Coordinate indicator 3 | Enter a number that uniquely identifies this location. This number or letter is associated with coordinate label 3. | Shelf _**7**_ | N |
+
+![location-single-coordinates](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/location-single-coordinates.png)
 
 ## Mandatory: batch location coordinates
 
@@ -51,12 +52,14 @@
 | Coordinate range 1 label | Enter a label for this primary location coordinate. |  Range **OR** Flat file cabinet **OR** Microfilm cabinet | N |
 | Coordinate range 1 start | Enter the number that begins the coordinate range 1 and uniquely identifies this location. | Range _**1**_-4 | N |
 | Coordinate range 1 end | Enter the number that ends the coordinate range 1 and uniquely identifies this location. | Range 1-_**4**_ | N |
-| Coordinate range 2 label | Enter a label for this secondary location coordinate. | Section **OR** Drawer | N |
+| Coordinate range 2 label | Enter a label for this secondary location coordinate. | Section OR Drawer | N |
 | Coordinate range 2 start | Enter the number that begins the coordinate range 2 and uniquely identifies this location. | Section _**A**_-F | N |
 | Coordinate range 2 end | Enter the number that ends the coordinate range 2 and uniquely identifies this location. | Section A-_**F**_ | N |
 | Coordinate range 3 label | Enter a label for this tertiary location coordinate. | Shelf | N |
 | Coordinate range 3 start | Enter the number that begins the coordinate range 3 and uniquely identifies this location. | Shelf _**1**_-7 | N |
 | Coordinate range 3 end | Enter the number that ends the coordinate range 3 and uniquely identifies this location. | Shelf 1-_**7**_ | N |
+
+![location-batch-coordinates](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/location-batch-coordinates.png)
 
 # Location profile record
 
