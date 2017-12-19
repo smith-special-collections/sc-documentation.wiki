@@ -7,7 +7,7 @@
   * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Location records](https://github.com/smith-special-collections/sc-documentation/wiki/Location-records)
-  * [Repository records]()
+  * [Repository records](https://github.com/smith-special-collections/sc-documentation/wiki/Repository-Records)
   * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
   * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
   * [Subject records]()
