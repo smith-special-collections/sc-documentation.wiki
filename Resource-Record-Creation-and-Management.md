@@ -49,7 +49,7 @@ Only staff with permission to suppress records have the ability to do so. Suppre
 # Delete
 Deleted records are permanently removed from the database.
 
-1. Search or browse to find accession record to delete. 
+1. Search or browse to find resource record to delete. 
 
 2. Enter the resource record in either view or edit mode.
 
