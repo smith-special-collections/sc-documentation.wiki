@@ -1,7 +1,5 @@
 ArchivesSpace is comprised of a series of types of records, which are the primary means for organizing data in the application. There are also sub-records, which are related to one or more of the primary record types (resource, accession, digital object records) in ArchivesSpace. The records and sub-records serve as the basis for linking among records in ArchivesSpace. 
 
-IMG HERE
-
 * [Navigation](#navigation)
 * [Fields](#fields)
 * [Edit and view modes](#edit-and-view-modes)
