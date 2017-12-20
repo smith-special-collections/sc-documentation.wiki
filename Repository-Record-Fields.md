@@ -1,16 +1,16 @@
 # Page table of contents
 
 [Mandatory](#mandatory)
-  - [Repository fields](#repository-fields)
-  - [Contact details](#contact-details)
-  - [Telephone numbers](#telephone-numbers)
+  - [Repository fields sub-record](#repository-fields-sub-record)
+  - [Contact details sub-record](#contact-details-sub-record)
+  - [Telephone numbers sub-record](#telephone-numbers-sub-record)
 
 
 ***
 
 # Mandatory
 
-## Repository fields
+## Repository fields sub-record
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -23,7 +23,7 @@
 | Description | Enter a descriptive summary for the repository. | The Mortimer Rare Book Collection houses the college's rare books and literary manuscripts. | Y |
 | Home page URL | Enter https://www.smith.edu/libraries/special-collections. |  | Y |
 
-## Contact details
+## Contact details sub-record
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -36,7 +36,7 @@
 | Post code | Enter 01063. |  | Y |
 | E-mail | Enter specialcollections@smith.edu. |  | Y |
 
-## Telephone numbers
+## Telephone numbers sub-record
 Multiple telephone numbers may be associated with a repository record.
 
 | Field | Description | Example | PUI* |
