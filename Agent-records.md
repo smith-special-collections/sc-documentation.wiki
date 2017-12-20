@@ -20,4 +20,5 @@ There are four types of agent records in ArchivesSpace:
 
 # Table of contents
 * [Agent record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Record-Creation-and-Management)
+* [Agent links record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Links-Record-Fields)
 * [Agent record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Record-Fields)
