@@ -52,6 +52,8 @@
 # Merge
 Subject records may be merged if two or more terms are similar or have only slight differences and staff wish to consolidate the terms into a single preferred term. The merge function may also be used to perform clean up and maintenance of subject terms, such as when new subject terms are imported into ArchivesSpace.
 
+Merging will delete the subject record that is to be merged with the preferred subject record. Any records linked to the deleted subject record will be linked to the merged subject record, such as accession, resource, and digital object records. However, any information -- basic information and external documents -- in the deleted subject record will not be transferred to the merged subject record.
+
 1. Search or browse to find subject record you would like to merge with other subject records. The record that you are searching for in this step is the preferred term you wish to retain.
 
 2. Enter the subject record in either view or edit mode.
