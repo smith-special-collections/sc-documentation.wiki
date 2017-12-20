@@ -1,3 +1,0 @@
-The slides for the introduction to basic searches in ArchivesSpace may be found [here](https://docs.google.com/a/smith.edu/presentation/d/1iCeR6xHHobMpGvxGHhT9tM2UJrpicRoynqPxy_3462s/edit?usp=sharing). Notes for the session are provided in the notes section of each slide.
-
-There are two options for searching from the repository’s home screen: keyword and advanced search. The search you conduct is limited to the records of the repository you are in. For example, if you are in the College Archives repository, your search will only bring up records for College Archives resources, accessions, agents, etc.
