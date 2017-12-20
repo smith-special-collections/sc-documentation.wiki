@@ -146,7 +146,7 @@ The external documents sub-record is used to link to external documentation that
 | ------------- | ------------- | ------------- | ------------- |
 | Title | Enter the title of the external document providing additional information about the agent. | Obituary in the Smith Alumnae Quarterly | Y if published |
 | Location | Enter the citation or location of the external document. | Smith Alumnae Quarterly, volume 88, issue 1, November 2001, page 85. | Y if published |
-| Publish? | Enter Agent. |  |  |
+| Publish? | Check if this external document and its location may be made accessible to the public. |  |  |
 
 
 ***
