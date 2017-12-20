@@ -6,7 +6,13 @@
  - [Dates of existence sub-record](#dates-of-existence-sub-record)
  - [Dates of name use sub-record](#dates-of-name-use-sub-record)
  - [Contact details sub-record](#contact-details-sub-record)
+   - [Telephone numbers sub-record](#telephone-numbers-sub-record)
+ - [Notes sub-record](#notes-sub-record)
+ - [Related agents sub-record](#related-agents-sub-record)
+   - [Dates sub-record](#dates-sub-record)
 
+[Optional](#optional)
+ -[External documents sub-record](#external-documents-sub-record)
 
 # Mandatory
 
@@ -33,8 +39,6 @@ An agent may also have multiple name forms. (Refer to [DACS 10.3](https://www2.a
 | Rest of name | For person or corporate entity agents, enter the rest of the person or corporate entity’s name. For a person, this may be their first and middle names. | _**Dorothea de Forest Baldwin**_ for Dorothea de Forest Baldwin McCollester **OR** _**American Youth Commission**_ for American Council on Education. American Youth Commission | Y |
 | Suffix | For Smith alumnae, record information pertaining  to an alumna’s class information should be entered in this field, in an alternative name form subrecord. Class information should be formatted as: 'Class of YYYY', 'Ex-Class of YYYY', 'Ada Comstock Scholar Class of YYYY', 'Class of YYYY (honorary degree)', 'GS Class of YYYY', 'MSW Class of YYYY', 'Special student in specialty, YYYY-YYYY'. | Ada Comstock Scholar Class of 2003 | Y |
 | Dates | For names from an authority file that include dates, enter those dates as recorded. | 1906- | Y |
-
-
 
 
 # Mandatory, if known
@@ -123,15 +127,28 @@ There are three types of relationships that link agents:
 | Description | Enter additional information about the relationship between the agents. | Smith College Department of Art is an academic department of Smith College. | Y |
 
 ### Dates
-This dates sub-record records 
+This dates sub-record records the length of an agent's relationship with its related agent.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Label | Enter Existence. | Existence | Y |
-| Expression | Enter | Women | Y |
-| Type | Enter | Women | Y |
-| Begin | Enter | Women | Y |
-| End | Enter | Women | Y |
-| Certainty | Enter | Women | Y |
-| Title | Enter | Women | Y |
-| Title | Enter | Women | Y |
+| Label | Enter Agent Relation. | Agent Relation | Y |
+| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression of the dates of the relationship between agents. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 1980-1992 | Y |
+| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | Y |
+| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1992 | Y |
+| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
+
+# Optional
+
+## External documents sub-record
+The external documents sub-record is used to link to external documentation that provides additional information about the agent. This could be used to provide a citation for an alumna’s memorial in the Smith Alumnae Quarterly, the website for an organization, etc.
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Title | Enter the title of the external document providing additional information about the agent. | Obituary in the Smith Alumnae Quarterly | Y if published |
+| Location | Enter the citation or location of the external document. | Smith Alumnae Quarterly, volume 88, issue 1, November 2001, page 85. | Y if published |
+| Publish? | Enter Agent. |  |  |
+
+
+***
+
+*PUI = Public User Interface.
