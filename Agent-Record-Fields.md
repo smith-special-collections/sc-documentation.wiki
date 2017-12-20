@@ -1,28 +1,66 @@
-[Mandatory](#mandatory)
- - [Basic information sub-record](#basic-information-sub-record)
- - [Name forms sub-record](#name-forms-sub-record)
+# Page table of contents
 
-[Mandatory, if known/any](#mandatory-if-known)
- - [Dates of existence sub-record](#dates-of-existence-sub-record)
- - [Dates of name use sub-record](#dates-of-name-use-sub-record)
- - [Contact details sub-record](#contact-details-sub-record)
-   - [Telephone numbers sub-record](#telephone-numbers-sub-record)
- - [Notes sub-record](#notes-sub-record)
- - [Related agents sub-record](#related-agents-sub-record)
-   - [Dates sub-record](#dates-sub-record)
+[Agents in accession or resource records](#agents-in-accession-or-resource-records)
+ - [Agent links sub-record](#agent-links-sub-record)
 
-[Optional](#optional)
- - [External documents sub-record](#external-documents-sub-record)
+[Agent record fields](#agent-record-fields)
+ - [Mandatory](#mandatory)
+   - [Basic information sub-record](#basic-information-sub-record)
+   - [Name forms sub-record](#name-forms-sub-record)
 
-# Mandatory
+ - [Mandatory, if known/any](#mandatory-if-known)
+   - [Dates of existence sub-record](#dates-of-existence-sub-record)
+   - [Dates of name use sub-record](#dates-of-name-use-sub-record)
+   - [Contact details sub-record](#contact-details-sub-record)
+     - [Telephone numbers sub-record](#telephone-numbers-sub-record)
+   - [Notes sub-record](#notes-sub-record)
+   - [Related agents sub-record](#related-agents-sub-record)
+     - [Dates sub-record](#dates-sub-record)
 
-## Basic information sub-record
+ - [Optional](#optional)
+   - [External documents sub-record](#external-documents-sub-record)
+
+
+***
+
+
+# Agents in accession or resource records
+
+## Agent links sub-record
+The agent links sub-record is where, in an accession, resource, or digital object record, staff can further define the relationship between the agent and the materials. In these record types, agent records must be entered for both the agent(s) that created the materials in the resource and the agent(s) that donated or transferred the materials to Special Collections. Agents that are the subject of a resource are also required, if the agents are different than the creator. 
+
+In most cases, staff can define relationship between the agent and the materials using the Role field, but in some cases, staff should further delineate the role played by the agent. The following are roles that staff should use:
+ 
+* Author
+* Collector
+* Compiler
+* Donor
+* Depositor
+* Data contributor
+* Editor
+* Interviewee
+* Interviewer
+* Seller
+* Sponsor
+* Transcriber
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Role | Agent records must be entered for both the agent that created the record and the agent that donated or transferred the materials to Special Collections. Agents that created the materials in the resource should be given the designation 'Creator'. Agents that donated or transferred materials to Special Collections should be given the designation 'Source'. Agents that are the subject of the materials should be given the designation 'Agent'. | | N |
+| Relator | The relator term specifies the role the agent has played in relation to the materials. This field should only be used for certain roles. See the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records) for occasions when this field should be used and what terms are allowed. | 'Interviewee' for an oral history narrator | N |
+| Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the designated role of creator or source. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). |  | Y, if subject |
+
+# Agent record fields
+
+## Mandatory
+
+### Basic information sub-record
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Agent type | This is a pre-populated field based on the agent type you have chosen to create. | Person | Y |
 | Publish | Check if this agent record may be made accessible to the public. |  |  |
 
-## Name forms sub-record
+### Name forms sub-record
 This sub-record records the different forms of an agent’s name. Each agent record must have at least one name form sub-record. 
 
 An agent may also have multiple name forms. (Refer to [DACS 10.3](https://www2.archivists.org/standards/DACS/part_II/chapter_10/3_variant_forms_of_names) for additional guidance.) In the case where an agent has multiple name forms, staff need to assign a name form, or two different name forms, as authorized and a display name. An authorized name is the authoritative form of name, typically the name that has been taken from an authority file. The display name is the name that is displayed in searches and when linked to other records. When an agent record is published, all name forms are made accessible. Researchers will be able to search all name forms entered for an agent to pull up the agent record and view all name forms in the published agent record.
@@ -41,9 +79,9 @@ An agent may also have multiple name forms. (Refer to [DACS 10.3](https://www2.a
 | Dates | For names from an authority file that include dates, enter those dates as recorded. | 1906- | Y |
 
 
-# Mandatory, if known
+## Mandatory, if known
 
-## Dates of existence sub-record
+### Dates of existence sub-record
 This sub-record indicates the dates in which an agent existed. 
 
 | Field | Description | Example | PUI* |
@@ -54,7 +92,7 @@ This sub-record indicates the dates in which an agent existed.
 | Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1946-02-14 | Y |
 | Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
-## Dates of name use sub-record
+### Dates of name use sub-record
 This sub-record indicates the dates in which the associated name was used for the agent. It is particularly useful for tracking when organizations change their names over time. Multiple dates of name use sub-records can be added per name. 
 
 | Field | Description | Example | PUI* |
@@ -66,7 +104,7 @@ This sub-record indicates the dates in which the associated name was used for th
 | Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 
-## Contact details sub-record
+### Contact details sub-record
 This sub-record provides information about whom staff should contact for the agent and contact information for that agent or representative of the agent. 
 
 | Field | Description | Example | PUI* |
@@ -80,7 +118,7 @@ This sub-record provides information about whom staff should contact for the age
 | E-mail | Enter the email associated with the contact person. | specialcollections@smith.edu | N |
 | Contact notes | Enter additional notes or contact information for the contact person. This should be used for information that would facilitate communication with the contact. This field may be used to indicate dates of last contact with the contact person, the address type associated with this sub-record, etc. | Rachel Ottawa is the primary contact for the Ottawa family. She has asked to be reached first by email, then by her home phone number. | N |
 
-### Telephone numbers sub-record
+#### Telephone numbers sub-record
 Multiple telephone numbers can be associated with a contact details sub-record.
 
 | Field | Description | Example | PUI* |
@@ -89,7 +127,7 @@ Multiple telephone numbers can be associated with a contact details sub-record.
 | Number | Enter the telephone number for the contact person. Include the country code for all telephone numbers. | +44 330 333 1144 | Y |
 | Telephone extension | Enter the telephone number extension for the contact person. Enter ext. prior to the extension number. | ext. 2596 | Y |
 
-## Notes sub-record
+### Notes sub-record
 This sub-record includes additional descriptive information about an agent. 
 
 | Field | Description | Example | PUI* |
@@ -98,7 +136,7 @@ This sub-record includes additional descriptive information about an agent.
 | Content: [DACS 11.2](https://www2.archivists.org/standards/DACS/part_II/chapter_11/2_historical_summary) | Record in narrative form the main life events, activities, functions, achievements, and/or roles of the entity being described. This may include information on gender, nationality, family, and religious or political affiliations. Wherever possible, devise dates as an integral component of the narrative description. This note differs from the biographical/historical note associated with a resource record because it specifically describes the agent, whereas the biographical/historical note in a resource record provides information about the agent in relation to the materials described in the resource record, i.e. their creation, maintenance, use, et. of the materials (see [DACS 2.7](https://www2.archivists.org/standards/DACS/part_I/chapter_2/7_administrative_biographical_history)). | Senda Berenson was born Senda Valvrojenski, March 19, 1868, in Vilna, Lithuania. Berenson trained at the Boston Normal School of Gymnastics and was hired at Smith in January 1892. Shortly after her appointment at Smith, Berenson read about the new sport of basketball and visited with Naismith to learn more about it. On March 22, 1893, she organized the first women's collegiate basketball game when her Smith freshmen and sophomores played against one another. In 1985, Berenson was elected to the Basketball Hall of Fame. Berenson died in February 16, 1954. | Y if published |
 | Publish? | Check if this information may be made accessible to the public. |  |  |
 
-## Related agents sub-record
+### Related agents sub-record
 Agents can be linked to other agents in the related agents sub-record. This sub-record also indicates the kind of relationship between agents. 
 
 There are three types of relationships that link agents:
@@ -126,7 +164,7 @@ There are three types of relationships that link agents:
 | Related agent | Enter the related agent to whom this agent is associated. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in this section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). | Smith College | Y |
 | Description | Enter additional information about the relationship between the agents. | Smith College Department of Art is an academic department of Smith College. | Y |
 
-### Dates sub-record
+#### Dates sub-record
 This dates sub-record records the length of an agent's relationship with its related agent.
 
 | Field | Description | Example | PUI* |
@@ -137,9 +175,9 @@ This dates sub-record records the length of an agent's relationship with its rel
 | Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1992 | Y |
 | Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
-# Optional
+## Optional
 
-## External documents sub-record
+### External documents sub-record
 The external documents sub-record is used to link to external documentation that provides additional information about the agent. This could be used to provide a citation for an alumna’s memorial in the Smith Alumnae Quarterly, the website for an organization, etc.
 
 | Field | Description | Example | PUI* |
