@@ -54,6 +54,8 @@
 # Merge
 Agent records may be merged if there are two or more agent records for a single person, family, or corporate entity. The merge function may also be used to perform clean up and maintenance of agent records, such as when new agent records are imported into ArchivesSpace.
 
+Merging a record will delete the agent record that is to be merged with the preferred agent record. Any records linked to the deleted agent record will be linked to the merged agent record, such as accession, resource, digital object, and related agent records. However, any information -- dates, notes, contact details, and external documents -- in the deleted agent record will not be transferred to the merged agent record.
+
 1. Search or browse to find the agent record you would like to merge with other agent records. The record that you are searching for in this step is the preferred term you wish to retain.
 
 2. Enter the agent record in either view or edit mode.
