@@ -9,6 +9,7 @@
   * [Location records](https://github.com/smith-special-collections/sc-documentation/wiki/Location-records)
   * [Repository records](https://github.com/smith-special-collections/sc-documentation/wiki/Repository-Records)
   * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
+  * [Roles and permissions](https://github.com/smith-special-collections/sc-documentation/wiki/Roles-and-permissions)
   * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
   * [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
 * [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
