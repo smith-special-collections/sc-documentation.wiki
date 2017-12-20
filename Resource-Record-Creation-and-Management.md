@@ -12,7 +12,7 @@
 
 ![resource-create](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/resource-create.png)
 
-2. Enter data in the mandatory fields to create a resource record record.
+2. Enter data in the mandatory fields to create a resource record.
 
 3. Click Save Resource. If any required information is missing, you will be prompted to enter the information, in order to save the record.
 
