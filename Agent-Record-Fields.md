@@ -12,7 +12,7 @@
    - [Dates sub-record](#dates-sub-record)
 
 [Optional](#optional)
- -[External documents sub-record](#external-documents-sub-record)
+ - [External documents sub-record](#external-documents-sub-record)
 
 # Mandatory
 
@@ -126,7 +126,7 @@ There are three types of relationships that link agents:
 | Related agent | Enter the related agent to whom this agent is associated. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in this section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). | Smith College | Y |
 | Description | Enter additional information about the relationship between the agents. | Smith College Department of Art is an academic department of Smith College. | Y |
 
-### Dates
+### Dates sub-record
 This dates sub-record records the length of an agent's relationship with its related agent.
 
 | Field | Description | Example | PUI* |
