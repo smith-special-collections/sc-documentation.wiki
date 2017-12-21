@@ -1,14 +1,47 @@
+# Page table of contents
+[Browse](#browse)
+
+[Search](#search)
+ - [Basic search](#basic-search)
+ - [Advanced search](#advanced-search)
+ - [Search tips](#search-tips)
+
+***
+
+
 # Browse
-TEXT HERE
+Staff are able to browse multiple different record types in ArchivesSpace. 
+
+![](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/browse.png)
+
+By choosing to browse records under a specific type, all records of that type will be returned via a results page, where staff may filter, facet or sort results to 
+
+1. Find a specific record to view, edit, or delete.
+2. Select multiple results to download a CSV.
+
+To filter results, staff may filter by text, using the search box to the left of the results. Or staff may choose a facet to narrow down results based on the categories made available by ArchivesSpace. 
+
+![browse-results](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/browse-results.png)
+
+To sort the results, staff can click on the column headers in the results table, or choose an attribute to sort by via the Sort By drop-down menu at the top-right of the results table.
+
+![browse-results-sort-by](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/browse-results-sort-by.png)
+
+
+
+
+
 
 # Search
 The slides for the introduction to basic searches in ArchivesSpace may be found [here](https://docs.google.com/a/smith.edu/presentation/d/1iCeR6xHHobMpGvxGHhT9tM2UJrpicRoynqPxy_3462s/edit?usp=sharing). Notes for the session are provided in the notes section of each slide.
 
 There are two options for searching from the repository’s home screen: keyword and advanced search. The search you conduct is limited to the records of the repository you are in. For example, if you are in the College Archives repository, your search will only bring up records for College Archives resources, accessions, agents, etc.
 
-TEXT HERE
+## Basic search
 
-# Search tips
+## Advanced search
+
+## Search tips
 
 * [Wildcard searches](#wildcard-searches)
 * [Fuzzy searches](#fuzzy-searches)
