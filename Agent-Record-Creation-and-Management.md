@@ -4,6 +4,8 @@
 
 [Create from record](#create-from-record)
 
+[Import via LCNAF plugin](#import-via-lcnaf-plugin)
+
 [Edit](#edit)
 
 [Merge](#merge)
@@ -40,6 +42,55 @@
 4. Enter data in the mandatory fields to create an agent record.
 
 5. Click Create and Link to Agent. If any required information is missing, you will be prompted to enter the information, in order to save the record.
+
+# Import via LCNAF plugin
+Staff may use the [Library of Congress Name Authority File](http://id.loc.gov/authorities/names.html) import plugin to determine if a person or corporate entity agent has an authorized name form and to import that name into ArchivesSpace to create an agent record. with the LCNAF import plugin.
+
+1. At the top right of the ArchivesSpace toolbar, click on the gear icon, place cursor over Plug-ins, then select LCNAF Import.
+
+![lcnaf-gear](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-gear.png)
+
+![lcnaf-plugin](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-plugin.png)
+
+2. On the LCNAF Import page, select the radio button for LCNAF, and enter the primary name and rest of name, if any, of the agent in the Primary Name field. Click Search.
+
+![lcnaf-search](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-search.png)
+
+3. In the search results, find the name of the agent you are searching for. 
+
+![lcnaf-results](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-results.png)
+
+4. Select Show Record to verify that the name you wish to select is in fact for the agent you are creating a record for. 
+
+![lcnaf-show-record](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-show-record.png)
+
+![lcnaf-verify-record](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-verify-record.png)
+
+5. If it is the correct record, click the Select button. Note, multiple records may be searched for and selected prior to import. Run through steps 1-4 to continue to add records to this box prior to import, if you would like to import a batch of records. As records are selected, the authority ID of the selected records will appear in a shopping cart to the right of the search results.
+
+6. In the selected records cart, click the Import button. This will begin the import process.
+
+![lcnaf-selected-records](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-selected-records.png)
+
+7. The import will be processed as a background job, and you will be taken to a background jobs page. A message will be given once the import has been completed. 
+
+8. Refresh the background jobs page to see the record imported to ArchivesSpace.
+
+![lcnaf-background-jobs](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-background-jobs.png)
+
+9. Click on a record in the New & Modified Records box to open the agent record.
+
+![lcnaf-new-records](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-new-records.png)
+
+10. There may be formatting errors in the record, such as multiple commas. Edit the record to correct these errors.
+
+![lcnaf-imported-record](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-imported-record.png)
+
+11. Go to the accession or resource record to which the agent record should be linked.
+
+![lcnaf-agent-link-1](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-agent-link-1.png)
+
+![lcnaf-agent-link-2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/lcnaf-agent-link-2.png)
 
 # Edit
 
