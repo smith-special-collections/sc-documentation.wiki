@@ -14,10 +14,7 @@ Staff are able to browse multiple different record types in ArchivesSpace.
 
 ![](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/browse.png)
 
-By choosing to browse records under a specific type, all records of that type will be returned via a results page, where staff may filter, facet or sort results to 
-
-1. Find a specific record to view, edit, or delete.
-2. Select multiple results to download a CSV.
+By choosing to browse records under a specific type, all records of that type will be returned via a results page, where staff may filter, facet, or sort results to find a specific record to view, edit, or delete.
 
 To filter results, staff may filter by text, using the search box to the left of the results. Or staff may choose a facet to narrow down results based on the categories made available by ArchivesSpace. 
 
@@ -33,13 +30,50 @@ To sort the results, staff can click on the column headers in the results table,
 
 
 # Search
-The slides for the introduction to basic searches in ArchivesSpace may be found [here](https://docs.google.com/a/smith.edu/presentation/d/1iCeR6xHHobMpGvxGHhT9tM2UJrpicRoynqPxy_3462s/edit?usp=sharing). Notes for the session are provided in the notes section of each slide.
+There are two options for searching from the repository’s main toolbar: keyword and advanced search. The search you conduct is limited to the records of the repository you are in. For example, if you are in the College Archives repository, your search will only bring up records for College Archives resources, accessions, agents, etc. The search results will pull up records that contain matching text. 
 
-There are two options for searching from the repository’s home screen: keyword and advanced search. The search you conduct is limited to the records of the repository you are in. For example, if you are in the College Archives repository, your search will only bring up records for College Archives resources, accessions, agents, etc.
+Like the browse results page, staff may filter, facet, or sort results to find a specific record to view, edit, or delete.
+
+To filter results, staff may filter by text, using the search box to the left of the results. Or staff may choose a facet to narrow down results based on the categories made available by ArchivesSpace. 
+
+To sort the results, staff can click on the column headers in the results table, or choose an attribute to sort by via the Sort By drop-down menu at the top-right of the results table.
+
+
+(Note: The slides for the introduction to basic searches in ArchivesSpace may be found [here](https://docs.google.com/a/smith.edu/presentation/d/1iCeR6xHHobMpGvxGHhT9tM2UJrpicRoynqPxy_3462s/edit?usp=sharing). Notes for the session are provided in the notes section of each slide.)
+
+
 
 ## Basic search
+To perform a basic keyword search, staff should enter the term in the search box on the main ArchivesSpace toolbar.
+
+![search-basic](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/search-basic.png)
+
+If staff are looking to find a specific phrase or identifier, it should be encapsulated in quotation marks in the search box. For example, for
+
+1. Accession 2016-A-0058 --> enter "2016-A-0058"
+2. Boden Sandstrom papers --> enter "Boden Sandstrom papers" or "SSC-MS-00745"
+3. Archival object records related to Ivy Day --> enter "ivy day" and, on the search results page, choose the facet "Archival Object" under Record Type.
 
 ## Advanced search
+An advanced search allows staff to perform and receive a much narrower set of search results by allowing them to 
+
+1. Specify which fields are being searched for specific terms
+2. Specify terms to not search
+3. Specify which results to return according to when an ArchivesSpace record was created or modified
+4. Specify whether to return published and/or suppressed records
+
+To perform an advanced search:
+
+1. Click on the down arrow on the ArchivesSpace toolbar search box.
+
+![search-advanced](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/search-advanced.png)
+
+2. Specify if performing a text, boolean, or date search, and enter term or value in search field. Staff can add as many search fields as need be.
+
+![search-advanced-fields](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/search-advanced-fields.png)
+
+3. Click Search to return results.
+
 
 ## Search tips
 
