@@ -2,9 +2,9 @@
 
 [What is multilevel description?](#what-is-multilevel-description)
 
-[What is required in an archival object component record?](#what-is-required-in-an-archival-object-component-record)
+[Representing multilevel description with archival object component records](#representing-multilevel-description-with-archival-object-component-records)
 
-[Create archival object component records](#create-archival-object-component-records)
+[Create component records](#create-component-records)
 
 
 ***
@@ -27,30 +27,7 @@ The International Council on Archives’ (ICA) General International Standard Ar
   * Purpose: To avoid redundancy of information in hierarchically related archival descriptions
   * Rule: At the highest appropriate level, give information that is common to the component parts. Do not repeat information at a lower level of description that has already been given at a higher level.
 
-# What is required in an archival object component record?
-
-The top level of DACS-compliant multi-level required resource record requires the following elements to be entered: 
-
-* Identifier (DACS 2.1)
-* Title (DACS 2.3)
-* Dates subrecord (DACS 2.4)
-* Extents subrecord (DACS 2.5)
-* Language (DACS 4.5)
-* Level of description
-
-Other fields are required at specific levels:
-
-* Name of creator(s) (DACS 2.6)
-  * At subsequent levels, this is only required if the agent(s) responsible for creation or accumulation of material at the subsequent level differs from the higher level. See ISAD(G) rule 2.4.
-
-* Scope and content (DACS 3.1)
-  * Scope and content notes are typically necessary for large units of aggregation and are not required at the file or item level.
-
-Also required is identification of the whole-part relationship of each level to at least the next subsequent level in the multilevel description. This identification can be stated in arrangement notes, wherein the hierarchical relationship between levels is described, or through the hierarchical representation of levels in a resource record ArchivesSpace.
-
-Akin to the rules laid out in ISAD(G), DACS establishes that subsequent levels of description (e.g. series, subrecord group, subseries, etc.) should include all of the elements used at higher levels, unless information is the same as that of a higher level or if it is desirable to provide more specific information. The example given in the Notes Fields section models this well:
-
-In the Women of Rock Oral History Project oral histories, the conditions governing use element has the following description at the collection level:
+Akin to the rules laid out in ISAD(G), DACS establishes that subsequent levels of description (e.g. series, subrecord group, subseries, etc.) should include all of the elements used at higher levels, unless information is the same as that of a higher level or if it is desirable to provide more specific information. For example, in the Women of Rock Oral History Project oral histories, the conditions governing use element has the following description at the collection level:
 
 _Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College._
 
@@ -59,3 +36,38 @@ At narrower levels of arrangement, for this specific collection at the item leve
 _Copyright to this oral history is owned by Tracy Bonham until 2025; after that time, copyright will transfer to Smith College._
 
 
+# Representing multilevel description with component records
+
+A component record allows for staff to describe the intellectual and physical parts that make up a collection. Component records may be created a to describe materials at multiple levels: series, subseries, subgroup, file, item.
+
+The following fields are mandatory in a component record. However, keep in mind Rule 2.4: Non-repetition of information. If description is given at a higher level of description and it applies to the archival object being described, it does not need to be repeated at the lower level.
+
+## Basic information sub-record
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| Title: [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) | Devise a title that portrays the intellectual content and type of the materials being described. For born-digital materials, ensure that the title does not describe the physical carrier of the born-digital materials, e.g. 3 flash drives. | Reports on missionary work | Y |
+| Component unique identifier | This is required for archival objects with the level Series. Enter a unique identifier associated with the level applied to the component record. | For integrated accessions, **2005-A-045** OR for a series, **1** | Y |
+| Level | Indicate the hierarchical level of the materials being described. | Series | Y |
+| Language | Enter the primary language of the materials being described. | Spanish | Y |
+| Publish | Check this box if this component record is ready for publication. This can be checked at any time. | |  |
+
+
+The mandatory [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) in the dates, extents, agent links sub-records are also mandatory in the component record, unless the description is given at a higher level. A scope and content note is mandatory when describing larger units of aggregation, such as with components with a series, subseries, or subgroup designation. The scope and content note is not required at the file or item level.
+
+Also required is identification of the whole-part relationship of each level to at least the next subsequent level in the multilevel description. This identification can be stated in the arrangement notes, wherein the hierarchical relationship between levels is described, or through the hierarchical representation of levels in a resource record ArchivesSpace.
+
+
+
+
+# Create component records
+
+1. Select the resource or component record to which you would like to add children or sibling component records.
+
+IMG HERE
+
+2. On the toolbar above the tree structure, choose either Add Child or Add Sibling. If the record you’ve selected is the top-level resource record, the only option provided will be to add a child component record.
+
+IMG HERE
+
+3. A blank component record will be loaded. Enter description in the mandatory fields, as is outlined above, and optional fields, as outlined on the [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) page. in information, as is required of DACS multilevel descriptions, as well as any additional information about container and digital object instances, locations, and notes. 
