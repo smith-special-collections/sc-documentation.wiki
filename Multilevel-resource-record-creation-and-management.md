@@ -1,4 +1,4 @@
-**Page table of contents**
+# Page table of contents
 
 [What is multilevel description?](#what-is-multilevel-description)
 
