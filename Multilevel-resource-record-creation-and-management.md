@@ -82,7 +82,7 @@ Also required is identification of the whole-part relationship of each level to 
 
 2. On the toolbar above the tree structure, choose either Add Child or Add Sibling. If the record you’ve selected is the top-level resource record, the only option provided will be to add a child component record.
 
-IMG HERE of toolbar above the tree structure
+![resource-tree-toolbar](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/resource-tree-toolbar.png)
 
 3. A blank component record will be loaded. Enter description in the mandatory fields, as is outlined above, and other fields, as guided on the [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) page.
 
