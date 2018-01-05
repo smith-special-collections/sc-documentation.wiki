@@ -5,6 +5,10 @@
 [Representing multilevel description with archival object component records](#representing-multilevel-description-with-archival-object-component-records)
 
 [Create component records](#create-component-records)
+[Edit component records](#edit-component-records)
+[Reorder component records](#reorder-component-records)
+[Suppress and unsuppress component records](#suppress-and-unsuppress-component-records)
+[Delete component records](#delete-component-records)
 
 
 ***
@@ -53,7 +57,15 @@ The following fields are mandatory in a component record. However, keep in mind 
 | Publish | Check this box if this component record is ready for publication. This can be checked at any time. | |  |
 
 
-The mandatory [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) in the dates, extents, agent links sub-records are also mandatory in the component record, unless the description is given at a higher level. A scope and content note is mandatory when describing larger units of aggregation, such as with components with a series, subseries, or subgroup designation. The scope and content note is not required at the file or item level.
+The mandatory [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) in the dates, extents, agent links, and instances sub-records are also mandatory in the component record, unless the description is provided at a higher level. A scope and content note is mandatory when describing larger units of aggregation, such as with components with a series, subseries, or subgroup designation. The scope and content note is not required at the file or item level.
+
+Description in other notes or subrecords should be provided only when:
+
+1. It provides clarity on permissions and access
+
+2. The decision to describe beyond larger units of aggregation has been made
+
+3. And the description associated with the lower levels are not already provided in higher levels.
 
 Also required is identification of the whole-part relationship of each level to at least the next subsequent level in the multilevel description. This identification can be stated in the arrangement notes, wherein the hierarchical relationship between levels is described, or through the hierarchical representation of levels in a resource record ArchivesSpace.
 
@@ -64,10 +76,87 @@ Also required is identification of the whole-part relationship of each level to 
 
 1. Select the resource or component record to which you would like to add children or sibling component records.
 
-IMG HERE
-
 2. On the toolbar above the tree structure, choose either Add Child or Add Sibling. If the record you’ve selected is the top-level resource record, the only option provided will be to add a child component record.
 
-IMG HERE
+IMG HERE of toolbar above the tree structure
 
-3. A blank component record will be loaded. Enter description in the mandatory fields, as is outlined above, and optional fields, as outlined on the [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) page. in information, as is required of DACS multilevel descriptions, as well as any additional information about container and digital object instances, locations, and notes. 
+3. A blank component record will be loaded. Enter description in the mandatory fields, as is outlined above, and other fields, as guided on the [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) page.
+
+![component-new-archival-object](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-new-archival-object.png)
+
+4. Click Save Archival Object. If any required information is missing you will be prompted to enter the information, in order to save the record.
+
+
+# Edit component records
+
+1. Search or browse to find the resource record to edit.
+
+2. Enter the resource record in edit mode.
+
+![component-edit](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-edit.png)
+
+3. Click on the component record that you would like to edit.
+
+4. Enter additional data or edit data in the component record, and click Save Archival Object.
+
+
+# Reorder component records
+
+1. In the resource record, on the toolbar above the resource tree structure, click on Enable Reorder Mode.
+
+![component-enable-reorder](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-enable-reorder.png)
+
+2. Each component record will have three columns of dots along the left-hand side of the record row. Place your cursor over the dots the component record you would like to move and click on the record. Note: Multiple component records can be moved at once. To do so, click on the dots of one component record, then, while holding the shift key, click on the dots of the other component records to be moved.
+
+![component-reorder-buttons](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-reorder-buttons.png)
+
+3. Hover the component record over a component record that comes before, after, or will become the parent to the moved component record.
+
+![component-move](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-move.png)
+
+4. You will be prompted to choose whether to 'Add the Items Before' the record hovered over; 'Add Items as Children' to the record hovered over; or 'Add Items After' the record hovered over.
+
+![component-move-destination](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-move-destination.png)
+
+5. Once finished, select Disable Reorder Mode on the toolbar above the resource tree structure.
+
+![component-disable-reorder](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-disable-reorder.png)
+
+# Suppress and unsuppress component records
+
+Only staff with permission to suppress records have the ability to do so. Suppressing records does not remove the record from ArchivesSpace, but it makes accessible and viewable only to staff with permission to view and edit suppressed records. Suppressed records exist as evidence or references when materials or records are transferred, merged, or deaccessioned. Suppressed records may unsuppressed, at which point they will be made accessible and viewable by staff.
+
+1. Search or browse to find resource record in which there are component records to suppress / unsuppress.
+
+2. Enter the resource record in either view or edit mode.
+
+3. Click on the component record you wish to suppress / unsuppress.
+
+4. To suppress the record: On the record toolbar, select the button Suppress. You will be asked to confirm the suppression of the record. Select Suppress.
+
+![component-suppress](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-suppress.png)
+
+![component-suppress-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-suppress-confirm.png)
+
+To unsuppress the record: On the record toolbar, select the button Unsuppress. You will be asked to confirm the unsuppression of the record. Select Unsuppress.
+
+![component-unsuppress](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-unsuppress.png)
+
+![component-unsuppress-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-unsuppress-confirm.png)
+
+
+# Delete component records
+
+Deleted records are permanently removed from the database.
+
+1. Search or browse to find resource record from which you will be deleting component records.
+
+2. Enter the resource record in either view or edit mode.
+
+3. Click on the component record that you would like to delete.
+
+4. On the record toolbar, select the button Delete. You will be asked to confirm the deletion of the record. Select Delete.
+
+![component-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-delete.png)
+
+![component-delete-confirm](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-delete-confirm.png)
