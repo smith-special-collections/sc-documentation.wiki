@@ -5,9 +5,13 @@
 [Representing multilevel description with archival object component records](#representing-multilevel-description-with-archival-object-component-records)
 
 [Create component records](#create-component-records)
+
 [Edit component records](#edit-component-records)
+
 [Reorder component records](#reorder-component-records)
+
 [Suppress and unsuppress component records](#suppress-and-unsuppress-component-records)
+
 [Delete component records](#delete-component-records)
 
 
