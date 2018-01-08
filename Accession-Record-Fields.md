@@ -34,13 +34,13 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Identifier component 1 | The identifier is the accession number. Special Collections identifiers are comprised of three components, each described individually. In component 1, enter the calendar year. | **2017**-A-0083 | Y |
 | Identifier component 2 | In component 2, enter the character identifying the Special Collections unit of which the accession is a part. For College Archives, enter 'A'. For MRBC, enter 'M'. For SSC, enter 'S'. | 2017-**A**-0083 | Y |
 | Identifier component 3 | In component 3, enter the next sequential four-digit number for the calendar year's accessions. This four digit number will restart at 0001 at the beginning of the calendar year. | The 83rd accession for 2017: 2017-A-**0083** | Y |
-| Accession date | The accession date represents the date when the materials were received. When you create a new accession, this field is automatically filled with the current date. It may be edited to reflect the actual date of accession, as needed, by using the calendar drop-down or by entering the date using the format YYYY-MM-DD. Only one date can be entered in this field. | 2014-03-17 | Y |
+| Accession date | The accession date represents the date when the materials were received. When you create a new accession, this field is automatically filled with the current date. It may be edited to reflect the actual date of accession, as needed, by using the calendar drop-down or by entering the date using the format YYYY-MM-DD. Only one date can be entered in this field. | 2014-03-17 | N |
 | Content description: [DACS 3.1](https://www2.archivists.org/standards/DACS/part_I/chapter_3/1_scope_and_content) | Record the nature and scope of the accession. This description can also include format types and contextual information, such as information about creators and the functions from which these materials were created. | This accession is comprised of letters and journals kept by Parker McCollester, while serving in France with the AEF during WWI, and by Dorothea (Dorna) de Forest Baldwin McCollester, while she served in the American Red Cross in France during WWI. | Y |
 | Condition description: [DACS 4.2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access) | Record any conservation issues or preservation concerns related to materials in this accession. This pertains to any material type: analog, digital, etc. Information should be specific, indicating the location of the concerned materials, the nature, severity, and extent of the problem. | Dorna McCollester’s 1918 diary has water damage and is falling apart from the damage and family use. | N |
 | Disposition: [DACS 5.3](https://www2.archivists.org/standards/DACS/part_I/chapter_5/3_appraisal_destruction_and_scheduling_information) | Enter decisions, if any, about assigning the accession materials to multiple different resources. | Books were separated and assigned to the Mortimer Rare Book Collection. | N |
 | Provenance: [DACS 5.1](https://www2.archivists.org/standards/DACS/part_I/chapter_5/1_custodial_history) | Provide source information about the accession, such as custodial history or information pertaining to the acquisition or transfer of materials to Special collections. | Example | Y |
 | Retention rule: [DACS 5.3](https://www2.archivists.org/standards/DACS/part_I/chapter_5/3_appraisal_destruction_and_scheduling_information) | Enter the rationale for appraisal decisions, destruction actions, and disposition schedules that are relevant to the understanding and use of the materials being described. | As mandated in the Smith College Records Management Policy, records must be retained permanently by College Archives. | N |
-| Acquisition type | Indicate whether the acquisition is a 1) deposit: materials that were placed in SC without transfer of title; 2) gift: materials gifted to SC; 3) purchase: materials that were purchased by or for SC; 4) transfer: materials transferred from other Smith College departments. | Smith college-wide committee records would be designated with the type 'transfer'. | N |
+| Acquisition type | Indicate whether the acquisition is a 1) deposit: materials that were placed in SC without transfer of title; 2) gift: materials gifted to SC; 3) purchase: materials that were purchased by or for SC; 4) transfer: materials transferred from other Smith College departments. | Smith college-wide committee records would be designated with the type 'transfer'. | Y |
 | Access restrictions? | Check this box if there are restrictions on access to part or all of the accession. | | N |
 | Access restrictions note: [DACS 4.1](https://www2.archivists.org/standards/DACS/part_I/chapter_4/1_conditions_governing_access), [DACS 4.2](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access), [DACS 4.3](https://www2.archivists.org/standards/DACS/part_I/chapter_4/3_technical_access) | Enter information about restrictions to patron access of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. specified in gift agreement or by records management policy; imposed internally because of sensitive data or preservation reasons; imposed because of HIPAA law. This field may also be used when there are conditions governing the physical or technical access of materials. | Correspondence in box 3 have been restricted by the donor until January 1, 2025. _**Or**_ Original audiovisual materials exist but are restricted. Researchers may access research access copies instead. | Y |
 | Use restrictions? | Check this box if there are restrictions that hinder a researcher's use of part or all of the accession. | | N |
@@ -51,11 +51,11 @@ The dates sub-record identifies and records the date(s) that pertain to the crea
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Label | Choose 'Creation' from the menu to enter the single date or inclusive range of dates during which the materials in the accession were created. | | Y |
+| Label | Choose 'Creation' from the menu to enter the single date or inclusive range of dates during which the materials in the accession were created. | | N |
 | Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April-2009 | Y |
 | Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates, which is typically what will be used in Special Collections, or Bulk Dates, as is appropriate. | | N |
 | Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
-| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | Y |
+| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 
 ## Extents sub-record
@@ -63,7 +63,7 @@ This sub-record is used for recording the magnitude (items, volume, or container
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Portion | Specify whether the extent statement describes the whole or part of a given accession. In the extents sub-record, extent information will typically describe accessions as a whole, e.g. 3 linear feet. In these cases, choose ‘Whole.’ However, extents can be described in parts in multiple extent sub-records, e.g. one record describing digital records -- 53 Gigabytes; one record describing AV materials -- 4 cassettes; and one record describing analog records -- 1 linear foot. In these cases, choose ‘Part’ for each extent sub-record. | | Y |
+| Portion | Specify whether the extent statement describes the whole or part of a given accession. In the extents sub-record, extent information will typically describe accessions as a whole, e.g. 3 linear feet. In these cases, choose ‘Whole.’ However, extents can be described in parts in multiple extent sub-records, e.g. one record describing digital records -- 53 Gigabytes; one record describing AV materials -- 4 cassettes; and one record describing analog records -- 1 linear foot. In these cases, choose ‘Part’ for each extent sub-record. | | N |
 | Number | Enter the numeric value of the extent. | **3** linear feet | Y |
 | Type | Choose the extent type that best represents the accession materials described.  | 3 **linear feet** | Y |
 | Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the accession record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
@@ -84,7 +84,7 @@ This section is used to link the accession to one or more related, _existing_ re
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Resource | Type the resource title into the box and the field will autocomplete, or choose to Browse to select a resource using the browse function. |  | N |
+| Resource | Type the resource title into the box and the field will autocomplete, or choose to Browse to select a resource using the browse function. |  | Y |
 
 
 ## Subjects sub-record
@@ -101,7 +101,7 @@ The container instance sub-record links the accession record to information abou
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Type | Enter ‘mixed materials.’  | | N |
+| Type | Enter ‘mixed materials.’  | | Y |
 | Top container | To create a top container, follow instructions in the section on [container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records). |   | | Y |
 
 
@@ -123,14 +123,14 @@ This section is used to link the accession to an existing College Archives class
 ## Deaccession sub-record
 This section is mandatory when previously-accessioned material is [deaccessioned](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions). 
 
-| Field | Description | Instructions on Use |
+| Field | Description | Instructions on Use | PUI* |
 | ------------- | ------------- | ------------- |
-| Portion | Options are "Whole" or "Part" | Use “whole” if the entire accession is being deaccessioned at this time. Use “part” if anything less than the entire accession is being deaccessioned at this time. If an entire accession is deaccessioned at more than one time (e.g., part returned to the donor immediately, part destroyed 20 years later), there should be one “part” deaccession record for each action. |
-| Description | | Describe the materials being deaccessioned with sufficient specificity so that it is clear what has been removed from the repository |
-| Reason | | Describe the reason the materials are being deaccessioned **and** the reason the disposition method being used was chosen (e.g., in accordance with deed of gift) |
-| Disposition | | Transfer (must include where it was transferred to), Disposal (non-secure), Destruction (secure/shredding) |
-| [Date sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#dates-sub-record) | | Must be a single date, the date on which the disposition was carried out |
-| [Extent sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#extents-sub-record) | | Record the extent of the materials deaccessioned |
+| Portion | Options are "Whole" or "Part" | Use “whole” if the entire accession is being deaccessioned at this time. Use “part” if anything less than the entire accession is being deaccessioned at this time. If an entire accession is deaccessioned at more than one time (e.g., part returned to the donor immediately, part destroyed 20 years later), there should be one “part” deaccession record for each action. | N |
+| Description | | Describe the materials being deaccessioned with sufficient specificity so that it is clear what has been removed from the repository | Y |
+| Reason | | Describe the reason the materials are being deaccessioned **and** the reason the disposition method being used was chosen (e.g., in accordance with deed of gift) | N |
+| Disposition | | Transfer (must include where it was transferred to), Disposal (non-secure), Destruction (secure/shredding) | N | 
+| [Date sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#dates-sub-record) | | Must be a single date, the date on which the disposition was carried out | N |
+| [Extent sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#extents-sub-record) | | Record the extent of the materials deaccessioned | N |
 
 
 
@@ -145,8 +145,8 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Title | Provide a meaningful title for the documentation being associated with the accession. | Monetary appraisal of Jane Fox manuscripts | Y (if published) |
-| Location | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | Y (if published) |
-| Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  | N |
+| Location | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | N |
+| Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  |  |
 
 ## Rights statements sub-record
 The rights statement sub-record is used for recording internal information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items and can be paired with conditions governing access and use notes. 
