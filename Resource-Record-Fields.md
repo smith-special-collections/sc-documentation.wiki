@@ -41,10 +41,10 @@ The basic information section of an ArchivesSpace resource record allows staff t
 | Identifier component 2 | In component 2, enter MS for manuscript collections. | MRBC-**MS**-0083 | Y |
 | Identifier component 3 | In component 3, enter the next sequential five-digit number for the unique collection identifier. This is the collection number. | The 83rd collection in the MRBC: MRBC-MS-**0083** | Y |
 | Level of description: [DACS levels of description](https://www2.archivists.org/standards/DACS/part_I/chapter_1) | Enter the hierarchical level of the materials being described. | Record Group | Y |
-| Resource type | Enter a categorical description of the resource. | Papers | Y |
-| Language | Enter the primary language of the materials being described. | Spanish | Y |
+| Resource type | Enter a categorical description of the resource. | Papers | N |
+| Language | Enter the primary language of the materials being described. | Spanish | N |
 | Publish | Check this box if this resource record is ready for publication. This can be checked at any time. | |  |
-| Restrictions | If any restrictions apply to the resource, check this checkbox. This can be checked at any time. | |  |
+| Restrictions | If any restrictions apply to the resource, check this checkbox. This can be checked at any time. | | N |
 
 
 ## Dates sub-record
@@ -52,11 +52,11 @@ The dates sub-record identifies and records the date(s) that pertain to the crea
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Label | Choose 'Creation' from the menu to enter the single date or inclusive range of dates during which the materials in the resource were created. | | Y |
+| Label | Choose 'Creation' from the menu to enter the single date or inclusive range of dates during which the materials in the resource were created. | | N |
 | Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April-2009 | Y |
 | Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates, which is typically what will be used in Special Collections, or Bulk Dates, as is appropriate. | | N |
 | Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
-| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | Y |
+| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 
 ## Extents sub-record
@@ -64,7 +64,7 @@ This sub-record is used for recording the magnitude (items, volume, or container
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Portion | Specify whether the extent statement describes the whole or part of a given resource. In the extents sub-record, extent information will typically describe resources as a whole, e.g. 3 linear feet. In these cases, choose ‘Whole.’ However, extents can be described in parts in multiple extent sub-records, e.g. one record describing digital records -- 53 Gigabytes; one record describing AV materials -- 4 cassettes; and one record describing analog records -- 1 linear foot. In these cases, choose ‘Part’ for each extent sub-record. | | Y |
+| Portion | Specify whether the extent statement describes the whole or part of a given resource. In the extents sub-record, extent information will typically describe resources as a whole, e.g. 3 linear feet. In these cases, choose ‘Whole.’ However, extents can be described in parts in multiple extent sub-records, e.g. one record describing digital records -- 53 Gigabytes; one record describing AV materials -- 4 cassettes; and one record describing analog records -- 1 linear foot. In these cases, choose ‘Part’ for each extent sub-record. | | N |
 | Number | Enter the numeric value of the extent. | **3** linear feet | Y |
 | Type | Choose the extent type that best represents the resource materials described.  | 3 **linear feet** | Y |
 | Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the resource record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
@@ -76,28 +76,28 @@ The finding aid data sub-record provides administrative information about a find
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | EAD ID | Enter an identifier for the EAD to be exported from ArchivesSpace. This identifier will serve as its filename and must be unique within the repository. | manoscmr1 | N |
-| Finding aid title | Enter the title for the finding aid associated with the resource. | Finding aid for the Virginia Woolf papers  | N |
-| Finding aid date | Enter the date for when the current finding aid was generated from the resource description. | If the finding aid EAD was exported and ingested into Asteria in 2016, enter '2016'. | N |
-| Finding aid author | Enter the agent responsible for creating the content of the finding aid or its encoding. | Jasmine Jones | N |
-| Description rules | Enter the descriptive rules used to guide description of the resource. This should always be Describing Archives: A Content Standard. | | N |
-| Language of description | Enter the language used to describe the materials. | Finding aid written in English. | N |
-| Sponsor | If any, enter the agent responsible for contributing (financially, etc.) to the description of the finding aid. | Encoding funded by the Andrew W. Mellon Foundation. | N |
-| Finding aid status | Indicate the status of the finding aid. | In progess | N |
+| Finding aid title | Enter the title for the finding aid associated with the resource. | Finding aid for the Virginia Woolf papers  | Y |
+| Finding aid date | Enter the date for when the current finding aid was generated from the resource description. | If the finding aid EAD was exported and ingested into Asteria in 2016, enter '2016'. | Y |
+| Finding aid author | Enter the agent responsible for creating the content of the finding aid or its encoding. | Jasmine Jones | Y |
+| Description rules | Enter the descriptive rules used to guide description of the resource. This should always be Describing Archives: A Content Standard. | | Y |
+| Language of description | Enter the language used to describe the materials. | Finding aid written in English. | Y |
+| Sponsor | If any, enter the agent responsible for contributing (financially, etc.) to the description of the finding aid. | Encoding funded by the Andrew W. Mellon Foundation. | Y |
+| Finding aid status | Indicate the status of the finding aid. | In progess | Y |
 
 ## Revision statements sub-record
 This sub-record is used to indicate revisions made to a finding aid or resource description.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Revision date | Enter the date the revision took place. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2017-07-26 | N |
-| Revision description | Enter a description of the revisions taken on the finding aid or resource description. | This resource was modified by the ArchivesSpace Preprocessor developed by the Harvard Library (https://github.com/harvard-library/archivesspace-preprocessor). | N |
+| Revision date | Enter the date the revision took place. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2017-07-26 | Y |
+| Revision description | Enter a description of the revisions taken on the finding aid or resource description. | This resource was modified by the ArchivesSpace Preprocessor developed by the Harvard Library (https://github.com/harvard-library/archivesspace-preprocessor). | Y |
 
 ## Related accessions sub-record
 This section is used to link the resource to one or more related, _existing_ accession records. When spawning a resource record from the accession record, the related accession will be automatically entered.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Accession | Type the accession title into the box and the field will autocomplete, or choose to Browse to select an accession using the browse function. |  | N |
+| Accession | Type the accession title into the box and the field will autocomplete, or choose to Browse to select an accession using the browse function. |  | Y |
 
 
 ## Agent links sub-record
@@ -120,9 +120,9 @@ In most cases, staff can define relationship between the agent and the materials
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Role | Agent records must be entered for both the agent that created the record and the agent that donated or transferred the materials to Special Collections. Agents that created the materials in the resource should be given the designation 'Creator'. Agents that donated or transferred materials to Special Collections should be given the designation 'Source'. Agents that are the subject of the materials should be given the designation 'Agent'. | | N |
-| Relator | The relator term specifies the role the agent has played in relation to the materials. This field should only be used for certain roles. | 'Interviewee' for an oral history narrator | N |
-| Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the designated role of creator or source. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). |  | Y, if subject |
+| Role | Agent records must be entered for both the agent that created the record and the agent that donated or transferred the materials to Special Collections. Agents that created the materials in the resource should be given the designation 'Creator'. Agents that donated or transferred materials to Special Collections should be given the designation 'Source'. Agents that are the subject of the materials should be given the designation 'Agent'. | | Y |
+| Relator | The relator term specifies the role the agent has played in relation to the materials. This field should only be used for certain roles. | 'Interviewee' for an oral history narrator | Y |
+| Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the designated role of creator or source. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). |  | Y |
 
 ## Subjects sub-record
 This section is used to link the resource to subject records that describe and provide context to the materials in the resource. Subjects provide an access point for staff and researchers to the materials they would like to access.
@@ -149,8 +149,8 @@ This gives Special Collections greater intellectual control over the item and pr
 | ------------- | ------------- | ------------- | ------------- |
 | Note type | Indicate the type of note that will be used to provide description of the materials in the resource. | Scope and Contents  | Y |
 | Type | Indicate the type of note that will be used to provide description of the materials in the resource. This should be carried over from the Note Type field. | Scope and Contents  | Y |
-| Publish? | Indicate if the note should be published and made accessible to researchers. There are two publish check boxes. Check both, if note should be published. |  | N |
-| Content | Enter the content of the note. Refer to the section on note content below for more guidance on creating specific notes. |  | Y |
+| Publish? | Indicate if the note should be published and made accessible to researchers. There are two publish check boxes. Check both, if note should be published. |  |  |
+| Content | Enter the content of the note. Refer to the section on note content below for more guidance on creating specific notes. |  | Y (if published) |
 
 ### Note content
 
@@ -227,7 +227,7 @@ The container instance sub-record links the resource record to information about
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Type | Enter ‘mixed materials.’  | | N |
+| Type | Enter ‘mixed materials.’  | | Y |
 | Top container | To create a top container, follow instructions in the section on [container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records). |   | | Y |
 
 
@@ -245,7 +245,7 @@ The deaccession sub-record is comprised of information about materials that may 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Portion | Specify whether the deaccession extent statement relates to the whole or part of a given resource record. | If the entirety of the resource was deaccessioned, use the value ‘whole’. | N |
-| Description | Describe what materials have been deaccessioned from the resource. Be as specific as possible, in case this decision needs to be referenced at a later date.  | Donor's medical records | N |
+| Description | Describe what materials have been deaccessioned from the resource. Be as specific as possible, in case this decision needs to be referenced at a later date.  | Donor's medical records | Y |
 | Reason | Describe why these materials are being deaccessioned. Did it not fit within the scope of Special Collections’ collecting plan? Do these materials fit better at another institution? Are these materials that the donor did not mean to donate to Special Collections? Are these materials that the donor should not have donated? | These records contain protected health information and is not within the scope of materials that were meant to be transferred to Special Collections.  | N |
 | Disposition | Indicate what was done with the deaccessioned materials. | Materials were returned to donor. | N |
 | Notification given? | Indicate whether or not the donor has been notified of the deaccessioning of the materials. |  | N |
@@ -254,11 +254,11 @@ The deaccession sub-record is comprised of information about materials that may 
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Label | Choose 'Deaccession' from the menu to enter the single date or inclusive range of dates during which the materials in the resource were deaccessioned. | | Y |
-| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April 24 | Y |
+| Label | Choose 'Deaccession' from the menu to enter the single date or inclusive range of dates during which the materials in the resource were deaccessioned. | | N |
+| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April 24 | N |
 | Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates or Bulk Dates, as is appropriate. | | N |
 | Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
-| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | Y |
+| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 
 ## Classifications sub-record
@@ -278,10 +278,10 @@ This section is used to link the resource to an existing College Archives classi
 
 ### Note content
 
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Existence and location of copies: [DACS 6.2](https://www2.archivists.org/standards/DACS/part_I/chapter_6/2_existence_and_location_of_copies) | Describe the existence, location, and availability of copies or reproductions of the materials being described when they are available for use in Special Collections or are available electronically. | Microfilm copies are available via interlibrary loan. | Y |
-| Existence and location of originals: [DACS 6.1](https://www2.archivists.org/standards/DACS/part_I/chapter_6/1_existence_and_location_of_originals) | Describe the existence, location, and availability of originals, when the materials being described in the resource record consist of copies and the originals are not held by the repository. | Original photographs have been retained by the Office of College Relations. | | Y |
+| Field | Description | Example |
+| ------------- | ------------- | ------------- |
+| Existence and location of copies: [DACS 6.2](https://www2.archivists.org/standards/DACS/part_I/chapter_6/2_existence_and_location_of_copies) | Describe the existence, location, and availability of copies or reproductions of the materials being described when they are available for use in Special Collections or are available electronically. | Microfilm copies are available via interlibrary loan. |
+| Existence and location of originals: [DACS 6.1](https://www2.archivists.org/standards/DACS/part_I/chapter_6/1_existence_and_location_of_originals) | Describe the existence, location, and availability of originals, when the materials being described in the resource record consist of copies and the originals are not held by the repository. | Original photographs have been retained by the Office of College Relations. |
 
 
 ## External documents sub-record
