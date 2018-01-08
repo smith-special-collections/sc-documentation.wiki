@@ -14,7 +14,7 @@
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Authority ID | Enter the unique identifier for the record from the source from which it was acquired.  | LCSH term: no2011168002 | Y |
+| Authority ID | Enter the unique identifier for the record from the source from which it was acquired.  | LCSH term: no2011168002 | N |
 | Source | Choose the vocabulary from which the term was taken. If the term was locally created, enter Local Sources. | Art & Architecture Thesaurus  | Y |
 | Scope note | If a locally-created term, provide a definition of the term and its use as a subject term. If useful, also explain how the term might not be used. | For term Gender non-conforming people: ‘This term is used to refer to people who do not follow other people’s ideas or stereotypes about how they should look or act based on the gender they were assigned at birth.’ | Y |
 
