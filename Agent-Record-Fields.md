@@ -67,10 +67,10 @@ An agent may also have multiple name forms. (Refer to [DACS 10.3](https://www2.a
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Authority ID: [DACS 13.2](https://www2.archivists.org/standards/DACS/part_II/chapter_13/2_authority_record_identifier) | Enter the unique identifier for the agent from the source from which it was acquired. | no2007092303 | Y |
-| Source | Choose the vocabulary from which the term was taken. Terms taken from LCNAF should use the term ‘NACO Authority File’. If the term was locally created, enter ‘Local Sources’. | NACO Authority File | Y |
-| Rules | For local names, choose the rules used to formulate the name entry. Staff should reference DACS or Resource Description and Access (RDA) when forming local names. | Describing Archives: A Content Standard | Y |
-| Name order | Enter Indirect. This will display the name as [primary part of name], [rest of name]. | Indirect | Y |
+| Authority ID: [DACS 13.2](https://www2.archivists.org/standards/DACS/part_II/chapter_13/2_authority_record_identifier) | Enter the unique identifier for the agent from the source from which it was acquired. | no2007092303 | N |
+| Source | Choose the vocabulary from which the term was taken. Terms taken from LCNAF should use the term ‘NACO Authority File’. If the term was locally created, enter ‘Local Sources’. | NACO Authority File | N |
+| Rules | For local names, choose the rules used to formulate the name entry. Staff should reference DACS or Resource Description and Access (RDA) when forming local names. | Describing Archives: A Content Standard | N |
+| Name order | Enter Indirect. This will display the name as [primary part of name], [rest of name]. | Indirect | N |
 | Primary part of name (for person and corporate entities): [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators), [DACS 10.1](https://www2.archivists.org/standards/DACS/part_II/chapter_10/1_authorized_form_of_name) | Enter the primary part of the person or corporate entity’s name. For a person agent, this will be their last name. For a corporate entity, the primary part of name may be the entirety of the organization’s name.
  | _**Cook**_ for Katsi Cook **OR** Jezebel Productions | Y |
 | Family name (for family agents) | Enter the the last name of the family, followed by the term ‘family’. | Garrison family | Y |
@@ -88,8 +88,8 @@ This sub-record indicates the dates in which an agent existed.
 | ------------- | ------------- | ------------- | ------------- |
 | Label | Enter Existence. | Existence | Y |
 | Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression of the agent's dates existence. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 1946 February 14-2011 August 2 | Y |
-| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | Y |
-| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1946-02-14 | Y |
+| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | N |
+| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1946-02-14 | N |
 | Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 ### Dates of name use sub-record
@@ -97,10 +97,10 @@ This sub-record indicates the dates in which the associated name was used for th
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Label | Enter Usage. | Usage | Y |
-| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression of the dates of name use. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 1980-1992 | Y |
-| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | Y |
-| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1992 | Y |
+| Label | Enter Usage. | Usage | N |
+| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression of the dates of name use. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 1980-1992 | N |
+| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | N |
+| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1992 | N |
 | Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 
@@ -123,9 +123,9 @@ Multiple telephone numbers can be associated with a contact details sub-record.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Number type | Choose the telephone number type that is being entered into this sub-record. | Business | Y |
-| Number | Enter the telephone number for the contact person. Include the country code for all telephone numbers. | +44 330 333 1144 | Y |
-| Telephone extension | Enter the telephone number extension for the contact person. Enter ext. prior to the extension number. | ext. 2596 | Y |
+| Number type | Choose the telephone number type that is being entered into this sub-record. | Business | N |
+| Number | Enter the telephone number for the contact person. Include the country code for all telephone numbers. | +44 330 333 1144 | N |
+| Telephone extension | Enter the telephone number extension for the contact person. Enter ext. prior to the extension number. | ext. 2596 | N |
 
 ### Notes sub-record
 This sub-record includes additional descriptive information about an agent. 
@@ -171,8 +171,8 @@ This dates sub-record records the length of an agent's relationship with its rel
 | ------------- | ------------- | ------------- | ------------- |
 | Label | Enter Agent Relation. | Agent Relation | Y |
 | Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression of the dates of the relationship between agents. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 1980-1992 | Y |
-| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | Y |
-| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1992 | Y |
+| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | N |
+| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1992 | N |
 | Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 ## Optional
