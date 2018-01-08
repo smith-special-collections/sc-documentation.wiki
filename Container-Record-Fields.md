@@ -57,10 +57,10 @@
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Container profile | Identify the profile (name and dimensions) of the top container that materials are housed within. If a container profile already exists, use the typeahead or browse to find the appropriate container profile to associate with the top container. If a container profile does not exist, consult with the Head of SC Technical Services or the Metadata and Technical Services Archivist to propose that a new profile be added. | Record carton [15d, 12h, 10w inches] extent measured by width | Y |
+| Container profile | Identify the profile (name and dimensions) of the top container that materials are housed within. If a container profile already exists, use the typeahead or browse to find the appropriate container profile to associate with the top container. If a container profile does not exist, consult with the Head of SC Technical Services or the Metadata and Technical Services Archivist to propose that a new profile be added. | Record carton [15d, 12h, 10w inches] extent measured by width | N |
 | Container type | Specify the type of top container that is being described in the Top Container record. In most cases, this will be Box. | Box | Y |
 | Indicator | Enter the number that identifies the container. | 1 for Box 1 | Y |
-| Barcode | (Barcodes are not currently being assigned. This field may currently be used for the unique ID associated with containers for the 2017 move to Young.) Record the barcode that uniquely identifies this container. | b00034 | Y |
+| Barcode | (Barcodes are not currently being assigned. This field may currently be used for the unique ID associated with containers for the 2017 move to Young.) Record the barcode that uniquely identifies this container. | b00034 | N |
 
 ### Locations sub-record
 
