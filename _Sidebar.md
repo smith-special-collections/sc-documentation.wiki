@@ -22,6 +22,7 @@
   * Levels of description
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
   * [Conditions Governing Use](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
+  * [Describing undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
   * [Documenting Deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
   * [Physical Characteristics & Tech Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements)
   * [Preferred Citation](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
