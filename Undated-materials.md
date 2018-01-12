@@ -1,4 +1,4 @@
-When describing undated materials, always endeavor to assign an approximate date using contextual clues and educated guessing. An approximate date that turns out to be wrong is more useful to users than no date, given current technology and trends.
+When describing undated materials, always endeavor to assign an approximate date using contextual clues and educated guessing. An approximate date that turns out to be wrong is more useful than no date, both to us and to researchers.
 
 * Example: a collection includes a set of posters protesting the Vietnam War, none carrying dates
 > approximately 1955-1975
