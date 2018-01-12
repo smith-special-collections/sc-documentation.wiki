@@ -2,7 +2,7 @@ When describing undated materials, always endeavor to assign an approximate date
 
 * Example: a collection includes a set of posters protesting the Vietnam War, none carrying dates
 > approximately 1955-1975
-* Example: a collection includes a set of posters collected contemporaneous to college campus protests, none carrying dates
+* Example: a collection includes a set of posters collected contemporaneous to college campus protests of the Vietnam War, none carrying dates
 > approximately 1965-1975
 
 In cases where the undated material appears to be of the same era and provenance as surrounding dated materials, simply add _approximately_ to the established date or date ranges.
