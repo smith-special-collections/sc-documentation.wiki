@@ -18,7 +18,7 @@
   * [Workflow for Accessioning Rare Book Purchases](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Rare-Book-Purchases)
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
-* [Compass Manual]
+* [Compass Manual]()
   * [3CDL Resources]()
   * [Creating Collections for Smith Special Collections]()
   * [Metadata Formatting]()
