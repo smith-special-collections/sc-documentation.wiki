@@ -20,9 +20,10 @@
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
 * [Compass Manual]()
   * [3CDL Resources]()
+  * [ArchivesSpace Component Fields to Compass MODS Mapping]()
+  * [Batch Ingest]()
   * [Creating Collections for Smith Special Collections]()
   * [Metadata Formatting]()
-  * [Batch Ingest]()
 * [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
   * Levels of description
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
