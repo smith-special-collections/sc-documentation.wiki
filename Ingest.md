@@ -1,7 +1,7 @@
 # Page Table of Contents
 
 - [One-off ingest](#one-off-ingest)
-- [Bulk ingest: Zip file](#bulk-ingest-zip-file)
+- [Bulk ingest: CSV and zip file](#bulk-ingest-csv-and-zip-file)
 - [Bulk ingest: FTP](#bulk-ingest-ftp)
 
 # One-off ingest
@@ -40,6 +40,84 @@ This method is not recommended for archival collections, as metadata for archiva
 
 ![one-off-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-ingest-complete.png)
 
-# Bulk ingest: Zip file
+# Bulk ingest: CSV and zip file
+
+1. Prepare the IMI CSV as is outlined **_here (tbd)_**.
+
+2. Prepare your zip file by 1) placing all files into a single directory; 2) selecting them all; 3) and then creating a zip archive from them. (_Note: Do not make the zip archive by selecting and compressing the parent directory. The files must be at the top level of the archive._)
+
+3. Once metadata and zip file is prepared, scroll to the footer menu, and select Multi Import Objects.
+
+![footer-menue](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
+
+4. Choose the metadata CSV and upload it. Once upload is complete, select Preprocess.
+
+![batch-zip-import-metadata-ingest](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-metadata-ingest.png)
+
+5. Once the metadata has been preprocessed, you will be taken to a page to define the metadata template, datastream and object properties mappings.
+
+![batch-zip-import-mapping-tabs](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-mapping-tabs.png)
+
+6. From the tabbed menu, select the Templating tab. Under Load Existing Template, select Twig_Temp_2018_01_19.
+
+![batch-zip-import-templating](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-templating.png)
+
+7. Then, from the tabbed menu, select CMODEL Mapping. Via this tab, you will be configuring the content models for the objects, as defined in the metadata CSV. 
+
+   a. From the drop-down menu, select cmodel, then click Check CMODELS.
+
+![batch-zip-import-check-cmodel](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-check-cmodel.png)
+
+   b. For each available field, under each content model section, select the ways that you want to build each datastream.
+
+| Datastream | Drop-down selection |
+| ------------- | ------------- |
+| DC | Select "default XSLT". |
+| MODS | Select "Twig_Temp_2018_01_19". |
+| OBJ | Select "obj_file". |
+| JP2 | Select "build using derivative from OBJ". |
+| TN | Select "build using derivative from OBJ".|
+| JPG | Select "build using derivative from OBJ". |
+| OCR | Select "build using derivative from OBJ". |
+| HOCR | Select "build using derivative from OBJ". |
+
+![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
+
+8. Once you have designated how to build each datastream, select the Object Properties Mapping tab. For each field, select the following:
+
+![batch-zip-import-obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-obj-properties-mapping.png)
+
+| Field | Description |Source field mapping |
+| ------------- | ------------- | ------------- |
+| Object PID | In this field, specify which field from the metadata CSV is to be used as the object PID. | Select "parent". And check the box to let Islandora build a PID for you. |
+| Parent object | In this field, specify which field from the metadata CSV is to be used as the parent object. | Select "parent". |
+| Object label | In this field, designate which field from the metadata CSV is used as a label for the object. | Select "title". |
+| Sequence and ordering | In this field, designate which field from the metadata CSV is used as an index of sequence order for multi-child objects. | Select "sequence". |
+| Remote DS sources | In this field, specify the location from which the objects are being made accessible for ingest. | Select "zip".|
+
+9. On the next page, choose the zip file containing the associated metadata's digital objects. Select Upload, then, once uploaded, select Ingest.
+
+![batch-zip-import-zip-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-zip-upload.png)
+
+10. The objects and metadata have now been placed into a queue for ingest. 
+
+![batch-zip-import-objects-queued](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-objects-queued.png)
+
+11. To complete the ingest process, select Reports > Islandora Batch Sets from the Islandora admin panel.
+
+![batch-zip-import-reports-batch-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-reports-batch-sets.png)
+
+12. On the Islandora Batch Ingest Sets page, find the set that you just created. Select View Items.
+
+![batch-zip-import-batch-ingest-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-batch-ingest-sets.png)
+
+13. On the page for the set's batch queue, select Process Set, then, on the next page, Start Batch Processing. This will begin the ingest and object record creation process.
+
+![batch-zip-import-process-set](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-process-set.png)
+
+![batch-zip-import-start-batch-processing](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-start-batch-processing.png)
+
+![batch-zip-import-ingest-in-process](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-ingest-in-process.png)
+
 
 # Bulk ingest: FTP
