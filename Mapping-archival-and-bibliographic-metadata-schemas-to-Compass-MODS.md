@@ -30,10 +30,11 @@ This mapping should be used to facilitate the transform of exported ArchivesSpac
 
 | Aleph Label | MARC Field | MARC XML Field | MODS | Compass Fields | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Title | 245 | `<>` | `<titleInfo><title>` | Title |  |
-| Sub-title | 245 ǂb | `<>` | `<titleInfo><subtitle>` | Subtitle |  |
-| Publication | Place of publication: 260 ǂb | `<>` | `<>` | |  |
-| Publication | Date of publication: 260 ǂc | `<>` | `<originInfo><dateIssued>` | Date issued |  |
+| Title | Title: 245 | `<>` | `<titleInfo><title>` | Title |  |
+| Title | Sub-title: 245 ǂb | `<>` | `<titleInfo><subtitle>` | Subtitle |  |
+| Publisher | Place of publication: 260 ǂa | `<>` | `<originInfo><place><placeTerm type="text">` | Place of publication |  |
+| Publisher | Publisher: 260 ǂb | `<>` | `<originInfo><publisher>` | Publisher |  |
+| Publisher | Date of publication: 260 ǂc | `<>` | `<originInfo><dateIssued>` | Date issued |  |
 | Extent | 300 ǂa | `<>` | `<physicalDescription><extent>` | Extent |  |
 | Summary note | 520 ǂa | `<>` | `<abstract>` | Description |  |
 | Subjects | Topical subject added entry: 650; geographic subject added entry: 651; genre subject added entry 655 | `<>` | `<subject>` |  Topical subject or Genre or Geographic subject or Name subject |  |
@@ -42,4 +43,4 @@ This mapping should be used to facilitate the transform of exported ArchivesSpac
 
 
 
-Frequency of publication, date of current publication frequency
+Frequency of publication
