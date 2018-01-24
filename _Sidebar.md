@@ -23,7 +23,7 @@
   * [ArchivesSpace-to-Compass workflow](https://github.com/smith-special-collections/sc-documentation/wiki/ArchivesSpace-to-Compass-workflow)
   * [Creating and managing Islandora and Solr collections](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections)
   * [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest)
-  * [Mapping of ArchivesSpace resource and component fields to Compass MODS](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-of-ArchivesSpace-resource-and-component-fields-to-Compass-MODS)
+  * [Mapping archival and bibliographic metadata schemas to Compass MODS](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-archival-and-bibliographic-metadata-schemas-to-Compass-MODS)
   * [Metadata Formatting]()
 * [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
   * Levels of description
