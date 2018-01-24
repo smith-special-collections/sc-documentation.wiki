@@ -6,6 +6,8 @@
 
 - [Creating an Islandora collection](#creating-an-islandora-collection)
 
+- [Update Solr collection view](#update-solr-collection-view)
+
 # Smith College collections hierarchy and PIDs
 A collection PID is composed of a namespace and an identifier. Each college has an official namespace:
 
@@ -103,6 +105,7 @@ All manuscript collections and record group will use their local manuscript and 
   - _Note: DEV is most beneficial for testing ingest and ensuring, for example, that there are no errors in the objects’ affiliated metadata that would affect its accessibility on Compass. For those at MHC and Smith, to work in DEV, you must first log onto the Hampshire VPN._
 
 IMG HERE
+
 IMG HERE
 
 2. Scroll to the footer menu, and select Islandora Repository. Once selected, you should be taken to the following URL: https://compass-dev.fivecolleges.edu/object/islandora:root (if on DEV) or https://compass.fivecolleges.edu/object/islandora:root (if on PROD).
@@ -116,6 +119,7 @@ IMG HERE
 4. Continue to drill down into the Smith Special Collections folder and the specific Special Collections unit folder, within which you would like to add a child collection. Children collections represent collections and record groups managed by Special Collections, i.e. Katsi Cook papers, Record Group 80.02. Undergraduates. (_Note: Individual books and codices may live within the SC units' folders as objects or a collection designated as "rare books", etc. may be created._)
 
 IMG HERE
+
 IMG HERE
 
 5. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
@@ -126,4 +130,49 @@ IMG HERE
 
 IMG HERE
 
-7. On the first page of the object creation process, enter 
+7. On the first page of the object creation process, use the following guidelines. Once completed, select Next.
+   * Auto-Create Solr Collection: Check the box.
+   * Collection PID: Enter the unique collection persistent identifier for the collection, as defined in the Collection Identifiers section above.
+   * Inherit collection policy?: Check the box.
+   * Inherit XACML policy from: Select the top-level collection from which this new collection will inherit a XACML policy. 
+
+IMG HERE
+
+8. On the following page, enter the collection's title. (Note: Use [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) to devise a title for archival collections.)
+
+IMG HERE
+
+9. Select Ingest at the bottom of the page.
+
+10. Once ingested, you will be taken to the collection's Islandora homepage.
+
+IMG HERE
+
+# Update Solr collection view
+The Solr view of a collection is the public user interface of a collection. It provides information about a collection, as well as provides a means to browse digital collection materials.
+
+IMG HERE
+
+During the process to create an Islandora collection, the Auto-Create Solr Collection field was checked. By checking this box, a basic Solr collection was created. Staff will need to update the Solr collection with additional metadata and publish it to the public front end.
+
+1. While logged into Compass, select Content on the Islandora admin panel.
+
+IMG HERE
+
+2. On the content page, find the collection you had just created. Select Edit under the Operations column of the collection's row.
+
+IMG HERE
+
+3. Select and enter data in the following fields:
+
+| Field | Description | Example |
+| ------------- | ------------- | ------------- |
+| Participating institution | Check the Smith College box. |  |
+| Collection summary | Enter an abstract for the collection. This should be pulled from the collection's finding aid. | This sub-record group is comprised of materials about and created by Smith College undergraduate students and includes photographs, letters, memorabilia, scrapbooks, journals, notes, biographical information, as well as class records related to activities and events, such as commencement and reunion. |
+| Finding aid | Enter the title of the finding aid. | Finding aid for the Katsi Cook papers |
+| URL| Enter the URL to the finding aid. | http://asteria.fivecolleges.edu/findaids/sophiasmith/mnsss432_main.html |
+| Teaser image  | Upload a teaser image. This image is displayed where solr collections are listed in teaser view mode. It should have a roughly 4 wide by 3 tall aspect ratio, with minimum dimensions of 470x350. |  |
+| Facets to display on page | Select the facets to display on the collection's Solr view page. Choose the following: genre, subject (topical), creator, date created, date issued. |  |
+| Publishing options | Check the Published box. |  |
+
+4. Select Save.
