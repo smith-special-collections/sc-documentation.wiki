@@ -1,9 +1,10 @@
 This mapping was created in reference to the CLIR YWCA digitization grant (2016-2018). Though not comprehensive of the metadata that could be exported from ArchivesSpace for a component record or its parent resource record or exported from Aleph for a title's record, it is representative of the fields that are used by Smith College Special Collections in Compass for digital object records. 
 
+The working spreadsheet for these mappings exist [here](https://docs.google.com/spreadsheets/d/1fmTylE0XMAkV6bTrWKdrPBhglQcwIPGjuWzYpRxEuIY/edit?usp=sharing).
 
 # Archival metadata to Compass MODS
 
-This mapping should be used to facilitate the transform of exported ArchivesSpace component record data to XML for the purpose of ingesting metadata into Compass.
+This mapping should be used to facilitate the transform of exported ArchivesSpace component record data to MODS XML for the purpose of ingesting metadata into Compass.
 
 
 | ArchivesSpace PUI Label | ArchivesSpace SUI Label | ArchivesSpace Table.Field | MODS | Compass Fields | Notes |
@@ -31,6 +32,10 @@ This mapping should be used to facilitate the transform of exported ArchivesSpac
 | One | Resource: Notes: Conditions governing use: **Content** | note_text.content | `<accessCondition type="restriction on access" displayLabel="Access">` | Access |  |
 | One | Resource: Basic Information: **Title** | abstract_archival_object.title | `<relatedItem type="host" displayLabel="Collection">` | Collection |  |
 | One | Resource: Finding Aid Data: **EAD location** | resource.ead_location | `<relatedItem type="host" displayLabel="Collection"><identifier type="uri" displayLabel="Finding aid">` | _**None yet. It is written in the IMI template reference but an Islandora metadata field has not been assigned.**_ | Asteria finding aid url |
+
+# Bibliographic metadata to Compass MODS
+
+This mapping should be used to facilitate the transform of exported MARC records from Aleph to MODS XML for the purpose of ingesting metadata into Compass.
 
 | Aleph Label | MARC Field | MARC XML Field | MODS | Compass Fields | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
