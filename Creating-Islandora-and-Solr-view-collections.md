@@ -106,33 +106,33 @@ All manuscript collections and record group will use their local manuscript and 
 1. On either the Compass [PROD](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Islandora-and-Solr-view-collections) or [DEV](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Islandora-and-Solr-view-collections) environment, log into Compass using your Shibboleth account.
   - _Note: DEV is most beneficial for testing ingest and ensuring, for example, that there are no errors in the objects’ affiliated metadata that would affect its accessibility on Compass. For those at MHC and Smith, to work in DEV, you must first log onto the Hampshire VPN._
 
-[homepage-log-in](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/homepage-log-in.png)
+![homepage-log-in](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/homepage-log-in.png)
 
-[shib-log-in](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/shib-log-in.png)
+![shib-log-in](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/shib-log-in.png)
 
 2. Scroll to the footer menu, and select Islandora Repository. Once selected, you should be taken to the following URL: https://compass-dev.fivecolleges.edu/object/islandora:root (if on DEV) or https://compass.fivecolleges.edu/object/islandora:root (if on PROD).
 
-[footer-menu](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
+![footer-menu](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
 
 3. Choose a top-level collection from the silver folder icons. At this level, the collections correspond with the partner institution. For Smith, select Smith College, the URL for which will end with _smith:root_. 
 
-[smith-college-islandora-collections](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/smith-college-islandora-collections.png)
+![smith-college-islandora-collections](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/smith-college-islandora-collections.png)
 
 4. Continue to drill down into the Smith Special Collections folder and the specific Special Collections unit folder, within which you would like to add a child collection. Children collections represent collections and record groups managed by Special Collections, i.e. Katsi Cook papers, Record Group 80.02. Undergraduates. (_Note: Individual books and codices may live within the SC units' folders as objects or a collection designated as "rare books", etc. may be created._)
 
-[special-collections-unit-islandora-collections](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/special-collections-unit-islandora-collections.png)
+![special-collections-unit-islandora-collections](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/special-collections-unit-islandora-collections.png)
 
 >>>
 
-[ssc-islandora-collections](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/ssc-islandora-collections.png)
+![ssc-islandora-collections](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/ssc-islandora-collections.png)
 
 5. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
 
-[manage-tab](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/manage-tab.png)
+![manage-tab](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/manage-tab.png)
 
 6. Select Add an Object to this Collection.
 
-[islandora-add-collection-object](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-add-collection-object.png)
+![islandora-add-collection-object](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-add-collection-object.png)
 
 7. On the first page of the object creation process, use the following guidelines. Once completed, select Next.
    * Auto-Create Solr Collection: Check the box.
@@ -140,17 +140,17 @@ All manuscript collections and record group will use their local manuscript and 
    * Inherit collection policy?: Check the box.
    * Inherit XACML policy from: Select the top-level collection from which this new collection will inherit a XACML policy. 
 
-[islandora-collection-create-page1](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-create-page1.png)
+![islandora-collection-create-page1](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-create-page1.png)
 
 8. On the following page, enter the collection's title. (Note: Use [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) to devise a title for archival collections.)
 
-[islandora-collection-create-page2](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-create-page2.png)
+![islandora-collection-create-page2](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-create-page2.png)
 
 9. Select Ingest at the bottom of the page.
 
 10. Once ingested, you will be taken to the collection's Islandora homepage.
 
-[islandora-collection-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-ingest-complete.png)
+![islandora-collection-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-ingest-complete.png)
 
 # Managing an Islandora collection
 Staff may need to manage an Islandora collection to update the collection policy, in order to assign additional allowable content models a collection might have; delete objects in a collection; share or migrate members from one collection to another; etc.
@@ -164,17 +164,17 @@ Staff may need to manage an Islandora collection to update the collection policy
 # Update Solr collection view
 The Solr view of a collection is the public user interface of a collection. It provides information about a collection, as well as provides a means to browse digital collection materials.
 
-[solr-collection-view-example](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/solr-collection-view-example.png)
+![solr-collection-view-example](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/solr-collection-view-example.png)
 
 During the process to create an Islandora collection, the Auto-Create Solr Collection field was checked. By checking this box, a basic Solr collection was created. Staff will need to update the Solr collection with additional metadata and publish it to the public front end.
 
 1. While logged into Compass, select Content on the Islandora admin panel.
 
-[islandora-admin-panel](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-admin-panel.png)
+![islandora-admin-panel](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-admin-panel.png)
 
 2. On the content page, find the collection you had just created. Select Edit under the Operations column of the collection's row.
 
-[content-solr-view-edit](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/content-solr-view-edit.png)
+![content-solr-view-edit](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/content-solr-view-edit.png)
 
 3. Select and enter data in the following fields:
 
