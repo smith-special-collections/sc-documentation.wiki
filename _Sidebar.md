@@ -21,7 +21,7 @@
 * [Compass Manual]()
   * [3CDL Resources]()
   * [Batch Ingest]()
-  * [Creating Collections for Smith Special Collections]()
+  * [Creating Islandora and Solr view collections ](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Islandora-and-Solr-view-collections)
   * [Mapping of ArchivesSpace resource and component fields to Compass MODS](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-of-ArchivesSpace-resource-and-component-fields-to-Compass-MODS)
   * [Metadata Formatting]()
 * [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
