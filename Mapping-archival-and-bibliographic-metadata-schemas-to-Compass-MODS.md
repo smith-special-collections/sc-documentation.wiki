@@ -27,3 +27,19 @@ This mapping should be used to facilitate the transform of exported ArchivesSpac
 | One | Resource: Notes: Conditions governing use: **Content** | note_text.content | `<accessCondition type="restriction on access" displayLabel="Access">` | Access |  |
 | One | Resource: Basic Information: **Title** | abstract_archival_object.title | `<relatedItem type="host" displayLabel="Collection">` | Collection |  |
 | One | Resource: Finding Aid Data: **EAD location** | resource.ead_location | `<relatedItem type="host" displayLabel="Collection"><identifier type="uri" displayLabel="Finding aid">` | _**None yet. It is written in the IMI template reference but an Islandora metadata field has not been assigned.**_ | Asteria finding aid url |
+
+| Aleph Label | MARC Field | MARC XML Field | MODS | Compass Fields | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Title | 245 | `<>` | `<titleInfo><title>` | Title |  |
+| Sub-title | 245 ǂb | `<>` | `<titleInfo><subtitle>` | Subtitle |  |
+| Publication | Place of publication: 260 ǂb | `<>` | `<>` | |  |
+| Publication | Date of publication: 260 ǂc | `<>` | `<originInfo><dateIssued>` | Date issued |  |
+| Extent | 300 ǂa | `<>` | `<physicalDescription><extent>` | Extent |  |
+| Summary note | 520 ǂa | `<>` | `<abstract>` | Description |  |
+| Subjects | Topical subject added entry: 650; geographic subject added entry: 651; genre subject added entry 655 | `<>` | `<subject>` |  Topical subject or Genre or Geographic subject or Name subject |  |
+| Other author(s) | 700 (person name added entry), 710 (corporate name added entry)  | `<>` | `<name><namePart>` | Creator, name, etc. |  |
+
+
+
+
+Frequency of publication, date of current publication frequency
