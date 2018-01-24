@@ -1,0 +1,1 @@
+This section is outlines Smith-specific guidelines for working with objects in Compass. Once a Compass Gitlab wiki has been created, this documentation may be incorporated there. [A working draft of the documentation lives here](https://docs.google.com/document/d/1Ebmyby8zuLYqE3kfUmIkN-4K0_bwVcFXeTESibmIjSU/edit?usp=sharing).
