@@ -4,13 +4,13 @@
   - [Collections hierarchy](#collections-hierarchy)
   - [Collection identifiers](#collection-identifiers)
 
-- [Creating an Islandora collection](#creating-an-islandora-collection)
+- [Create an Islandora collection](#creating-an-islandora-collection)
 
-- [Managing an Islandora collection](#managing-an-islandora-collection)
+- [Manage an Islandora collection](#managing-an-islandora-collection)
 
-- [Deleting an Islandora collection](#deleting-an-islandora-collection)
+- [Delete an Islandora collection](#deleting-an-islandora-collection)
 
-- [Update Solr collection view](#update-solr-collection-view)
+- [Update a Solr collection view](#update-solr-collection-view)
 
 # Smith College collections hierarchy and PIDs
 A collection PID is composed of a namespace and an identifier. Each college has an official namespace:
@@ -101,7 +101,7 @@ All manuscript collections and record group will use their local manuscript and 
 
 
 
-# Creating an Islandora collection
+# Create an Islandora collection
 
 [Description of Islandora collection here.]
 
@@ -154,7 +154,7 @@ All manuscript collections and record group will use their local manuscript and 
 
 ![islandora-collection-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-ingest-complete.png)
 
-# Managing an Islandora collection
+# Manage an Islandora collection
 Staff may need to manage an Islandora collection to update the collection policy, in order to assign additional allowable content models a collection might have; delete objects in a collection; share or migrate members from one collection to another; etc.
 
 1. Scroll to the footer menu, and select Islandora Repository. Drill down to find and select the Islandora collection that you wish to manage.
@@ -163,10 +163,24 @@ Staff may need to manage an Islandora collection to update the collection policy
 
 3. Perform management activities, as is necessary. 
 
-# Deleting an Islandora collection
+# Delete an Islandora collection
+Before deleting a collection you will want to be sure that all objects are purged and all batch sets are deleted. If this process has not been completed orphaned child objects will remain on the server.
 
+1. Scroll to the footer menu, and select Islandora Repository. Drill down to find and select the Islandora collection that you wish to delete.
 
-# Update Solr collection view
+2. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
+
+3. Select the Properties tab on the management dashboard.
+
+![islandora-collection-properties-tab](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-properties-tab.png)
+
+4. Select Delete Collection.
+
+5. You will be asked to confirm whether or not to delete the collection. If certain, select Delete.
+
+![islandora-collection-confirm-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-confirm-delete.png)
+
+# Update a Solr collection view
 The Solr view of a collection is the public user interface of a collection. It provides information about a collection, as well as provides a means to browse digital collection materials.
 
 ![solr-collection-view-example](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/solr-collection-view-example.png)
