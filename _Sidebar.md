@@ -20,7 +20,7 @@
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
   * [3CDL Resources](https://docs.google.com/document/d/1Ebmyby8zuLYqE3kfUmIkN-4K0_bwVcFXeTESibmIjSU/edit?usp=sharing)
-  * [Metadata repositories of record to Compass workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-repositories-of-record-to-Compass-workflow)
+  * [Metadata repositories to Compass workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-repositories-to-Compass-workflow)
   * [Creating and managing Islandora and Solr collections](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections)
   * [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest)
   * [Mapping archival and bibliographic metadata schemas to Compass MODS](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-archival-and-bibliographic-metadata-schemas-to-Compass-MODS)
