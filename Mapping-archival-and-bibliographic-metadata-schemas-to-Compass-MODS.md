@@ -1,6 +1,10 @@
-This mapping was created in reference to the CLIR YWCA digitization grant (2016-2018). Though not comprehensive of the metadata that could be exported from ArchivesSpace for a component record or its parent resource record, it is representative of the fields that are used by Smith College Special Collections in Compass for digital object records. 
+This mapping was created in reference to the CLIR YWCA digitization grant (2016-2018). Though not comprehensive of the metadata that could be exported from ArchivesSpace for a component record or its parent resource record or exported from Aleph for a title's record, it is representative of the fields that are used by Smith College Special Collections in Compass for digital object records. 
+
+
+# Archival metadata to Compass MODS
 
 This mapping should be used to facilitate the transform of exported ArchivesSpace component record data to XML for the purpose of ingesting metadata into Compass.
+
 
 | ArchivesSpace PUI Label | ArchivesSpace SUI Label | ArchivesSpace Table.Field | MODS | Compass Fields | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
