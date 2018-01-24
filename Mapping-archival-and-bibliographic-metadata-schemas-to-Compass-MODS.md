@@ -43,4 +43,4 @@ This mapping should be used to facilitate the transform of exported ArchivesSpac
 
 
 
-Frequency of publication
+Frequency of publication???? Where should this go?
