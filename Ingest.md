@@ -41,6 +41,7 @@ This method is not recommended for archival collections, as metadata for archiva
 ![one-off-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-ingest-complete.png)
 
 # Bulk ingest: CSV and zip file
+Zip ingest is limited to zip files that are less than 4096 MB. If performing a large batch ingest, other methods are recommended.
 
 1. Prepare the IMI CSV as is outlined **_here (tbd)_**.
 
@@ -120,4 +121,20 @@ This method is not recommended for archival collections, as metadata for archiva
 ![batch-zip-import-ingest-in-process](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-ingest-in-process.png)
 
 
-# Bulk ingest: FTP
+# Bulk ingest: CSV and FTP
+This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, this requires access to the Hampshire VPN and a Hampshire account.
+
+1. Prepare the files. Then log onto an FTP client to move the files from a local folder to the /tmp directory on the Compass server. In the FTP client, log in using the following details:
+   a. Hostname: compass-dev.fivecolleges.edu (for DEV) or compass.fivecolleges.edu
+   b. Connect using: SFTP
+   c. Username and password: enter your Hampshire account information
+   d. Initial folder: /tmp/
+   e. Port: 22
+
+2. Once logged in, drag and drop the files to the /tmp folder. The files should not be in a folder or zipped.
+
+3. Proceed to Compass to complete ingest. Follow steps 3-8 from the _Bulk ingest: CSV and Zip file_ section. However, in step 8, under the Object Properties Management tab, select _local_ for the field Remote DS Sources. Select ingest.
+
+![batch-ftp-remote-ds-sources](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-ftp-remote-ds-sources.png)
+
+2. Follow steps 10-13 to complete ingest of objects and their metadata.
