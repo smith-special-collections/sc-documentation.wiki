@@ -8,6 +8,8 @@
 
 - [Managing an Islandora collection](#managing-an-islandora-collection)
 
+- [Deleting an Islandora collection](#deleting-an-islandora-collection)
+
 - [Update Solr collection view](#update-solr-collection-view)
 
 # Smith College collections hierarchy and PIDs
@@ -160,6 +162,9 @@ Staff may need to manage an Islandora collection to update the collection policy
 2. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
 
 3. Perform management activities, as is necessary. 
+
+# Deleting an Islandora collection
+
 
 # Update Solr collection view
 The Solr view of a collection is the public user interface of a collection. It provides information about a collection, as well as provides a means to browse digital collection materials.
