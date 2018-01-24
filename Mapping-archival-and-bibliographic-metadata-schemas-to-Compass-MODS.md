@@ -32,6 +32,7 @@ This mapping should be used to facilitate the transform of exported ArchivesSpac
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Title | Title: 245 | `<>` | `<titleInfo><title>` | Title |  |
 | Title | Sub-title: 245 ǂb | `<>` | `<titleInfo><subtitle>` | Subtitle |  |
+| Variant title | Alternative title: 246 | `<>` | `<titleInfo type="alternative"><title>` | ??? |  |
 | Publisher | Place of publication: 260 ǂa | `<>` | `<originInfo><place><placeTerm type="text">` | Place of publication |  |
 | Publisher | Publisher: 260 ǂb | `<>` | `<originInfo><publisher>` | Publisher |  |
 | Publisher | Date of publication: 260 ǂc | `<>` | `<originInfo><dateIssued>` | Date issued |  |
