@@ -2,6 +2,8 @@ This mapping was created in reference to the CLIR YWCA digitization grant (2016-
 
 The working spreadsheet for these mappings exist [here](https://docs.google.com/spreadsheets/d/1fmTylE0XMAkV6bTrWKdrPBhglQcwIPGjuWzYpRxEuIY/edit?usp=sharing).
 
+An example MODS XML record may be found [here](https://github.com/smith-special-collections/sc-documentation/wiki/Example-MODS-record-of-ArchivesSpace-archival-object).
+
 # Archival metadata to Compass MODS
 
 This mapping should be used to facilitate the transform of exported ArchivesSpace component record data to MODS XML for the purpose of ingesting metadata into Compass.
