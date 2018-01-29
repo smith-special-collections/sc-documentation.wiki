@@ -4,11 +4,11 @@
   - [Collections hierarchy](#collections-hierarchy)
   - [Collection identifiers](#collection-identifiers)
 
-- [Create an Islandora collection](#creating-an-islandora-collection)
+- [Create an Islandora collection](#create-an-islandora-collection)
 
-- [Manage an Islandora collection](#managing-an-islandora-collection)
+- [Manage an Islandora collection](#manage-an-islandora-collection)
 
-- [Delete an Islandora collection](#deleting-an-islandora-collection)
+- [Delete an Islandora collection](#delete-an-islandora-collection)
 
 - [Update a Solr collection view](#update-solr-collection-view)
 
@@ -200,7 +200,7 @@ During the process to create an Islandora collection, the Auto-Create Solr Colle
 | Field | Description | Example |
 | ------------- | ------------- | ------------- |
 | Participating institution | Check the Smith College box. |  |
-| Collection summary | Enter an abstract for the collection. This should be pulled from the collection's finding aid. The summary should include this paragraph: "Collections in Compass are comprised of digitized or born-digital materials and, therefore, may not represent the whole of a collection. If you are interested in materials that may not yet be digitized or made available on Compass, check out the finding aid or contact us." | This sub-record group is comprised of materials about and created by Smith College undergraduate students and includes photographs, letters, memorabilia, scrapbooks, journals, notes, biographical information, as well as class records related to activities and events, such as commencement and reunion. |
+| Collection summary | Enter an abstract for the collection. This should be pulled from the collection's finding aid. The summary should include this paragraph: "Collections in Compass are comprised of digitized or born-digital materials and, therefore, may not represent the whole of a collection. If you are interested in materials that may not yet be digitized or made available on Compass, check out the finding aid or contact us." | This sub-record group is comprised of materials about and created by Smith College undergraduate students and includes photographs, letters, memorabilia, scrapbooks, journals, notes, biographical information, as well as class records related to activities and events, such as commencement and reunion. Collections in Compass are comprised of digitized or born-digital materials and, therefore, may not represent the whole of a collection. If you are interested in materials that may not yet be digitized or made available on Compass, check out the finding aid or contact us. |
 | Finding aid | Enter the title of the finding aid. | Finding aid for the Katsi Cook papers |
 | URL| Enter the URL to the finding aid. | http://asteria.fivecolleges.edu/findaids/sophiasmith/mnsss432_main.html |
 | Teaser image  | Upload a teaser image. This image is displayed where solr collections are listed in teaser view mode. It should have a roughly 4 wide by 3 tall aspect ratio, with minimum dimensions of 470x350. |  |
