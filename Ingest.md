@@ -4,6 +4,9 @@
 - [Bulk ingest: CSV and zip file](#bulk-ingest-csv-and-zip-file)
 - [Bulk ingest: CSV and FTP](#bulk-ingest-csv-and-ftp)
 
+
+***
+
 # One-off ingest
 This approach should be used when ingesting one or a small number of objects into Compass. This approach utilizes the metadata forms that are available in Compass. The forms available are out-of-the-box and have not yet been customized to Compass and the partner institutions. Guidelines for creating and working with XML forms may be found here: https://github.com/Islandora/islandora/wiki/Creating-and-Working-With-XML-Forms. Creation of new forms and updates to existing forms must be done in conversation with the Compass Metadata Committee.
 
