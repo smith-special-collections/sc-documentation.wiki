@@ -1,20 +1,138 @@
-How to use IMI spreadsheet
+# Page Table of Contents
 
-- template
-- fields
+* [Preparing the IMI metadata spreadsheet](#preparing-the-imi-metadata-spreadsheet)
 
-Updating metadata datastreams for individual objects
+  * [IMI fields and formatting](#imi-fields-and-formatting)
 
-- manage
-- datastreams
-- download mods
-- update it
-- replace datastream
+* [Preparing the XML metadata](#preparing-the-xml-metadata)
 
-Revert back to old version of datastream
-- manage
-- datastreams
-- click on version
-- choose version to return to
-- revert
-- check record
+* [Updating metadata datastreams for individual objects](#updating-metadata-datastreams-for-individual-objects)
+
+* [Revert back to a previous datastream version](#revert-back-to-a-previous-datastream-version)
+
+***
+
+
+# Preparing the IMI metadata spreadsheet
+
+The template for the IMI metadata spreadsheet may be found [here](https://docs.google.com/spreadsheets/d/1oRGLhqXcq4sFyL1xDcsnBYGRimgii4_0oSGS-Zk0Onk/edit?usp=sharing). Examples of the template in use for both FTP and zip ingest are also included in the spreadsheet.
+
+To use the IMI metadata spreadsheet:
+
+1. Make a copy of the IMI CSV fields. These fields must be entered as presented in the spreadsheet, e.g. Physical_Location. However, they can be put in any sequence and not all fields need be used.
+
+2. Determine which fields will be used for the project. (Note: The IMI spreadsheet will eventually not be the tool used for ingest of special collections archival or bibliographic metadata.)
+
+3. Copy metadata from ArchivesSpace into the IMI spreadsheet. Double-check entries to ensure it is formatted correctly. Many times ingest errors are because of metadata that is not well-formed.
+
+4. [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
+
+## IMI fields and formatting
+
+The Compass Metadata Team have determined which fields are used by each of the three colleges (HC, MHC, and SC), and their decisions have coalesced in the fields implemented for the IMI spreadsheet. The fields listed below are all of the fields available for use in the IMI spreadsheet. However, some fields may only be in use for specific colleges. Where known, that has been indicated on the table. As always, staff should follow the rules of DACS and archival metadata practices outlined in the ArchivesSpace manual for [archival](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields), [component](https://github.com/smith-special-collections/sc-documentation/wiki/Multilevel-resource-record-creation-and-management), or [digital object](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Object-Record-Fields) records. or local bibliographic practices to determine which metadata fields should be available in the Compass digital object record. 
+
+IMI uses pipes **|** to delimit element and attribute values. If an attribute is optional and not entered, the pipes need to still be included, even if there is no value between them. IMI also uses semicolons **;** to delimit multiple values. Refer to the [IMI metadata spreadsheet template](https://docs.google.com/spreadsheets/d/1oRGLhqXcq4sFyL1xDcsnBYGRimgii4_0oSGS-Zk0Onk/edit?usp=sharing) to see how elements, attributes, and multiple values should be formatted, as well as for examples.
+
+
+
+
+| IMI field | Description | Delimiters | Pipe formatting? | Attribute values |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| PARENT | In this field, enter the PID of the parent collection, to which the objects belong. |  |  |  |
+| CMODEL | In this field, enter the content model to assign to the object. The content model is a package that pairs the object with a specific viewer, etc. Some collections may only allow certain types of content models. |  | Refer to the [content models page](https://github.com/smith-special-collections/sc-documentation/wiki/Content-models). |  |
+| SEQUENCE | For multi-page objects, enter the sequence of the pages for each file. For example, page 1 of a multipage object would have the value "1" in this field, page 2 -- the value "2", etc. |   |   |  |
+| OBJ_FILE | Enter the filename of the object, plus the file extension. For multipage objects, this element in the object's first row will be blank. |   |   |   |
+| Identifier | Enter the local identifier or filename for the object.  |   |   |   |
+| Physical_Location | Enter the name of the holding institution that stewards the object. | A semi-colon delimits multiple values. |   |   |
+| Collection | Enter the parent resource to which the object belongs. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. |   |
+| Shelf_Locator | Enter identifying information about the physical container, within which the original items are housed. | A semi-colon delimits multiple values. |   |   |
+| Title | Enter the title of the object. |   |   |   |
+| SubTitle | Enter the subtitle of the object. |   |   |   |
+| Name | Enter the name of the creator, source, and/or Special Collection unit. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. | Agent default is optional; the default is "personal". Agent type options are "personal" or "corporate". Authority source is optional; the default is "local". Authority source options include "local", "naf", etc. Authority valueURI is optional; there is no default. Role1 and role2 are optional. Role1 and role2 authority source is optional; the default is "marcrelator". Role1/role2 authority source options include "marcrelator" and "archivesspace".  |
+| Publisher | Enter the object's publisher. |   |   |   |
+| Place_Of_Publication | Enter the object's place of publication. |   |   |   |
+| Date_Created | Enter the date expression for when the object was created. |   |   |   |
+| Date_Issued | Enter the date expression for when the object was issued/published. |   |   |   |
+| Date_Submitted | Enter the date expression for when the object was submitted to Compass. |   |   |   |
+| Date_Created_Start | Enter the normalized start date for when the object was created. |   |   |   |
+| Date_Created_End | Enter the normalized end date for when the object was created. |   |   |   |
+| Date_Issued_Start | Enter the normalized start date for when the object was issued. |   |   |   |
+| Date_Issued_End | Enter the normalized end date for when the object was issued. |   |   |   |
+| Access_Restriction | Enter information pertaining to the access of the object. This is a conditions governing access note. |   |   |   |
+| Use_Restriction | Enter information pertaining to the use and reproduction of the object. This is a conditions governing use note. |   |   |   |
+| Copyright | Enter the [DPLA rights statement](http://rightsstatements.org/en/) and the rights statement URI associated with this object. | A pipe delimits element and attribute values. | Yes. |   |
+| Language | Enter the language of the materials. | A semicolon delimits multiple values. |   |   |
+| Description | Enter a brief description about the object. |   |   |   |
+| Digital_Origin | Enter the method by which the object achieved digital form. The values that may be used are defined by MODS: http://www.loc.gov/standards/mods/userguide/physicaldescription.html#digitalorigin. |   |   |   |
+| Extent | Enter the extent statement for the object. |   |   |  |
+| Digital_Format | Enter the internet media type. Use media type values from the Internet Assigned Numbers Authority (iana) standard: http://www.iana.org/assignments/media-types/media-types.xhtml. |   |   |  |
+| Physical_Description_Note | Enter information about the physical description of an item. This can include a condition description or characteristics about the physical nature of an item that effected its digital form. |   |   |   |
+| Material | Enter the types of substances or materials used to create the object's physical instantiation. This is being solely used by MHC for their art teaching collection. |   |   |   |
+| Technique | Enter the technique used to create the object's physical instantiation. This is being solely used by MHC for their art teaching collection. |   |   |   |
+| Type | Enter a term that specifies a general type of content of the object. The values that may be used are defined by MODS: http://www.loc.gov/standards/mods/userguide/typeofresource.html. | A semicolon delimits multiple values. |   |   |
+| Genre | Enter the genre of the materials. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. | Authority source is optional; the default is "aat". Authority valueURI is optional. |
+| Culture | Enter the culture from which the object's physical instantiation originated. This is being solely used by MHC for their art teaching collection. | A semicolon delimits multiple values. |   |   |
+| Preferred_Citation | Enter the institution's preferred citation for the object. | A semicolon delimits multiple values. |   |   |
+| General_Note | Enter a general note about the object.  | A semicolon delimits multiple values. |   |   |
+| Note_Type | Enter a general note about the object, with a specific note type and display label. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. |   |
+| Sponsorship | Enter information about an individual or organization that may have sponsored the digitization of the object or contributed to digital object to the institution. | A semicolon delimits multiple values. |   |   |
+| Subject_Topic | Enter topics that the object may be about or is captured in the object. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. | Authority source is optional; the default is "local". Authority valueURI is optional. |
+| Subject_Geographic | Enter geographic place that the object may be about or is captured in the object. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. | Authority source is optional; the default is "local". Authority valueURI is optional. |
+| Subject_Name | Enter the names of individuals, organizations, or families that the object may be about or are captured in the object. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. | Authority source is optional; the default is "local". Authority valueURI is optional. |
+| Classification | Enter the call number for the bibliographic object.  | A semicolon delimits multiple values. |   |  |
+| Alternate_Copy | Enter information about the existence and location of copies. This is being used solely by MHC. | A semicolon delimits multiple values. |   |   |
+| Original_Location | Enter information about the existence and location of originals. This is being used solely by MHC. |   |   |   |
+| Series | Indicate the series in which the object is a child of. This is being used by HC and MHC. |   |   |   |
+
+
+# Preparing the XML metadata
+
+For archival metadata, work with DSS to get metadata out of ArchivesSpace. DSS has a script that will transform the metadata into a form that Compass accepts. ([See this workflow here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-and-digital-object-Compass-ingest-workflow).)
+
+For bibliographic metadata, work with D&A to get MARC XML out of  Aleph.
+
+
+# Updating metadata datastreams for individual objects
+
+1. Go to the Compass digital object record for which the metadata will be updated.
+
+2. Select the manage tab above the navigation breadcrumbs. This will take you to the backend management dashboard.
+
+![datastream-object-manage](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-object-manage.png)
+
+3. Select Datastreams underneath the Manage tab.
+
+![datastream-manage-datastreams](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-manage-datastreams.png)
+
+4. Download the metadata datastream that you want to update.
+
+![datastream-download](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-download.png)
+
+5. Update the metadata in an editor, such as oXygen XML Editor.
+
+6. Return to the object's datastream management page. Under the Operations column, select Replace for the metadata datastream that has been updated.
+
+![datastream-replace](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-replace.png)
+
+7. Upload the file. Then select Add Contents. Once it is replaced, the number in the Version column should now be updated.
+
+![datastream-replace-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-replace-upload.png)
+
+
+# Revert back to a previous datastream version
+
+1. Go to the Compass digital object record for which the metadata will be updated.
+
+2. Select the manage tab above the navigation breadcrumbs. This will take you to the backend management dashboard.
+
+3. Select Datastreams underneath the Manage tab.
+
+4. Under the Version column, select the version number for the metadata datastream that you'd like to revert to a previous version.
+
+![datastream-version-number](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-version-number.png)
+
+5. Determine which version you'd like to revert back to. Under the Operations column, select Revert.
+
+![datastream-previous-versions](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-previous-versions.png)
+
+6. Double check the digital object record to ensure you've reverted to the correct version.
