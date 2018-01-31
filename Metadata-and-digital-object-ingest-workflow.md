@@ -1,14 +1,30 @@
 Page Table of Contents
 
-* [Current: Metadata export / XML](#current-metadata-export-xml)
 * [Current: IMI spreadsheet](#current-imi-spreadsheet)
+* [Current: Metadata export / XML](#current-metadata-export-xml)
 * [Future](#future)
 
 
 ***
 
+# Current: IMI spreadsheet
+
+[Zoomable workflow visualization here](https://drive.google.com/a/smith.edu/file/d/19nkXG9yiM699U1wtEwCIlg73r14CY265/view?usp=sharing)
+![compass-ingest-workflow-2018-01-31](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-ingest-workflow-2018-01-31.png)
+
+1. Metadata is created in the metadata repository of record. For archival materials, this is ArchivesSpace. For bibliographic materials, this is Aleph. Metadata should not be created in Compass.
+
+2. In Compass, staff create an Islandora collection. A collection landing page is automatically created, which staff update in preparation for digital object and metadata ingest.
+
+3. An IMI metadata spreadsheet is prepared for ingest of metadata and digital objects to Compass. Metadata is copied from ArchivesSpace or Aleph. The spreadsheet is downloaded as a CSV. (Conversely, metadata could be exported from each system, transformed to CSV, then formatted appropriately in the IMI spreadsheet.)
+
+4. [Metadata and objects are ingested into Compass, using the FTP or zip method.](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest)
+
+5. A list of Compass digital object URIs is compiled with their corresponding ArchivesSpace digital object instance identifiers or Aleph identifiers. For archival components, the Compass URI is entered into the File URI field in the file version sub record of the component's digital object instance (_Component: Instance: Digital object: File version: File URI_). For bibliographic records, the Compass URI is entered in the Electronic location and access field (856 4 ǂu).
+
+
 # Current: Metadata export / XML
-This workflow is being used for the CLIR YWCA grant project. It may be the workflow until the mass ingest feature is developed for Compass.
+This workflow is being used for the CLIR YWCA grant project.
 
 1. Metadata is created in the metadata repository of record. For archival materials, this is ArchivesSpace. For bibliographic materials, this is Aleph. Metadata should not be created in Compass.
 
@@ -23,18 +39,6 @@ This workflow is being used for the CLIR YWCA grant project. It may be the workf
 6. Metadata is ingested to the Compass digital object records' MODS datastreams.
 
 7. A list of Compass digital object URIs is compiled with their corresponding ArchivesSpace digital object instance identifiers or Aleph identifiers. For archival components, the Compass URI is entered into the File URI field in the file version sub record of the component's digital object instance (_Component: Instance: Digital object: File version: File URI_). For bibliographic records, the Compass URI is entered in the Electronic location and access field (856 4 ǂu).
-
-# Current: IMI spreadsheet
-
-1. Metadata is created in the metadata repository of record. For archival materials, this is ArchivesSpace. For bibliographic materials, this is Aleph. Metadata should not be created in Compass.
-
-2. In Compass, staff create an Islandora collection. A collection landing page is automatically created, which staff update in preparation for digital object and metadata ingest.
-
-3. An IMI metadata spreadsheet is prepared for ingest of metadata and digital objects to Compass. Metadata is copied from ArchivesSpace or Aleph. The spreadsheet is downloaded as a CSV. (Conversely, metadata could be exported from each system, transformed to CSV, then formatted appropriately in the IMI spreadsheet.)
-
-4. [Metadata and objects are ingested into Compass, using the FTP or zip method.](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest)
-
-5. A list of Compass digital object URIs is compiled with their corresponding ArchivesSpace digital object instance identifiers or Aleph identifiers. For archival components, the Compass URI is entered into the File URI field in the file version sub record of the component's digital object instance (_Component: Instance: Digital object: File version: File URI_). For bibliographic records, the Compass URI is entered in the Electronic location and access field (856 4 ǂu).
 
 
 # Future
