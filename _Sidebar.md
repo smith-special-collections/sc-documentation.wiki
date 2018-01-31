@@ -20,7 +20,7 @@
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
   * [3CDL Resources](https://docs.google.com/document/d/1Ebmyby8zuLYqE3kfUmIkN-4K0_bwVcFXeTESibmIjSU/edit?usp=sharing)
-  * [Content models](https://github.com/smith-special-collections/sc-documentation/wiki/Content-models)
+  * [Content models](https://github.com/Islandora/islandora/wiki/Content-Models)
   * [Creating and managing Islandora and Solr collections](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections)
   * [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest)
   * [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
