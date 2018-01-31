@@ -39,7 +39,7 @@ IMI uses pipes **|** to delimit element and attribute values. If an attribute is
 | IMI field | Description | Delimiters | Pipe formatting? | Attribute values |
 | ------------- | ------------- | ------------- | ------------- | ------------- |
 | PARENT | In this field, enter the PID of the parent collection, to which the objects belong. |  |  |  |
-| CMODEL | In this field, enter the content model to assign to the object. The content model is a package that pairs the object with a specific viewer, etc. Some collections may only allow certain types of content models. |  | Refer to the [content models page](https://github.com/smith-special-collections/sc-documentation/wiki/Content-models). |  |
+| CMODEL | In this field, enter the content model to assign to the object. The content model is a package that pairs the object with a specific viewer, etc. Some collections may only allow certain types of content models. |  | Refer to the [Islandora content models reference page](https://github.com/Islandora/islandora/wiki/Content-Models). |  |
 | SEQUENCE | For multi-page objects, enter the sequence of the pages for each file. For example, page 1 of a multipage object would have the value "1" in this field, page 2 -- the value "2", etc. |   |   |  |
 | OBJ_FILE | Enter the filename of the object, plus the file extension. For multipage objects, this element in the object's first row will be blank. |   |   |   |
 | Identifier | Enter the local identifier or filename for the object.  |   |   |   |
