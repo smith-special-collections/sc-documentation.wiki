@@ -26,7 +26,7 @@
   * [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
   * [Mapping archival and bibliographic metadata schemas to Compass MODS](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-archival-and-bibliographic-metadata-schemas-to-Compass-MODS)
   * [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
-  * [Metadata repositories to Compass workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-repositories-to-Compass-workflow)
+  * [Metadata and digital object Compass ingest workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-and-digital-object-Compass-ingest-workflow)
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 * [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
   * Levels of description
