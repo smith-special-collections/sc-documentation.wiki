@@ -181,7 +181,7 @@ Before deleting a collection you will want to be sure that all objects are purge
 ![islandora-collection-confirm-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-confirm-delete.png)
 
 # Update a Solr collection view
-The Solr view of a collection is the public user interface of a collection. It provides information about a collection, as well as provides a means to browse digital collection materials.
+The Solr view of a collection is the collection landing page that users see on the public side of Compass. It provides information about a collection, as well as provides a means to browse digital collection materials.
 
 ![solr-collection-view-example](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/solr-collection-view-example.png)
 
