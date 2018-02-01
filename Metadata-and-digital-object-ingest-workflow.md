@@ -1,13 +1,13 @@
-Page Table of Contents
+# Page Table of Contents
 
-* [Current: IMI spreadsheet](#current-imi-spreadsheet)
-* [Current: Metadata export / XML](#current-metadata-export-xml)
-* [Future](#future)
+* [Current workflow: IMI spreadsheet](#current-workflow-imi-spreadsheet)
+* [Current YWCA workflow: Metadata export and XML](#current-ywca-workflow-metadata-export-xml)
+* [Future workflow](#future-workflow)
 
 
 ***
 
-# Current: IMI spreadsheet
+# Current workflow: IMI spreadsheet
 
 ![compass-ingest-workflow-2018-01-31](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-ingest-workflow-2018-01-31.png)
 [Zoomable workflow visualization here](https://drive.google.com/a/smith.edu/file/d/19nkXG9yiM699U1wtEwCIlg73r14CY265/view?usp=sharing)
@@ -23,7 +23,7 @@ Page Table of Contents
 5. A list of Compass digital object URIs is compiled with their corresponding ArchivesSpace digital object instance identifiers or Aleph identifiers. For archival components, the Compass URI is entered into the File URI field in the file version sub record of the component's digital object instance (_Component: Instance: Digital object: File version: File URI_). For bibliographic records, the Compass URI is entered in the Electronic location and access field (856 4 ǂu).
 
 
-# Current: Metadata export / XML
+# Current YWCA workflow: Metadata export and XML
 This workflow is being used for the CLIR YWCA grant project.
 
 1. Metadata is created in the metadata repository of record. For archival materials, this is ArchivesSpace. For bibliographic materials, this is Aleph. Metadata should not be created in Compass.
@@ -41,7 +41,7 @@ This workflow is being used for the CLIR YWCA grant project.
 7. A list of Compass digital object URIs is compiled with their corresponding ArchivesSpace digital object instance identifiers or Aleph identifiers. For archival components, the Compass URI is entered into the File URI field in the file version sub record of the component's digital object instance (_Component: Instance: Digital object: File version: File URI_). For bibliographic records, the Compass URI is entered in the Electronic location and access field (856 4 ǂu).
 
 
-# Future
+# Future workflow
 
 1. Metadata is created in the metadata repository of record. For archival materials, this is ArchivesSpace. For bibliographic materials, this is Aleph. Metadata should not be created in Compass.
 
