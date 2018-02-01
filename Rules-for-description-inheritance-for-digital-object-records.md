@@ -4,7 +4,7 @@ The rules for inheritance outline the level(s) from which description is being p
 2. Subjects
 3. Arrangement
 4. Conditions governing access
-5.Conditions governing use
+5. Conditions governing use
 6. Language of materials
 7. Physical description
 8. Scope and content
