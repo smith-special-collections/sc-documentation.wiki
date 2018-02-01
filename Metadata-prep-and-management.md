@@ -4,9 +4,9 @@
 
   * [IMI fields and formatting](#imi-fields-and-formatting)
 
-* [Preparing the XML metadata](#preparing-the-xml-metadata)
+* [Preparing XML metadata](#preparing-xml-metadata)
 
-* [Updating metadata datastreams for individual objects](#updating-metadata-datastreams-for-individual-objects)
+* [Update metadata datastreams for individual objects](#update-metadata-datastreams-for-individual-objects)
 
 * [Revert back to a previous datastream version](#revert-back-to-a-previous-datastream-version)
 
@@ -85,14 +85,14 @@ IMI uses pipes **|** to delimit element and attribute values. If an attribute is
 | Series | Indicate the series in which the object is a child of. This is being used by HC and MHC. |   |   |   |
 
 
-# Preparing the XML metadata
+# Preparing XML metadata
 
 For archival metadata, work with DSS to get metadata out of ArchivesSpace. DSS has a script that will transform the metadata into a form that Compass accepts. ([See this workflow here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-and-digital-object-Compass-ingest-workflow).)
 
 For bibliographic metadata, work with D&A to get MARC XML out of  Aleph.
 
 
-# Updating metadata datastreams for individual objects
+# Update metadata datastreams for individual objects
 
 1. Go to the Compass digital object record for which the metadata will be updated.
 
