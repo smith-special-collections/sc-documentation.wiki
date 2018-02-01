@@ -10,7 +10,7 @@
 
 - [Delete an Islandora collection](#delete-an-islandora-collection)
 
-- [Update a Solr collection view](#update-solr-collection-view)
+- [Update a Solr collection view](#update-a-solr-collection-view)
 
 # Smith College collections hierarchy and PIDs
 A collection PID is composed of a namespace and an identifier. Each college has an official namespace:
