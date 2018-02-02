@@ -75,7 +75,7 @@ The finding aid data sub-record provides administrative information about a find
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| EAD ID | Enter an identifier for the EAD to be exported from ArchivesSpace. This identifier will serve as its filename and must be unique within the repository. | manoscmr1 | N |
+| EAD ID | Enter the finding aid's [Asteria number](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers) | manoscmr1 | N |
 | Finding aid title | Enter the title for the finding aid associated with the resource. | Finding aid for the Virginia Woolf papers  | Y |
 | Finding aid date | Enter the date for when the current finding aid was generated from the resource description. | If the finding aid EAD was exported and ingested into Asteria in 2016, enter '2016'. | Y |
 | Finding aid author | Enter the agent responsible for creating the content of the finding aid or its encoding. | Jasmine Jones | Y |
