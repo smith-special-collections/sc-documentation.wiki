@@ -30,6 +30,7 @@
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 * [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
   * Levels of description
+  * [Asteria Numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
   * [Conditions Governing Use](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
   * [Describing undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
