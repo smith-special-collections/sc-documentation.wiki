@@ -1,7 +1,7 @@
 # Page Table of Contents
 
 * [Current workflow: IMI spreadsheet](#current-workflow-imi-spreadsheet)
-* [Current YWCA workflow: Metadata export and XML](#current-ywca-workflow-metadata-export-xml)
+* [Current YWCA workflow: Metadata export and XML](#current-ywca-workflow-metadata-export-and-xml)
 * [Future workflow](#future-workflow)
 
 
