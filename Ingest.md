@@ -134,7 +134,7 @@ This is the preferred method for ingest. It allows for a much larger set of digi
    d. Initial folder: /tmp/
    e. Port: 22
 
-2. Once logged in, drag and drop the files to the /tmp folder. The files should not be in a folder or zipped.
+2. Once logged in, drag and drop the files to the /tmp folder. The files should be unnested (i.e. not be in a folder or zipped).
 
 3. Proceed to Compass to complete ingest. Follow steps 3-8 from the _Bulk ingest: CSV and Zip file_ section. However, in step 8, under the Object Properties Management tab, select _local_ for the field Remote DS Sources. Select ingest.
 
