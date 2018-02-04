@@ -2,7 +2,7 @@ This mapping was created in reference to the CLIR YWCA digitization grant (2016-
 
 The working spreadsheet for these mappings exist [here](https://docs.google.com/spreadsheets/d/1fmTylE0XMAkV6bTrWKdrPBhglQcwIPGjuWzYpRxEuIY/edit?usp=sharing).
 
-An example MODS XML record may be found [here](https://github.com/smith-special-collections/sc-documentation/wiki/Example-MODS-record-of-ArchivesSpace-archival-object).
+An example MODS XML record based on this mapping may be found [here](https://github.com/smith-special-collections/sc-documentation/blob/master/mods-example-ywca-photos-component.xml).
 
 # Archival metadata to Compass MODS
 
@@ -60,20 +60,15 @@ The rules for inheritance outline the level(s) from which description is being p
 
 This mapping should be used to facilitate the transform of exported MARC records from Aleph to MODS XML for the purpose of ingesting metadata into Compass.
 
-| Aleph Label | MARC Field | MARC XML Field | MODS | Compass Fields | Notes |
-| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Title | Title: 245 | `<>` | `<titleInfo><title>` | Title |  |
-| Title | Sub-title: 245 ǂb | `<>` | `<titleInfo><subtitle>` | Subtitle |  |
-| Variant title | Alternative title: 246 | `<>` | `<titleInfo type="alternative"><title>` | ??? |  |
-| Publisher | Place of publication: 260 ǂa | `<>` | `<originInfo><place><placeTerm type="text">` | Place of publication |  |
-| Publisher | Publisher: 260 ǂb | `<>` | `<originInfo><publisher>` | Publisher |  |
-| Publisher | Date of publication: 260 ǂc | `<>` | `<originInfo><dateIssued>` | Date issued |  |
-| Extent | 300 ǂa | `<>` | `<physicalDescription><extent>` | Extent |  |
-| Summary note | 520 ǂa | `<>` | `<abstract>` | Description |  |
-| Subjects | Topical subject added entry: 650; geographic subject added entry: 651; genre subject added entry 655 | `<>` | `<subject>` |  Topical subject or Genre or Geographic subject or Name subject |  |
-| Other author(s) | 700 (person name added entry), 710 (corporate name added entry)  | `<>` | `<name><namePart>` | Creator, name, etc. |  |
-
-
-
-
-Frequency of publication???? Where should this go?
+| Aleph Label | MARC Field | MODS | Compass Fields | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- |
+| Title | Title: 245 | `<titleInfo><title>` | Title |  |
+| Title | Sub-title: 245 ǂb | `<titleInfo><subtitle>` | Subtitle |  |
+| Variant title | Alternative title: 246 | `<titleInfo type="alternative"><title>` | ??? |  |
+| Publisher | Place of publication: 260 ǂa | `<originInfo><place><placeTerm type="text">` | Place of publication |  |
+| Publisher | Publisher: 260 ǂb | `<originInfo><publisher>` | Publisher |  |
+| Publisher | Date of publication: 260 ǂc | `<originInfo><dateIssued>` | Date issued |  |
+| Extent | 300 ǂa | `<physicalDescription><extent>` | Extent |  |
+| Summary note | 520 ǂa | `<abstract>` | Description |  |
+| Subjects | Topical subject added entry: 650; geographic subject added entry: 651; genre subject added entry 655 | `<subject>` |  Topical subject or Genre or Geographic subject or Name subject |  |
+| Other author(s) | 700 (person name added entry), 710 (corporate name added entry) | `<name><namePart>` | Creator, name, etc. |  |
