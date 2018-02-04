@@ -1,5 +1,7 @@
 # Page Table of Contents
 
+* [Metadata display and configuration](#metadata-display-and-configuration)
+
 * [Preparing the IMI metadata spreadsheet](#preparing-the-imi-metadata-spreadsheet)
 
   * [IMI fields and formatting](#imi-fields-and-formatting)
@@ -11,7 +13,9 @@
 * [Revert back to a previous datastream version](#revert-back-to-a-previous-datastream-version)
 
 ***
+# Metadata display and configuration
 
+You may find that, whether from the IMI metadata spreadsheet or from a validated XML, the metadata and fields may not be displayed on Compass. This is because the Compass Metadata Team has configured certain fields to be displayed in the digital object record. If there is a field that should be displayed or if the display label for the field should be changed, it must be discussed and configured by the Compass Metadata Team. To put it forth to this team, forward the request and reason for (re)configuration through one of Smith's Compass liaisons.
 
 # Preparing the IMI metadata spreadsheet
 
