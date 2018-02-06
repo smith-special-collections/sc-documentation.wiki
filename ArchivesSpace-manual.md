@@ -6,7 +6,7 @@ This section is a direct port of the documentation Jasmine has been creating and
 * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
   * [Agent record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Record-Creation-and-Management)
   * [Agent record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Record-Fields)
-* [Assessment records]
+* Assessment records
 * [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
   * [Classification record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Record-Creation-and-Management)
   * [Classification record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Record-Fields)
