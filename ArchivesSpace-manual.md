@@ -6,6 +6,7 @@ This section is a direct port of the documentation Jasmine has been creating and
 * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
   * [Agent record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Record-Creation-and-Management)
   * [Agent record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Record-Fields)
+* [Assessment records]
 * [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
   * [Classification record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Record-Creation-and-Management)
   * [Classification record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Record-Fields)
@@ -30,3 +31,6 @@ This section is a direct port of the documentation Jasmine has been creating and
 * [Browse and search](https://github.com/smith-special-collections/sc-documentation/wiki/Browse-and-Search)
 * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
   * [Navigating a record template](https://github.com/smith-special-collections/sc-documentation/wiki/Navigating-a-record-template)
+* [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
+  * [Subject record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-Record-Creation-and-Management)
+  * [Subject record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-Record-Fields)
