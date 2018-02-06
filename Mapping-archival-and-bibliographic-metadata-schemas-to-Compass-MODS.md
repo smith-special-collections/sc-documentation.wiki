@@ -4,6 +4,8 @@ The working spreadsheet for these mappings exist [here](https://docs.google.com/
 
 An example MODS XML record based on this mapping may be found [here](https://github.com/smith-special-collections/sc-documentation/blob/master/mods-example-ywca-photos-component.xml).
 
+An example of the exported metadata from Aleph may be found [here](https://github.com/smith-special-collections/sc-documentation/blob/master/aleph-womens-press.aspx).
+
 # Archival metadata to Compass MODS
 
 This mapping should be used to facilitate the transform of exported ArchivesSpace component record data to MODS XML for the purpose of ingesting metadata into Compass. **Note:** For the following fields, see [rules for inheritance of description for digital objects]():
