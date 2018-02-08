@@ -48,9 +48,6 @@ The rules for inheritance outline the level(s) from which description is being p
 |  |  | digital_object.uri | `<identifier type="asdouri">` | Identifier | Use for ArchivesSpace digital object API URI. |
 |  |  | archival_object.uri | `<identifier type="asaouri">` | Identifier | Use for ArchivesSpace archival object API URI. |
 | n/a | Resource: **Ref ID** | resource.ref | `<identifier type="asrefid">` | Identifier | Use for ArchivesSpace archival object ref ID. |
-
-
-
 | n/a | Resource: Component: Instances: Digital object: Notes: Conditions governing use: **Persistent ID** | note_digital_object.persistent_id | `<accessCondition type="copyright" displayLabel="Copyright Statement" xlink:href="**value**">` | Copyright statement | Use for DPLA rights statement URI. |
 | Digital materials: Conditions governing use | Resource: Component: Instances: Digital object: Notes: Conditions governing use: **Content** | note_digital_object.content | `<accessCondition type="copyright" displayLabel="Copyright Statement" xlink:href="value">` | Copyright statement | Use for DPLA rights statement. |
 | n/a | Resource: Basic Information: **Title** | abstract_archival_object.title | `<relatedItem type="host" displayLabel="Collection">` | Collection |  |
