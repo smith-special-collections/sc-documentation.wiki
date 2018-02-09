@@ -53,7 +53,7 @@ The rules for inheritance outline the level(s) from which description is being p
 | n/a | Resource: Basic Information: **Title** | abstract_archival_object.title | `<relatedItem type="host" displayLabel="Collection">` | Collection |  |
 | n/a | Resource: Finding Aid Data: **EAD location** | resource.ead_location | `<relatedItem type="host" displayLabel="Collection"><identifier type="uri" displayLabel="Finding aid">` | Finding aid | Asteria finding aid url |
 | n/a | Repository: **Parent institution** | repository.parent_institution_name | `<location><physicalLocation>` | Repository |  |
-| n/a | Repository: **Repository name** | repository.name | `<name role="unit" authority="marcrelator"><namePart>Sophia Smith Collection</namePart></name>` | Unit |  |
+| n/a | Repository: **Repository name** | repository.name | `<name role="unit" authority="marcrelator"><namePart>` | Unit |  |
 
 
 # Bibliographic metadata to Compass MODS
