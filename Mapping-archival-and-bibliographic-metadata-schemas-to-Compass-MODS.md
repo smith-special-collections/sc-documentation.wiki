@@ -52,7 +52,8 @@ The rules for inheritance outline the level(s) from which description is being p
 | Digital materials: Conditions governing use | Resource: Component: Instances: Digital object: Notes: Conditions governing use: **Content** | note_digital_object.content | `<accessCondition type="copyright" displayLabel="Copyright Statement" xlink:href="value">` | Copyright statement | Use for DPLA rights statement. |
 | n/a | Resource: Basic Information: **Title** | abstract_archival_object.title | `<relatedItem type="host" displayLabel="Collection">` | Collection |  |
 | n/a | Resource: Finding Aid Data: **EAD location** | resource.ead_location | `<relatedItem type="host" displayLabel="Collection"><identifier type="uri" displayLabel="Finding aid">` | Finding aid | Asteria finding aid url |
-| n/a | Repository: **Repository name** | repository.name | `<location><physicalLocation>` | Repository |  |
+| n/a | Repository: **Parent institution** | repository.parent_institution_name | `<location><physicalLocation>` | Repository |  |
+| n/a | Repository: **Repository name** | repository.name | `<name role="unit" authority="marcrelator"><namePart>Sophia Smith Collection</namePart></name>` | Unit |  |
 
 
 # Bibliographic metadata to Compass MODS
