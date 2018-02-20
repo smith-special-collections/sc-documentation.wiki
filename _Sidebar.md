@@ -39,6 +39,7 @@
   * [Preferred Citation](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
+  * [Related Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
   * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
 * [Publishing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
