@@ -8,7 +8,7 @@ An example of the exported metadata from Aleph may be found [here](https://githu
 
 # Archival metadata to Compass MODS
 
-This mapping should be used to facilitate the transform of exported ArchivesSpace component record data to MODS XML for the purpose of ingesting metadata into Compass. **Note:** For the following fields, see [rules for inheritance of description for digital objects]():
+This mapping should be used to facilitate the transform of exported ArchivesSpace component record data to MODS XML for the purpose of ingesting metadata into Compass. **Note:** For the following fields, see [rules for inheritance of description for digital objects](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records):
 
 1. Agents
 2. Subjects
