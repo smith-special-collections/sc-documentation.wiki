@@ -17,5 +17,8 @@ An **enhanced resource record** in the Smith Special Collections will also conta
 * Multiple biographical or historical notes, for example, an organizational history and a biography of a founder
 * Newly-imported controlled access terms taken from LCSH
 
-
-
+At the series level, the minimum elements required are:
+* Title
+* Date of materials
+* Extent of materials
+* Scope and content note
