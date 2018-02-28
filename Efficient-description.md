@@ -8,3 +8,8 @@ In each of these cases, all relevant top containers should be assigned. If an ar
 > Child Indicator: 1-17
 
 Note there is no space between the numbers and the dash.
+
+Example:
+> Top Container: Box 1: Series 1
+> Child Type: Folder
+> Child Indicator: 14-17, 19
