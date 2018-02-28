@@ -5,6 +5,7 @@ At the time of publishing, top-level resource records (usually collection record
 * Creator name
 * Scope and content note
 * Biographical/historical note
+* Abstract
 * Conditions governing access note
 * Conditions governing use note
 * Languages and scripts of materials
