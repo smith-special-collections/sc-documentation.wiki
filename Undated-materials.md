@@ -15,4 +15,8 @@ Do not be afraid to use your knowledge of fashion, pop culture, and format to as
 
 External research that can be conducted quickly and from your desktop (e.g., when were tintypes invented?) may also help assign an approximate date. However, do not spend significant time attempting to narrow a date range based on outside research. An educated guess spanning less than 50 years is the standard we are striving for in most cases.
 
-The use of "undated" in a date field should be reserved for the rare occasions when not even an approximate era can be assigned. 
+The use of "undated" in a date field should be reserved for the rare occasions when not even an approximate era can be assigned.
+
+If approximate dates of this type are given in a finding aid, add the following statement to the Processing Note:
+> Many of the materials in this collection do not have dates on them, but approximate dates have been assigned in the finding aid as a tool to aid in searching. These dates are based on known project dates and the dates of related nearby materials.
+
