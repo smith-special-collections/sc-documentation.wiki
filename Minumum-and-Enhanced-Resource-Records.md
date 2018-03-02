@@ -9,6 +9,7 @@ At the time of publishing, top-level resource records (usually collection record
 * Conditions governing access note
 * Conditions governing use note
 * Languages and scripts of materials
+* Immediate source of acquisition
 * At least one pre-existing controlled access term (subject heading)
 * Appropriate genre/form terms if AV materials or electronic records are present
 
