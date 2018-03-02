@@ -23,6 +23,7 @@ At the series level, the minimum elements required are:
 * Title
 * Date of materials
 * Extent of materials
+* Unit identifier (accession number in most cases)
 * Scope and content note
 
 At the most appropriate level of description
