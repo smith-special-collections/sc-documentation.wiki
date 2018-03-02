@@ -24,3 +24,6 @@ At the series level, the minimum elements required are:
 * Date of materials
 * Extent of materials
 * Scope and content note
+
+At the most appropriate level of description
+* Appraisal
