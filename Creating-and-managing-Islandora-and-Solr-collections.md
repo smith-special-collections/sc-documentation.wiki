@@ -105,7 +105,7 @@ All manuscript collections and record group will use their local manuscript and 
 
 [Description of Islandora collection here.]
 
-1. On either the Compass [PROD](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Islandora-and-Solr-view-collections) or [DEV](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Islandora-and-Solr-view-collections) environment, log into Compass using your Shibboleth account.
+1. On either the Compass [PROD](https://compass.fivecolleges.edu) or [DEV](https://compass-dev.fivecolleges.edu/) environment, log into Compass using your Shibboleth account.
   - _Note: DEV is most beneficial for testing ingest and ensuring, for example, that there are no errors in the objects’ affiliated metadata that would affect its accessibility on Compass. For those at MHC and Smith, to work in DEV, you must first log onto the Hampshire VPN._
 
 ![homepage-log-in](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/homepage-log-in.png)
