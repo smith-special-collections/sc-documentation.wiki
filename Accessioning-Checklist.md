@@ -39,7 +39,9 @@ After the first work by the Collection Steward, activities will not necessarily 
      * Subjects
           * Mandatory genre/form terms for specific formats
           * Others as useful
-* Accessioning Archivist creates user-facing description in the resources module of ArchivesSpace [insert details or link]
+* Accessioning Archivist creates or updates [user-facing description in the resources module of ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records)
+     * For a new collection, this will mean a minimal collection-level record with information from the accession
+     * For additions to existing collections, this will mean adding a new series for the new accession and updating collection-level extents, dates, and notes to reflect the addition to the collection
 * Accessioning Archivist or a student working under her direct supervision finalizes the physical elements of accessioning by:
      * Labeling boxes with the following information: [to be filled in]
      * Barcoding boxes, and adding barcodes to ArchivesSpace
