@@ -1,0 +1,3 @@
+When publishing a finding aid on Asteria that includes detailed descriptions of only the most recent accessions, add the following text in an "Other Finding Aids" note:
+
+> This online finding aid currently provides detailed description of only the most recent additions to this collection. Additional materials are described in unpublished lists that can be sent to you upon request by contacting specialcollections@smith.edu
