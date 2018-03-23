@@ -16,8 +16,8 @@ The term "Accessioning Archivist" below is used to refer to the archivist who is
 | Disposition | Accessioning Archivist | Mandatory if entire accession does not become part of the same resource | | **Provenance** | **Collection Steward** | **Optional but strongly encouraged**| |
 | **Retention Rule** | **Collection Steward** | **Mandatory for records of Smith College covered by the records retention policy, strongly encouraged for all others** | |
 | **Acquisition Type** | **Collection Steward** | **Mandatory** | | 
-| Access Restrictions Check Box and Note | Accessioning Archivist | Mandatory | If there are no restrictions, this must be affirmatively stated|
-| Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory | If there are no restrictions, this must be affirmatively stated |
+| Access Restrictions Check Box and Note | Accessioning Archivist | Mandatory if the entire accession is not 100% open | It may be expedient to enter [conditions governing access language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) here so that it can be copied directly into the relevant resource record |
+| Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory for gifts and purchases from archival creators | Note whether the creator/donor retained copyright, applied a CC license, etc. in the terms of the deed of gift. It may be expedient to enter [conditions governing use language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use) here so that it can be copied directly into the relevant resource record |
 | Creation Dates | Accessioning Archivist | Mandatory | |
 | Extent | Accessioning Archivist | Mandatory | |
 | **Agent: Source** | **Collection Steward** | **Mandatory** | |
