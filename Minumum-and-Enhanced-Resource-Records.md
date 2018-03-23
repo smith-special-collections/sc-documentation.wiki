@@ -25,6 +25,8 @@ At the series level, the minimum elements required are:
 * Extent of materials
 * Unit identifier (accession number in most cases)
 * Scope and content note
+* Immediate source of acquisition (if the series represents a new accession with a different source than the rest of the collection)
+* Biographical/historical note (if needed to provide context particular to a new accession, for example)
 
 At the most appropriate level of description
 * Appraisal
