@@ -13,6 +13,7 @@
   * [Search](https://github.com/smith-special-collections/sc-documentation/wiki/Browse-and-Search)
   * [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
   * [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
+  * [Italicizing titles](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles)
 * [Accessioning Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Manual)
   * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
   * [Workflow for Accessioning Rare Book Purchases](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Rare-Book-Purchases)
