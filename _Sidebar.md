@@ -21,6 +21,7 @@
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
 * [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
   * [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records)
+  * [Arrangement Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
   * [Asteria Numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Biog/hist notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
