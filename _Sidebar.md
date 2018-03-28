@@ -34,7 +34,6 @@
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
   * [Related Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
-  * [Rights Statements](https://github.com/smith-special-collections/sc-documentation/wiki/Rights-statements)
   * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
   * [Undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
 * [Publishing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)
