@@ -64,7 +64,7 @@ IMI uses pipes **|** to delimit element and attribute values. If an attribute is
 | Date_Issued_End | Enter the normalized end date for when the object was issued. |   |   |   |
 | Access_Restriction | Enter information pertaining to the access of the object. This is a conditions governing access note. |   |   |   |
 | Use_Restriction | Enter information pertaining to the use and reproduction of the object. This is a conditions governing use note. |   |   |   |
-| Copyright | Enter the [DPLA rights statement](http://rightsstatements.org/en/) and the rights statement URI associated with this object. | A pipe delimits element and attribute values. | Yes. |   |
+| Copyright | Enter the [DPLA rights statement](http://rightsstatements.org/page/1.0/?language=en) and the rights statement URI associated with this object. | A pipe delimits element and attribute values. | Yes. |   |
 | Language | Enter the language of the materials. | A semicolon delimits multiple values. |   |   |
 | Description | Enter a brief description about the object. |   |   |   |
 | Digital_Origin | Enter the method by which the object achieved digital form. The values that may be used are defined by MODS: http://www.loc.gov/standards/mods/userguide/physicaldescription.html#digitalorigin. |   |   |   |
