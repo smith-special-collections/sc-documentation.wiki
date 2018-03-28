@@ -99,7 +99,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 | Sequence and ordering | In this field, designate which field from the metadata CSV is used as an index of sequence order for multi-child objects. | Select "sequence". |
 | Remote DS sources | In this field, specify the location from which the objects are being made accessible for ingest. | Select "zip".|
 
-9. On the next page, choose the zip file containing the associated metadata's digital objects. Select Upload, then, once uploaded, select Ingest.
+9.  Select Ingest. On the next page, choose the zip file containing the associated metadata's digital objects. Select Upload, then, once uploaded, select Ingest.
 
 ![batch-zip-import-zip-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-zip-upload.png)
 
@@ -107,7 +107,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-objects-queued](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-objects-queued.png)
 
-11. To complete the ingest process, select Reports > Islandora Batch Sets from the Islandora admin panel.
+11. To complete the ingest process, select Reports > Islandora Batch Sets from the Islandora admin panel (or select Islandora Batch Sets in the Footer).
 
 ![batch-zip-import-reports-batch-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-reports-batch-sets.png)
 
@@ -115,7 +115,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-batch-ingest-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-batch-ingest-sets.png)
 
-13. On the page for the set's batch queue, select Process Set, then, on the next page, Start Batch Processing. This will begin the ingest and object record creation process.
+13. On the page for the set's batch queue, select Process Set (at top, next to Delete button), then, on the next page, Start Batch Processing. This will begin the ingest and object record creation process.
 
 ![batch-zip-import-process-set](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-process-set.png)
 
