@@ -11,11 +11,6 @@
 - [Notes sub-record](#notes-sub-record)
   - [Note content](#note-content)
 - [Rights statements sub-record](#rights-statements-sub-record)
-  - [Copyright rights type](#copyright-rights-type)
-  - [License rights type](#license-rights-type)
-  - [Statute rights type](#statute-rights-type)
-  - [Rights statement notes](#rights-statement-notes)
-  - [Rights statement agent links](#rights-statement-agent-links)
 - [Instances sub-record](#instances-sub-record)
   - [Container instance](#container-instance)
   - [Digital object instance](#digital-object-instance)
@@ -172,55 +167,7 @@ This gives Special Collections greater intellectual control over the item and pr
 | Separated materials: [DACS 6.3](https://www2.archivists.org/standards/DACS/part_I/chapter_6/3_related_archival_materials) | If materials associated by provenance to the described materials have been physically separated, indicate the occurrence in this field. This may entail materials being moved to another collecting unit or collection. For example, if a unit of books is transferred from the SSC to the MRBC, the separation of the books from the collection would be indicated in the separated materials note. If separated materials are returned to the donor or destroyed, enter that information in the deaccession sub-record. | Pulp fiction has been separated from the Miscellaneous Manuscripts collection and has been transferred to the Mortimer Rare Book Collection. |
 
 ## Rights statements sub-record
-The rights statement sub-record is used for recording internal information about the rights status of the material being described. It can be used to describe materials in the aggregate or individual items and can be paired with conditions governing access and use notes. 
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Rights type | Enter the basis for the rights statement being made: intellectual property (copyright, patent, trademark); license (donor agreement); legal statues (FERPA, HIPAA, etc.); or institutional policy. |  | N |
-
-### Copyright rights type
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Status | Enter the copyright status of the materials being described. | Copyrighted | N |
-| Jurisdiction | Enter the country whose copyright laws apply. | United States | N |
-| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
-| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
-
-### License rights type
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| License terms | Enter the permissions granted in the license, e.g. deed of gift, that are not noted elsewhere in the resource record. | The donor has requested that records that Special Collections does not wish to retain permanently and physical media used to transfer electronic records should be returned to the donor. | N |
-| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
-| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
-
-### Statute rights type
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Statute citation | Enter a citation, URI, or other reference to the statute related to this rights statement. | Family Education Rights and Privacy Act (20 U.S.C. § 1232g; 34 CFR Part 99) | N |
-| Jurisdiction | Enter the country enacting the statute. | United States | N |
-| Start date | Enter the date the rights statement went into effect. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 1989-07-26 | N |
-| End date | Enter the date the rights statement ends. Dates should formatted as YYYY-MM-DD or YYYY-MM or YYYY. | 2025-01-01 | N |
-
-### Rights statement notes
-
-This sub-record field outline applies to all right statement types.
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Note type | Indicate the type of note that will be used to provide description of the materials in the resource. The Additional note type should be used for any additional notes about the rights statement. The Materials note type should be used to describe the materials for which the rights statement applies, particularly if it is a specific subset of a larger aggregation. |  | N |
-| Content | Enter the content of the note.  | Donor has transferred, conveyed, and assigned to the public domain all intellectual property rights the donor controls and/or owns in the materials. Transfer of rights should be marked by a Creative Commons CC0 license. | N |
-
-### Rights statement agent links
-
-This sub-record field outline applies to all right statement types.
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the rights statement chosen. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). |  | N |
-
+Do not use the rights-statement subrecord. Instead, record rights information in Conditions Governing Use notes and Conditions Governing Access notes, as applicable. 
 
 ## Instances sub-record
 
