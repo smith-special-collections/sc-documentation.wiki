@@ -46,7 +46,7 @@ This method is not recommended for archival collections, as metadata for archiva
 # Bulk ingest: CSV and zip file
 Zip ingest is limited to zip files that are less than 4096 MB. If performing a large batch ingest, other methods are recommended.
 
-1. Prepare the IMI CSV as is outlined **_here (tbd)_**.
+1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
 
 2. Prepare your zip file by 1) placing all files into a single directory; 2) selecting them all; 3) and then creating a zip archive from them. (_Note: Do not make the zip archive by selecting and compressing the parent directory. The files must be at the top level of the archive._)
 
