@@ -54,7 +54,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![footer-menue](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
 
-4. Choose the metadata CSV and upload it. Once upload is complete, select Preprocess.
+4. Choose the metadata CSV file,select Upload, then, once uploaded, select Preprocess.
 
 ![batch-zip-import-metadata-ingest](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-metadata-ingest.png)
 
