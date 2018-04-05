@@ -58,7 +58,8 @@ Example of a good oral history title:
 Example of an unclear oral history title (try not to do this):
 > Hazel Smith interview with Lupita Blythe
 
-
+## Conditions governing access notes
+While generally, we would have only a collection-level conditions governing use note when an entire collection is open, because we have historically had so much confusion with oral histories, we are making an exception to this rule here. Every oral history that is open should have a conditions governing access note that states this affirmatively, in keeping with [current guidance](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).
 
 
 
