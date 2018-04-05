@@ -163,6 +163,11 @@ Staff may need to manage an Islandora collection to update the collection policy
 
 3. Perform management activities, as is necessary. 
 
+To add Content Models:  
+* Select Collection
+* Under Manage collection policy, check the desired content models. [See Content Models section](https://github.com/smith-special-collections/sc-documentation/wiki/Content-models) for more information.
+
+
 # Delete an Islandora collection
 Before deleting a collection you will want to be sure that all objects are purged and all batch sets are deleted. If this process has not been completed orphaned child objects will remain on the server.
 
