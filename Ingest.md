@@ -142,11 +142,12 @@ For DEV:
 1. Prepare the files. 
 2. Connect to the Hampshire VPN. 
 3. Log onto an FTP client using a private key to connect to compass-dev.fivecolleges.edu [further instruction to come on this]
-2. Once logged in, drag the files from their local location to the staging folder. The files should be unnested (i.e. not be in a folder or zipped). Smith's staging folder is /mnt/ingest/smith
+4. Once logged in, drag the files from their local location to the staging folder. The files should be unnested (i.e. not be in a folder or zipped). Smith's staging folder is /mnt/ingest/smith
 
 After staging on PROD or DEV:
 
-3. Proceed to Compass to complete ingest. Follow steps 3-8 from the _Bulk ingest: CSV and Zip file_ section. However, in step 8, under the Object Properties Mapping tab, select _local_ for the field Remote DS Sources. Select ingest.
+1. Proceed to Compass to complete ingest. Follow steps 3-8 from the _Bulk ingest: CSV and Zip file_ section. However, in step 8, under the Object Properties Mapping tab, select _local_ for the field Remote DS Sources. Select ingest.
+2. After ingest is complete remove files from their staging locations in DEV or PROD.
 
 ![batch-ftp-remote-ds-sources](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-ftp-remote-ds-sources.png)
 
