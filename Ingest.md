@@ -147,8 +147,8 @@ For DEV:
 After staging on PROD or DEV:
 
 1. Proceed to Compass to complete ingest. Follow steps 3-8 from the _Bulk ingest: CSV and Zip file_ section. However, in step 8, under the Object Properties Mapping tab, select _local_ for the field Remote DS Sources. Select ingest.
-2. After ingest is complete remove files from their staging locations in DEV or PROD.
 
 ![batch-ftp-remote-ds-sources](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-ftp-remote-ds-sources.png)
 
 2. Follow steps 10-13 to complete ingest of objects and their metadata.
+3. After ingest is complete remove files from their staging locations on DEV or PROD.
