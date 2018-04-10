@@ -24,5 +24,7 @@
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | File URI | Enter an identifier for the digital object that is accessible on the web or in a file directory. | https://compass.fivecolleges.edu/object/smith:731 | Y |
+| Publish? | Check if the file version should be included in EAD exports or the PUI | | Y |
+| Caption | Description of what this file version is, becomes the text of a link to the file URI in EAD exports | Example for a published file: "Link to video interview of Alice Bag" Example for an unpublished file: "preservation file" | Y |
 
 *PUI = public user interface
