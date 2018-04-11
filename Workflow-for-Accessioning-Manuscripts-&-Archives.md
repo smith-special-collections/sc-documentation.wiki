@@ -22,7 +22,7 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 * labeling and storing the newly acquired materials, and recording their locations
 * identifying materials with specific preservation or conservation needs
 * completing the [accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
-* creating or amending an existing collection resource record to include the newly acquired materials
+* creating or amending an existing collection resource record to include the newly acquired materials and bring it up to [current standards for minimum descriptive records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records)
 * adding locations to ArchivesSpace and the locations spreadsheet
 
 5. If during this process the Accessioning Archivist realizes that some follow-up is needed with the donor before the accession can be completed, she puts the Trello card in the "With Steward pending donor follow-up" column, and adds an explanatory note about what is needed.
