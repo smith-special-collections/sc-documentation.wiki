@@ -1,5 +1,3 @@
-This page should be printed off and attached to the front of the donor file until everyone agrees the process is completed. 
-
 After the first work by the Collection Steward, activities will not necessarily be performed in the order listed, but all activities must either be completed or accounted for as not applicable.
 
 * Completed Deed of Gift or Records Transfer form obtained
@@ -46,6 +44,7 @@ After the first work by the Collection Steward, activities will not necessarily 
      * Labeling boxes with the following information: [to be filled in]
      * Barcoding boxes, and adding barcodes to ArchivesSpace
      * Updating locations in ArchivesSpace
-* Accessioning Archivist notifies Head of Technical Services and the Collection Steward that the accession is complete.
+     * Adding locations to "data" spreadsheets
+* Accessioning Archivist notifies Head of Technical Services and the Collection Steward that the accession is complete and ready for review
 * [Future: Accessioning archivist produces monthly ASpace reports for staff on recent accessions]
 
