@@ -127,21 +127,9 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 # Bulk ingest: CSV and FTP
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, this requires access to the Hampshire VPN and a Hampshire account.
 
-For PROD:
-1. Prepare the files. Then log onto an FTP client to move the files from a local folder to the /tmp directory on the Compass server. In the FTP client, log in using the following details:
-   a. Hostname: compass.fivecolleges.edu
-   b. Connect using: SFTP
-   c. Username and password: enter your Hampshire account information
-   d. Initial folder: /tmp/
-   e. Port: 22
-
-2. Once logged in, drag and drop the files to the /tmp folder. The files should be unnested (i.e. not be in a folder or zipped).
-
-
-For DEV:
-1. Prepare the files. 
+1. Prepare the files and IMI spreadsheets. Files should be flat (no sub folders).
 2. Connect to the Hampshire VPN. 
-3. Log onto an FTP client using a private key to connect to compass-dev.fivecolleges.edu [further instruction to come on this]
+3. Log onto an FTP client using a private key to connect to DEV: compass-dev.fivecolleges.edu or PROD: compass.fivecolleges.edu [further instruction to come on this]
 4. Once logged in, drag the files from their local location to the staging folder. The files should be unnested (i.e. not be in a folder or zipped). Smith's staging folder is /mnt/ingest/smith
 
 After staging on PROD or DEV:
