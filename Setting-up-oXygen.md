@@ -4,14 +4,14 @@ Follow these steps to set up oXygen to transform EAD files for upload to Asteria
 
 2. Create a global transformation scenario in oXygen using aspace-to-asteria.xsl
 * In the Transformation window on the right side of the screen, click on the plus sign and select "XML transformation with XSLT"
-![opening new scenario dialog](sc-documentation/finding-aid-publication-images/opening-scenario-dialogue.png)
+![opening new scenario dialog](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/opening-scenario-dialogue.png)
 * In the "New scenario" window that pops up, choose the following settings on the XSLT tab:
   * Give it a name like "ASpace-to-Asteria"
   * Under Storage, select "Global Options"
   * XML URL should be ${currentFileURL}
   * For XSL URL, click on the small folder icon and browse to the location where you saved aspace-to-asteria.xsl
   * For Transformer, select Saxon-PE
-![New Scenario Settings](sc-documentation/finding-aid-publication-images/New-scenario-settings.png)
+![New Scenario Settings](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/New-scenario-settings.png)
 * Click on the "Output" tab, and make sure it has the following settings
  * Select "Prompt for file"
  * Unselect any "Open in ..." options
