@@ -9,15 +9,23 @@ Our unit goal is to implement the [ArchivesSpace Public User Interface](http://p
 Once staff are trained on and comfortable with this process, it should take less than 5 minutes to complete, but attention must be paid that it is done accurately and completely.
 
 ### Step 1: Export EAD
-From within a collection-level resource record in ArchivesSpace, click on "Export" then mouse down to highlight "Download EAD" and options will appear. Uncheck and check boxes so that **only** "Use numbered <c> tags" is checked, then click on "Download EAD." 
+While in Edit mode for a collection-level resource record in ArchivesSpace, click on "Export" then mouse down to highlight "Download EAD" and options will appear. Uncheck and check boxes so that **only** "Use numbered <c> tags" is checked, then click on "Download EAD." 
+
+![Download EAD menu](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/download-ead.png)
 
 The EAD file should download automatically, with an automatically generated file name that includes the collection number and a time/date stamp
 > Example: SSC.MS.00483_20180131_210521_UTC__ead.xml
 
 ### Step 2: Convert EAD
-Open oXygen, and check that smith-aspace-to-asteria-project.xpr project is loaded. Open the .xml file you just downloaded from ArchivesSpace. In the "Transformation scenarios" window, under "Project," check the box next to "ASpaceEAD-to-AsteriaEAD" and then press the button that looks like a red "play" button in a circle (apply transformation scenarios". The converted EAD will open as a new file in oXygen.
+In oXygen, open the .xml file you just downloaded from ArchivesSpace. 
 
-Save the file with a file name consisting of its [Asteria number](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers) followed by ".xml"
+In the "Transformation scenarios" window, under "Project," check the box next to the name of [the scenario you set up](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen) and then press the button that looks like a red "play" button in a circle. 
+
+![applying a scenario](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/applying-scenario.png)
+
+Save the file in your local GitHub folder at GitHub > smith-sc-eads > eads
+
+Give the a file name consisting of its [Asteria number](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers) followed by ".xml"
 
 ### Step 3: Upload EAD to Asteria
 
