@@ -15,6 +15,7 @@ Follow these steps to set up oXygen to transform EAD files for upload to Asteria
 * Click on the "Output" tab, and make sure it has the following settings
  * Select "Prompt for file"
  * Unselect any "Open in ..." options
+![Output settings](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/output-scenario-settings.png)
 * Click on "OK"
 
 3. To verify that your scenario is saved, or to change its settings, click on the Cog-shaped settings icon in the Transformation window and select "Show all scenarios." Your newly-created scenario should be at the top under Global Scenarios. If you ever lose the Scenario window, you can re-open it by going to Window > Show View > Transformation Scenarios.
