@@ -57,7 +57,9 @@ When asked if you want to replace the old file with the new file, select yes.
 Within a few seconds, the file should be available to view on Asteria.
 
 For a Sophia Smith Collection finding aid, the first part of URL will be https://asteria.fivecolleges.edu/findaids/sophiasmith/
+
 For a Mortimer Rare Book Collection finding aid, the first part of the URL will be https://asteria.fivecolleges.edu/findaids/mortimer/
+
 For a College Archives finding aid, the first part of the URL will be https://asteria.fivecolleges.edu/findaids/smitharchives/
 
 In all cases, the last part of the URL will be the name of the file you just uploaded, but instead of ending in .xml, it will end in .html
