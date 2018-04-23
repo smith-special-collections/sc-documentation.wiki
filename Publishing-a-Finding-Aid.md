@@ -42,13 +42,13 @@ If this is your first time using Filezilla, use the login that has been emailed 
 
 If you have used Filezilla to connect to Asteria before, click on the down arrow next to Quickconnect and select the asteria login.
 
-The right Remote frame should now show what files are on Asteria. Browse to the correct repository folder where you want to upload the EAD (sophiasmith, mortimer, or smitharchives)
+The right Remote frame should now show what files are on Asteria. Browse to the correct repository folder where you want to upload the EAD (sophiasmith, mortimer, or smitharchives) and open it.
 
 ![Filezilla](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/Filezilla.png)
 
-Find the file you want to upload (this is done most easily by sorting the files in the Local site side by Lastmodified).
+The left Remote frame shows the files on your computer. Navigate to the "smith-sc-eads" folder and find the file you want to upload (this is done most easily by sorting the files in the Local site side by Lastmodified).
 
-Drag and drop the file from the right side to the left side.
+Drag and drop the file from the left side to the right side (from your computer to Asteria).
 
 When asked if you want to replace the old file with the new file, select yes.
 
