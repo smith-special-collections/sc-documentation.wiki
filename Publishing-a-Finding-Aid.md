@@ -15,7 +15,7 @@ Update your local copy of the [GitHub finding aids repo](https://github.com/smit
 In GitHub desktop, make sure your "Current Repository" is "smith-sc-eads" and then click on "Fetch Origin."
 
 ### Step 1: Export EAD
-While in Edit mode for a collection-level resource record in ArchivesSpace, click on "Export" then mouse down to highlight "Download EAD" and options will appear. Uncheck and check boxes so that **only** "Use numbered <c> tags" is checked, then click on "Download EAD." 
+While in Edit mode for a collection-level resource record in ArchivesSpace, click on "Export" then mouse down to highlight "Download EAD" and options will appear. Uncheck and check boxes so that *only* "Include DAO tags" and "Use numbered <c> tags" are checked, then click on "Download EAD." 
 
 ![Download EAD menu](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/download-ead.png)
 
@@ -42,7 +42,7 @@ If this is your first time using Filezilla, use the login that has been emailed 
 
 If you have used Filezilla to connect to Asteria before, click on the down arrow next to Quickconnect and select the asteria login.
 
-The right Remote frame should now show what files are on Asteria. Browse to the correct repository folder where you want to upload the EAD (sophiasmith, mortimer, or smitharchives)
+The left Remote frame should now show what files are on Asteria. Browse to the correct repository folder where you want to upload the EAD (sophiasmith, mortimer, or smitharchives)
 
 ![Filezilla](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/Filezilla.png)
 
