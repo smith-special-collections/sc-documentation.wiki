@@ -48,7 +48,7 @@ The right Remote frame should now show what files are on Asteria. Browse to the 
 
 The left Remote frame shows the files on your computer. Navigate to the "smith-sc-eads" folder and find the file you want to upload (this is done most easily by sorting the files in the Local site side by Lastmodified).
 
-Drag and drop the file from the left side to the right side (from your computer to Asteria).
+Drag and drop the file from the left side (your computer files) to the right side (Asteria).
 
 When asked if you want to replace the old file with the new file, select yes.
 
