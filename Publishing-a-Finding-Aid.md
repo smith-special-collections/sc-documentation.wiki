@@ -42,7 +42,7 @@ If this is your first time using Filezilla, use the login that has been emailed 
 
 If you have used Filezilla to connect to Asteria before, click on the down arrow next to Quickconnect and select the asteria login.
 
-The left Remote frame should now show what files are on Asteria. Browse to the correct repository folder where you want to upload the EAD (sophiasmith, mortimer, or smitharchives)
+The right Remote frame should now show what files are on Asteria. Browse to the correct repository folder where you want to upload the EAD (sophiasmith, mortimer, or smitharchives)
 
 ![Filezilla](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/Filezilla.png)
 
