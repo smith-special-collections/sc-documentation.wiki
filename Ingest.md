@@ -130,7 +130,14 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, this requires access to the Hampshire VPN and a Hampshire account.
 
 1. Prepare the files and IMI spreadsheets. Files should be flat (no sub folders).
-2. Connect to the Hampshire VPN. 
+2. Connect to the Hampshire VPN:
+
+    * In the bottom right of your screen, click on the Network icon.
+    * Click Hampshire DUO VPN
+    * Click Connect
+    * Login with your username and password
+    * You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
+
 3. Log onto an FTP client using a private key to connect to DEV: compass-dev.fivecolleges.edu or PROD: compass.fivecolleges.edu [further instruction to come on this]
 4. Once logged in, drag the files from their local location to the staging folder. The files should be unnested (i.e. not be in a folder or zipped). Smith's staging folder is /mnt/ingest/smith
 
