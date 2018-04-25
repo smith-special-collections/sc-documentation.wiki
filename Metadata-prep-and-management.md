@@ -45,11 +45,11 @@ IMI uses pipes **|** to delimit element and attribute values. If an attribute is
 | PARENT | In this field, enter the PID of the parent collection, to which the objects belong. |  |  |  |
 | CMODEL | In this field, enter the content model to assign to the object. The content model is a package that pairs the object with a specific viewer, etc. Some collections may only allow certain types of content models. |  | Refer to the [Islandora content models reference page](https://github.com/Islandora/islandora/wiki/Content-Models). |  |
 | SEQUENCE | For multi-page objects, enter the sequence of the pages for each file. For example, page 1 of a multipage object would have the value "1" in this field, page 2 -- the value "2", etc. |   |   |  |
-| OBJ_FILE | Enter the filename of the object, plus the file extension. For multipage objects, this element in the object's first row will be blank. |   |   |   |
+| OBJ_FILE | Enter the filename of the object, plus the file extension. For multipage objects, this element in the object's first row will be blank. If using FTP method to upload files, be sure to include the full path for the FTP location:  /mnt/ingest/smith |   |   |   |
 | Identifier | Enter the local identifier or filename for the object.  |   |   |   |
 | Physical_Location | Enter the name of the holding institution that stewards the object. | A semi-colon delimits multiple values. |   |   |
 | Collection | Enter the parent resource to which the object belongs. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. |   |
-| Shelf_Locator | Enter identifying information about the physical container, within which the original items are housed. | A semi-colon delimits multiple values. |   |   |
+| Shelf_Location | Enter identifying information about the physical container, within which the original items are housed. This filed is not being used by Smith | A semi-colon delimits multiple values. |   |   |
 | Title | Enter the title of the object. |   |   |   |
 | SubTitle | Enter the subtitle of the object. |   |   |   |
 | Name | Enter the name of the creator, source, and/or Special Collection unit. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. | Agent default is optional; the default is "personal". Agent type options are "personal" or "corporate". Authority source is optional; the default is "local". Authority source options include "local", "naf", etc. Authority valueURI is optional; there is no default. Role1 and role2 are optional. Role1 and role2 authority source is optional; the default is "marcrelator". Role1/role2 authority source options include "marcrelator" and "archivesspace".  |
