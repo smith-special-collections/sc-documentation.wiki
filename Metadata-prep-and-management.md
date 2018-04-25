@@ -49,7 +49,8 @@ IMI uses pipes **|** to delimit element and attribute values. If an attribute is
 | Identifier | Enter the local identifier or filename for the object.  |   |   |   |
 | Physical_Location | Enter the name of the holding institution that stewards the object. | A semi-colon delimits multiple values. |   |   |
 | Collection | Enter the parent resource to which the object belongs. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. |   |
-| Shelf_Location | Enter identifying information about the physical container, within which the original items are housed. This filed is not being used by Smith | A semi-colon delimits multiple values. |   |   |
+| Shelf_Location | Enter identifying information about the physical container, within which the original items are housed. 
+ This field is not being used by Smith | A semi-colon delimits multiple values. |   |   |
 | Title | Enter the title of the object. |   |   |   |
 | SubTitle | Enter the subtitle of the object. |   |   |   |
 | Name | Enter the name of the creator, source, and/or Special Collection unit. | A semicolon delimits multiple values. A pipe delimits element and attribute values. | Yes. | Agent default is optional; the default is "personal". Agent type options are "personal" or "corporate". Authority source is optional; the default is "local". Authority source options include "local", "naf", etc. Authority valueURI is optional; there is no default. Role1 and role2 are optional. Role1 and role2 authority source is optional; the default is "marcrelator". Role1/role2 authority source options include "marcrelator" and "archivesspace".  |
