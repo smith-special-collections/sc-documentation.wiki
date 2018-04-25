@@ -97,7 +97,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 | Parent object | In this field, specify which field from the metadata CSV is to be used as the parent object. | Select "parent". |
 | Object label | In this field, designate which field from the metadata CSV is used as a label for the object. | Select "title". |
 | Sequence and ordering | In this field, designate which field from the metadata CSV is used as an index of sequence order for multi-child objects. | Select "sequence". |
-| Remote DS sources | In this field, specify the location from which the objects are being made accessible for ingest. | Select "zip" (for FTP ingests, select "local")|
+| Remote DS sources | In this field, specify the location from which the objects are being made accessible for ingest. | Select "zip". For FTP ingests, select "local"|
 
 9.  Select Ingest. On the next page, choose the zip file containing the associated metadata's digital objects. Select Upload, then, once uploaded, select Ingest.
 
