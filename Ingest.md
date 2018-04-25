@@ -138,8 +138,12 @@ This is the preferred method for ingest. It allows for a much larger set of digi
     * Login with your username and password
     * You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
 
-3. Log onto an FTP client using a private key to connect to DEV: compass-dev.fivecolleges.edu or PROD: compass.fivecolleges.edu [further instruction to come on this]
-4. Once logged in, drag the files from their local location to the staging folder. The files should be unnested (i.e. not be in a folder or zipped). Smith's staging folder is /mnt/ingest/smith
+3. Open FTP client and connect to server using a private key to connect to DEV [further instruction to come on how to set this up]
+    * DEV: compass-dev.fivecolleges.edu
+    * PROD: compass.fivecolleges.edu 
+4. Once connected to server, navigate to /mnt/ingest/smith (same for DEV and PROD) *
+
+5. Drag the files from their local location to the staging folder. The files should be unnested (i.e. not be in a folder or zipped). Smith's staging folder is /mnt/ingest/smith
 
 After staging on PROD or DEV:
 
