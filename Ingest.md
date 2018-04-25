@@ -129,7 +129,8 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 # Bulk ingest: CSV and FTP
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, this requires access to the Hampshire VPN and a Hampshire account.
 
-1. Prepare the files and IMI spreadsheets. Files should be flat (no sub folders).
+1. Prepare the files and IMI spreadsheets. Files should be flat (no sub folders). Note: You cannot be connected to Smith storage servers and Hampshire VPN at the same time, so you will have to copy the files to a local directory or portable hard drive before uploading. 
+
 2. Connect to the Hampshire VPN:
 
     * In the bottom right of your screen, click on the Network icon.
