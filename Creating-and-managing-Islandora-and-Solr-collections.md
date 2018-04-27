@@ -136,7 +136,9 @@ All manuscript collections and record group will use their local manuscript and 
 
 ![islandora-add-collection-object](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-add-collection-object.png)
 
-7. On the first page of the object creation process, use the following guidelines. Once completed, select Next.
+7. From the drop-down list select "Islandora Collection Content Model"
+
+8. On the first page of the object creation process, use the following guidelines. Once completed, select Next.
    * Auto-Create Solr Collection: Check the box.
    * Collection PID: Enter the unique collection persistent identifier for the collection, as defined in the Collection Identifiers section above.
    * Inherit collection policy?: Check the box.
@@ -144,13 +146,13 @@ All manuscript collections and record group will use their local manuscript and 
 
 ![islandora-collection-create-page1](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-create-page1.png)
 
-8. On the following page, enter the collection's title. (Note: Use [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) to devise a title for archival collections.)
+9. On the following page, enter the collection's title. (Note: Use [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) to devise a title for archival collections.)
 
 ![islandora-collection-create-page2](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-create-page2.png)
 
-9. Select Ingest at the bottom of the page.
+10. Select Ingest at the bottom of the page.
 
-10. Once ingested, you will be taken to the collection's Islandora homepage.
+11. Once ingested, you will be taken to the collection's Islandora homepage.
 
 ![islandora-collection-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-ingest-complete.png)
 
