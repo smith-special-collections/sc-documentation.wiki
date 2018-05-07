@@ -204,7 +204,7 @@ During the process to create an Islandora collection, the Auto-Create Solr Colle
 
 ![content-solr-view-edit](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/content-solr-view-edit.png)
 
-3. Select and enter data in the following fields:
+3. Select and enter data ONLY in the following fields:
 
 | Field | Description | Example |
 | ------------- | ------------- | ------------- |
