@@ -107,7 +107,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-objects-queued](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-objects-queued.png)
 
-11. To complete the ingest process, select Reports > Islandora Batch Sets from the Islandora admin panel (or select Islandora Batch Sets in the Footer).
+11. To complete the ingest process, select Islandora Batch Sets in the Footer.
 
 ![batch-zip-import-reports-batch-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-reports-batch-sets.png)
 
