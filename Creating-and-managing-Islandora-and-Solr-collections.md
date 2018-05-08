@@ -215,6 +215,7 @@ During the process to create an Islandora collection, the Auto-Create Solr Colle
 | URL| Enter the URL to the finding aid. | http://asteria.fivecolleges.edu/findaids/sophiasmith/mnsss432_main.html |
 | Teaser image  | Upload a teaser image. This image is displayed where solr collections are listed in teaser view mode. It should have a roughly 4 wide by 3 tall aspect ratio, with minimum dimensions of 470x350. |  |
 | Facets to display on page | Select the facets to display on the collection's Solr view page. Choose the following: genre, subject (topical), creator, date created, date issued. |  |
+| Counts |   Do not edit this field. | |
 | Publishing options | Check the Published box. |  |
 
 4. Select Save.
