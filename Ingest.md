@@ -72,7 +72,9 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-check-cmodel](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-check-cmodel.png)
 
-   b. For each available field, under each content model section, select the ways that you want to build each datastream.
+   b. For each available field, under each content model section, select the ways that you want to build each datastream as follows:
+
+**Islandora Internet Archive Book Content Model**: islandora:bookCModel
 
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
@@ -82,10 +84,34 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
 | JPG | Select "build using derivative from OBJ". |
-| OCR | Select "build using derivative from OBJ". |
-| HOCR | Select "build using derivative from OBJ". |
+| PDF| Select “build using derivative from OBJ”  |
+
+**Islandora Page Content Model**: islandora:pageCModel
+
+| Datastream | Drop-down selection |
+| ------------- | ------------- |
+| DC | Select "default XSLT". |
+| MODS | Select "Twig_Temp_2018_01_19". |
+| OBJ | Select "obj_file". |
+| JP2 | Select "build using derivative from OBJ". |
+| TN | Select "build using derivative from OBJ".|
+| JPG | Select "build using derivative from OBJ". |
+| OCR | For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select  “Do nothing” |
+| HOCR |For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select  “Do nothing”|
 
 ![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
+
+ **Islandora Large Image Content Model**:  islandora:large_image_cmodel
+
+| Datastream | Drop-down selection |
+| ------------- | ------------- |
+| DC | Select "default XSLT". |
+| MODS | Select "Twig_Temp_2018_01_19". |
+| OBJ | Select "obj_file". |
+| JP | Select "build using derivative from OBJ". |
+| TN | Select "build using derivative from OBJ".|
+| JPG2 | Select "build using derivative from OBJ". |
+
 
 8. Once you have designated how to build each datastream, select the Object Properties Mapping tab. For each field, select the following:
 
