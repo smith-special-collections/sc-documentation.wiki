@@ -72,9 +72,9 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-check-cmodel](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-check-cmodel.png)
 
-   b. For each available field, under each content model section, select the ways that you want to build each datastream as follows:
+   b. For each available field, under each content model section, select the ways that you want to build each datastream. For example:
 
-**Islandora Internet Archive Book Content Model**: islandora:bookCModel
+**Islandora Internet Archive Book Content Model**
 
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
@@ -86,7 +86,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 | JPG | Select "build using derivative from OBJ". |
 | PDF| Select “build using derivative from OBJ”  |
 
-**Islandora Page Content Model**: islandora:pageCModel
+**Islandora Page Content Model** or **Islandora Newspaper Page Content Model** 
 
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
@@ -101,7 +101,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
 
- **Islandora Large Image Content Model**:  islandora:large_image_cmodel
+ **Islandora Large Image Content Model**
 
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
