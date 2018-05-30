@@ -11,3 +11,6 @@ Add one or more of the following possible restrictions, each as a new paragraph,
 
 
 If the collection is entirely closed, craft a note that explains why, for how long, and how to request access.
+
+For oral histories, if an interview is redacted, and/or not available online:
+> The narrator has approved a redacted version of their oral history. This is available for research on-site at Smith College Special Collections. Please contact us for more information about how to access this resource. This interview may not be placed online.
