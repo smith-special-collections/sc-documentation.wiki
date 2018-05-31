@@ -1,0 +1,64 @@
+# Describing Computer Media
+
+## Overview
+The Accessioning Archivist will describe physical media; the Digital Archivist adds digital object record(s) to describe extracted files, and enhance content description if necessary. If the AA is unable to identify content type (AV or data), she should describe them in a general way then transfer the media to the DPA who will assess and enhance description one the media is processed [see draft workflow for computer media].  
+
+## Complete these fields as follows:
+
+### ACCESSION RECORD
+**Extents ** (Accession record): Accessioning Archivist (AA)  will describe media items, example:
+* Portion: Part
+* Number: 4 
+* Type: items
+* Container summary: 3 CDs and 1 flash drive 
+
+The Digital Preservation Archivist (DPA) will add the extent for files (MB or GB), example:
+* Portion: Part
+* Number: 906 
+* Type: Megabytes
+* Container summary: 111 files and 2 ISO disk images made from CDs and flash drive
+
+**Instances** (Accession record): describe paper, media and digital objects each 3 separate instances, as follows:
+1. Paper:
+* Type: Mixed materials
+* Top container:  Box (Accession, box no.)
+
+2. Computer media: 
+* Type: Computer disks
+* Top container:  Box (Accession, box no.)
+
+3. Digital files:
+* Type: Digital Object 
+* Top container: (title of Digital Object)
+
+**Subjects **(optional?)  Media formats could also be added as Subjects, but prefer general term “Electronic records” and “Computer media”
+
+**Events **(Accession record):  DPA will add an Event record to the Accession (not Digital Object) to record information about digital content transferred off of media:
+* Type: Migration
+* Outcome note example: “3 CDs and 1 flash drive were migrated successfully to networked storage.”
+* Date  label: Event
+* Agent role: Implementer; link to staff name
+* Record link: Accession
+
+**Disposition **(Accession record):  For any media items not retained, enter a Disposition note in 
+* example: “1 CD containing a commercial copy of Microsoft Works was not accessioned, and was [destroyed/returned to donor].”
+* refer to Deed re: donor’s wishes for disposition of materials
+* inform collection steward.
+
+[see example:  Nussbaum 2017-S-0063]
+
+### RESOURCE RECORD:
+
+Create an Archival Object for the media items. The title and description should describe the content of the media, just as you would for any material according to ArchivesSpace Guidelines. If content of media is unclear, enter a generic title and description; the DPA will enhance these fields after the contents are recovered from the media.
+
+**Extents **and **Instances**: follow the same guidelines as for Accessions, but at the archival object level.
+
+The DPA will need to update the following fields in both Accession and Resource records:
+* Extents
+* Instances - Digital Objects
+* Conditions governing use (if different for digital, e.g. closed until assessed/processed)
+
+In addition, the DPA will add:
+*  Event record to the Accession record, if appropriate
+* Additional descriptive information about the contents of the digital materials  in Resource Record, if needed
+
