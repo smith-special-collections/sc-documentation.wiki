@@ -1,5 +1,3 @@
-# Describing Computer Media
-
 ## Overview
 The Accessioning Archivist will describe physical media; the Digital Archivist adds digital object record(s) to describe extracted files, and enhance content description if necessary. If the AA is unable to identify content type (AV or data), she should describe them in a general way then transfer the media to the DPA who will assess and enhance description one the media is processed [see draft workflow for computer media].  
 
