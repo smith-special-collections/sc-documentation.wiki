@@ -24,6 +24,7 @@
   * [Arrangement Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
   * [Asteria Numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Biog/hist notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
+  * [Describing Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Computer-Media)
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
   * [Conditions Governing Use](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
   * [Documenting Deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
