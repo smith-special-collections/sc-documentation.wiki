@@ -2,15 +2,11 @@
 
 Smith Libraries subscribe to [Archive-It](https://www.archive-it.org), a web archiving service administered by the Internet Archive that allows organizations to capture, manage, and provide access to archived web content (For more information see the [Smith Web Archiving Policy](https://docs.google.com/document/d/1_Zpytsy9_bavq2PPaNLZs46ufij3xalMF6RcC35OTEg/edit?usp=sharing)). Although users can access the Smith Web Archive directly in [Archive-It](https://www.archive-it.org/organizations/1008), Special Collections will provide primary access to users through collection finding aids, according to the following guidelines.
 
-Follow the general guidelines for [creating an Accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) in ArchivesSpace. 
-
-Complete these fields as follows
-
-### Accession and Resource records: 
+Follow the general guidelines for [creating an Accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) in ArchivesSpace, and enter the following information in these fields, in both the accession and resource records: 
 
 | Field | Instructions | Example |
 | ------------- | ------------- | ------------- | 
-|Title|Title of website as displayed on the website itself. If there is no title, or it is not sufficient then use creator's name followed by "website" |Mary Mackey website|
+|Title |Title of website as displayed on the website itself. If there is no title, or it is not sufficient then use creator's name followed by "website"                                            |Mary Mackey website|
 |Accession date |Enter the date of first capture of the website |2017-10-09 |
 |Content description | Description should make clear that what is being described is an archived web content, not the live site,  and note whether additional content (subsequent captures) are to be added. |"The archived website of author Mary Mackey (https://marymackey.com/), first captured October 9, 2017. Subsequent captures are scheduled annually. The site includes her blog, "The Writer's Journey" as well as descriptions, news and reviews of her published books, poems; and related resources. The site also includes "A Guide to Women Writers’ Archives.""|
 |Conditions governing access|Most captured websites are made public immediately, but they can be restricted for a specified time if desired by donor/creator. Enter this field at the archival object level only if access conditions are different from the collection as a whole. |"This archived website has been restricted for 1 year at the donor's request."  |
@@ -29,7 +25,8 @@ Complete these fields as follows
 | Caption |Description of what this link goes to--becomes the text of a link to the file URI in EAD exports|"Link to archived website of Mary Mackey"|
 
 
-### Event (Accession record only)
+### Event record (For Accessions only)
+
 | Field | Instructions | Example |
 | ------------- | ------------- | ------------- | 
 |**Basic Information** |  | | 
