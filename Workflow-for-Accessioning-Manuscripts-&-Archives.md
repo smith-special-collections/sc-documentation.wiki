@@ -10,7 +10,7 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 * creates a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) that documents information they are in a privileged position to know
 * creates a Trello card, which may be in the "initial intake by steward" column during this period
 
-4. The collection steward coordinates the delivery of physical materials to the accessioning archivist and/or of digital materials to the digital preservation archivist.
+4. The collection steward coordinates the delivery of physical materials to the accessioning archivist and/or of digital materials to the digital preservation archivist. Accessions that are mixed physical and digital media should go first to the accessioning archivist.
 * there is a designated shelf in the Young basement for this purpose for small amounts of material that come directly to the steward
 * Stewards notify the accessioning archivist of materials on this shelf by moving the Trello card to "In the West Street Queue" and adding a note on the card about location
 
@@ -20,7 +20,7 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 * examining the materials for mold, pests, digital viruses, malware, or other similar things that could endanger existing collection materials if they were collocated
 * performing minimal rehousing, organizing, and processing necessary for baseline levels of preservation and access
 * labeling and storing the newly acquired materials, and recording their locations
-* identifying materials with specific preservation or conservation needs
+* identifying materials with specific preservation or conservation needs (see [Workflow for Computer Media](link))
 * completing the [accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
 * creating or amending an existing collection resource record to include the newly acquired materials and bring it up to [current standards for minimum descriptive records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records)
 * adding locations to ArchivesSpace and the locations spreadsheet
