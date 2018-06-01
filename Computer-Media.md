@@ -1,5 +1,5 @@
 ### Description Protocols for Computer Media
-(See also [Workflow for Computer Media](link) found in collections)
+(See also the full [Workflow for Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media) found in collections)
 ##Overview:
 * Accessioning Archivist enters description of the physical media in the Accession and Resource record as an archival object
 * The title of the archival object should reflect the content rather than media type. If unable to identify content type, use a generic title such as "Digital files" 
