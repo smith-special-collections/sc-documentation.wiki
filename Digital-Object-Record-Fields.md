@@ -19,12 +19,21 @@
 | Title | The title of the digital object record should carry over the title of the archival object record to which it is attached. | Kate Pearson interview with Jodi Schmidt (title for archival object and digital object records) | Y |
 | Identifier | Enter an identifier that uniquely identifies the digital object as a whole. | smith_ca_80-07_b3036_f019_002 | Y |
 
-## File versions sub-record
+## File versions sub-record: Access file
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | File URI | Enter an identifier for the digital object that is accessible on the web or in a file directory. | https://compass.fivecolleges.edu/object/smith:731 | Y |
 | Publish? | Check if the file version should be included in EAD exports or the PUI | | Y |
-| Caption | Description of what this file version is, becomes the text of a link to the file URI in EAD exports | Example for a published file: "Link to video interview of Alice Bag" Example for an unpublished file: "preservation file" | Y |
+| Caption | Description of what this file version is, becomes the text of a link to the file URI in EAD exports | Example for a published file: "Link to video interview of Alice Bag" | Y |
+
+## File versions sub-record: Preservation file or any unpublished content 
+
+| Field | Description | Example | PUI* |
+| ------------- | ------------- | ------------- | ------------- |
+| File URI | Enter the full path of the file or object in preservation storage. | \\{server path}\10_college_history\smith_ca_001_2016A-034
+| N |
+| Publish? |  | | N |
+| Caption | Description of what the file version  | Example: "preservation file" | N |
 
 *PUI = public user interface
