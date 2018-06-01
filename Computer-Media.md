@@ -1,6 +1,7 @@
-### Description Protocols for Computer Media
+# Describing computer media in ArchivesSpace
 (See also the full [Workflow for Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media) found in collections)
-##Overview:
+
+## Overview:
 * Accessioning Archivist enters description of the physical media in the Accession and Resource record as an archival object
 * The title of the archival object should reflect the content rather than media type. If unable to identify content type, use a generic title such as "Digital files" 
 * Digital Archivist migrates digital content off the media and adds the Digital Object record(s) to the Accession and Resource records, and enhances description of the content if necessary. 
@@ -8,7 +9,9 @@
 ## Complete these fields as follows:
 
 ### ACCESSION RECORD
-**Extents ** (Accession record): Accessioning Archivist (AA)  will describe media items, example:
+**Extents** (Accession record): 
+
+The Accessioning Archivist (AA)  will describe media items, example:
 * Portion: Part
 * Number: 4 
 * Type: items
@@ -20,7 +23,7 @@ The Digital Preservation Archivist (DPA) will add the extent for files (MB or GB
 * Type: Megabytes
 * Container summary: 111 files and 2 ISO disk images made from CDs and flash drive
 
-**Instances** (Accession record): describe paper, media and digital objects each 3 separate instances, as follows:
+**Instances** (Accession record): describe paper, media and digital objects as 3 separate instances:
 1. Paper:
 * Type: Mixed materials
 * Top container:  Box (Accession, box no.)
@@ -33,21 +36,25 @@ The Digital Preservation Archivist (DPA) will add the extent for files (MB or GB
 * Type: Digital Object 
 * Top container: (title of Digital Object)
 
-**Subjects **(optional?)  Media formats could also be added as Subjects, but prefer general term “Electronic records” and “Computer media”
+**Subjects**:  Media formats may also be added as Subjects, but prefer general term “Electronic records” and “Computer media”
 
-**Events **(Accession record):  DPA will add an Event record to the Accession (not Digital Object) to record information about digital content transferred off of media:
+**Events** (Accession record):  
+
+DPA will add an Event record to the accession record to document preservation processes, example:
 * Type: Migration
 * Outcome note example: “3 CDs and 1 flash drive were migrated successfully to networked storage.”
 * Date  label: Event
 * Agent role: Implementer; link to staff name
 * Record link: Accession
 
-**Disposition **(Accession record):  For any media items not retained, enter a Disposition note in 
-* example: “1 CD containing a commercial copy of Microsoft Works was not accessioned, and was [destroyed/returned to donor].”
-* refer to Deed re: donor’s wishes for disposition of materials
+**Disposition** (Accession record):  
+
+For any media items not retained, enter a Disposition note in the Accession record. 
+* For example: “1 CD containing a commercial copy of Microsoft Works was not accessioned, and was [destroyed/returned to donor].”
+* refer to the deed of gift for donor’s wishes for disposition of materials
 * inform collection steward.
 
-[see example:  Nussbaum 2017-S-0063]
+See [example accession record in ArchivesSpace](https://archivesspace.smith.edu/accessions/5067)
 
 ### RESOURCE RECORD:
 
