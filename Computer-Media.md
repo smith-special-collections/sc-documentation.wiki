@@ -70,4 +70,5 @@ Once the digital content has been migrated from the media, the Digital Preservat
 * enhance the title and description of content, if necessary
 * update conditions governing access if different for digital content ( e.g. digital files are closed until assessed/processed)
 
+See example [resource record in ArchivesSpace](https://archivesspace.smith.edu/resources/951#tree::resource_951)
 
