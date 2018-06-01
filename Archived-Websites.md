@@ -6,7 +6,7 @@ Follow the general guidelines for [creating an Accession record](https://github.
 
 Complete these fields as follows
 
-# Accession and Resource records: 
+### Accession and Resource records: 
 
 | Field | Instructions | Example |
 | ------------- | ------------- | ------------- | 
@@ -15,25 +15,40 @@ Complete these fields as follows
 |Content description | Description should make clear that what is being described is an archived web content, not the live site,  and note whether additional content (subsequent captures) are to be added. |"The archived website of author Mary Mackey (https://marymackey.com/), first captured October 9, 2017. Subsequent captures are scheduled annually. The site includes her blog, "The Writer's Journey" as well as descriptions, news and reviews of her published books, poems; and related resources. The site also includes "A Guide to Women Writers’ Archives.""|
 |Conditions governing access|Most captured websites are made public immediately, but they can be restricted for a specified time if desired by donor/creator. Enter this field at the archival object level only if access conditions are different from the collection as a whole. |"This archived website has been restricted for 1 year at the donor's request."  |
 |Dates|Record any known date or date span associated with the website, including creation date (if known) and capture date. For capture date use the label: “Event.” Always include text to explain the meaning of the date in Date Expression field|“First captured Oct 9, 2017”|
-|Extent|Enter the total number of different websites (or "seeds") captured (usually one). Optional: add size in MB/GB as an additional extent, but only for a one-time crawls. Include number of PDF files if you are capturing only files and not the website | |
+|Extent|Enter the total number of different websites (or "seeds") captured (usually one). Optional: add size in MB/GB as an additional extent, but only for a one-time crawls. Include number of PDF files if you are capturing only files and not the website |1 |
 
-# Digital object record
+### Digital object record
 
 | Field | Instructions | Example |
 | ------------- | ------------- | ------------- | 
 |Title|Use the same title as for the archival object|Mary Mackey website |
-Identifier: URL of the landing page for the seed in Archive-It, example: https://wayback.archive-it.org/6150/*/https://marymackey.com/
-No file versions
-Event (for Accession record only)
-Type: Capture
-Outcome
-Outcome Note (example): Conference website (including video and podcast) captured: https://www.smith.edu/world/annual-conference.php
-Date
- Label: Event
-Expression (example): First capture 2017 Feb 7
-Agent (link to staff name)
+|Identifier|Enter the URL of the landing page for the seed in Archive-It|https://wayback.archive-it.org/6150/*/https://marymackey.com/|
+|**File version** | | |
+| File URI | Enter the URL of the landing page for the seed in Archive-It|https://wayback.archive-it.org/6150/*/https://marymackey.com/|
+| Publish? | Check if the archived website can be made public (note: ensure that the setting for the website in Archive-It is also "Public" | Y |
+| Caption |Description of what this link goes to--becomes the text of a link to the file URI in EAD exports|"Link to archived website of Mary Mackey"|
 
-Sample record:  Mary Mackey resource record and accn 2017-S-0058
+
+### Event (Accession record only)
+| Field | Instructions | Example |
+| ------------- | ------------- | ------------- | 
+|**Basic Information** |  | | 
+|Type|Select "Capture"||
+|Outcome|Select "Pass" or "Fail"||
+|"Outcome Note|Optional|video from website was sent by donor and is preserved separately on Libraries server|
+|**Event Date/Time**|||
+|Date/Time specifier|Select "Date subrecord"|
+|Label|Select "Event"||
+|Expression|Enter the date of capture, or date range for multiple captures|2017 Feb 7|
+|Type|Select "Single" or "Inclusive"||
+|Begin|Enter normalized date in the form YYYY-MM-DD|2017-02-07|
+|**Agent Links**|||
+|Role|Select "Implementer" ||
+|Agent|Browse and select  staff name (or create new Agent record if necessary)|Margy Jessup| 
+
+[Example accession record for archived website](https://archivesspace.smith.edu/accessions/5056)
+
+[Example resource record with archived website](https://archivesspace.smith.edu/resources/1222/edit#tree::resource_1222)
 
 
 
