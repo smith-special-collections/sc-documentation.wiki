@@ -1,4 +1,4 @@
-# Describing computer media in ArchivesSpace
+# Describing computer media
 (See also the full [Workflow for Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media) found in collections)
 
 ## Overview:
