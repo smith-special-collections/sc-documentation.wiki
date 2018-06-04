@@ -19,7 +19,7 @@
 | Title | The title of the digital object record should carry over the title of the archival object record to which it is attached. | Kate Pearson interview with Jodi Schmidt (title for archival object and digital object records) | Y |
 | Identifier | Enter an identifier that uniquely identifies the digital object as a whole. | smith_ca_80-07_b3036_f019_002 | Y |
 
-## File versions sub-record: Access file
+## File versions sub-record
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
