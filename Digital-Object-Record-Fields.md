@@ -23,17 +23,13 @@
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| File URI | Enter an identifier for the digital object that is accessible on the web or in a file directory. | https://compass.fivecolleges.edu/object/smith:731 | Y |
-| Publish? | Check if the file version should be included in EAD exports or the PUI | | Y |
-| Caption | Description of what this file version is, becomes the text of a link to the file URI in EAD exports | Example for a published file: "Link to video interview of Alice Bag" | Y |
+| File URI | Enter an identifier for the digital object that is accessible on the web; or the path of the object in storage. | https://compass.fivecolleges.edu/object/smith:731; or \\{server path}\10_college_history\smith_ca_001_2016A-034 | Y/N |
+| Publish? | Check if the file version should be included in EAD exports or the PUI | | Y/N |
+| Caption | Description of what this file version is, becomes the text of a link to the file URI in EAD exports | Example for a published file: "Link to video interview of Alice Bag"; or  "preservation file"  | Y/N |
 
-## File versions sub-record: Preservation file or any unpublished content 
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| File URI | Enter the full path of the file or object in preservation storage. | \\{server path}\10_college_history\smith_ca_001_2016A-034
-| N |
-| Publish? |  | | N |
-| Caption | Description of what the file version  | Example: "preservation file" | N |
 
 *PUI = public user interface
+
+Do not publish file versions for preservation files or any other content that should not appear in the online finding aid.
+
+**Note**: currently, when exporting EAD files, ArchivesSpace includes both published and unpublished file versions that are in the same digital object record. You must therefore edit the ead file after exporting to delete any file versions that you do not want to appear in the finding aid.
