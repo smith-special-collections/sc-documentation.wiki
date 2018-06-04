@@ -9,7 +9,7 @@
 
 
 # Create
-Digital object records must be created within the accession, resource, or archival object component record to which it is associated. While they can be created from the Create list on the homepage toolbar, there is not a means to easily affiliate and link the digital object record to an accession, resource, or archival object component record, as well as provide context about the digital object.
+Digital object records must be created within the accession, resource, or archival object component record to which it is associated. While they can be created from the Create list on the homepage toolbar, there is not a means to easily affiliate and link the digital object record to an accession, resource, or archival object component record, as well as provide context about the digital object.  Digital object records should always be associated with a resource record (and accession record, if applicable), never standing alone.  
 
 1. Enter the accession, resource, or archival object component record that you would like to add a digital object record instance to. Open it in edit mode.
 
