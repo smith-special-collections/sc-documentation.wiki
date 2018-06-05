@@ -38,7 +38,7 @@
   * [Related Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
   * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
   * [Undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
-  * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Archived-websites)
+  * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * [Publishing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)
   * [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
