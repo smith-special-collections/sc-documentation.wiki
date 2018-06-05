@@ -146,7 +146,7 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 | Location | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | N |
 | Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  |  |
 
-## Events sub-record
+## Event sub-record
 
 Events can be added to document digital preservation events, e.g. when content is migrated from physical media; or a website is captured).  See also instructions for describing archived websites 
 
