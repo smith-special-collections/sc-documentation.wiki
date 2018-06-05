@@ -36,8 +36,6 @@ The Accessioning Archivist will add instances for the physical items in the box 
 The Digital Preservation Archivist will add the instance for the digital object
 (see guidelines for [Digital Object Records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records))
 
-**Subjects**:  Accessioning Archivist will add media formats as Subjects terms, including the general term “Electronic records.”
-
 **Events**:  
 
 Digital Preservation Archivist will add an Event record to the accession record to document preservation processes, example:
@@ -64,6 +62,8 @@ The Accessioning or processing archivist will:
 * If there are many media items of various content, or if the content is unclear, enter a generic title and description (such as "Digital files").  The Digital Preservation Archivist will update the title once the contents has been recovered from the media and assessed.
 
 **Extents **and **Instances**: follow the same guidelines as for Accessions, but at the archival object level.
+
+**Subjects**:  (optional) Accessioning Archivist may add media formats as Subjects terms, including the general term “Electronic records.”
 
 Once the digital content has been migrated from the media, the Digital Preservation Archivist will:
 * add extents of digital files
