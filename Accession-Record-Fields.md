@@ -148,7 +148,7 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 
 ## Event sub-record
 
-Events can be added to document digital preservation events, e.g. when content is migrated from physical media; or a website is captured).  See also instructions for describing archived websites 
+Events can be added to document digital preservation events, e.g. when content is migrated from physical media; or a website is captured.  See also instructions for describing archived websites 
 
 * Click Add Event in upper right corner of accession record
 
