@@ -62,7 +62,7 @@ The Accessioning or processing archivist will:
 * apply a title that describes the content of the media, not the format (e.g., "ABC conference, 2002"). 
 * If there are many media items of various content, or if the content is unclear, enter a generic title and description (such as "Digital files").  The Digital Preservation Archivist will update the title once the contents has been recovered from the media and assessed.
 
-**Extents **and **Instances**: follow the same guidelines as for Accessions, but at the archival object level.
+**Extents** and **Instances**: follow the same guidelines as for Accessions, but at the archival object level.
 
 **Subjects**:  (optional) Accessioning Archivist may add media formats as Subjects terms, including the general term “Electronic records.”
 
