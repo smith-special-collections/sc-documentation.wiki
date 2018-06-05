@@ -44,6 +44,7 @@ Digital Preservation Archivist will add an Event record to the accession record 
 * Date  label: Event
 * Agent role: Implementer; link to staff name
 * Record link: Accession
+* External documents: (optional) attach log file for more informataion
 
 **Disposition** (Accession record):  
 
