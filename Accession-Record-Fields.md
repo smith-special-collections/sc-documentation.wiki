@@ -14,7 +14,7 @@
 
 [Optional](#optional)
 - [External documents sub-record](#external-documents-sub-record)
-- [Event sub-record](#Event-sub-record)
+- [Event sub-record](#event-sub-record)
 
 [Do not use](#do-not-use)
 - [Rights statements sub-record](#rights-statements-sub-record)
