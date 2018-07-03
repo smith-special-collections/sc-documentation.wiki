@@ -26,6 +26,9 @@
 | File URI | Enter an identifier for the digital object that is accessible on the web; or the path of the object in storage. | https://compass.fivecolleges.edu/object/smith:731; or \\{server path}\10_college_history\smith_ca_001_2016A-034 | Y/N |
 | Publish? | Check if the file version should be included in EAD exports or the PUI | | Y/N |
 | Caption | Description of what this file version is, becomes the text of a link to the file URI in EAD exports | Example for a published file: "Link to video interview of Alice Bag"; or  "preservation file"  | Y/N |
+| XLink Actuate Attribute | Select "onRequest" from dropdown list (for online public access file only) |  | Y/N |
+| XLink Show Attribute | Select "new" from dropdown list (for online public access file only) |  | Y/N |
+
 
 
 *PUI = public user interface
