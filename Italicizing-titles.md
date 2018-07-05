@@ -1,4 +1,4 @@
-Whenever a title should be italicized (books, films, zines, etc.), use the `<title render="italic>` tag.
+Whenever a title should be italicized (books, films, zines, etc.), use the `<title render="italic">` tag.
 
 For example, the following could be the entry in a file-level Title field:
 
