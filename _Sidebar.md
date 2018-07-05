@@ -24,6 +24,7 @@
   * [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records)
   * [Arrangement Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
   * [Asteria Numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
+  * [Audiovisual Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
   * [Biog/hist notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
   * [Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
