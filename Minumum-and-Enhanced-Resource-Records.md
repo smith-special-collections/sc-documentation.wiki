@@ -14,6 +14,7 @@ At the time of publishing, top-level resource records (usually collection record
 * Appropriate genre/form terms if AV materials or electronic records are present
 * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
 * An [Other Finding Aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection's accessions have online container lists
+* A [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if applicable
 
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
 * Arrangement note
