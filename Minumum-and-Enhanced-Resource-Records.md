@@ -12,10 +12,12 @@ At the time of publishing, top-level resource records (usually collection record
 * Immediate source of acquisition
 * At least one pre-existing controlled access term (subject heading)
 * Appropriate genre/form terms if AV materials or electronic records are present
+* A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
+* An [Other Finding Aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection's accessions have online container lists
 
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
 * Arrangement note
-* Processing note
+* A customized processing note
 * Multiple biographical or historical notes, for example, an organizational history and a biography of a founder
 * Newly-imported controlled access terms taken from LCSH
 
