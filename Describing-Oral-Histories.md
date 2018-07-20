@@ -1,5 +1,7 @@
 Unlike nearly everything else that we do in archival description, it is imperative that we describe oral histories, especially the rights and restrictions that apply to them, at the item-level as well as at the aggregate.
 
+The following are exceptions to how we describe oral histories as opposed to how we describe other archival materials. All the principles of description and guidelines that are not explicitly mentioned below, for example, providing dates for materials, still apply.
+
 ## Aggregate description of oral histories
 The same rules about collection- and series-level descriptions that apply to other types of materials also apply to oral histories. Additionally, the following points are particular or more emphasized in oral histories:
 * If there are any restrictions whatsoever on any of the oral histories within a series or collection, the [conditions governing access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) and [conditions governing use](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use) notes at the collection- or series-level should indicate that one or more of the oral histories have restrictions, and should refer the researcher to the interview-level notes for details. Do not list out all of the restrictions for each oral history in the collection- or series-level. Example text:
