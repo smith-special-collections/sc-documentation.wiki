@@ -14,18 +14,9 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 * there is a designated shelf in the Young basement for this purpose for small amounts of material that come directly to the steward
 * Stewards notify the accessioning archivist of materials on this shelf by moving the Trello card to "In the West Street Queue" and adding a note on the card about location
 
-5. The accessioning archivist or digital preservation archivist is responsible for the following activities, some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the Trello card is moved to the "In progress with Accessioning Archivist" or "In progress with Student Assistant" column.
-* accepting receipt of the materials
-* verifying their contents are as expected
-* examining the materials for mold, pests, digital viruses, malware, or other similar things that could endanger existing collection materials if they were collocated
-* performing minimal rehousing, organizing, and processing necessary for baseline levels of preservation and access
-* labeling and storing the newly acquired materials, and recording their locations
-* identifying materials with specific preservation or conservation needs (see [Workflow for Computer Media](link))
-* completing the [accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
-* creating or amending an existing collection resource record to include the newly acquired materials and bring it up to [current standards for minimum descriptive records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records)
-* adding locations to ArchivesSpace and the locations spreadsheet
+5. The accessioning archivist or digital preservation archivist is responsible for the completion of all activities on the Accessioning Checklist, some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the Trello card is moved to the "In progress with Accessioning Archivist," "In progress with Digital Preservation Archivist" or "In progress with Student Assistant" column.
 
-6. If during this process the Accessioning Archivist realizes that some follow-up is needed with the donor before the accession can be completed, she puts the Trello card in the "With Steward pending donor follow-up" column, and adds an explanatory note about what is needed.
+6. If during this process the Accessioning Archivist or Digital Preservation Archivist realizes that some follow-up is needed with the donor before the accession can be completed, she puts the Trello card in the "With Steward pending donor follow-up" column, and adds an explanatory note about what is needed.
 
 7. If a College Archives accession requires a new Record-Group level resource record, the Accessioning Archivist duplicates the Trello card and puts the new copy in the "Record Group needs additional description (Scott)" column.
 
