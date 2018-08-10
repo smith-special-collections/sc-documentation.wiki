@@ -1,0 +1,4 @@
+Add a revision statement whenever making a significant change to a published finding aid. Include the date of the revision and a brief summary, such as:
+
+> Container list added for latest accession; updated all collection-level notes to current standards
+> Changed creator pronouns to reflect preference as communicated by email on 2016-11-17
