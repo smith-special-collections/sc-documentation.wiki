@@ -24,4 +24,4 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 
 9. At her discretion, the Steward may review the accession record at any point in the process, but it has not been reviewed by the Head of Technical Services until it appears in the "Ready for Steward's Review" column. If it has already been published at this time and the resulting online description can be seen by the steward, a link will be included in the card.
 
-10. The card may be put in the "Done" column when all steps related to accessioning, minimal description, and finding aid publication are complete. If the Steward would like additional work done, it is at the discretion of the Head of Technical Services to assign that work immediately or to add it to the Tech Services backlog.
+10. The card may be put in the "Done" column when all steps related to accessioning, minimal description, and finding aid publication are complete. If the Steward would like additional work done, it is at the discretion of the Head of Technical Services to assign that work immediately or to add it to the [Tech Services backlog](https://trello.com/b/1z5RiQLK/tech-services-backlog).
