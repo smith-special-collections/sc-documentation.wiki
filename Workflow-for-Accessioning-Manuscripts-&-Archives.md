@@ -14,7 +14,7 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 * there is a designated shelf in the Young basement for this purpose for small amounts of material that come directly to the steward
 * Stewards notify the accessioning archivist of materials on this shelf by moving the Trello card to "In the West Street Queue" and adding a note on the card about location
 
-5. The accessioning archivist or digital preservation archivist is responsible for the completion of all activities on the Accessioning Checklist, some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the Trello card is moved to the "In progress with Accessioning Archivist," "In progress with Digital Preservation Archivist" or "In progress with Student Assistant" column.
+5. The accessioning archivist or digital preservation archivist is responsible for the completion of all activities on the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist), some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the Trello card is moved to the "In progress with Accessioning Archivist," "In progress with Digital Preservation Archivist" or "In progress with Student Assistant" column.
 
 6. If during this process the Accessioning Archivist or Digital Preservation Archivist realizes that some follow-up is needed with the donor before the accession can be completed, she puts the Trello card in the "With Steward pending donor follow-up" column, and adds an explanatory note about what is needed.
 
@@ -24,4 +24,4 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 
 9. At her discretion, the Steward may review the accession record at any point in the process, but it has not been reviewed by the Head of Technical Services until it appears in the "Ready for Steward's Review" column. If it has already been published at this time and the resulting online description can be seen by the steward, a link will be included in the card.
 
-10. The card may be put in the "Done" column when all steps related to accessioning, minimal description, and finding aid publication are complete.
+10. The card may be put in the "Done" column when all steps related to accessioning, minimal description, and finding aid publication are complete. If the Steward would like additional work done, it is at the discretion of the Head of Technical Services to assign that work immediately or to add it to the Tech Services backlog.
