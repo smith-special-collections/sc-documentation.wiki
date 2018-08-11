@@ -2,7 +2,7 @@ The following are sub-records within the Accession Record
 
 [Mandatory](#mandatory)
 - [Basic information sub-record](#basic-information-sub-record)
-- [Dates sub-record](#dates-sub-record)
+- [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-record)
 - [Extents sub-record](#extents-sub-record)
 - [Agent links sub-record](#agent-links-sub-record)
 - [Related resources sub-record](#related-resources-sub-record)
@@ -44,18 +44,6 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Access restrictions note: [DACS 4.1](https://www2.archivists.org/standards/DACS/part_I/chapter_4/1_conditions_governing_access), [DACS 4.2](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access), [DACS 4.3](https://www2.archivists.org/standards/DACS/part_I/chapter_4/3_technical_access) | Enter information about restrictions to patron access of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. specified in gift agreement or by records management policy; imposed internally because of sensitive data or preservation reasons; imposed because of HIPAA law. This field may also be used when there are conditions governing the physical or technical access of materials. | Correspondence in box 3 have been restricted by the donor until January 1, 2025. _**Or**_ Original audiovisual materials exist but are restricted. Researchers may access research access copies instead. | Y |
 | Use restrictions? | Check this box if there are restrictions that hinder a researcher's use of part or all of the accession. | | N |
 | Use restrictions note: [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. | Y |
-
-## Dates sub-record
-The dates sub-record identifies and records the date(s) that pertain to the creation, assembly, accumulation, and/or maintenance and use of the materials being described. Special Collections staff are required, at minimum, to enter the dates of creation for the materials described, though other types of dates may be recorded.
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Label | Choose 'Creation' from the menu to enter the single date or inclusive range of dates during which the materials in the accession were created. | | N |
-| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April-2009 | Y |
-| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates, which is typically what will be used in Special Collections, or Bulk Dates, as is appropriate. | | N |
-| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
-| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
-
 
 ## Extents sub-record
 This sub-record is used for recording the magnitude (items, volume, or containers) of the described materials. Special Collections staff are required, at minimum, to enter an extents sub-record describing the whole of the accession.
