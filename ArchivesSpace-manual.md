@@ -1,8 +1,4 @@
-This Smith College Special Collections ArchivesSpace manual was started in 2017 by Jasmine Jones to support staff training during our ArchivesSpace implementation. It is supplemental to the official [ArchivesSpace user manual](https://docs.archivesspace.org/), and may not be up-to-date with the latest feature releases.
-
-This manual contains two types of information:
-* Information about different record types, record fields, and sub-records (for example, where in ArchivesSpace to put scope and contents notes)
-* Information about how to accomplish tasks in ArchivesSpace (for example, how to create a resource record)
+This Smith College Special Collections ArchivesSpace manual was started in 2017 by Jasmine Jones to support staff training during our ArchivesSpace implementation. It is supplemental to the official [ArchivesSpace user manual](https://docs.archivesspace.org/), and defines local practices for using ArchivesSpace.
 
 Information about descriptive practices that are independent of platform (for example, what to put in a scope and content note) can be found in the [Description Content Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Content-Guidelines) section.
 
