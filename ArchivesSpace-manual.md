@@ -9,9 +9,8 @@ The Smith College Special Collections local ArchivesSpace manual includes the fo
 * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
 * Assessment records
 * [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
-* [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
-  * [Container record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Creation-and-Management)
-  * [Container record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Fields)
+*[Container instance sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-instance-sub-records)
+* [Container profiles](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profiles)
 * [Dates sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Digital object record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Object-Record-Creation-and-Management)
@@ -34,3 +33,4 @@ The Smith College Special Collections local ArchivesSpace manual includes the fo
 * [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
   * [Subject record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-Record-Creation-and-Management)
   * [Subject record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-Record-Fields)
+* [Top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Top-Containers)
