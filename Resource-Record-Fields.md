@@ -1,4 +1,5 @@
-# Page Table of Contents
+The following are sub-records in Resource Records
+
 [Mandatory](#mandatory)
 - [Basic information sub-record](#basic-information-sub-record)
 - [Dates sub-record](#dates-sub-record)
@@ -10,7 +11,6 @@
 - [Subjects sub-record](#subjects-sub-record)
 - [Notes sub-record](#notes-sub-record)
   - [Note content](#note-content)
-- [Rights statements sub-record](#rights-statements-sub-record)
 - [Instances sub-record](#instances-sub-record)
   - [Container instance](#container-instance)
   - [Digital object instance](#digital-object-instance)
@@ -22,6 +22,9 @@
 - [Notes sub-record](#notes-sub-record)
   - [Note content](#note-content)
 - [External documents sub-record](#external-documents-sub-record)
+
+Not Used
+- [Rights statements sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Rights-statements-sub-record)
 
 # Mandatory
 Mandatory fields in a resource record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
