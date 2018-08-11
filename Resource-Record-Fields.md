@@ -2,7 +2,7 @@ The following are sub-records in Resource Records
 
 [Mandatory](#mandatory)
 - [Basic information sub-record](#basic-information-sub-record)
-- [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-record)
+- [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 - [Extents sub-record](#extents-sub-record)
 - [Finding aid data sub-record](#finding-aid-data-sub-record)
 - [Revision statements sub-record](#revision-statements-sub-record)
