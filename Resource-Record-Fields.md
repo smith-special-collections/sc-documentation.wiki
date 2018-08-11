@@ -10,7 +10,7 @@ The following are sub-records in Resource Records
 - [Agent links sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records)
 - [Subjects sub-record](#subjects-sub-record)
 - [Notes sub-record](#notes-sub-record)
-  - [Note content](#note-content)
+  - [Note types](#note-types)
 - [Instances sub-record](#instances-sub-record)
   - [Container instance](#container-instance)
   - [Digital object instance](#digital-object-instance)
@@ -102,7 +102,7 @@ This gives Special Collections greater intellectual control over the item and pr
 
 ### Note types
 
-| Field | Description | Example |
+| Type | Description | Example |
 | ------------- | ------------- | ------------- |
 | Appraisal | See [DACS 5.3](https://www2.archivists.org/standards/DACS/part_I/chapter_5/3_appraisal_destruction_and_scheduling_information) and [Documenting Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)| Under the College's records management policy, the project records were to be retained until the project has been completed. The project has now been completed, and the records have been evaluated by the College Archivist using the Special Collections criteria for appraising collections. Project reports and conceptual documents will be retained for permanent retention. |
 | Arrangement | See [DACS 3.2](https://www2.archivists.org/standards/DACS/part_I/chapter_3/2_system_of_arrangement) and [https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes) | The records are arranged in three series, two of which maintain the original organizational structure of the Executive Education Office. The contents of series 3 are arranged alphabetically. |
