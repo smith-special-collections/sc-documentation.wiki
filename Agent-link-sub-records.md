@@ -8,18 +8,13 @@ There are three roles by which an agent may be related to an accession, resource
 
 In most cases, the define relationship between the agent and the materials is adequately defined using the Role field, but in some cases, the role played by the agent should be further defined using the Relator field. The following are authorized role/relator combinations:
 
-* Creator / Author
-* Creator / Collector
-* Creator / Compiler
-* Creator / Data contributor
-* Creator / Editor
-* Creator / Interviewee
-* Creator / Interviewer
-* Creator / Sponsor
-* Creator / Transcriber
-* Source / Donor 
-* Source / Depositor
-* Source / Seller
+| Role | Description | Relators which may be used with this Role | Notes |
+| ------------- | ------------- | ------------- | ------------- |
+| Source | Immediate source of acquisition | Donor, Depositor, Seller | Source is mandatory |
+| Creator | Agent that created the materials | Author, Collector, Compiler, Collaborator, Data Contributor, Editor, Interviewee, Interviewer, Sponsor, Transcriber | Creator is mandatory. See [Describing Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories) for guidance on how to use Relators in that context |
+| Subject | Agent that the materials are about | | Note that the Creator is often but not necessarily a Subject of the materials she creates |
+
+Note that ArchivesSpace will allow relators to be used with any role, but relators should only be used with the roles designated above.
 
 Agent link sub-records are repeatable, so it is possible to link a single agent to a single Accession, Resource, or Digital Object in multiple ways simultaneously. This is routinely done when the creator of some material is also the person who donated them. In this case, the single agent record is linked once as the creator and once as the donor.
 
