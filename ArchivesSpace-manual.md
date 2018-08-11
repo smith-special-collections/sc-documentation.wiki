@@ -1,20 +1,14 @@
-This Smith College Special Collections ArchivesSpace manual was started in 2017 by Jasmine Jones to support staff training during our ArchivesSpace implementation. It is supplemental to the official [ArchivesSpace user manual](https://docs.archivesspace.org/), and defines local practices for using ArchivesSpace.
+This Smith College Special Collections ArchivesSpace manual was started in 2017 by Jasmine Jones to support staff training during our ArchivesSpace implementation. It is supplemental to the official [ArchivesSpace user manual](https://docs.archivesspace.org/), which contains step-by-step instructions for accomplishing tasks using ArchivesSpace. Instead, this manual defines Smith College Special Collections' local practices for using ArchivesSpace.
 
 Information about descriptive practices that are independent of platform (for example, what to put in a scope and content note) can be found in the [Description Content Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Content-Guidelines) section.
 
 Local requirements for specific types of description, such as accession records and minimal description can be found in the [Description Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Requirements) section.  
 
-
+The Smith College Special Collections local ArchivesSpace manual includes the following sections:
 * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
-  * [Accession record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Creation-and-Management)
-  * [Accession record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields)
 * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
-  * [Agent record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Record-Creation-and-Management)
-  * [Agent record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-Record-Fields)
 * Assessment records
 * [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
-  * [Classification record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Record-Creation-and-Management)
-  * [Classification record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Record-Fields)
 * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
   * [Container record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Creation-and-Management)
   * [Container record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Fields)
