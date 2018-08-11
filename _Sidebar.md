@@ -24,7 +24,7 @@
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
   * [Workflow for Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
-* [Description Guidelines and Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Guidelines-and-Requirements)
+* [Description Content Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Content-Guidelines)
   * [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records)
   * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
   * [Arrangement Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
