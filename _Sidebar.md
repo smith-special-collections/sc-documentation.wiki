@@ -2,6 +2,7 @@
 * [ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/ArchivesSpace-manual)
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
   * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
+  * [Agent link sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records)
   * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
   * [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
   * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
