@@ -1,6 +1,8 @@
-The following are sub-records in Resource Records
+The fields in Resource Records are organized into Sub-Records. Some of these sub-record types are shared between resource, accession, and digital object records, while some are unique to resource records.
 
-[Mandatory](#mandatory)
+See [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records) for a list of which sub-records and fields are mandatory or optional according to local practices. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Any field or sub-record that is not explicitly indicated as "Not Used" below may be added to a resource record.
+
+[Mandatory and Optional Sub-Records]
 - [Basic information sub-record](#basic-information-sub-record)
 - [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 - [Extents sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
@@ -27,7 +29,7 @@ Not Used
 - [Rights statements sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Rights-statements-sub-record)
 
 # Mandatory
-Mandatory fields in a resource record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
+
 
 ## Basic information sub-record
 The basic information section of an ArchivesSpace resource record allows staff to document key information about the nature, scope, and access to the collection material.
