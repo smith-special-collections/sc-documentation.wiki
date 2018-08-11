@@ -1,3 +1,5 @@
+A container instance links an accession, resource, or archival object to the containers (i.e. top container, child or grandchild containers) within which the materials are housed. There may be one or many container instances linked to an accession, resource, or archival object record.
+
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
