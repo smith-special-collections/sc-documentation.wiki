@@ -1,7 +1,16 @@
-# Page table of contents
+Agent records in ArchivesSpace identify persons, families, corporate entities, or software that have a specified relationship to archival materials in the custody of a repository or to events that pertain to archival materials. Agent records can also be used to manage relationships among agents and to record variant name forms for an agent. 
 
-[Agents in accession or resource records](#agents-in-accession-or-resource-records)
- - [Agent links sub-record](#agent-links-sub-record)
+Agent records are shared across the three Special Collections repositories in ArchivesSpace. Creation of and updates to agents will affect all three collecting units, so be mindful when creating and editing agents. When creating agent records, ensure that the agent record that you would like to create does not exist in ArchivesSpace by searching for the name, any variations in the spelling of the name, or other names associated with the agent you are creating the record for.
+
+Like subject records, agent records can be created before or at the time of accession, resource, or digital object description. These records can also be managed separately from resource descriptions. 
+Agent records in ArchivesSpace are designed to conform with the International Council on Archives' International Standard Archival Authority Record for Corporate Bodies, Persons, and Families, 2nd edition (ISAAR (CPF)). They are also designed to support output in the Encoded Archival Context--Corporate Bodies, Persons, and Families (EAC-CPF) data structure and interchange standard. If an authority record cannot be located and copied from a authorities database, new agent records can be created according to data content rules established in standards such as Describing Archives: A Content Standard (DACS) and Resource Description and Access (RDA). 
+
+There are four types of agent records in ArchivesSpace:
+
+* Person
+* Family
+* Corporate entity
+* Software
 
 [Agent record fields](#agent-record-fields)
  - [Mandatory](#mandatory)
@@ -19,35 +28,6 @@
 
  - [Optional](#optional)
    - [External documents sub-record](#external-documents-sub-record)
-
-
-***
-
-
-# Agents in accession or resource records
-
-## Agent links sub-record
-The agent links sub-record is where, in an accession or resource record, staff can define the relationship between the agent and the materials. Agent links have a mandatory Role and an optional Relator that define this relationship.
-
-The following are the Role and Relator fields that are used in SCSC:
-
-
-
-In these record types, agent records must be entered for both the agent(s) that created the materials in the resource and the agent(s) that donated or transferred the materials to Special Collections. Agents that are the subject of a resource are also required, if the agents are different than the creator. 
-
-In most cases, staff can define relationship between the agent and the materials using the Role field, but in some cases, staff should further delineate the role played by the agent. The following are roles that staff should use:
-
-| Role | Description | Relators which may be used with this Role | Notes |
-| ------------- | ------------- | ------------- | ------------- |
-| Source | Immediate source of acquisition | Donor, Depositor, Seller | Source is mandatory |
-| Creator | Agent that created the materials | Collector, Interviewer, Interviewee, Compiler, Author, Data contributor, Editor, Sponsor, Collaborator, Transcriber | Creator is mandatory. See [Describing Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories) for guidance on how to use Relators in that context |
-| Subject | Agent that the materials are about | | Note that the Creator is often but not necessarily a Subject of the materials she creates |
-
-Note that ArchivesSpace will allow you to use relators with any role, but relators should only be used with the roles designated above.
-
-# Agent record fields
-
-## Mandatory
 
 ### Basic information sub-record
 | Field | Description | Example | PUI* |
