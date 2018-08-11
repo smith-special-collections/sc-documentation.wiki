@@ -5,6 +5,7 @@
   * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
   * [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
   * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
+  * [Dates sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Location records](https://github.com/smith-special-collections/sc-documentation/wiki/Location-records)
   * [Repository records](https://github.com/smith-special-collections/sc-documentation/wiki/Repository-Records)
