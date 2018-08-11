@@ -1,4 +1,8 @@
-Add a collection-level arrangement note that explains the series or other structure in the collection. Do not list all of the series in the arrangement note.
+See [DACS 3.2](https://www2.archivists.org/standards/DACS/part_I/chapter_3/2_system_of_arrangement)
+
+Describe the current organization of the unit being described. At the collection-level, an arrangement note should explain the series or other structure in the collection, but does not list all of the series in the arrangement note. For example, a note may say that "materials are organized in series document genre," but need not list all of them.
+
+An arrangement note does not entail information about rearrangement of materials or maintenance of original order, which would be described in the Processing Information note.
 
 A collection that has had new accessions added to the end after processing might have a note similar to the following:
 
