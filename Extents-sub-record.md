@@ -1,4 +1,4 @@
-This sub-record is used for recording the magnitude (items, volume, or containers) of the described materials. Special Collections staff are required, at minimum, to enter an extents sub-record describing the whole of the accession.
+This sub-record is used in for recording the magnitude (items, volume, or containers) of the described materials in [accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields) and [resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields). Special Collections staff are required, at minimum, to enter an extents sub-record describing the whole of an accession or resource.
 
 | Field | Description | Example | Appears in PUI |
 | ------------- | ------------- | ------------- | ------------- |
