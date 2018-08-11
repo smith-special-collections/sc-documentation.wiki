@@ -1,4 +1,5 @@
-# Page Table of Contents
+The following are sub-records within the Accession Record
+
 [Mandatory](#mandatory)
 - [Basic information sub-record](#basic-information-sub-record)
 - [Dates sub-record](#dates-sub-record)
@@ -16,8 +17,8 @@
 - [External documents sub-record](#external-documents-sub-record)
 - [Event sub-record](#event-sub-record)
 
-[Do not use](#do-not-use)
-- [Rights statements sub-record](#rights-statements-sub-record)
+Not Used
+- [Rights statements sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Rights-statements-sub-record)
 
 # Mandatory
 Mandatory fields in an accession record are a mix of fields that are required by 1) ArchivesSpace, 2) DACS, and 3) local standards. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Fields required to achieve DACS single-level required are outlined in [Chapter 1 of DACS: Levels of Description](https://www2.archivists.org/standards/DACS/part_I/chapter_1). Note that other DACS required elements, such as the reference code element and name and location of repository element, are recorded in the ArchivesSpace repository record.
@@ -172,12 +173,6 @@ Events can be added to document digital preservation events, e.g. when content i
 |**Record Links** |||
 |Role|Select "Source" ||
 |Record|The linked accession record should already be listed here |Carole De Saram papers|
-
-
-# Do not use
-
-## Rights statements sub-record
-Do not use the rights statement sub-record. Use the the Access Restrictions and the Use Restrictions fields to record rights information. 
 
 
 ***
