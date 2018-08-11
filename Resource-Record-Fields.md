@@ -56,7 +56,7 @@ The finding aid data sub-record provides administrative information about a find
 | Description rules | Enter the descriptive rules used to guide description of the resource. This should always be Describing Archives: A Content Standard. | | Y |
 | Language of description | Enter the language used to describe the materials. | Finding aid written in English. | Y |
 | Sponsor | If any, enter the agent responsible for contributing (financially, etc.) to the description of the finding aid. | Encoding funded by the Andrew W. Mellon Foundation. | Y |
-| Finding aid status | Indicate the status of the finding aid. | In progess | Y |
+| Finding aid status | Do not use | | Y |
 
 ## Revision statements sub-record
 This sub-record is used to indicate revisions made to a finding aid or resource description.
