@@ -6,6 +6,21 @@ There are three roles by which an agent may be related to an accession, resource
 * Source: Designates the immediate source of acquisition of the materials being described.
 * Subject: Indicates that the materials being described are topically about the named person, family, or corporate entity in some respect. 
 
+In most cases, the define relationship between the agent and the materials is adequately defined using the Role field, but in some cases, the role played by the agent should be further defined using the Relator field. The following are authorized role/relator combinations:
+
+* Creator / Author
+* Creator / Collector
+* Creator / Compiler
+* Creator / Data contributor
+* Creator / Editor
+* Creator / Interviewee
+* Creator / Interviewer
+* Creator / Sponsor
+* Creator / Transcriber
+* Source / Donor 
+* Source / Depositor
+* Source / Seller
+
 Agent link sub-records are repeatable, so it is possible to link a single agent to a single Accession, Resource, or Digital Object in multiple ways simultaneously. This is routinely done when the creator of some material is also the person who donated them. In this case, the single agent record is linked once as the creator and once as the donor.
 
 In accessions and top-level resource records, agent records must be linked for both the agent(s) that created the materials and the agent(s) that donated or transferred the materials to Special Collections. Agents that are the subject of an accession or resource are also required, if the agents are different than the creator.
