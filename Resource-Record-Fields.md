@@ -169,9 +169,6 @@ This gives Special Collections greater intellectual control over the item and pr
 | Scope and content: [DACS 3.1](https://www2.archivists.org/standards/DACS/part_I/chapter_3/1_scope_and_content) | Record the nature and scope of the resource. This description can also include format types and contextual information -- such as information about creators and the functions from which these materials were created. | The Patsy T. Mink papers are primarily comprised of materials related to her professional and public life. The bulk of the papers date from 1965 to 1975 and focus on Mink's first tenure as a member of the U.S. Congress. Major topics found throughout these papers, though mostly in her speeches, include education; the status of women; election, tax and governmental reform; women in politics; foreign relations with Vietnam and China; labor unions and reform; the armed forces and national defense; and minority rights. |
 | Separated materials: [DACS 6.3](https://www2.archivists.org/standards/DACS/part_I/chapter_6/3_related_archival_materials) | If materials associated by provenance to the described materials have been physically separated, indicate the occurrence in this field. This may entail materials being moved to another collecting unit or collection. For example, if a unit of books is transferred from the SSC to the MRBC, the separation of the books from the collection would be indicated in the separated materials note. If separated materials are returned to the donor or destroyed, enter that information in the deaccession sub-record. | Pulp fiction has been separated from the Miscellaneous Manuscripts collection and has been transferred to the Mortimer Rare Book Collection. |
 
-## Rights statements sub-record
-Do not use the rights-statement subrecord. Instead, record rights information in Conditions Governing Use notes and Conditions Governing Access notes, as applicable. 
-
 ## Instances sub-record
 
 ### Container instance
