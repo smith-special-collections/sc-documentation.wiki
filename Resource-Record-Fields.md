@@ -7,7 +7,7 @@ The following are sub-records in Resource Records
 - [Finding aid data sub-record](#finding-aid-data-sub-record)
 - [Revision statements sub-record](#revision-statements-sub-record)
 - [Related accessions sub-record](#related-accessions-sub-record)
-- [Agent links sub-record](#agent-links-sub-record)
+- [Agent links sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records)
 - [Subjects sub-record](#subjects-sub-record)
 - [Notes sub-record](#notes-sub-record)
   - [Note content](#note-content)
@@ -72,31 +72,6 @@ This section is used to link the resource to one or more related, _existing_ acc
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Accession | Type the accession title into the box and the field will autocomplete, or choose to Browse to select an accession using the browse function. |  | Y |
-
-
-## Agent links sub-record
-The agent links sub-record is where, in an accession, resource, or digital object record, staff can further define the relationship between the agent and the materials. In these record types, agent records must be entered for both the agent(s) that created the materials in the resource and the agent(s) that donated or transferred the materials to Special Collections. Agents that are the subject of a resource are also required, if the agents are different than the creator. 
-
-In most cases, staff can define relationship between the agent and the materials using the Role field, but in some cases, staff should further delineate the role played by the agent. The following are roles that staff should use:
- 
-* Author
-* Collector
-* Compiler
-* Donor
-* Depositor
-* Data contributor
-* Editor
-* Interviewee
-* Interviewer
-* Seller
-* Sponsor
-* Transcriber
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Role | Agent records must be entered for both the agent that created the record and the agent that donated or transferred the materials to Special Collections. Agents that created the materials in the resource should be given the designation 'Creator'. Agents that donated or transferred materials to Special Collections should be given the designation 'Source'. Agents that are the subject of the materials should be given the designation 'Agent'. | | Y |
-| Relator | The relator term specifies the role the agent has played in relation to the materials. This field should only be used for certain roles. | 'Interviewee' for an oral history narrator | Y |
-| Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the designated role of creator or source. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). |  | Y |
 
 ## Subjects sub-record
 This section is used to link the resource to subject records that describe and provide context to the materials in the resource. Subjects provide an access point for staff and researchers to the materials they would like to access.
