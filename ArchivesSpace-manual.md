@@ -9,7 +9,7 @@ The Smith College Special Collections local ArchivesSpace manual includes the fo
 * [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
 * Assessment records
 * [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
-*[Container instance sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-instance-sub-records)
+* [Container instance sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-instance-sub-records)
 * [Container profiles](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profiles)
 * [Dates sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
