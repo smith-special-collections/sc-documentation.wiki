@@ -2,7 +2,7 @@ The following are sub-records in Resource Records
 
 [Mandatory](#mandatory)
 - [Basic information sub-record](#basic-information-sub-record)
-- [Dates sub-record](#dates-sub-record)
+- [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-record)
 - [Extents sub-record](#extents-sub-record)
 - [Finding aid data sub-record](#finding-aid-data-sub-record)
 - [Revision statements sub-record](#revision-statements-sub-record)
@@ -44,17 +44,6 @@ The basic information section of an ArchivesSpace resource record allows staff t
 | Publish | Check this box if this resource record is ready for publication. This can be checked at any time. | |  |
 | Restrictions | If any restrictions apply to the resource, check this checkbox. This can be checked at any time. | | N |
 
-
-## Dates sub-record
-The dates sub-record identifies and records the date(s) that pertain to the creation, assembly, accumulation, and/or maintenance and use of the materials being described. Special Collections staff are required, at minimum, to enter the dates of creation for the materials described, though other types of dates may be recorded.
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Label | Choose 'Creation' from the menu to enter the single date or inclusive range of dates during which the materials in the resource were created. | | N |
-| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 2006 April-2009 | Y |
-| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If a range, choose Inclusive Dates, which is typically what will be used in Special Collections, or Bulk Dates, as is appropriate. | | N |
-| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 2006-04 | N |
-| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 
 ## Extents sub-record
