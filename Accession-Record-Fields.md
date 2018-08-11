@@ -2,7 +2,7 @@ The following are sub-records within the Accession Record
 
 [Mandatory](#mandatory)
 - [Basic information sub-record](#basic-information-sub-record)
-- [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-record)
+- [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 - [Extents sub-record](#extents-sub-record)
 - [Agent links sub-record](#agent-links-sub-record)
 - [Related resources sub-record](#related-resources-sub-record)
