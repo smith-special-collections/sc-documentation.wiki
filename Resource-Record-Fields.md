@@ -3,7 +3,7 @@ The following are sub-records in Resource Records
 [Mandatory](#mandatory)
 - [Basic information sub-record](#basic-information-sub-record)
 - [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
-- [Extents sub-record](#extents-sub-record)
+- [Extents sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
 - [Finding aid data sub-record](#finding-aid-data-sub-record)
 - [Revision statements sub-record](#revision-statements-sub-record)
 - [Related accessions sub-record](#related-accessions-sub-record)
@@ -44,26 +44,13 @@ The basic information section of an ArchivesSpace resource record allows staff t
 | Publish | Check this box if this resource record is ready for publication. This can be checked at any time. | |  |
 | Restrictions | If any restrictions apply to the resource, check this checkbox. This can be checked at any time. | | N |
 
-
-
-## Extents sub-record
-This sub-record is used for recording the magnitude (items, volume, or containers) of the described materials. Special Collections staff are required, at minimum, to enter an extents sub-record describing the whole of the resource.
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Portion | Specify whether the extent statement describes the whole or part of a given resource. In the extents sub-record, extent information will typically describe resources as a whole, e.g. 3 linear feet. In these cases, choose ‘Whole.’ However, extents can be described in parts in multiple extent sub-records, e.g. one record describing digital records -- 53 Gigabytes; one record describing AV materials -- 4 cassettes; and one record describing analog records -- 1 linear foot. In these cases, choose ‘Part’ for each extent sub-record. | | N |
-| Number | Enter the numeric value of the extent. | **3** linear feet | Y |
-| Type | Choose the extent type that best represents the resource materials described.  | 3 **linear feet** | Y |
-| Container summary: [DACS 2.5](https://www2.archivists.org/standards/DACS/part_I/chapter_2/5_extent) | Record the amounts and container types housing the materials described in the resource record. The container summary should be about physical containers and not intellectual content of the materials. | 10 record cartons, 3 oversize folders | Y |
-
-
 ## Finding aid data sub-record
 The finding aid data sub-record provides administrative information about a finding aid, for when description is exported into EAD. This information is contained in the File Description (<filedesc>) element in the EAD. Entering data in this sub-record is mandatory, prior to exporting the EAD of the resource for Asteria.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | EAD ID | Enter the finding aid's [Asteria number](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers) | manoscmr1 | N |
-| Finding aid title | Enter the title for the finding aid associated with the resource. | Finding aid for the Virginia Woolf papers  | Y |
+| Finding aid title | Enter the [finding aid title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title) for the resource. | Finding aid for the Virginia Woolf papers  | Y |
 | Finding aid date | Enter the date for when the current finding aid was generated from the resource description. | If the finding aid EAD was exported and ingested into Asteria in 2016, enter '2016'. | Y |
 | Finding aid author | Enter the agent responsible for creating the content of the finding aid or its encoding. | Jasmine Jones | Y |
 | Description rules | Enter the descriptive rules used to guide description of the resource. This should always be Describing Archives: A Content Standard. | | Y |
