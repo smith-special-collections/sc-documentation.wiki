@@ -12,6 +12,7 @@ The Smith College Special Collections local ArchivesSpace manual includes the fo
 * [Container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records)
   * [Container record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Creation-and-Management)
   * [Container record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Record-Fields)
+* [Dates sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Digital object record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Object-Record-Creation-and-Management)
   * [Digital object record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Object-Record-Fields)
