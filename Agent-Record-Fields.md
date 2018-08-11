@@ -76,26 +76,10 @@ An agent may also have multiple name forms. (Refer to [DACS 10.3](https://www2.a
 ## Mandatory, if known
 
 ### Dates of existence sub-record
-This sub-record indicates the dates in which an agent existed. 
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Label | Enter Existence. | Existence | Y |
-| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression of the agent's dates existence. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 1946 February 14-2011 August 2 | Y |
-| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | N |
-| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1946-02-14 | N |
-| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
+This sub-record indicates the dates in which an agent existed. Complete the fields as for any other [dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records).
 
 ### Dates of name use sub-record
-This sub-record indicates the dates in which the associated name was used for the agent. It is particularly useful for tracking when organizations change their names over time. Multiple dates of name use sub-records can be added per name. 
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Label | Enter Usage. | Usage | N |
-| Expression: [DACS 2.4](https://www2.archivists.org/standards/DACS/part_I/chapter_2/4_date) | Enter a natural language date expression of the dates of name use. Dates should be formatted as specified in DACS 2.4. If dates for the materials described are unknown, enter ‘undated’ as outlined in DACS 2.4. | 1980-1992 | N |
-| Type | Enter the type of normalized date information. If a single date is entered, choose Single. If the date is a range, choose Inclusive Dates. |  | N |
-| Begin and end | Enter normalized date(s), formatted as YYYY-MM-DD or YYYY-MM or YYYY. If a single date is entered in expression, enter the normalized date only in the begin field. If dates for the materials described are unknown, leave these fields blank. | 1992 | N |
-| Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
+This sub-record indicates the dates in which the associated name was used for the agent. It is particularly useful for tracking when organizations change their names over time. Multiple dates of name use sub-records can be added per name. Complete the fields as for any other [dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 
 
 ### Contact details sub-record
