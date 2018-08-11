@@ -4,7 +4,7 @@ The following are sub-records within the Accession Record
 - [Basic information sub-record](#basic-information-sub-record)
 - [Dates sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 - [Extents sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
-- [Agent links sub-record](#agent-links-sub-record)
+- [Agent links sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records)
 - [Related resources sub-record](#related-resources-sub-record)
 - [Subjects sub-record](#subjects-sub-record)
 - [Instances sub-record](#instances-sub-record)
@@ -46,15 +46,6 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Use restrictions note: [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. | Y |
 
 ## Agent links sub-record
-Agent records must be entered for both the agent(s) that created the materials in the accession and the agent(s) that donated or transferred the materials to Special Collections. Agents that are the subject of an accession are also required, if the agents are different than the creator.
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Role | Agent records must be entered for both the agent that created the record and the agent that donated or transferred the materials to Special Collections. Agents that created the materials in the accession should be given the designation 'Creator'. Agents that donated or transferred materials to Special Collections should be given the designation 'Source'. Agents that are the subject of the materials should be given the designation 'Agent'. | | N |
-| Relator | The relator term specifies the role the agent has played in relation to the materials. This field should only be used for certain roles. See the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records) for occasions when this field should be used and what terms are allowed. | 'Interviewee' for an oral history narrator | N |
-| Agents: [DACS 2.6](https://www2.archivists.org/standards/DACS/part_I/chapter_2/6_name_of_creators) | Enter the agent associated with the designated role of creator or source. If the agent already exists in ArchivesSpace, type the agent’s name into the box and the field will autocomplete or choose to Browse to select an agent using the browse function. If the agent doesn’t exist, follow instructions for creating an agent in the section on [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records). | | Y, if subject |
-
-![accession-agent-links](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/accession-agent-links.png)
 
 ## Related resources sub-record
 This section is used to link the accession to one or more related, _existing_ resource records. When spawning a resource record from the accession record, the related resource will be automatically entered.
