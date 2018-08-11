@@ -1,3 +1,5 @@
+Information in an accession record can be transferred into two types of records. It can be spawned into additional accession records to reflect hierarchical or sibling relationships. It can also be spawned into a new resource record. Edits to the spawned records -- resource and accessions -- do not change the original accession record from which it came. Only the first accession record can be spawned to the resource record. Data from subsequent accession records will need to manually added to the associated resource record.
+
 # Page Table of Contents
 [Create](#create)
 
