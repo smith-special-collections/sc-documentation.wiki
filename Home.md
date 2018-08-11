@@ -6,4 +6,4 @@ The pages under "Description Guidelines and Requirements" are the beginning of t
 
 The "Accessioning Manual" section does the same for workflows and procedures around the accessioning process, which uses both ArchivesSpace and descriptive guidelines.
 
-All of these pages are subject to change as we learn new things, so printing them for reference is probably not a great idea. Sorry.
+All of these pages are subject to change as we learn new things, so printing them for reference is probably not a great idea.
