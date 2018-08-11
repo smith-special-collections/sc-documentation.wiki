@@ -1,4 +1,13 @@
-This section is a direct port of the documentation Jasmine has been creating and sharing in Google Drive as part of our implementation of ArchivesSpace.
+This Smith College Special Collections ArchivesSpace manual was started in 2017 by Jasmine Jones to support staff training during our ArchivesSpace implementation. It is supplemental to the official [ArchivesSpace user manual](https://docs.archivesspace.org/), and may not be up-to-date with the latest feature releases.
+
+This manual contains two types of information:
+* Information about different record types, record fields, and sub-records (for example, where in ArchivesSpace to put scope and contents notes)
+* Information about how to create and manage records (for example, how to create a resource record)
+
+Information about descriptive practices that are independent of platform (for example, what to put in a scope and content note) can be found in the [Description Content Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Content-Guidelines) section.
+
+Local requirements for specific types of description, such as accession records and minimal description can be found in the [Description Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Requirements) section.  
+
 
 * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
   * [Accession record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Creation-and-Management)
