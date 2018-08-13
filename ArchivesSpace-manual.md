@@ -1,36 +1,9 @@
-This Smith College Special Collections ArchivesSpace manual was started in 2017 by Jasmine Jones to support staff training during our ArchivesSpace implementation. It is supplemental to the official [ArchivesSpace user manual](https://docs.archivesspace.org/), which contains step-by-step instructions for accomplishing tasks using ArchivesSpace. Instead, this manual defines Smith College Special Collections' local practices for using ArchivesSpace.
+This Smith College Special Collections ArchivesSpace manual was started in 2017 by Jasmine Jones to support staff training during our ArchivesSpace implementation. Users will now need to supplement it with to the official [ArchivesSpace user manual](https://docs.archivesspace.org/), which contains step-by-step instructions for accomplishing tasks using ArchivesSpace which were originally duplicated in this manual as well. 
+
+Instead of attempting to maintain local versions of instructions that change as ArchivesSpace is developed but which do not vary significantly from the official versions, this manual is now used to defines Smith College Special Collections' local practices for using ArchivesSpace, and to fill in gaps left by the official ArchivesSpace user manual.
 
 Information about descriptive practices that are independent of platform (for example, what to put in a scope and content note) can be found in the [Description Content Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Content-Guidelines) section.
 
 Local requirements for specific types of description, such as accession records and minimal description can be found in the [Description Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Requirements) section.  
 
-The Smith College Special Collections local ArchivesSpace manual includes the following sections:
-* [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
-* [Agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records)
-* Assessment records
-* [Classification records](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
-* [Container instance sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-instance-sub-records)
-* [Container profiles](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profiles)
-* [Dates sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
-* [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
-  * [Digital object record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Object-Record-Creation-and-Management)
-  * [Digital object record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
-* [Location records](https://github.com/smith-special-collections/sc-documentation/wiki/Location-records)
-  * [Location record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Location-Record-Creation-and-Management)
-  * [Location record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Location-records)
-* [Repository records](https://github.com/smith-special-collections/sc-documentation/wiki/Repository-Records)
-  * [Repository record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Repository-Record-Creation-and-Management)
-  * [Repository record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Repository-Record-Fields)
-* [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
-  * [Spawning a resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Spawning-a-Resource-Record)
-  * [Resource record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Creation-and-Management)
-  * [Multilevel resource record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Multilevel-resource-record-creation-and-management)
-  * [Resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
-* [Roles and permissions](https://github.com/smith-special-collections/sc-documentation/wiki/Roles-and-permissions)
-* [Browse and search](https://github.com/smith-special-collections/sc-documentation/wiki/Browse-and-Search)
-* [Staff interface](https://github.com/smith-special-collections/sc-documentation/wiki/Staff-interface)
-  * [Navigating a record template](https://github.com/smith-special-collections/sc-documentation/wiki/Navigating-a-record-template)
-* [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
-  * [Subject record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-Record-Creation-and-Management)
-  * [Subject record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-Record-Fields)
-* [Top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Top-Containers)
+Please use the sidebar to navigate to the the various sections in this manual.
