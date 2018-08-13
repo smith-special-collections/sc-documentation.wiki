@@ -68,7 +68,7 @@ This section is used to link the accession to subject records that describe and 
 ## Instances sub-record
 
 ### Container instance
-The container instance sub-record links the accession record to information about the accession's physical containers and their locations. 
+The container instance sub-record links the accession record to information about the accession's physical containers and their locations.
 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
@@ -92,16 +92,16 @@ This section is used to link the accession to an existing College Archives class
 
 
 ## Deaccession sub-record
-This section is mandatory when previously-accessioned material is [deaccessioned](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions) or destroyed in compliance with college records retention policies. 
+This section is mandatory when previously-accessioned material is [deaccessioned](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions) or destroyed in compliance with college records retention policies.
 
 | Field | Description | Instructions on Use | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Portion | Options are "Whole" or "Part" | Use “whole” if the entire accession is being deaccessioned at this time. Use “part” if anything less than the entire accession is being deaccessioned at this time. If an entire accession is deaccessioned at more than one time (e.g., part returned to the donor immediately, part destroyed 20 years later), there should be one “part” deaccession record for each action. | N |
 | Description | | Describe the materials being deaccessioned with sufficient specificity so that it is clear what has been removed from the repository | Y |
 | Reason | | Describe the reason the materials are being deaccessioned **and** the reason the disposition method being used was chosen (e.g., in accordance with deed of gift) | N |
-| Disposition | | Transfer (must include where it was transferred to), Disposal (non-secure), Destruction (secure/shredding) | N | 
-| [Date sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#dates-sub-record) | | Must be a single date, the date on which the disposition was carried out | N |
-| [Extent sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#extents-sub-record) | | Record the extent of the materials deaccessioned | N |
+| Disposition | | Transfer (must include where it was transferred to), Disposal (non-secure), Destruction (secure/shredding) | N |
+| [Date sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records#dates-sub-record) | | Must be a single date, the date on which the disposition was carried out | N |
+| [Extent sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record) | | Record the extent of the materials deaccessioned | N |
 
 
 
@@ -121,7 +121,7 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 
 ## Event sub-record
 
-Events can be added to document digital preservation events, e.g. when content is migrated from physical media; or a website is captured.  See also instructions for describing archived websites 
+Events can be added to document digital preservation events, e.g. when content is migrated from physical media; or a website is captured.  See also instructions for describing archived websites
 
 * Click Add Event in upper right corner of accession record
 
@@ -129,9 +129,9 @@ Events can be added to document digital preservation events, e.g. when content i
 
 * Fill in the Event record fields.  The table below shows fields specific for a Migration event.
 
-| Field | Description | Example | 
-| ------------- | ------------- | ------------- | 
-| Type | Select "Migration" | | 
+| Field | Description | Example |
+| ------------- | ------------- | ------------- |
+| Type | Select "Migration" | |
 | Outcome | Select from list: Pass, Fail, etc. | Pass|
 | Outcome note|Enter general description of the event.  |Content successfully migrated from flash drive to storage server|
 |**Event Date/Time** | ||
@@ -149,4 +149,4 @@ Events can be added to document digital preservation events, e.g. when content i
 
 ***
 
-*PUI = Public User Interface. 
+*PUI = Public User Interface.

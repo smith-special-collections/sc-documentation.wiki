@@ -30,8 +30,8 @@ All of the following steps must be completed in order for an accession of archiv
      * [Access Restrictions note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
      * Use Restrictions checkbox checked if applicable
      * [Use Restrictions note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
-     * [Creation Date](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#dates-sub-record)
-     * [Extents sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Fields#extents-sub-record) 
+     * [Creation Date](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records#dates-sub-record)
+     * [Extents sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record) 
      * Agent: Source
      * Agent: Creator
      * Agent: Subject (if applicable)

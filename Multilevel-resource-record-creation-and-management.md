@@ -61,7 +61,7 @@ The following fields are mandatory in a component record. However, keep in mind 
 | Publish | Check this box if this component record is ready for publication. This can be checked at any time. | |  |
 
 
-The mandatory [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) in the dates, extents, agent links, and instances sub-records are also mandatory in the component record, unless the description is provided at a higher level. A scope and content note is mandatory when describing larger units of aggregation, such as with components with a series, subseries, or subgroup designation. The scope and content note is not required at the file or item level.
+The mandatory [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records/_edit) in the dates, extents, agent links, and instances sub-records are also mandatory in the component record, unless the description is provided at a higher level. A scope and content note is mandatory when describing larger units of aggregation, such as with components with a series, subseries, or subgroup designation. The scope and content note is not required at the file or item level.
 
 Description in other notes or subrecords should be provided only when:
 
@@ -84,7 +84,7 @@ Also required is identification of the whole-part relationship of each level to 
 
 ![resource-tree-toolbar](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/resource-tree-toolbar.png)
 
-3. A blank component record will be loaded. Enter description in the mandatory fields, as is outlined above, and other fields, as guided on the [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Record-Fields/_edit) page.
+3. A blank component record will be loaded. Enter description in the mandatory fields, as is outlined above, and other fields, as guided on the [resource record fields](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records/_edit) page.
 
 ![component-new-archival-object](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/component-new-archival-object.png)
 
