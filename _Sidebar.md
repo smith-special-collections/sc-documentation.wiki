@@ -11,6 +11,7 @@
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Extents sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
   * [Location records](https://github.com/smith-special-collections/sc-documentation/wiki/Location-records)
+  * [Multi-level resource description in AS](https://github.com/smith-special-collections/sc-documentation/wiki/Multilevel-resource-record-creation-and-management)
   * [Repository records](https://github.com/smith-special-collections/sc-documentation/wiki/Repository-Records)
   * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
   * [Rights statement sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Rights-statements-sub-record)
