@@ -1,4 +1,4 @@
-* [Inactive users](#inactive users)
+* [Inactive users](#inactive-users)
 * [Code: repository-managers](#code-repository-managers)
 * [Code: transfer-contents](#code-transfer-contents)
 * [Code: transfer-major-records](#code-transfer-major-records)
