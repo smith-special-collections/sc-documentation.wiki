@@ -12,7 +12,7 @@ Once staff are trained on and comfortable with this process, it should take less
 
 Update your local copy of the [GitHub finding aids repo](https://github.com/smith-special-collections/smith-sc-eads) before starting this process.
 
-In GitHub desktop, make sure your "Current Repository" is "smith-sc-eads" and then click on "Fetch Origin."
+In GitHub desktop, make sure your "Current Repository" is "smith-sc-eads" and then click on "Pull Origin."
 
 ### Step 1: Export EAD
 While in Edit mode for a collection-level resource record in ArchivesSpace, click on "Export" then mouse down to highlight "Download EAD" and options will appear. Uncheck and check boxes so that *only* "Include DAO tags" and "Use numbered <c> tags" are checked, then click on "Download EAD." 
