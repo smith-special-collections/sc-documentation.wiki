@@ -1,3 +1,4 @@
+* [Inactive users](#inactive users)
 * [Code: repository-managers](#code-repository-managers)
 * [Code: transfer-contents](#code-transfer-contents)
 * [Code: transfer-major-records](#code-transfer-major-records)
@@ -21,6 +22,11 @@
 
 ***
 
+# Inactive users
+Roles: None. When a user is no longer actively working with ArchivesSpace, move them to this group in order to retain information about their past actions while removing their ability to make changes.
+
+Permissions:
+* None
 
 # Code: repository-managers
 Roles: Manage a repository (manage locations, user groups, department codes, user access)
