@@ -51,6 +51,6 @@ When processing collections, and in some cases at the point of accessioning,  mo
 
 *PUI = public user interface
 
-Do not publish file versions for preservation files or any other content that should not appear in the online finding aid.
+Do not publish digital object records if object lives only on the storage server; or any content that should not appear in the online finding aid.
 
 **Note**: currently, when exporting EAD files, ArchivesSpace includes both published and unpublished file versions that are in the same digital object record. You must therefore edit the ead file after exporting to delete any file versions that you do not want to appear in the finding aid.
