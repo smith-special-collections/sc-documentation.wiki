@@ -64,5 +64,5 @@
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
 * [Digital Production](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Production)
-  * Digital reproduction workflow: in-house
+  * [Digital reproduction workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Reproduction-Workflow-:-In-house)
 
