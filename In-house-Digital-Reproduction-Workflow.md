@@ -70,20 +70,10 @@ A visualization of the in-house digital reproduction workflow may be found here 
 |3. Files are deleted from LibStaging||
 |4. Trello card is moved to “Completed”|
 
-
-## Instructions {link to separate pages}
+### Detailed instructions {add link to these pages}
 
 * Order preparation
 * Invoicing and delivery
 * General Trello guidelines
 
-
-## Additional resources {add links}
-
-* Outsourced Digital Reproduction workflow 
-* Workflow for Born-Digital Orders
-* West Street-Digital Studio Workflow (for tracking boxes shipped)
-* Digital Reproduction instructions and Quality Control for scanned or photo captured materials
-* Digital File-naming convention
-* Asset Storage: locations and roles
 
