@@ -1,4 +1,4 @@
-## SCOPE
+## Scope
 This workflow applies to the reproduction of special collections materials in any format that can be digitized in-house. The following reproduction services can be provided in-house:
 * Scanning or overhead photography of manuscript and archival materials, rare books, and photographic materials
 * Some AV media formats:  VHS tapes, miniDV tapes, audio cassettes, DVDs, audio CDs, LP records (12” only)
@@ -7,11 +7,12 @@ Other formats must be outsourced to a vendor.  Mass digitization projects may al
 
 A visualization of the in-house digital reproduction workflow may be found here [update and add link]. 
 
-## WORKFLOW OVERVIEW
+## Workflow Overview
 
-## ORDER RECEIVED AND PREPARED 
+### ORDER RECEIVED AND PREPARED 
 (for detailed instructions, see Order Prep Instructions below)
 | Activity  | Who | 
+| ------------- | ------------- |
 | An order is received via email, phone or an in-house request by a patron in the Reading Room using an order form. Orders may also be submitted by staff, for the collection. | Patron
 Staff request | 
 |For In-house orders, the order is reviewed for accuracy: flagged materials are checked against the order form. | Reference staff (for in-house researcher)
@@ -28,14 +29,43 @@ Research Services Archivist  (for distance orders)
 |Boxes are prepped and sent to Digital Studio following the West St-Digital Studio workflow.||
 |Trello card is moved to “Digital Production” (Digital Production staff and Administrative Assistant receive alerts).||
 
-INVOICING 
+### INVOICING 
 (for detailed instructions, see Preparation of Invoice and Contract below
 | Activity  | Who | 
+| ------------- | ------------- |
 |An invoice is prepared and sent to the patron. |Administrative Assistant|
 |Once sent, the “Send Invoice” task is checked off on the Trello card.
   _Note:  As of July 1, 2018 Invoicing is required for digital reproduction only, there is no charge for items that are already digital._ ||
 
-DIGITAL PRODUCTION
-|||
+### DIGITAL PRODUCTION
+| Activity  | Who | 
+| ------------- | ------------- |
+|1. Digital production is completed. |Digital Production staff|
+|2. Filenames are assigned to the assets to match those listed in the scanning form  (see [Special Collections Filenaming Convention] (https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit)||
+|3. Derivatives are created for all audiovisual files. Derivatives are created for still images only if requested by patron. ||
+|4. DPI of digitized items, and any additional notes regarding the assets are recorded in the blue fields of the Scanning Order Form.||
+|5. The Digital file location should be entered on the form if different from the standard (for example, in a special project folder in LibStaging) ||
+|6. Assets are saved to a local drive for quality control. ||
+|7. The Trello card is moved  to “Asset QC and LibStaging Ingest” (Library Technology Services Specialist is alerted) 1. Quality control is completed for the digital assets. |Library Technology Services Specialist|
+|2. Assets are uploaded to LibStaging in a folder, named for the order number and patron requesting the items (to match the title on Trello card), example:  \2341_Santino||
+|3. After ingest, the order card is moved to “Digital Production Completed” (Administrative Assistant is alerted)||
+ ###ASSET DELIVERY
+| Activity  | Who | 
+| ------------- | ------------- |
+|1. Trello card is moved to “Order Delivery”||
+|2. Administrative Assistant confirms whether invoice has been paid. If so,||
+|3. A Use letter or permission contract is prepared||
+|4. Digital asset(s) are uploaded to Google Drive or Dropbox for delivery, along with use letter or contract..||
+|5. Trello card is moved to “Remove from Dropbox”||
+|6. Assets are removed from Dropbox/Drive after 1 month (unless extension has been requested by patron).||
+|7. Trello card is moved to “Ingest to LibPres” (Digital Preservation Archivist is alerted) 
+###PRESERVATION
+| Activity  | Who | 
+| ------------- | ------------- |
+|1. Preservation files are backed up to LibPres.  Access files (for AV) are backed up to LibAccess.| Digital Preservation Archivist|
+|2. Database is updated with final location and preservation actions. If appropriate, technical metadata may be imported from scanning form.||
+|3. Files are deleted from LibStaging||
+|4. Trello card is moved to “Completed”|
+
 
 
