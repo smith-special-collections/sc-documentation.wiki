@@ -9,12 +9,11 @@ A visualization of the in-house digital reproduction workflow may be found here 
 
 ## WORKFLOW OVERVIEW
 
+## ORDER RECEIVED AND PREPARED 
+(for detailed instructions, see Order Prep Instructions below)
 | Activity  | Who | 
-| ------------------------------------ | ------------- | 
-| ORDER RECEIVED AND PREPARED (for detailed instructions, see Order Prep Instructions below) | |
 | An order is received via email, phone or an in-house request by a patron in the Reading Room using an order form. Orders may also be submitted by staff, for the collection. | Patron
 Staff request | 
-| ------------- | ------------- | 
 |For In-house orders, the order is reviewed for accuracy: flagged materials are checked against the order form. | Reference staff (for in-house researcher)
 Research Services Archivist  (for distance orders)
 (other staff may sometimes do all or some of these steps)|
@@ -28,6 +27,15 @@ Research Services Archivist  (for distance orders)
 |A Scanning Order Form is created in Google Drive and attached to Trello card.||
 |Boxes are prepped and sent to Digital Studio following the West St-Digital Studio workflow.||
 |Trello card is moved to “Digital Production” (Digital Production staff and Administrative Assistant receive alerts).||
+
+INVOICING 
+(for detailed instructions, see Preparation of Invoice and Contract below
+| Activity  | Who | 
+|An invoice is prepared and sent to the patron. |Administrative Assistant|
+|Once sent, the “Send Invoice” task is checked off on the Trello card.
+  _Note:  As of July 1, 2018 Invoicing is required for digital reproduction only, there is no charge for items that are already digital._ ||
+
+DIGITAL PRODUCTION
 |||
 
 
