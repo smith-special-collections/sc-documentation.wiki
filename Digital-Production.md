@@ -1,0 +1,23 @@
+## Digital Production
+
+* In-house digital reproduction workflow
+
+### Instructions for in-house digital reproduction:
+  * Order preparation
+  * Invoicing and delivery
+  * Digital reproduction
+  * Digital File-naming convention
+
+* Born-digital orders: Workflow
+
+* West Street-Digital Studio Workflow (tracking materials sent)
+
+* Outsourced Digital Reproduction workflow
+  * RFP template
+
+### Additional Resources
+
+* General Trello guidelines
+
+* Asset Storage: locations and roles
+
