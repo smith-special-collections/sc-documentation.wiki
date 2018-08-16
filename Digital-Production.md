@@ -1,4 +1,4 @@
-## Digital Production
+This section includes workflows and specific instructions for digital production procedures.
 
 * In-house digital reproduction workflow
 
