@@ -15,9 +15,7 @@ A visualization of the in-house digital reproduction workflow may be found here 
 | Activity  | Who | 
 | ------------- | ------------- |
 | 1. An order is received via email, phone or an in-house request by a patron in the Reading Room using an order form. Orders may also be submitted by staff, for the collection. | Patron, Staff request |
-|2. For In-house orders: the order is reviewed for accuracy: flagged materials are checked against the order form. |Reference staff (for in-house researcher)
-Research Services Archivist  (for distance orders)
-Other staff may sometimes do all or some of these steps|
+|2. For In-house orders: the order is reviewed for accuracy: flagged materials are checked against the order form. |Reference staff (for in-house researcher)`/br`Research Services Archivist  (for distance orders), Other staff may sometimes do all or some of these steps|
 |3. For distance orders: materials are pulled and requested items are flagged (note: items should not be pulled from their boxes but flagged in place; the whole box is sent to Digital Production).||
 |4. A determination is made re: whether materials can be digitized in-house or need to be outsourced to a vendor.  If the latter,  see Outsourced Digital Reproduction workflow (draft).||
 |5. An order form is created in the InMagic Orders Database.||
