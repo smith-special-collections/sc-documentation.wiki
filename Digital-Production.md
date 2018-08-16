@@ -11,16 +11,15 @@ This section includes workflows and specific instructions for digital production
 * Outsourced Digital Reproduction workflow
   * RFP template
 
-### Instructions:
+### INSTRUCTIONS
 
   * Order preparation
   * Invoicing and delivery
   * Digital reproduction
   * Digital File-naming convention
-  * Trello guidelines
 
-### Additional Resources
+### ADDITIONAL RESOURCES
 
-* General 
+* General Trello guidelines
 * Asset Storage: locations and roles
 
