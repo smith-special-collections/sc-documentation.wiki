@@ -1,6 +1,6 @@
 This section includes workflows and specific instructions for digital production procedures.
 
-* In-house digital reproduction workflow
+* [In-house digital reproduction workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Reproduction-Workflow-:-In-house)
 
 ### Instructions for in-house digital reproduction:
   * Order preparation
