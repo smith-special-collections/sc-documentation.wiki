@@ -1,12 +1,8 @@
 This section includes workflows and specific instructions for digital production procedures.
 
-* [In-house digital reproduction workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Reproduction-Workflow-:-In-house)
+### WORKFLOWS
 
-### Instructions for in-house digital reproduction:
-  * Order preparation
-  * Invoicing and delivery
-  * Digital reproduction
-  * Digital File-naming convention
+* [In-house digital reproduction workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Reproduction-Workflow-:-In-house)
 
 * Born-digital orders: Workflow
 
@@ -15,9 +11,16 @@ This section includes workflows and specific instructions for digital production
 * Outsourced Digital Reproduction workflow
   * RFP template
 
+### Instructions:
+
+  * Order preparation
+  * Invoicing and delivery
+  * Digital reproduction
+  * Digital File-naming convention
+  * Trello guidelines
+
 ### Additional Resources
 
-* General Trello guidelines
-
+* General 
 * Asset Storage: locations and roles
 
