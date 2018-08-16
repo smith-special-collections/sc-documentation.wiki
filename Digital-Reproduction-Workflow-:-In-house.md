@@ -9,12 +9,10 @@ A visualization of the in-house digital reproduction workflow may be found here 
 
 ## Workflow Overview
 
-### ORDER RECEIVED AND PREPARED 
-(for detailed instructions, see Order Prep Instructions below)
+### ORDER RECEIVED AND PREPARED (for detailed instructions, see Order Prep Instructions below)
 | Activity  | Who | 
 | ------------- | ------------- |
-| An order is received via email, phone or an in-house request by a patron in the Reading Room using an order form. Orders may also be submitted by staff, for the collection. | Patron
-Staff request | 
+| An order is received via email, phone or an in-house request by a patron in the Reading Room using an order form. Orders may also be submitted by staff, for the collection. | Patron, Staff request | 
 |For In-house orders, the order is reviewed for accuracy: flagged materials are checked against the order form. | Reference staff (for in-house researcher)
 Research Services Archivist  (for distance orders)
 (other staff may sometimes do all or some of these steps)|
