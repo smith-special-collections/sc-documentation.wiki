@@ -10,16 +10,13 @@ A visualization of the in-house digital reproduction workflow may be found here 
 ## Workflow Overview
 
 ### ORDER RECEIVED AND PREPARED
-  (for detailed instructions, see Order Prep Instructions below)
+  (for detailed instructions, see [Order Prep Instructions] (add link)
 
 | Activity  | Who | 
 | ------------- | ------------- |
 | 1. An order is received via email, phone or an in-house request by a patron in the Reading Room using an order form. Orders may also be submitted by staff, for the collection. | Patron, Staff request | 
-|2. For In-house orders, the order is reviewed for accuracy: flagged materials are checked against the order form. | Reference staff (for in-house researcher)
-Research Services Archivist  (for distance orders)
-(other staff may sometimes do all or some of these steps)|
-|3. For distance orders, materials are pulled and requested items are flagged. 
-(Note: items should not be pulled from their boxes but flagged in place; the whole box is sent to Digital Production).||
+|2. For In-house orders: the order is reviewed for accuracy: flagged materials are checked against the order form. | Reference staff (for in-house researcher), Research Services Archivist  (for distance orders), (other staff may sometimes do all or some of these steps)|
+|3. For distance orders: materials are pulled and requested items are flagged (note: items should not be pulled from their boxes but flagged in place; the whole box is sent to Digital Production).||
 |4. A determination is made re: whether materials can be digitized in-house or need to be outsourced to a vendor.  If the latter,  see Outsourced Digital Reproduction workflow (draft).||
 |5. An order form is created in the InMagic Orders Database.||
 |6. A Trello card is created in the In-house Digital Reproduction Trello board.||
@@ -30,7 +27,7 @@ Research Services Archivist  (for distance orders)
 |11. Trello card is moved to “Digital Production” (Digital Production staff and Administrative Assistant receive alerts).||
 
 ### INVOICING 
-(for detailed instructions, see Preparation of Invoice and Contract below)
+(for detailed instructions, see [Preparation of Invoice and Contract](add link)
 
 | Activity  | Who | 
 | ------------- | ------------- |
@@ -53,19 +50,19 @@ Research Services Archivist  (for distance orders)
 |9. Assets are uploaded to LibStaging in a folder, named for the order number and patron requesting the items (to match the title on Trello card), example:  \2341_Santino||
 |10. After ingest, the order card is moved to “Digital Production Completed” (Administrative Assistant is alerted)||
 
- ###ASSET DELIVERY
+ ### ASSET DELIVERY
 
 | Activity  | Who | 
 | ------------- | ------------- |
-|1. Trello card is moved to “Order Delivery”||
+|1. Trello card is moved to “Order Delivery”|Administrative Assistant|
 |2. Administrative Assistant confirms whether invoice has been paid. If so,||
 |3. A Use letter or permission contract is prepared||
-|4. Digital asset(s) are uploaded to Google Drive or Dropbox for delivery, along with use letter or contract..||
+|4. Digital asset(s) are uploaded to Google Drive or Dropbox for delivery, along with use letter or contract.||
 |5. Trello card is moved to “Remove from Dropbox”||
 |6. Assets are removed from Dropbox/Drive after 1 month (unless extension has been requested by patron).||
 |7. Trello card is moved to “Ingest to LibPres” (Digital Preservation Archivist is alerted) |
 
-###PRESERVATION
+### PRESERVATION
 | Activity  | Who | 
 | ------------- | ------------- |
 |1. Preservation files are backed up to LibPres.  Access files (for AV) are backed up to LibAccess.| Digital Preservation Archivist|
@@ -74,4 +71,19 @@ Research Services Archivist  (for distance orders)
 |4. Trello card is moved to “Completed”|
 
 
+## Instructions {link to separate pages}
+
+* Order preparation
+* Invoicing and delivery
+* General Trello guidelines
+
+
+## Additional resources {add links}
+
+* Outsourced Digital Reproduction workflow 
+* Workflow for Born-Digital Orders
+* West Street-Digital Studio Workflow (for tracking boxes shipped)
+* Digital Reproduction instructions and Quality Control for scanned or photo captured materials
+* Digital File-naming convention
+* Asset Storage: locations and roles
 
