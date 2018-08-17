@@ -50,6 +50,7 @@
   * [Undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
   * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * [Publishing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)
+  * [Updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid)
   * [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
   * [3CDL Resources](https://docs.google.com/document/d/1Ebmyby8zuLYqE3kfUmIkN-4K0_bwVcFXeTESibmIjSU/edit?usp=sharing)
