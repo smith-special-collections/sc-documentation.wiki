@@ -1,11 +1,12 @@
 The first time an EAD finding aid is exported from ArchivesSpace since its import, a number of things will need to be updated and changed at the collection-level to ensure that it will publish correctly on Asteria, and also so that it uses current boilerplate language.
 
-A non-exhaustive list of the fields that are likely to require updating include:
+A non-exhaustive list of the fields that are likely to require updating and other things to check include:
 * Dates of creation
 * Extents
 * [Finding aid title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
 * [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
 * Agent links (donor, subject, and/or creator)
+* Make sure all agents are published or they won't export
 * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
 * Language of Materials note can be deleted, and replaced with the "Language" dropdown in the Basic Information area if the materials are in a single language.
 * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
