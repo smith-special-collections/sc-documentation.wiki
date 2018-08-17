@@ -1,6 +1,6 @@
 Purchases of rare book materials that need to be cataloged in the ILS go through the following workflow:
 
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTnqRJTLMrg43FI6nVKAY8sEH3j7mcFmSHOdsilQHvHs-0tdsTtxjc9BORUWY1tEXa2Vt6xDGvZIsdm/pub?w=960&amp;h=720">
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTq3WZBh8h1tZy-mPdPIKwZE0zFe4t2LF800DVf8LdF8MXBmO0jGuWwXINr8z75HsMA-43VEeBJR3eA/pub?w=960&amp;h=720">
 
 Purchases of rare book materials that need to be cataloged in the ILS go through the following workflow:
 
