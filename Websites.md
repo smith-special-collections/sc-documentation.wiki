@@ -5,7 +5,7 @@ Smith Libraries subscribe to [Archive-It](https://www.archive-it.org), a web arc
 Follow the general guidelines for [creating an Accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) in ArchivesSpace, and enter the following information in these fields, in both the accession and resource records: 
 
 | Field | Instructions | Example |
-|----- | ------------- | ------------- | 
+| --- | --- | --- |
 |Title|Title of website as displayed on the website itself. If there is no title, or it is not sufficient then use creator's name followed by "website"  | Mary Mackey website |
 |Accession date |Enter the date of first capture of the website |2017-10-09 |
 |Content description (Scope & content note) | Description should make clear that what is being described is an archived web content, not the live site,  and note whether additional content (subsequent captures) are to be added. |"The archived website of author Mary Mackey (https://marymackey.com/), first captured October 9, 2017. Subsequent captures are scheduled annually. The site includes her blog, "The Writer's Journey" as well as descriptions, news and reviews of her published books, poems; and related resources. The site also includes "A Guide to Women Writers’ Archives.""|
