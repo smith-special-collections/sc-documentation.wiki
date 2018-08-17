@@ -1,5 +1,9 @@
 Purchases of rare book materials that need to be cataloged in the ILS go through the following workflow:
 
+<img src="https://docs.google.com/drawings/d/e/2PACX-1vTnqRJTLMrg43FI6nVKAY8sEH3j7mcFmSHOdsilQHvHs-0tdsTtxjc9BORUWY1tEXa2Vt6xDGvZIsdm/pub?w=960&amp;h=720">
+
+Purchases of rare book materials that need to be cataloged in the ILS go through the following workflow:
+
 * Steward deals with the vendor, who sends the item directly to the steward, along with an invoice.
 * Steward examines the item, and if they approve the purchase, does three things:
    * Forwards the invoice to the Special Collections Administrative Assistant, who does all required data entry in Banner, ensures the vendor is paid in a timely manner, and tracks spending on a spreadsheet
@@ -13,5 +17,3 @@ Purchases of rare book materials that need to be cataloged in the ILS go through
       * Finding, selecting, and attaching a bookplate
    * Shelving the item in its final location
    * Notifying the Steward when the item is cataloged and shelved
-   
-<img src="https://docs.google.com/drawings/d/e/2PACX-1vTnqRJTLMrg43FI6nVKAY8sEH3j7mcFmSHOdsilQHvHs-0tdsTtxjc9BORUWY1tEXa2Vt6xDGvZIsdm/pub?w=960&amp;h=720">
