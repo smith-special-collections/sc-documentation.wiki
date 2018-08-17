@@ -1,4 +1,5 @@
-Purchases of rare book materials that need to be cataloged in the ILS go through the following workflow. 
+Acquisitions of materials in the MRBC, particularly rare book materials, go through the following workflow. Manuscripts and manuscript collections in MRBC receive further processing, which can be found in the sidebar. 
+
 Further information on the accession and cataloging processes can be found in the sidebar.
 
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTq3WZBh8h1tZy-mPdPIKwZE0zFe4t2LF800DVf8LdF8MXBmO0jGuWwXINr8z75HsMA-43VEeBJR3eA/pub?w=960&amp;h=720">
