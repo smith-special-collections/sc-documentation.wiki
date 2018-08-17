@@ -14,5 +14,4 @@ Purchases of rare book materials that need to be cataloged in the ILS go through
    * Shelving the item in its final location
    * Notifying the Steward when the item is cataloged and shelved
    
-![Swimlane diagram of acquisitions workflow for rare book purchases](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/acquisitions-workflow-rare-book-purchases.png)
 <img src="https://docs.google.com/drawings/d/e/2PACX-1vTnqRJTLMrg43FI6nVKAY8sEH3j7mcFmSHOdsilQHvHs-0tdsTtxjc9BORUWY1tEXa2Vt6xDGvZIsdm/pub?w=960&amp;h=720">
