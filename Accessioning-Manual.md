@@ -1,5 +1,0 @@
-The pages under this heading include requirements and guidelines for the accessioning processes, which for this purpose is defined as beginning with the transfer of legal ownership of newly acquired materials to the Smith libraries, and culminates with the libraries having both intellectual and physical/digital control over the materials, as well as online, publicly-accessible description.
-
-At the end of the accessioning process, newly acquired materials are documented, minimally processed, and available for researcher use in accordance with any required restrictions.
-
-These pages are supplemented by the [ArchivesSpace manual](https://docs.archivesspace.org/Default.htm) and [localized instructions for creating metadata in ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records).
