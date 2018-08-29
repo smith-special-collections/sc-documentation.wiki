@@ -4,7 +4,7 @@ Information in an accession record can be transferred into two types of records.
 
 The fields in Accession Records are organized into sub-records. Some of these sub-record types are shared between resource, accession, and digital object records, while some are unique to accession records.
 
-See the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) for a list of which sub-records and fields are mandatory or optional according to local practices. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Any field or sub-record that is not explicitly indicated as "Not Used" below may be added to a resource record.
+See the [Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records/_edit) for a list of which sub-records and fields are mandatory or optional according to local practices. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Any field or sub-record that is not explicitly indicated as "Not Used" below may be added to a resource record.
 
 Mandatory and Optional Sub-Records
 - [Basic information sub-record](#basic-information-sub-record)
