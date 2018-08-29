@@ -2,7 +2,7 @@ This section includes workflows and specific instructions for digital production
 
 ### WORKFLOWS
 
-* [In-house digital reproduction workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Reproduction-Workflow-:-In-house)
+* [In-house digital reproduction workflow](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
 
 **More to be added to this section soon:**
 
