@@ -62,7 +62,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-mapping-tabs](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-mapping-tabs.png)
 
-6. From the tabbed menu, select the Templating tab. Under Load Existing Template, select Twig_Temp_2018_01_19.
+6. From the tabbed menu, select the Templating tab. Under Load Existing Template, select Twig_Temp_2018_08_22.
 
 ![batch-zip-import-templating](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-templating.png)
 
@@ -79,7 +79,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
 | DC | Select "default XSLT". |
-| MODS | Select "Twig_Temp_2018_01_19". |
+| MODS | Select "Twig_Temp_2018_08_22". |
 | OBJ | Select "obj_file". |
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
@@ -91,7 +91,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
 | DC | Select "default XSLT". |
-| MODS | Select "Twig_Temp_2018_01_19". |
+| MODS | Select "Twig_Temp_2018_08_22". |
 | OBJ | Select "obj_file". |
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
@@ -106,7 +106,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
 | DC | Select "default XSLT". |
-| MODS | Select "Twig_Temp_2018_01_19". |
+| MODS | Select "Twig_Temp_2018_08_22". |
 | OBJ | Select "obj_file". |
 | JP | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
