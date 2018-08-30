@@ -96,8 +96,8 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
 | JPG | Select "build using derivative from OBJ". |
-| OCR | For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select  “Do nothing” |
-| HOCR |For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select  “Do nothing”|
+| OCR | For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create”. |
+| HOCR |For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create”. |
 
 ![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
 
