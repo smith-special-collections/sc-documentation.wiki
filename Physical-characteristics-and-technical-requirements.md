@@ -3,3 +3,5 @@ Collections containing AV materials that have not been transferred to digital us
 
 Collections containing born digital content that is not available online through the finding aid should have the following note attached at the Collection and file-level:
 > This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
+
+> The narrator has requested that this interview not be made available online. Please consult with Special Collections staff to request access to this digital content.
