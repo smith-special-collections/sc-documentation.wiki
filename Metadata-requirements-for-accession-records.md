@@ -31,4 +31,5 @@ The term "Accessioning Archivist" below is used to refer to the archivist who is
 | Related Accessions | Accessioning Archivist | Mandatory if applicable | | 
 | Instances | Accessioning Archivist | Mandatory for all top-level containers for non-digital accessions or portions | This should be entered as soon as possible in the process so that locations during accessioning can be tracked |
 | Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions | |
+| Event | Digital Preservation Archivist | Mandatory for digital accessions received on media | |
 | **Classification** | **Collection Steward** | **Mandatory** | **Used for CA materials only** |
