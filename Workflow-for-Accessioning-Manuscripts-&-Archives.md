@@ -7,12 +7,12 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 2. Before Special Collections takes possession of any newly acquired materials, whether physical or digital, the collection steward must have a completed deed of gift (if donation), transmittal form (for Smith College records), or receipt for sale (if purchase). Exceptions may be made in the very rare cases where property is effectively abandoned with us by an anonymous person and the collection steward wishes to add it to the collection. Whenever a source can be identified, though, a deed of gift should be sought.
 
 3. Once this documentation of ownership is in hand, the collection steward
-* creates a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) that documents information they are in a privileged position to know
-* creates a Trello card, which may be in the "initial intake by steward" column during this period
+    * creates a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) that documents information they are in a privileged position to know
+    * creates a Trello card, which may be in the "initial intake by steward" column during this period
 
-4. The collection steward coordinates the delivery of physical materials to the accessioning archivist and/or of digital materials to the digital preservation archivist. Accessions that are mixed physical and digital media should go first to the accessioning archivist.
-* there is a designated shelf in the Young basement for this purpose for small amounts of material that come directly to the steward
-* Stewards notify the accessioning archivist of materials on this shelf by moving the Trello card to "In the West Street Queue" and adding a note on the card about location
+4. The collection steward coordinates the delivery of physical materials to the accessioning archivist and/or of digital materials to the digital preservation archivist. Accessions that are mixed physical and digital media should go first to the accessioning archivist (see [Workflow for computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)).
+    * there is a designated shelf in the Young basement for this purpose for small amounts of material that come directly to the steward
+    * Stewards notify the accessioning archivist of materials on this shelf by moving the Trello card to "In the West Street Queue" and adding a note on the card about location
 
 5. The accessioning archivist or digital preservation archivist is responsible for the completion of all activities on the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist), some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the Trello card is moved to the "In progress with Accessioning Archivist," "In progress with Digital Preservation Archivist" or "In progress with Student Assistant" column.
 
