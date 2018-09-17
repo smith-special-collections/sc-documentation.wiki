@@ -1,7 +1,7 @@
 All of the following steps must be completed in order for an accession of archival material to be "done." The Accessioning Archivist or Digital Preservation Archivist is responsible for verifying that all of these have been done, even though completing some steps may have been the responsibility of other team members (stewards, student workers, etc.).
 
 
-* Completed Deed of Gift or Records Transfer form obtained
+* Completed Deed of Gift, Records Transfer form, or sale agreement obtained
 * The materials received have been examined and verified to be what the collection steward expected
 * The materials in the accession have received appropriate, but usually minimal, physical processing such as:
      * Examining the materials for mold, pests, digital viruses, malware, or other similar things that could endanger existing collection materials if they were collocated, and segregating contaminated materials
