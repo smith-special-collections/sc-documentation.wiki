@@ -14,7 +14,7 @@ The term "Accessioning Archivist" below is used to refer to the archivist who is
 | Accession Date  | Accessioning Archivist  | Mandatory  | ArchivesSpace will not allow the Collection Steward to save a new accession record without entering something in this field. However, it is the Accessioning Archivist's responsibility to ensure this field is updated with an accurate accession date.   |  
 | Content Description | Accessioning Archivist | Mandatory | follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
 | Condition Description | Accessioning Archivist | Mandatory if there are any condition issues | If a problem is noted in a condition description note, an [assessment record](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records) with a Conservation Issue sub-record must also be created |
-| Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection or location | 
+| Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection or organizational location | 
 | **Provenance** | **Collection Steward** | **Required**| |
 | **Retention Rule** | **Collection Steward** | **Mandatory for records of Smith College covered by the records retention policy, strongly encouraged for all others** | |
 | **Acquisition Type** | **Collection Steward** | **Mandatory** | |
