@@ -23,7 +23,7 @@ The term "Accessioning Archivist" below is used to refer to the archivist who is
 | Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory for gifts and purchases from archival creators | Note whether the creator/donor retained copyright, applied a CC license, etc. in the terms of the deed of gift. It may be expedient to enter [conditions governing use language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use) here so that it can be copied directly into the relevant resource record |
 | Creation Dates | Accessioning Archivist | Mandatory | |
 | Extent | Accessioning Archivist | Mandatory | |
-| **Agent: Source** | **Collection Steward** | **Mandatory** | |
+| **Agent: Source** | **Collection Steward** | **Mandatory** | Should include role and contact information |
 | Agent: Creator | Accessioning Archivist | Mandatory | |
 | Agent: Subject | Accessioning Archivist | Mandatory if applicable | |
 | Subjects | Accessioning Archivist | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
