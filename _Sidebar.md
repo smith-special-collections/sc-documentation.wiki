@@ -45,7 +45,7 @@
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
   * [Documenting Deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
-  * [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records)
+  * [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records)
   * [Workflow for Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
