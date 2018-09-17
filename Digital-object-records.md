@@ -39,6 +39,8 @@ When processing collections, and in some cases at the point of accessioning,  mo
 
 ## File versions sub-record
 
+Add a file version for each separate storage location and online versions. 
+
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | File URI | Enter an identifier for the digital object that is accessible on the web; or the path of the object in storage. | https://compass.fivecolleges.edu/object/smith:731; or \\{server path}\10_college_history\smith_ca_001_2016A-034 | Y/N |
@@ -53,4 +55,4 @@ When processing collections, and in some cases at the point of accessioning,  mo
 
 Do not publish digital object records if object lives only on the storage server; or any content that should not appear in the online finding aid.
 
-**Note**: currently, when exporting EAD files, ArchivesSpace includes both published and unpublished file versions that are in the same digital object record. You must therefore edit the ead file after exporting to delete any file versions that you do not want to appear in the finding aid.
+**Note**: currently, when exporting EAD files, ArchivesSpace includes both published and unpublished file versions that are in the same digital object record [this has been reported as an issue]. You must therefore enter the public (online) version of the resource as a separate digital object; OR edit the ead file after exporting to delete any file versions that you do not want to appear in the finding aid.
