@@ -74,7 +74,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
    b. For each available field, under each content model section, select the ways that you want to build each datastream. For example:
 
-**Islandora Internet Archive Book Content Model**
+**Islandora Internet Archive Book Content Model and Page Content Model**
 
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
