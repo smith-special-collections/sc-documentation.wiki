@@ -11,6 +11,7 @@ At the time of publishing, top-level resource records (usually collection record
 * Languages and scripts of materials
 * Immediate source of acquisition
 * At least one pre-existing controlled access term (subject heading)
+* Agent links for: creator, source, subject of materials
 * Appropriate genre/form terms if AV materials or electronic records are present
 * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
 * An [Other Finding Aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection's accessions have online container lists
