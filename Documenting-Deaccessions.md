@@ -17,3 +17,5 @@ Once the [deaccession record form](https://docs.google.com/document/d/1t-Y5J3Y_l
       * At the highest aggregation of materials (for instance, if a series of materials were separated, write this at the series level), write a separated materials note explaining the same information.
       * Unpublish all child archival objects of that aggregation.
       * Delete all [instances](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records) for deaccessioned materials.
+
+Note that deaccession sub-records can be attached to either an Accession Record or to a Resource Record. In general, if materials have been available to researchers, regardless of whether they were previously considered "processed" or not, a deaccession record should be attached to the Resource Record and a Separated Materials note should be created. If the materials have never been available to researchers AND they have not been processed in any way (an example of this would be College Archives records that have been stored for a number of years pending destruction), the deaccession sub-record should only be attached to the Accession Record.
