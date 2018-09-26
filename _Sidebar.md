@@ -37,6 +37,7 @@
   * [Processing Note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
   * [Related Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
+  * [Retrospective Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Retrospective-accessions)
   * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
   * [Undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
   * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
