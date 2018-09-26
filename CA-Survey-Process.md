@@ -2,7 +2,7 @@
 * Check for existing finding aid
 * Verify box numbers and content
 * Create resource record if needed
-* Add description and box to resource record
+* Add description and instances to resource record
 * Barcode
 * Fix existing list in resource record if import incorrect
 * Create or update collection level scope and content
