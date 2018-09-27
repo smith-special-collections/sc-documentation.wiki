@@ -2,6 +2,7 @@ The first time an EAD finding aid is exported from ArchivesSpace since its impor
 
 A non-exhaustive list of the collection level fields that are likely to require updating and other things to check include:
 * Basic Information
+  * Check accuracy and formatting of the [identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record)
   * Any text in the Repository Processing Note probably belongs in a different place
 * [Dates of creation](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 * [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
