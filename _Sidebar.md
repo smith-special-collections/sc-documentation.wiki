@@ -68,4 +68,4 @@
 * [Digital Production](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Production)
   * [Digital reproduction workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
 * A2C Project Processes
- * [CA Survey, Phase I Process](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Survey,-Phase-I-Process)
+  * [CA Survey, Phase I Process](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Survey,-Phase-I-Process)
