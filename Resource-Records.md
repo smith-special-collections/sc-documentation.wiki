@@ -41,9 +41,9 @@ The basic information section of an ArchivesSpace resource record allows staff t
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Title: [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) | Enter a devised title that describes/identifies the materials and their creator(s) or collectors. | Frances Hooper papers on Virginia Woolf | Y |
-| Identifier component 1 | The identifier is the abbreviation of the Special Collections collecting unit: CA for College Archives manuscript collections; RG for College archives record groups; MRBC for Mortimer Rare Book Collection; and SSC for Sophia Smith Collection. | **MRBC**-MS-0083; **CA**-MS-0083; **RG**-83.003 | Y |
-| Identifier component 2 | In component 2, enter MS for manuscript collections. For an RG, enter the entirety of the record group number, both before and after the decimal point | MRBC-**MS**-0083; RG-**83.003** | Y |
-| Identifier component 3 | In component 3, enter the next sequential five-digit number for the unique collection identifier for MS collections. This is the collection number. | The 83rd collection in the MRBC: MRBC-MS-**0083** | Y |
+| Identifier component 1 | The identifier is the abbreviation of the Special Collections collecting unit: CA for College Archives; MRBC for Mortimer Rare Book Collection; and SSC for Sophia Smith Collection. | **MRBC**-MS-00083; **CA**-MS-0083 | Y |
+| Identifier component 2 | In component 2, always enter MS.| MRBC-**MS**-0083; CA-**MS**-00083 | Y |
+| Identifier component 3 | In component 3, enter the next sequential five-digit number for the unique collection identifier for MS collections. In the case of CA, if there is an existing Asteria Number, use that number with padded zeros to bring it to 5 digits. If there is no existing Asteria Number, use the next available consecutive number. | The 83rd collection in the MRBC: MRBC-MS-**0083** | Y |
 | Level of description: [DACS levels of description](https://www2.archivists.org/standards/DACS/part_I/chapter_1) | Enter the hierarchical level of the materials being described. | Record Group | Y |
 | Resource type | Enter a categorical description of the resource. | Papers | N |
 | Language | Enter the primary language of the materials being described. | Spanish | N |
