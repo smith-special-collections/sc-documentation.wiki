@@ -52,7 +52,6 @@
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
   * [Publishing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)
   * [Updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid)
-  * [CA Survey Process](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Survey-Process)
   * [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
   * [3CDL Resources](https://docs.google.com/document/d/1Ebmyby8zuLYqE3kfUmIkN-4K0_bwVcFXeTESibmIjSU/edit?usp=sharing)
@@ -68,4 +67,5 @@
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
 * [Digital Production](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Production)
   * [Digital reproduction workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
-
+* A2C Project Processes
+ * [CA Survey, Phase I Process](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Survey,-Phase-I-Process)
