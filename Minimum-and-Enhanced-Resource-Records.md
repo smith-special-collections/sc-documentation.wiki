@@ -1,21 +1,26 @@
 At the time of publishing, top-level resource records (usually collection records) must have the following minimum data elements. This is a **minimum resource record** for the Smith Special Collections.
-* Title
-* Date of materials
-* Extent of materials
-* Creator name
-* Scope and content note
-* Biographical/historical note
-* Abstract
-* Conditions governing access note
-* Conditions governing use note
-* Languages and scripts of materials
-* Immediate source of acquisition
-* At least one pre-existing controlled access term (subject heading)
-* Agent links for: creator, source, subject of materials
-* Appropriate genre/form terms if AV materials or electronic records are present
-* A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
-* An [Other Finding Aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection's accessions have online container lists
-* A [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if applicable
+
+* [Basic Information](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record)
+  * Title
+  * Identifier
+  * Level of Description
+  * Language
+* [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
+* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
+* [Agent links](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records) for: creator, source, subject of materials
+* [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
+  * At least one pre-existing controlled access term (subject heading)
+  * Appropriate genre/form terms if AV materials or electronic records are present
+* Notes
+  * [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
+  * [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
+  * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
+  * [Conditions governing access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
+  * [Conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
+  * Immediate source of acquisition
+  * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
+  * An [Other Finding Aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection's accessions have online container lists
+  * A [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if applicable
 
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
 * Arrangement note
