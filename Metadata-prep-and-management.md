@@ -19,7 +19,9 @@ You may find that, whether from the IMI metadata spreadsheet or from a validated
 
 # Preparing the IMI metadata spreadsheet
 
-The template for the IMI metadata spreadsheet may be found [here](https://docs.google.com/spreadsheets/d/1oRGLhqXcq4sFyL1xDcsnBYGRimgii4_0oSGS-Zk0Onk/edit?usp=sharing). Examples of the template in use for both FTP and zip ingest are also included in the spreadsheet.
+The 3-College [TWIG_Template-Multi-Importer CSV to MODS Federated Mapping and Twig Template Reference](https://docs.google.com/spreadsheets/d/1wwCR8QoQyjs5mzxhgeczNp2Myromlgs9UCP5ITzOc_4/edit#gid=1487759108), reflects the most up-to-date changes to the TWIG template used in Compass, therefore it's recommended that this template be used when starting a new IMI spreadsheet.
+
+There is also an [IMI template designed specifically for Smith College](https://docs.google.com/spreadsheets/d/1oRGLhqXcq4sFyL1xDcsnBYGRimgii4_0oSGS-Zk0Onk/edit?usp=sharing) which includes examples for both FTP and zip ingesting, but this spreadsheet may not reflect the latest TWIG updates. 
 
 To use the IMI metadata spreadsheet:
 
