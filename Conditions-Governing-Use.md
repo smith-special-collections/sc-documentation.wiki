@@ -6,6 +6,9 @@ When the donor of a collection conveys copyright to the college and they are the
 When the donor of a collection conveys copyright to the college and they are **not** the creator, use the following statement:
 > To the extent that they own copyright, [donor] has assigned the copyright of [creator's] works to Smith College; however, copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by [creator], researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use. 
 
+For College Archives materials whose provenance is unknown, use the following statement:
+> Smith College retains copyright of materials created as part of its business operations; however, copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by Smith College, researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
+
 When an interviewer or interviewee retains copyright in an oral history interview, use the following abbreviated statement at the interview level:
 >To the extent that she owns copyright, [interviewer/interviewee name] has retained copyright to her work in this oral history interview.
 
