@@ -115,7 +115,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 8. Once you have designated how to build each datastream, select the Object Properties Mapping tab. For each field, select the following:
 
-![batch-zip-import-obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-ingest-8.png)
+![batch-zip-import-obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-ingest-csv-zip-pt8.png)
 
 | Field | Description |Source field mapping |
 | ------------- | ------------- | ------------- |
