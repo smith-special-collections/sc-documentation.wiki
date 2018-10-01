@@ -55,7 +55,7 @@ The following fields are mandatory in a component record. However, keep in mind 
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Title: [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) | Devise a title that portrays the intellectual content and type of the materials being described. For born-digital materials, ensure that the title does not describe the physical carrier of the born-digital materials, e.g. 3 flash drives. | Reports on missionary work | Y |
-| Component unique identifier | This is required for archival objects with the level Series. Enter a unique identifier associated with the level applied to the component record. | For integrated accessions, **2005-A-045** OR for a series, **1** | Y |
+| Component unique identifier | This is required for archival objects with the level Series or Subseries. Enter a unique identifier associated with the level applied to the component record. Do not include the word "Series" or "Subseries," but do include the word "Accession" if appropriate. | **1** or **Accession 2005-A-045** | Y |
 | Level | Indicate the hierarchical level of the materials being described. | Series | Y |
 | Language | Enter the primary language of the materials being described. | Spanish | Y |
 | Publish | Check this box if this component record is ready for publication. This can be checked at any time. | |  |
