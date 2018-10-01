@@ -143,7 +143,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 13. On the page for the set's batch queue, select Process Set (at top, next to Delete button), then, on the next page, Start Batch Processing. This will begin the ingest and object record creation process.
 
-![batch-zip-import-process-set](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/Islandora_batch_set_queue.png)
+![batch-zip-import-process-set](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/Islandora_batch_process-set.png)
 
 ![batch-zip-import-start-batch-processing](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-start-batch-processing.png)
 
