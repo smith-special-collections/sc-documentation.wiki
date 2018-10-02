@@ -9,7 +9,7 @@ At the time of publishing, top-level resource records (usually collection record
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
 * [Agent links](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records) for: creator, source, subject of materials
 * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
-  * At least one pre-existing controlled access term (subject heading)
+  * At least one pre-existing controlled access term (subject heading).  Not required for College Archives, which use classifications.  
   * Appropriate genre/form terms if AV materials or electronic records are present
 * Notes
   * [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
@@ -18,9 +18,10 @@ At the time of publishing, top-level resource records (usually collection record
   * [Conditions governing access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
   * [Conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
   * Immediate source of acquisition
-  * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
+  * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note) (not required for College Archives)
   * An [Other Finding Aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection's accessions have online container lists
-  * A [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if applicable
+  * [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if AV materials or electronic records are present
+* [Classifications](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#classifications-sub-record) for College Archives only
 
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
 * Arrangement note
