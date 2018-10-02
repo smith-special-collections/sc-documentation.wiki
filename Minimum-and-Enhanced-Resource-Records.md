@@ -7,7 +7,7 @@ At the time of publishing, top-level resource records (usually collection record
   * Language
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
-* [Agent links](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records) for: creator, source, subject of materials
+* [Agent links](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records) for: creator, source (if known), subject of materials
 * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
   * At least one pre-existing controlled access term (subject heading).  Not required for College Archives, which use classifications.  
   * Appropriate genre/form terms if AV materials or electronic records are present
