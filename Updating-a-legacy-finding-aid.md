@@ -14,7 +14,7 @@ A non-exhaustive list of the collection level fields that are likely to require 
   * Make sure all agents are published or they won't export
 * Notes
   * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
-  * Accurals
+  * Accruals
     * If an Accruals note has been migrated from In-Magic, check that each of the accessions listed has now been linked to the Resource as a Related Accession, then delete the note.
     * Many collections have accruals notes stating that periodic additions are expected; do a gut-check to see if this is true, and delete the note if it is no longer true (for example, the donor/creator is now deceased, or the collection was first donated over a decade ago and no additions have been received)
   * [Biographical/Historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
