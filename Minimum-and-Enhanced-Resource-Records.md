@@ -37,7 +37,7 @@ At the time of publishing, top-level resource records (usually collection record
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
 * Accruals note if applicable
 * [Arrangement note](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
-* [Custodial History](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#note-types)
+* [Custodial history note](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#note-types)
 * [Related materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
 * A customized processing note
 * Multiple biographical or historical notes, for example, an organizational history and a biography of a founder
