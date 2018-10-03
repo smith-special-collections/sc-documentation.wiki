@@ -24,7 +24,7 @@ At the time of publishing, top-level resource records (usually collection record
 * [Classifications](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#classifications-sub-record) for College Archives only
 
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
-* Arrangement note
+* [Arrangement note](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
 * A customized processing note
 * Multiple biographical or historical notes, for example, an organizational history and a biography of a founder
 * Newly-imported controlled access terms taken from LCSH
