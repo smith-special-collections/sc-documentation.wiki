@@ -39,4 +39,4 @@ At the series level, the minimum elements required are:
 * Biographical/historical note (if needed to provide context particular to a new accession, for example)
 
 At the most appropriate level of description
-* Appraisal
+* [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)
