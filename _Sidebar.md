@@ -22,6 +22,7 @@
   * [Italicizing titles](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles)
 * [Description Content Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Content-Guidelines)
   * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
+  * [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)
   * [Arrangement Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
   * [Asteria Numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Audiovisual Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
