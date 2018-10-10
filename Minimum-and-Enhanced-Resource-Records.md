@@ -25,7 +25,7 @@ At the time of publishing, top-level resource records (usually collection record
   * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
   * [Conditions governing access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
   * [Conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
-  * Immediate source of acquisition note
+  * [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition)
   * Language of materials note if applicable
   * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note) (not required for College Archives)
   * An [other finding aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection has online container lists
