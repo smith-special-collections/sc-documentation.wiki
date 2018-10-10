@@ -31,6 +31,7 @@ At the time of publishing, top-level resource records (usually collection record
   * An [other finding aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection has online container lists
   * [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if AV materials or electronic records are present
   * [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
+  * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
   * [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#note-types) if known
 * [Classifications](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#classifications-sub-record) for College Archives only
 
@@ -39,19 +40,21 @@ An **enhanced resource record** in the Smith Special Collections will also conta
 * [Arrangement note](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
 * [Custodial history note](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#note-types)
 * [Related materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
-* A customized processing note
-* Multiple biographical or historical notes, for example, an organizational history and a biography of a founder
+* A customized [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
+* Multiple [biographical or historical notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes), for example, an organizational history and a biography of a founder
 * Newly-imported controlled access terms taken from LCSH
 * Resource type
 
-At the series level, the minimum elements required are:
+At the series level, the **minimum** elements required are:
 * Title
-* Date of materials
-* Extent of materials
 * Unit identifier (accession number in most cases)
-* Scope and content note
-* Immediate source of acquisition (if the series represents a new accession with a different source than the rest of the collection)
-* Biographical/historical note (if needed to provide context particular to a new accession, for example)
+* [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
+* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
+* [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
+* [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) (if needed to provide context particular to the series)
+* [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition) (if the series represents a different source than the rest of the collection)
 
 At the most appropriate level of description
-* [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) 
+* [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)
+
+After the finding aid is [published](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid), change the Finding Aid Status to "Minimum Finding Aid (completed)" or "Enhanced Finding Aid (completed)."
