@@ -15,7 +15,7 @@ A non-exhaustive list of the collection level fields that are likely to require 
 * Notes
   * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
   * Accruals
-    * If an Accruals note has been migrated from In-Magic, check that each of the accessions listed has now been linked to the Resource as a Related Accession, then delete the note.
+    * If an Accruals note has been migrated from In-Magic, check whether each of the accessions listed has been linked to the Resource as a Related Accession.  Move information about any non-linked accessions to the [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition), then delete the Accurals note.
     * Many collections have accruals notes stating that periodic additions are expected; do a gut-check to see if this is true, and delete the note if it is no longer true (for example, the donor/creator is now deceased, or the collection was first donated over a decade ago and no additions have been received)
   * [Biographical/Historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
