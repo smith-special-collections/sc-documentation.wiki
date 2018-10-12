@@ -1,5 +1,6 @@
 Steps for initial survey of College Archives "processed" collections:
-* Consult [CA Binder](https://drive.google.com/drive/folders/16ebduU5Cv6E1_Lc9B2uLhfMUYZ0p80Z7)
+* Select one of the [Trello](https://trello.com/b/1z5RiQLK/a2c-project-backlog) cards for publishing minimal finding aids (under "Pre-Work" marked with purple and blue labels).
+* Consult [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc)
 * If a resource record exists, follow instructions (except as noted below) for [updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid).
 * Fix existing list in resource record if import incorrect (for example, some imported with double-listed series).
 * If a resource record does not exist, create minimum resource record according to instructions for [minimum and enhanced resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records) (except as noted below).
