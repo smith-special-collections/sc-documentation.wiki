@@ -1,5 +1,5 @@
 Steps for initial survey of College Archives "processed" collections:
-* Consult [CA spreadsheet](https://docs.google.com/spreadsheets/d/1dGSGqcQzDEYX2y_bDNWeyWhsB0Iq3kVxJ4EpnFVXOco/edit#gid=0) and [CA Binder](https://drive.google.com/drive/folders/16ebduU5Cv6E1_Lc9B2uLhfMUYZ0p80Z7)
+* Consult [CA Binder](https://drive.google.com/drive/folders/16ebduU5Cv6E1_Lc9B2uLhfMUYZ0p80Z7)
 * If a resource record exists, follow instructions (except as noted below) for [updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid).
 * Fix existing list in resource record if import incorrect (for example, some imported with double-listed series).
 * If a resource record does not exist, create minimum resource record according to instructions for [minimum and enhanced resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records) (except as noted below).
@@ -11,7 +11,7 @@ For this initial stage, the following exceptions to the standard processes above
 * For extent, use boxes instead of linear feet and leave the container summary blank.
 
 Expected outcomes:
-* Published finding aids that include all "processed" containers in CA
+* Published collection level finding aids that include almost all "processed" containers in CA
 
 Things that we will NOT be doing as part of this first phase of work on the College Archives include:
 * Adding instances
