@@ -34,3 +34,4 @@ The term "Accessioning Archivist" below is used to refer to the archivist or lib
 | Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions | |
 | Event | Digital Preservation Archivist | Mandatory for digital accessions received on media | |
 | **Classification** | **Collection Steward** | **Mandatory** | **Used for CA materials only** |
+| Payment | Accessioning Archivist | Mandatory | Used only for MRBC purchases |
