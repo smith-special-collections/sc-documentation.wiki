@@ -31,11 +31,10 @@ Not Used
 ## Basic information sub-record
 The basic information section of an ArchivesSpace accession record allows staff to document key information about the nature, scope, and access to the newly acquired material.
 
-
 | Field | Description | Example | 
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | 
 | Title | Enter the bibliographic title as it appears on the title page. | The Adventures of Huckleberry Finn |
-| Identifier component 1 | The identifier is the accession number. Special Collections identifiers are comprised of three components, each described individually. In component 1, enter the calendar year. | **2017**-A-0083 | Y |
+| Identifier component 1 | The identifier is the accession number. Special Collections identifiers are comprised of three components, each described individually. In component 1, enter the calendar year. | **2018**-A-0083 |
 | Identifier component 2 | In component 2, enter the character identifying the Special Collections unit of which the accession is a part. For College Archives, enter 'A'. For MRBC, enter 'M'. For SSC, enter 'S'. | 2017-**A**-0083 | Y |
 | Identifier component 3 | In component 3, enter the next sequential four-digit number for the calendar year's accessions. This four digit number will restart at 0001 at the beginning of the calendar year. | The 83rd accession for 2017: 2017-A-**0083** | Y |
 | Accession date | The accession date represents the date when the materials were received. When you create a new accession, this field is automatically filled with the current date. It may be edited to reflect the actual date of accession, as needed, by using the calendar drop-down or by entering the date using the format YYYY-MM-DD. Only one date can be entered in this field. | 2014-03-17 | N |
