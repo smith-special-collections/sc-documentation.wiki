@@ -10,26 +10,27 @@ The term "Accessioning Archivist" below is used to refer to the archivist or lib
 | ArchivesSpace Field  | Who Initially Responsible  | Mandatory/Optional  | Notes  |
 |---|---|---|---|
 | Title  | Accessioning Archivist  | Mandatory  |   |   
-| **Identifier**  | **Collection Steward**  | **Mandatory**  | Books in the MRBC are individually assigned identifiers by the librarian accessioning.  |   
+| **Identifier**  | **Collection Steward**  | **Mandatory**  | Published books in the MRBC are individually assigned identifiers by the librarian accessioning.  |   
 | Accession Date  | Accessioning Archivist  | Mandatory  | ArchivesSpace will not allow the Collection Steward to save a new accession record without entering something in this field. However, it is the Accessioning Archivist's responsibility to ensure this field is updated with an accurate accession date.   |  
-| Content Description | Accessioning Archivist | Mandatory for archival materials, not applicable for MRBC books | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
+| Content Description | Accessioning Archivist | Mandatory for archival materials, not applicable for published books in MRBC | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
 | Condition Description | Accessioning Archivist | Mandatory if there are any condition issues | If a problem is noted in a condition description note, an [assessment record](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records) with a Conservation Issue sub-record must also be created |
-| Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection or organizational location. This is not required for a collection of books that will be individually cataloged in the MRBC. | 
+| Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection or organizational location. This is not required for a collection of published books that will be individually cataloged in the MRBC. | 
 | **Provenance** | **Collection Steward** | **Required**| |
 | **Retention Rule** | **Collection Steward** | **Mandatory for records of Smith College covered by the records retention policy, strongly encouraged for all others** | |
 | **Acquisition Type** | **Collection Steward** | **Mandatory** | |
+| Resource Type | Accessioning Archivist | Mandatory for items in MRBC | |
 | Restrictions Apply Check Box | Accessioning Archivist | Mandatory if applicable | | 
-| Access Restrictions Check Box and Note | Accessioning Archivist | Mandatory | It may be expedient to use boilerplate [conditions governing access language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) here so that it can be copied directly into the relevant resource record |
+| Access Restrictions Check Box and Note | Accessioning Archivist | Mandatory for all archival collections. Optional for published books in MRBC | It may be expedient to use boilerplate [conditions governing access language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) here so that it can be copied directly into the relevant resource record |
 | Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory for gifts and purchases from archival creators | Note whether the creator/donor retained copyright, applied a CC license, etc. in the terms of the deed of gift. It may be expedient to enter [conditions governing use language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use) here so that it can be copied directly into the relevant resource record |
 | Creation Dates | Accessioning Archivist | Mandatory | |
 | Extent | Accessioning Archivist | Mandatory | |
 | **Agent: Source** | **Collection Steward** | **Mandatory** | Should include role and contact information |
 | Agent: Creator | Accessioning Archivist | Mandatory | |
-| Agent: Subject | Accessioning Archivist | Mandatory if applicable | |
+| Agent: Subject | Accessioning Archivist | Mandatory if applicable. Do not use for published books in the MRBC | |
 | Subjects | Accessioning Archivist | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
 | Related Resources | Accessioning Archivist | Mandatory if applicable | |
 | Related Accessions | Accessioning Archivist | Mandatory if applicable | | 
-| Instances | Accessioning Archivist | Mandatory for all top-level containers for non-digital accessions or portions | This should be entered as soon as possible in the process so that locations during accessioning can be tracked |
+| Instances | Accessioning Archivist | Mandatory for all top-level containers for non-digital accessions or portions. Not applicable for published books in MRBC. | This should be entered as soon as possible in the process so that locations during accessioning can be tracked |
 | Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions | |
 | Event | Digital Preservation Archivist | Mandatory for digital accessions received on media | |
 | **Classification** | **Collection Steward** | **Mandatory** | **Used for CA materials only** |
