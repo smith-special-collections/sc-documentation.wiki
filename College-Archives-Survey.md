@@ -11,7 +11,8 @@ Expected outcomes:
 # Phase II
 * Compare [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc) listings with ArchivesSpace resource records and location spreadsheets
 * Verify location
-* Add or correct instances with proper box numbers and barcode in spreadsheet and ArchivesSpace
+* Add or correct instances with proper box numbers
+* Barcode boxes and add barcodes to spreadsheet and ArchivesSpace
 * Correct physical box labels as needed to enable paging until new box labels are generated
 
 # Phase III and beyond
