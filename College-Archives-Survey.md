@@ -9,13 +9,10 @@ Expected outcomes:
 * Published collection level finding aids that include almost all "processed" containers in CA
 
 # Phase II
-Things that we will NOT be doing as part of this first phase of work on the College Archives include:
-* Adding instances
-* Verifying box numbers and content of boxes for all boxes in Young 219 and mezzanine
-* Use pen or pencil to cross out incorrect/no longer needed box numbers, correct label as needed to enable paging until new box labels are generated
-* Barcoding boxes, add barcodes to instances
-* Fixing typography of series titles in Archives Space (moving series number out of title, un-screaming, etc.)
+* Compare [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc) listings with ArchivesSpace resource records and location spreadsheets
+* Add or correct instances with proper box numbers and barcode in spreadsheet and ArchivesSpace
+* Correct physical box labels as needed to enable paging until new box labels are generated
+
+# Phase III and beyond
 * Adding "unprocessed" accessions located in West Street to published descriptions
 * Adding new box labels (this will be done in bulk once data is in ASpace)
-
-# Phase III
