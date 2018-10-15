@@ -2,17 +2,17 @@ ArchivesSpace is our system of record for information about accessions of materi
 
 The following charts shows which fields in an accession record must be filled in before an accession is considered complete, depending on whether it is an accession consisting of a rare book purchase, or an accession consisting of archival or manuscript materials. 
 
-Although the collection steward may choose to add any of the information prior to handing off to the accessioning archivist, there are a few required fields that the collection steward is responsible for. These fields are in **bold** below. A collection steward may be responsible for initially providing a piece of information identified below, but it is ultimately the accessioning archivist's responsibility to make sure that all fields are completed accurately.
+Although the collection steward may choose to add any of the information prior to handing off to the accessioning archivist, there are a few required fields for which the collection steward is responsible. These fields are in **bold** below. A collection steward may be responsible for initially providing a piece of information identified below, but it is ultimately the accessioning archivist's responsibility to make sure that all fields are completed accurately.
 
-The term "Accessioning Archivist" below is used to refer to the archivist who is responsible for accessioning the materials. For fully digital accessions, this will be the Digital Preservation Archivist, while for fully non-digital accessions, it will be the Accessioning Archivist, and for mixed collections it will be a combination of both.
+The term "Accessioning Archivist" below is used to refer to the archivist or librarian who is responsible for accessioning the materials. For fully digital accessions, this will be the Digital Preservation Archivist, while for fully non-digital accessions, it will be the Accessioning Archivist, and for mixed collections it will be a combination of both.
 
 ## Requirements for Accessions of Archival and Manuscript Materials
 | ArchivesSpace Field  | Who Initially Responsible  | Mandatory/Optional  | Notes  |
 |---|---|---|---|
 | Title  | Accessioning Archivist  | Mandatory  |   |   
-| **Identifier**  | **Collection Steward**  | **Mandatory**  |   |   
+| **Identifier**  | **Collection Steward**  | **Mandatory**  | Books in the MRBC are individually assigned identifiers by the librarian accessioning.  |   
 | Accession Date  | Accessioning Archivist  | Mandatory  | ArchivesSpace will not allow the Collection Steward to save a new accession record without entering something in this field. However, it is the Accessioning Archivist's responsibility to ensure this field is updated with an accurate accession date.   |  
-| Content Description | Accessioning Archivist | Mandatory | follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
+| Content Description | Accessioning Archivist | Mandatory for archival materials, not applicable for MRBC books | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
 | Condition Description | Accessioning Archivist | Mandatory if there are any condition issues | If a problem is noted in a condition description note, an [assessment record](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records) with a Conservation Issue sub-record must also be created |
 | Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection or organizational location | 
 | **Provenance** | **Collection Steward** | **Required**| |
