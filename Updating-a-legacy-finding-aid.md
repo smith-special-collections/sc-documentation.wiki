@@ -27,4 +27,5 @@ A non-exhaustive list of the collection level fields that are likely to require 
   * Add an [Other Finding Aids](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) note if there is an older container list that is not yet added to ArchivesSpace
   * [Preferred Citation](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
   * [Scope and Contents](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) should be updated to reflect new materials, but an existing note does not need to be entirely rewritten to meet current standards
+* Some collections imported with double-listed series, one set with the inventory and one set with the series level notes.  If this is the case, consolidate all the data into one set and delete the other.
 * After the finding aid is [published](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid), change the Finding Aid Status to "Legacy Finding Aid (updated)."
