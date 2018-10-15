@@ -60,7 +60,7 @@ The finding aid data sub-record provides administrative information about a find
 | Finding aid date | Enter the date for when the current finding aid was generated from the resource description. | If the finding aid EAD was exported and ingested into Asteria in 2016, enter '2016'. | Y |
 | Finding aid author | Enter the agent responsible for creating the content of the finding aid or its encoding. | Jasmine Jones | Y |
 | Description rules | Enter the descriptive rules used to guide description of the resource. This should always be Describing Archives: A Content Standard. | | Y |
-| Language of description | Enter the language used to describe the materials. | Finding aid written in English. | Y |
+| Language of description | Enter the language used to describe the materials. | English | Y |
 | Sponsor | If any, enter the agent responsible for contributing (financially, etc.) to the description of the finding aid. | Encoding funded by the Andrew W. Mellon Foundation. | Y |
 | Finding aid status | Do not use | | Y |
 
