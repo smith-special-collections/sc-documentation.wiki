@@ -15,6 +15,7 @@ Expected outcomes:
 * Compare [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc) listings with ArchivesSpace resource records and [location spreadsheets](https://drive.google.com/drive/folders/1-YHIL_2WHMHbElMn0N8X1EoGdOUkq2AV)
 * Verify location in spreadsheet
 * Add or correct instances with proper box numbers
+  * Boxes with numbers in the binder should use those numbers.  All other boxes should be numbered consecutively starting with 1.
 * Barcode boxes and add barcodes to spreadsheet and ArchivesSpace
 * Correct physical box labels as needed to enable paging until new box labels are generated
 
