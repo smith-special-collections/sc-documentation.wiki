@@ -46,7 +46,7 @@ The basic information section of an ArchivesSpace resource record allows staff t
 | Identifier component 3 | In component 3, enter the next sequential five-digit number for the unique collection identifier for MS collections. In the case of CA, if there is an existing Asteria Number, use that number with padded zeros to bring it to 5 digits. If there is no existing Asteria Number, use the next available consecutive number starting with 01000. | The 83rd collection in the MRBC: MRBC-MS-**00083** | Y |
 | Level of description: [DACS levels of description](https://www2.archivists.org/standards/DACS/part_I/chapter_1) | Enter the hierarchical level of the materials being described. | Collection | Y |
 | Resource type | Enter a categorical description of the resource. | Papers | N |
-| Language | Enter the primary language of the materials being described. | Spanish | N |
+| Language | Enter the primary language of the materials being described. | Spanish | Y |
 | Publish | Check this box if this resource record is ready for publication. This can be checked at any time. | |  |
 | Restrictions | If any restrictions apply to the resource, check this checkbox. This can be checked at any time. | | N |
 
