@@ -28,13 +28,12 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Identifier component 2 | In component 2, enter the character identifying the Special Collections unit of which the accession is a part. For MRBC, enter 'M'. | 2018-**M**-0083 |
 | Identifier component 3 | In component 3, enter the next sequential four-digit number for the calendar year's accessions. This four digit number will restart at 0001 at the beginning of the calendar year. | The 83rd collection accessioned for 2018: 2018-M-**0083** |
 | Identifier component 4 | In component 4, enter the next sequential four-digit number for the collection to be accessioned. This four digit number will restart at 0001 at the beginning of each new accession. | The third book in the 83rd collection accessioned: 2018-M-0083-**0003** |
-| Accession date | The accession date represents the date when the materials were received. When you create a new accession, this field is automatically filled with the current date. It may be edited to reflect the actual date of accession, as needed, by using the calendar drop-down or by entering the date using the format YYYY-MM-DD. Only one date can be entered in this field. | 2018-09-03 |
+| Accession date | The accession date represents the date when the materials were received. When you create a new accession, this field is automatically filled with the current date. It may be edited to reflect the actual date of accession, as needed, by using the calendar drop-down or by entering the date using the format YYYY-MM-DD. Note the date the item was formally added to the collection. | 2018-09-03 |
 | Condition description | Record any conservation issues or preservation concerns related to materials in this accession. This pertains to any material type: analog, digital, etc. Information should be specific, indicating the location of the concerned materials, the nature, severity, and extent of the problem. | Item has water damage and is falling apart from the damage. |
 | Provenance | Provide source information about the accession, particularly information pertaining to the acquisition or transfer of materials to Special Collections. | Gift of the Virginia Woolf Society. |
 | Retention rule | Enter the rationale for appraisal decisions that are relevant to the understanding and use of the materials being described. | Books not accessioned by the MRBC are able to be sold, per the deed of gift agreement. |
 | Acquisition Type | Indicate whether the acquisition is a 1) deposit: materials that were placed in SC without transfer of title; 2) gift: materials gifted to SC; 3) purchase: materials that were purchased by or for SC; 4) transfer: materials transferred from other Smith College departments. | Purchase or gift will be the selections most frequently used. |
-| Resource type | Select "publications" from the drop-down list | |
-
+| Resource type | Select "publications" from the drop-down list. | |
 
 ## Agent links sub-record
 This section is used to link the donor or vendor to the accession, as well as the creator of the item. Donors or vendors will likely need a new sub-record created for them. For people or corporations who have created the item, search first in the NACO Authority File before creating a new agent sub-record.
@@ -74,21 +73,15 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 | [Extent sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record) | | Record the extent of the materials deaccessioned | N |
 
 
+## Payment summary sub-record
+This section is only used to track purchased books in the MRBC. 
 
-
-***
-
-
-# Optional
-
-## External documents sub-record
-
-| Field | Description | Example | PUI* |
+| Field | Description | Instructions on Use |
 | ------------- | ------------- | ------------- | ------------- |
-| Title | Provide a meaningful title for the documentation being associated with the accession. | Monetary appraisal of Jane Fox manuscripts | Y (if published) |
-| Location | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | N |
-| Publish | Check this box if information about the external document(s) can be shared via the public user interface. | 
-
+| Total price | Price of item purchased. | $200.00 |
+| Payment Date | Date item was billed. | 2018-10-16 |
+| Fund Code | Use the drop-down list to select the fund used for purchasing the item. If the general fund was used, leave this field blank. | |
+| Authorizer | Include the name of the curator who purchased the item for the MRBC. | |
 
 ***
 
