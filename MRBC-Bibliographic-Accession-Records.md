@@ -76,7 +76,7 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 ## Payment summary sub-record
 This section is only used to track purchased books in the MRBC. 
 
-| Field | Description | Instructions on Use |
+| Field | Description | Example |
 | ------------- | ------------- | ------------- |
 | Total price | Price of item purchased. | $200.00 |
 | Payment date | Date item was billed. | 2018-10-16 |
