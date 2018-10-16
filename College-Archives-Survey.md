@@ -4,7 +4,7 @@ Steps for initial survey of College Archives "processed" collections:
 * Based on the [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc) listings, create a minimum resource record according to instructions for [minimum and enhanced resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records) or [updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid) with the following exceptions:
   * Biographical/historical notes are not required.
   * For extent, it is acceptable to use boxes instead of linear feet and leave the container summary blank.
-  * When updating existing resource records with related accessions, it is sufficient to indicate that the Scope and Content note only covers the contents of the binders.
+  * When updating existing resource records with related accessions, it is sufficient to indicate that the Scope and Content note only covers the boxes recorded in the binder.
 * Check the shared drive (S:\LIB\Special Collections\Archives\FindingAids) for relevant finding aids.
   * Copy any relevant finding aid notes into ArchivesSpace and note the existence of any inventories.
 
