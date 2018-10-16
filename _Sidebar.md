@@ -66,7 +66,7 @@
   * [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 * [MRBC Accessions and Cataloging Practices](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Aquisitions,-Accessions,-and-Cataloging-Practices)
-  *[MRBC Bibliographic Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Bibliographic-Accession-Records)
+  * [MRBC Bibliographic Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Bibliographic-Accession-Records)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
 * [Digital Production](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Production)
   * [Digital reproduction workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
