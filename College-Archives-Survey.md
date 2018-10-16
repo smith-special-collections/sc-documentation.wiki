@@ -18,6 +18,9 @@ Expected outcomes:
 * Barcode boxes and add barcodes to spreadsheet and ArchivesSpace
 * Correct physical box labels as needed to enable paging until new box labels are generated
 
+# Phase IIA
+* Update finding aids according to [standard instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid).
+
 # Phase III and beyond
 * Adding "unprocessed" accessions located in West Street to published descriptions
 * Adding new box labels (this will be done in bulk once data is in ASpace)
