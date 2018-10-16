@@ -52,7 +52,7 @@ This section is used to link the donor or vendor to the accession, as well as th
 
 
 
-
+## Instances sub-record
 
 ### Digital object instance
 The digital object instance sub-record links the accession record to information about its related digital object(s) and their location. The digital object instance sub-record describes the accession's digital object in aggregate.
