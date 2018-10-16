@@ -43,38 +43,25 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Provenance | Provide source information about the accession, particularly information pertaining to the acquisition or transfer of materials to Special collections. | Gift of the Virginia Woolf Society. |
 | Retention rule | Enter the rationale for appraisal decisions that are relevant to the understanding and use of the materials being described. | Books not accessioned by the MRBC are able to be sold, per the deed of gift agreement. |
 | Acquisition Type | Indicate whether the acquisition is a 1) deposit: materials that were placed in SC without transfer of title; 2) gift: materials gifted to SC; 3) purchase: materials that were purchased by or for SC; 4) transfer: materials transferred from other Smith College departments. | Purchase or gift will be the selections most frequently used. |
-| Resource type | Select "publications" | |
-| Access restrictions? | Check this box if there are restrictions on access to part or all of the accession. | | N |
-| Access restrictions note: [DACS 4.1](https://www2.archivists.org/standards/DACS/part_I/chapter_4/1_conditions_governing_access), [DACS 4.2](https://www2.archivists.org/standards/DACS/part_I/chapter_4/2_physical_access), [DACS 4.3](https://www2.archivists.org/standards/DACS/part_I/chapter_4/3_technical_access) | Enter information about restrictions to patron access of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. specified in gift agreement or by records management policy; imposed internally because of sensitive data or preservation reasons; imposed because of HIPAA law. This field may also be used when there are conditions governing the physical or technical access of materials. | Correspondence in box 3 have been restricted by the donor until January 1, 2025. _**Or**_ Original audiovisual materials exist but are restricted. Researchers may access research access copies instead. | Y |
-| Use restrictions? | Check this box if there are restrictions that hinder a researcher's use of part or all of the accession. | | N |
-| Use restrictions note: [DACS 4.4](https://www2.archivists.org/standards/DACS/part_I/chapter_4/4_conditions_governing_reproduction_and_use) | Enter information about restrictions to patron use of materials in this accession. Indicate which materials have restrictions, if not all; how long the restrictions are in effect; and who or why this restriction has been imposed -- e.g. donor permission is required to reproduce material in this accession. Also enter copyright information in this field. | Copyright to most oral histories is held by Tanya Pearson until 2025. After 2025, copyright will pass to Smith College. | Y |
+| Resource type | Select "publications" from the drop-down list | |
+
 
 ## Agent links sub-record
+This section is used to link the donor or vendor to the accession, as well as the creator of the item. Donors or vendors will likely need a new sub-record created for them. For people or corporations who have created the item, search first in the NACO Authority File before creating a new agent sub-record.
 
-## Related resources sub-record
-This section is used to link the accession to one or more related, _existing_ resource records. When spawning a resource record from the accession record, the related resource will be automatically entered.
+| Field | Description | Example |
+| ------------- | ------------- | ------------- |
+| Resource | Type the resource title into the box and the field will autocomplete, or choose to Browse to select a resource using the browse function. |  | 
+| Authority ID | If the person or corporation's name appears in NACO, include that ID in this section |  | 
+| Source | Note the source of the Authority ID if one is included in the record. |  | 
+| Name Order | Typically, you will want to select "indirect". |  | 
+| Primary Part of Name | Add the name of the corporation or the person's surname. | Child | 
+| Rest of Name | If applicable, include the person's first name. | Julia | 
 
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Resource | Type the resource title into the box and the field will autocomplete, or choose to Browse to select a resource using the browse function. |  | Y |
 
 
-## Subjects sub-record
-This section is used to link the accession to subject records that describe and provide context to the materials in the accession. Subjects provide an access point for staff and researchers to the materials they would like to access.
 
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Subjects | If the subject already exists in ArchivesSpace, type the subject into the box and the field will autocomplete or choose to Browse to select an subject using the browse function. If the subject doesn’t exist, follow instructions for creating an agent in the section on [subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records). |  | Y |
 
-## Instances sub-record
-
-### Container instance
-The container instance sub-record links the accession record to information about the accession's physical containers and their locations.
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Type | Enter ‘mixed materials.’  | | Y |
-| Top container | To create a top container, follow instructions in the section on [container records](https://github.com/smith-special-collections/sc-documentation/wiki/Container-records). |   | | Y |
 
 
 ### Digital object instance
@@ -83,14 +70,6 @@ The digital object instance sub-record links the accession record to information
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Digital object | To create a digital object record, follow instructions in the section on [digital objects](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). | | Y |
-
-## Classifications sub-record
-This section is used to link the accession to an existing College Archives classification, to which the accession is related, e.g. an accession of the Student Government Association would be linked to the classification for the SGA (080.11).
-
-| Field | Description | Example | PUI* |
-| ------------- | ------------- | ------------- | ------------- |
-| Classifications | Type the classification title into the box and the field will autocomplete, or choose to Browse to select a classification using the browse function.  | | Y |
-
 
 ## Deaccession sub-record
 This section is mandatory when previously-accessioned material is [deaccessioned](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions) or destroyed in compliance with college records retention policies.
