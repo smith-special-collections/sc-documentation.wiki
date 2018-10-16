@@ -77,7 +77,7 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 This section is only used to track purchased books in the MRBC. 
 
 | Field | Description | Instructions on Use |
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 | Total price | Price of item purchased. | $200.00 |
 | Payment Date | Date item was billed. | 2018-10-16 |
 | Fund Code | Use the drop-down list to select the fund used for purchasing the item. If the general fund was used, leave this field blank. | |
