@@ -12,8 +12,8 @@ Expected outcomes:
 * Published collection level finding aids that include almost all "processed" containers in CA
 
 # Phase II
-* Compare [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc) listings with ArchivesSpace resource records and location spreadsheets
-* Verify location
+* Compare [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc) listings with ArchivesSpace resource records and [location spreadsheets](https://drive.google.com/drive/folders/1-YHIL_2WHMHbElMn0N8X1EoGdOUkq2AV)
+* Verify location in spreadsheet
 * Add or correct instances with proper box numbers
 * Barcode boxes and add barcodes to spreadsheet and ArchivesSpace
 * Correct physical box labels as needed to enable paging until new box labels are generated
@@ -23,4 +23,5 @@ Expected outcomes:
 
 # Phase III and beyond
 * Adding "unprocessed" accessions located in West Street to published descriptions
-* Adding new box labels (this will be done in bulk once data is in ASpace)
+* Importing locations from spreadsheet to ArchivesSpace
+* Printing new box labels (this will be done in bulk once data is in ASpace)
