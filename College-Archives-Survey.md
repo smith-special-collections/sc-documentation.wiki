@@ -23,6 +23,6 @@ Expected outcomes:
 * Update finding aids according to [standard instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid).
 
 # Phase III and beyond
-* Adding "unprocessed" accessions located in West Street to published descriptions
-* Importing locations from spreadsheet to ArchivesSpace
+* Adding "unprocessed" accessions located at Young to published descriptions
+* Adding "unprocessed" accessions located at West Street to published descriptions
 * Printing new box labels (this will be done in bulk once data is in ASpace)
