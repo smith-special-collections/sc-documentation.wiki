@@ -11,7 +11,7 @@ Steps for initial survey of College Archives "processed" collections:
 Expected outcomes:
 * Published collection level finding aids that include almost all "processed" containers in CA
 
-# Phase II
+# Phase II [OUT OF DATE]
 * Compare [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc) listings with ArchivesSpace resource records and [location spreadsheets](https://drive.google.com/drive/folders/1-YHIL_2WHMHbElMn0N8X1EoGdOUkq2AV)
 * Verify location in spreadsheet
 * Add or correct instances with proper box numbers
