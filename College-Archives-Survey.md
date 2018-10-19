@@ -25,4 +25,5 @@ Expected outcomes:
 # Phase III and beyond
 * Adding "unprocessed" accessions located at Young to published descriptions
 * Adding "unprocessed" accessions located at West Street to published descriptions
+* Dealing with non-binder published finding aids
 * Printing new box labels (this will be done in bulk once data is in ASpace)
