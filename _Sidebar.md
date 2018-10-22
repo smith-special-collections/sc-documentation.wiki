@@ -67,6 +67,7 @@
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 * [MRBC Accessions and Cataloging Practices](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Aquisitions,-Accessions,-and-Cataloging-Practices)
   * [MRBC Bibliographic Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Bibliographic-Accession-Records)
+  * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
 * [Digital Production](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Production)
   * [Digital reproduction workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
