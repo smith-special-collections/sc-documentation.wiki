@@ -21,7 +21,7 @@ Supplies needed:
 
 (ADD BLURB ABOUT TRELLO CARDS)
 
-(ADD DIAGRAM)
+![](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/CA%20Survey%20Phase%20II%20Workflow(1).svg)
 
 Some things to keep in mind:
 * When verifying contents of box that has folder inventory in ArchivesSpace, only check that the first and last folder in the box is correct.  Keep in mind that folders may be out of order.
