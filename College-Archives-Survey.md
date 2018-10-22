@@ -1,4 +1,4 @@
-# Phase I
+# Phase I (Complete!)
 Steps for initial survey of College Archives "processed" collections:
 * Select one of the [Trello](https://trello.com/b/1z5RiQLK/a2c-project-backlog) cards for publishing minimal finding aids (under "Pre-Work" marked with purple and blue labels).
 * Based on the [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc) listings, create a minimum resource record according to instructions for [minimum and enhanced resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records) or [updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid) with the following exceptions:
