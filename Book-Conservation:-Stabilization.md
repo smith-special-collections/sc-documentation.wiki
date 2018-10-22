@@ -1,5 +1,3 @@
-# Book Conservation: Stabilization
-
 Some materials require additional measures to ensure that they are not damaged while on the shelf or in transport to the Reading Room. Additional stabilization, or “shelf readiness”, should be done for any books with delicate external features, damage to the covers or spine, or that cannot support themselves when shelved upright. Stabilizing a book not only protects features of the book itself, but can also prevent damage to other materials shelved near the item. 
 
 When determining what type of stabilization is needed for a book, assess if the book is damaged and, if so, how much damage has been done to it. Are the boards completely detached from the spine? Can the book stand on its own? Does the text block fall apart or stay together? These will be your first indications for how much support this book will need. 
