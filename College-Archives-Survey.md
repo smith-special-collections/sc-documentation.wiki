@@ -18,6 +18,7 @@ Supplies needed:
 * Barcode sheets
 * Pen
 * Printout of relevant parts of the [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc)
+* [Location spreadsheet for Young 219](https://docs.google.com/spreadsheets/d/1RgigZtonm5DZHKiLd7BsnnbuZHY0lJik4T0C91xvSTA/edit#gid=473096264)
 
 (ADD BLURB ABOUT TRELLO CARDS)
 
