@@ -68,6 +68,7 @@
 * [MRBC Accessions and Cataloging Practices](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Aquisitions,-Accessions,-and-Cataloging-Practices)
   * [MRBC Bibliographic Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Bibliographic-Accession-Records)
   * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
+  * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
 * [Digital Production](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Production)
   * [Digital reproduction workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
