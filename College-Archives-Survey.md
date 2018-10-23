@@ -29,7 +29,7 @@ Some things to keep in mind:
 * Record cartons that are stored sideways should still have the barcode placed on the front of the box.
 * Some boxes will include contents from two or more collections, see (ADD LINK TO INSTRUCTIONS FOR SHARED BOXES).
 * For boxes of (published) books, create an archival object called "Books" and add all container instances there.
-* When [updating finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid), pay special attention to the resource record's [identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record), level of description (should be "Collection," and [extent](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)).
+* When [updating finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid), pay special attention to the resource record's [identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record), level of description (should be "Collection"), and [extent](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).
 
 # Phase III and beyond
 * Adding "unprocessed" accessions located at Young to published descriptions
