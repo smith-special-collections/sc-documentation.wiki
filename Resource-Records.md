@@ -166,7 +166,7 @@ The deaccession sub-record is comprised of information about materials that may 
 | Certainty | Choose one of the options to qualify the dates as potentially uncertain. | 'Approximate' for circa dates | N |
 
 
-## Classifications sub-record
+## [Classifications sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records)
 This section is used to link the resource to an existing College Archives classification, to which the resource is related, e.g. a resource for the Student Government Association would be linked to the classification for the SGA (080.11).
 
 | Field | Description | Example | PUI* |
