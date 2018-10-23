@@ -144,7 +144,7 @@ The digital object instance sub-record links the resource record to information 
 | Digital object | To create a digital object record, follow instructions in the section on [digital objects](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). | | Y |
 
 
-## Deaccessions sub-record
+## [Deaccessions sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
 The deaccession sub-record is comprised of information about materials that may have been separated, returned to the donor, or transferred to another institution.
 
 | Field | Description | Example | PUI* |
