@@ -64,7 +64,7 @@ The finding aid data sub-record provides administrative information about a find
 | Sponsor | If any, enter the agent responsible for contributing (financially, etc.) to the description of the finding aid. | Encoding funded by the Andrew W. Mellon Foundation. | Y |
 | Finding aid status | Do not use | | Y |
 
-## Revision statements sub-record
+## [Revision statements sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
 This sub-record is used to indicate revisions made to a finding aid or resource description.
 
 | Field | Description | Example | PUI* |
