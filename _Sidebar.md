@@ -42,6 +42,7 @@
   * [Related Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
   * [Retrospective Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Retrospective-accessions)
   * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
+  * [Shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
   * [Undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
   * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * Workflows & Minimum Record requirements
