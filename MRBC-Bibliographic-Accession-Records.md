@@ -24,7 +24,7 @@ The basic information section of an ArchivesSpace accession record allows staff 
 | Field | Description | Example | 
 | ------------- | ------------- | ------------- | 
 | Title | Enter the bibliographic title as it appears on the title page. | The Adventures of Huckleberry Finn |
-| Identifier component 1 | The identifier is the accession number. Special Collections identifiers for MRBC published books are comprised of **four** components, each described individually. In component 1, enter the calendar year. | **2018**-A-0083 |
+| Identifier component 1 | The identifier is the accession number. Special Collections identifiers for MRBC published books are comprised of **four** components, each described individually. In component 1, enter the calendar year. | **2018**-M-0083 |
 | Identifier component 2 | In component 2, enter the character identifying the Special Collections unit of which the accession is a part. For MRBC, enter 'M'. | 2018-**M**-0083 |
 | Identifier component 3 | In component 3, enter the next sequential four-digit number for the calendar year's accessions. This four digit number will restart at 0001 at the beginning of the calendar year. | The 83rd collection accessioned for 2018: 2018-M-**0083** |
 | Identifier component 4 | In component 4, enter the next sequential four-digit number for the collection to be accessioned. This four digit number will restart at 0001 at the beginning of each new accession. | The third book in the 83rd collection accessioned: 2018-M-0083-**0003** |
