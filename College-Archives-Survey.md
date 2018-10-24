@@ -16,6 +16,7 @@ Supplies needed:
 * Laptop
 * Barcode scanner linked to laptop
 * Barcode sheets
+* Tape measure
 * Pen
 * Printout of relevant parts of the [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc)
 * [Location spreadsheet for Young 219](https://docs.google.com/spreadsheets/d/1RgigZtonm5DZHKiLd7BsnnbuZHY0lJik4T0C91xvSTA/edit#gid=473096264)
@@ -27,7 +28,8 @@ Supplies needed:
 Some things to keep in mind:
 * When verifying contents of box that has folder inventory in ArchivesSpace, only check that the first and last folder in the box is correct.  Keep in mind that folders may be out of order.
 * Record cartons that are stored sideways should still have the barcode placed on the front of the box.
-* Some boxes will include contents from two or more collections, see (ADD LINK TO INSTRUCTIONS FOR SHARED BOXES).
+* For flat or other non-standard boxes use tape measure to find dimensions for container profile.  If there is no appropriate container profile, e-mail dmichelson@smith.edu with the depth, height, and width measurements (in inches), as well as a description of the type of box (flat box, card file box, etc.).
+* Some boxes will include contents from two or more collections, see instructions for [shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers).
 * For boxes of (published) books, create an archival object called "Books" and add all container instances there.
 * When [updating finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid), pay special attention to the resource record's [identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record), level of description (should be "Collection"), and [extent](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).
 
