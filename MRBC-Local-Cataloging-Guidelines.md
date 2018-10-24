@@ -26,7 +26,7 @@ Provenance of all materials, whether donated, purchased, or transferred, is note
 | 852 [#] _ | ǂb SCSPC ǂC SRBR ǂk [size] ǂh [Classification number] ǂi [Cutter number] | Mandatory  | When applicable note the size of the book as: Mini, Oversize, Flat, or Object |
 
 
-##  Determining the location of a book on the basis of its' size
+##  Determining the location of a book on the basis of its size
 
 Items that do not fit into the standard shelving size should designate the book to a particular size category in the Holdings record.
 
