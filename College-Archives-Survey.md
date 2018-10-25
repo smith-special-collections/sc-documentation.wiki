@@ -31,7 +31,7 @@ Some things to keep in mind:
 * For flat or other non-standard boxes use tape measure to find dimensions for container profile.  If there is no appropriate container profile, e-mail dmichelson@smith.edu with the depth, height, and width measurements (in inches), as well as a description of the type of box (flat box, card file box, etc.).
 * Some boxes will include contents from two or more collections, see instructions for [shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers).
 * For boxes of (published) books, create an archival object called "Books" and add all container instances there.
-* When [updating finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid), pay special attention to the resource record's [identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record), level of description (should be "Collection"), and [extent](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).
+* When [updating finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid), pay special attention to the resource record's [identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record), level of description (should be "Collection"), and extent (which can be automatically generated with the [extent calculator](https://github.com/smith-special-collections/sc-documentation/wiki/Extent-calculator).
 
 # Phase III and beyond
 * Adding "unprocessed" accessions located at Young to published descriptions
