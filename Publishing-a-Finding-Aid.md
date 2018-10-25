@@ -36,7 +36,7 @@ Save the file in your local GitHub folder at GitHub > smith-sc-eads > eads
 Give the a file name consisting of its [Asteria number](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers) followed by ".xml"
 
 ### Step 3: Upload EAD to Asteria
-In Filezilla, set the Local site on the right side of the screen to the folder where you saved the .xml file in the previous step (GitHub > smith-sc-eads > eads)
+In Filezilla, set the Local site on the left side of the screen to the folder where you saved the .xml file in the previous step (GitHub > smith-sc-eads > eads)
 
 If this is your first time using Filezilla, use the login that has been emailed to you to set up the connection by filling the information in the boxes and clicking "Quickconnect". 
 
