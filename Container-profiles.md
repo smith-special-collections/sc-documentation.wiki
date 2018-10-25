@@ -1,5 +1,7 @@
 A container profile allows us to specify the kind of containers being used to house materials. As described above, when a container profiles is a associated with a top container, staff are able to utilize the extent calculator and automatically create extent sub-records and, when paired with location profile records, determine where there is shelf space to fit a container in a repository.
 
+See also special rules for [container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements) prior to the move back to Neilson.
+
 # Container profile record
 
 ## Mandatory: container profile
