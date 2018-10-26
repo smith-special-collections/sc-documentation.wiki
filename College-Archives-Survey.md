@@ -14,7 +14,7 @@ Expected outcomes:
 # Phase II [IN PROCESS]
 Supplies needed:
 * Laptop
-* Barcode scanner linked to laptop
+* Barcode scanner linked to laptop and set to silent (ADD INSTRUCTIONS)
 * Barcode sheets
 * Tape measure
 * Pen
