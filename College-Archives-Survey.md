@@ -14,8 +14,8 @@ Expected outcomes:
 # Phase II
 Supplies needed:
 * Laptop
-* Barcode scanner linked to laptop and set to silent
-  * To set the scanner to silent, scan the barcode labeled "Closed voice" in the bottom right corner of page 19 of the scanner's manual
+* Barcode scanner linked to laptop and set to quiet
+  * To set the scanner to quiet, scan the barcode labeled "Closed voice" in the bottom right corner of page 19 of the scanner's manual
 * Barcode sheets
 * Tape measure
 * Pen
