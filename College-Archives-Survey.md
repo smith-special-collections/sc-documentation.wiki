@@ -11,17 +11,17 @@ Steps for initial survey of College Archives "processed" collections:
 Expected outcomes:
 * Published collection level finding aids that include almost all "processed" containers in CA
 
-# Phase II [IN PROCESS]
+# Phase II
 Supplies needed:
 * Laptop
-* Barcode scanner linked to laptop and set to silent (ADD INSTRUCTIONS)
+* Barcode scanner linked to laptop and set to silent
+  * To set the scanner to silent, scan the barcode labeled "Closed voice" in the bottom right corner of page 19 of the scanner's manual
 * Barcode sheets
 * Tape measure
 * Pen
 * Printout of relevant parts of the [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc)
 * [Location spreadsheet for Young 219](https://docs.google.com/spreadsheets/d/1RgigZtonm5DZHKiLd7BsnnbuZHY0lJik4T0C91xvSTA/edit#gid=473096264)
-
-ADD TRELLO CARD EXPLANATION
+* [Trello card](https://trello.com/b/U8o9C4u2/a2c-sprint-task-board)
 
 ![](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/CA%20Survey%20Phase%20II%20Workflow(1).svg)
 
