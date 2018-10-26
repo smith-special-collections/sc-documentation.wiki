@@ -4,7 +4,7 @@ Resource records may also be linked to and comprised of other types of ArchivesS
 
 The fields in Resource Records are organized into sub-records. Some of these sub-record types are shared between resource, accession, and digital object records, while some are unique to resource records.
 
-See [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minumum-and-Enhanced-Resource-Records) for a list of which sub-records and fields are mandatory or optional according to local practices. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Any field or sub-record that is not explicitly indicated as "Not Used" below may be added to a resource record.
+See [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records) for a list of which sub-records and fields are mandatory or optional according to local practices. Fields that are required by ArchivesSpace are demarcated with a red asterisk and bold type in the application. Any field or sub-record that is not explicitly indicated as "Not Used" below may be added to a resource record.
 
 Mandatory and Optional Sub-Records
 - [Basic information sub-record](#basic-information-sub-record)
