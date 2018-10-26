@@ -25,6 +25,7 @@
 * [Description Content Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Content-Guidelines)
   * [Asteria Numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Audiovisual Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
+  * [Component Unique Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier)
   * [Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * Finding aid notes
