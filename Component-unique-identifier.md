@@ -1,5 +1,3 @@
 For series-level archival objects in "processed" collections (that is, in collections in which series are organized by a principle other than accessions), add a component unique identifier that is the series number expressed as an Arabic numeral (1, 2, 3, 4, 5, etc.). Do _not_ include the word "Series" or a dot after the number.
 
 For series-level archival objects that represent an accession, add a component unique identifier that consists of the word "Accession" followed by a space and the accession number. For example: "Accession 2018-S-0001". Do _not_ include a colon or any other punctuation.
-
-Optionally, an accession number may be included as a component unique identifier on file-level or item-level archival objects when we wish to indicate that a subset of an accession came from a particular accession. Format the accession number the same as you would for a series-level object. This may result in multiple files or items having the same "component unique identifier," but it's fine and neither ArchivesSpace nor Asteria will have a problem with it.
