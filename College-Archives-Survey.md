@@ -27,7 +27,7 @@ Supplies needed:
 
 Some things to keep in mind:
 * When verifying contents of box that has folder inventory in ArchivesSpace, only check that the first and last folder in the box is correct.  Keep in mind that folders may be out of order.
-* Record cartons that are stored sideways should still have the barcode placed on the front of the box.
+* Barcodes should be placed on the short side of the box (e.g. record carton front), regardless of how they are stored on the shelf
 * For flat or other non-standard boxes use tape measure to find dimensions for container profile.  If there is no appropriate container profile, e-mail dmichelson@smith.edu with the depth, height, and width measurements (in inches), as well as a description of the type of box (flat box, card file box, etc.).
 * Some boxes will include contents from two or more collections, see instructions for [shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers).
 * For boxes of (published) books, create an archival object called "Books" and add all container instances there.
