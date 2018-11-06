@@ -32,4 +32,6 @@ A non-exhaustive list of the collection level fields that are likely to require 
 * [Classifications](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records) (College Archives only)
   * Make sure at least one classification is linked
 * Some collections imported with double-listed series, one set with the inventory and one set with the series level notes.  If this is the case, consolidate all the data into one set and delete the other.
+* Some collections also imported with series titles listed twice (see image below). Correct this by deleting the second title.
+![Series-level title showing double import of text](https://raw.githubusercontent.com/smith-special-collections/sc-documentation/master/finding-aid-publication-images/Screen%20Shot%202018-11-06%20at%202.35.14%20PM.png)
 * After the finding aid is [published](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid), if no other major changes have been made, change the Finding Aid Status to "Legacy Finding Aid (updated)."
