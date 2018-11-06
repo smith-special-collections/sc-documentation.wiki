@@ -42,6 +42,7 @@
     * [Processing Note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
     * [Related Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
     * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
+  * [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status)
   * [Finding Aid Title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
   * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
