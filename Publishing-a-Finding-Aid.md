@@ -27,10 +27,6 @@ In oXygen, open the .xml file you just downloaded from ArchivesSpace. You will p
 
 ![long line warning popup](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/long-line-warning.png)
 
-**New temporary workaround for Asteria agency problem:**
-`    FIND mainagencycode="us- `
-    `REPLACE WITH mainagencycode="`
-
 In the "Transformation scenarios" window, under "Project," check the box next to the name of [the scenario you set up](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen) and then press the button that looks like a red "play" button in a circle. 
 
 ![applying a scenario](https://github.com/smith-special-collections/sc-documentation/blob/master/finding-aid-publication-images/applying-scenario.png)
