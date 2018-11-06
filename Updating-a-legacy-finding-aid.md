@@ -1,4 +1,4 @@
-The first time an EAD finding aid is exported from ArchivesSpace since its import, a number of things will need to be updated and changed at the collection-level to ensure that it will publish correctly on Asteria, and also so that it uses current boilerplate language.
+The first time an EAD finding aid is exported from ArchivesSpace since its import, a number of things will need to be updated and changed at the collection-level to ensure that it will publish correctly on Asteria, so that it uses current boilerplate language, and so that it meets requirements for a [minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records).
 
 A non-exhaustive list of the collection level fields that are likely to require updating and other things to check include:
 * Basic Information
