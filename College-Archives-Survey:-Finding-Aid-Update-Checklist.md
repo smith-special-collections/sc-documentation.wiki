@@ -18,6 +18,7 @@ This checklist is intended to cover all the necessary tasks to update a legacy f
 * Add classification if none present.  Use a classification matching the name of the collection if one exists.  If the collection is an alumnae's papers, use their class year.  Otherwise, use the name of the overall record group the collection is associated with.
 * Run the [extent calculator](https://github.com/smith-special-collections/sc-documentation/wiki/Extent-calculator) and delete the old extent sub-record
 * Run the date calculator and delete the old date sub-record.  If a date sub-record with bulk dates exists, move it to after the new date sub-record.
+* Click the "Publish All" button on the taskbar (two to the left of the export button)
 * [Publish](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid) the finding aid
 * Send for review
 * After approval, move Trello card to "Done" column.
