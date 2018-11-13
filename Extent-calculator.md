@@ -2,7 +2,7 @@
 ArchivesSpace includes the ability to automatically calculate extent if the resource or component is linked to top containers with container profiles.
 
 ## Exception
-Since the extent calculator only considers the top container, do not use it for calculating extents of less than one box.
+Since the extent calculator only considers the top container, do not use it for calculating extents of less than one box.  Instead follow [special instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-of-less-than-one-box).
 
 ## Steps
 1. Click the "More" box on the toolbar (located between the blue save button and the red delete button) and select "Calculate Extent."
