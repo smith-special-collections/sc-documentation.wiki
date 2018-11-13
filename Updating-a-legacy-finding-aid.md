@@ -14,7 +14,6 @@ A non-exhaustive list of the collection level fields that are likely to require 
 * [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
 * [Agent Links](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records)
   * Make sure at least one creator and (if known) one source is present
-  * Make sure all agents are published or they won't export
 * Notes
   * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
   * Accruals
