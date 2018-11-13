@@ -28,6 +28,7 @@
   * [Component Unique Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier)
   * [Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
+  * [Extents of less than one box](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-of-less-than-one-box)
   * Finding aid notes
     * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
     * [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)
