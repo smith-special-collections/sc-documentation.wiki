@@ -12,4 +12,4 @@
         * Print One Sided  
         * Click “layout options” and choose Side margin -- 0.25” ; Top margin -- 0.5” ; Vertical gap -- 0.5”  
 9. Print the document onto archival friendly labels. 
-10. Once you are finished, go back to the Excel spreadsheet in step 1 and delete the information only you entered. (Be kind, rewind!)
+10. Once you are finished, go back to the Excel spreadsheet in step 1 and delete the information _only you_ entered. (Be kind, rewind!)
