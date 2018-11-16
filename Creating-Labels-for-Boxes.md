@@ -6,10 +6,10 @@
 6. Click the “Finish and merge” dropdown, then select “Merge to new publication”.
 7. Proofread each label created. 
 8. Prepare to print the labels. When you want to print, remember to select:  
-        a. Print all pages  
-        b. Multiple pages per sheet  
-        c. Letter   
-        d. Print One Sided  
-        e. Click “layout options” and choose Side margin -- 0.25” ; Top margin -- 0.5” ; Vertical gap -- 0.5”  
+        * Print all pages  
+        * Multiple pages per sheet  
+        * Letter   
+        * Print One Sided  
+        * Click “layout options” and choose Side margin -- 0.25” ; Top margin -- 0.5” ; Vertical gap -- 0.5”  
 9. Print the document onto archival friendly labels. 
 10. Once you are finished, go back to the Excel spreadsheet in step 1 and delete the information only you entered. (Be kind, rewind!)
