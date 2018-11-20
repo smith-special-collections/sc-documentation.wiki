@@ -166,7 +166,7 @@ This is the preferred method for ingest. It allows for a much larger set of digi
 **Update (as of Sep 2018): ** you may now upload files via FTP without being connected to Hampshire VPN by having your workstation's IP address registered.  Contact Tristan Chambers with the IP address of a wired workstation from which you intend to upload files. Once you have been granted access you may upload files directly from a Smith networked server to the Compass server without having to first transfer the files to a local drive.
 
 
-3. Open FTP client and connect to server using a private key to connect to DEV [further instruction to come on how to set this up]
+3. Open FTP client and connect to server using a private key to connect to DEV [see [instructions](https://docs.google.com/document/d/1W1D8MLA12tv06QmFyNICs4yNvYbPROK9iEh1hqOzLCk/edit?usp=sharing) on how to set this up]
     * DEV: compass-dev.fivecolleges.edu
     * PROD: compass.fivecolleges.edu 
 4. Once connected to server, navigate to /mnt/ingest/smith (same for DEV and PROD) *
