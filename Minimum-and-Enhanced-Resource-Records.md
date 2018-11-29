@@ -11,6 +11,7 @@ At the time of publishing, top-level resource records (usually collection record
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
 * Finding Aid Data
   * [Finding aid title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
+  * EADID (use [Asteria Number](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers))
   * Date
   * Author
   * Language (should always be English)
