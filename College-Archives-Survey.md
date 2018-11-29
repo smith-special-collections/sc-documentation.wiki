@@ -11,7 +11,7 @@ Steps for initial survey of College Archives "processed" collections:
 Expected outcomes:
 * Published collection level finding aids that include almost all "processed" containers in CA
 
-# Phase II
+# Phase II (and IIA)
 Supplies needed:
 * Laptop
 * Barcode scanner linked to laptop and set to quiet
@@ -19,8 +19,12 @@ Supplies needed:
 * Barcode sheets
 * Tape measure
 * Pen
-* Printout of relevant parts of the [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc)
-* [Location spreadsheet for Young 219](https://docs.google.com/spreadsheets/d/1RgigZtonm5DZHKiLd7BsnnbuZHY0lJik4T0C91xvSTA/edit#gid=473096264)
+* For Phase II
+  * Printout of relevant parts of the [CA Binder](https://drive.google.com/open?id=0B2ISLM8UEvpYVGF4RkMzNkluRWc)
+  * [Location spreadsheet for Young 219](https://docs.google.com/spreadsheets/d/1RgigZtonm5DZHKiLd7BsnnbuZHY0lJik4T0C91xvSTA/edit#gid=473096264)
+* For Phase IIA
+  * [CA locations spreadsheet](https://docs.google.com/spreadsheets/d/1Hr4WqRKw40XFuJYKFOnnHXmmk0sTStaLXCqIexgL_oA/edit#gid=873449481) for finding boxes
+  * [Container and location data spreadsheets](https://drive.google.com/drive/folders/1-YHIL_2WHMHbElMn0N8X1EoGdOUkq2AV) for adding barcodes
 * [Trello card](https://trello.com/b/U8o9C4u2/a2c-sprint-task-board)
 * [Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
 
@@ -36,5 +40,4 @@ Some things to keep in mind:
 # Phase III and beyond
 * Adding "unprocessed" accessions located at Young to published descriptions
 * Adding "unprocessed" accessions located at West Street to published descriptions
-* Dealing with non-binder published finding aids
 * Printing new box labels (this will be done in bulk once data is in ASpace)
