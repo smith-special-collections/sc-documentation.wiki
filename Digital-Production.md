@@ -6,8 +6,8 @@ This section includes workflows and specific instructions for digital production
 
 **More to be added to this section soon:**
 
-INSTRUCTIONS
-  * [Order preparation](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
+[INSTRUCTIONS](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
+  * Order preparation
   * Invoicing and delivery
   * Digital reproduction
   * Digital File-naming convention
@@ -16,11 +16,9 @@ INSTRUCTIONS
 
 * West Street-Digital Studio Workflow (tracking materials sent)
 
-* Outsourced Digital Reproduction workflow
-  * RFP template
+* [Outsourced Digital Reproduction] workflow(https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing)
 
 ADDITIONAL RESOURCES
 
-* General Trello guidelines
-* Asset Storage: locations and roles
+* [General Trello guidelines](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.gyqrwp56gt38)
 
