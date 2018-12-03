@@ -14,9 +14,9 @@ This section includes workflows and specific instructions for digital production
 
 * [Born-digital orders: Workflow](https://docs.google.com/document/d/1VYWW-DR-kia5G_DgotovWlPnCn8EghCuYhAJTNBJyZs/edit?usp=sharing)
 
-* West Street-Digital Studio Workflow (tracking materials sent)
+* [West Street-Digital Studio Workflow](https://docs.google.com/document/d/1q6s6uhmBi6X6UGLukmDWcpHRBqTxDzyznXAd7UNjInk/edit?usp=sharing)
 
-* [Outsourced Digital Reproduction] workflow(https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing)
+* [Outsourced Digital Reproduction] workflow(https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing)  (DRAFT)
 
 ADDITIONAL RESOURCES
 
