@@ -24,6 +24,8 @@ For new accessions, follow the general guidelines for [creating an Accession rec
 |**File version** | | |
 | File URI | Enter the URL of the landing page for the seed in Archive-It|https://wayback.archive-it.org/6150/*/https://marymackey.com/|
 | Publish? | Check if the archived website can be made public (note: ensure that the setting for the website in Archive-It is also "Public" | Y |
+| XLink Actuate Attribute | Select "onRequest" from dropdown list (for online public access file only) | Y/N |
+| XLink Show Attribute | Select "new" from dropdown list (for online public access file only) | Y/N |
 | Caption |Description of what this link goes to--becomes the text of a link to the file URI in EAD exports|"Link to archived website of Mary Mackey"|
 
 
