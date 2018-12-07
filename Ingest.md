@@ -17,25 +17,24 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 3. Once metadata and zip file are prepared, follow steps under [Complete ingest of objects and metadata in Compass](##complete-ingest-in-compass)
 
 # Batch ingest with FTP
-This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. 
+This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, it requires access to the Hampshire VPN with a Hampshire account. You should also have your workstation's IP address registered so that you can upload files to the FTP server without connecting to the Hampshire VPN  (see below). Contact Tristan Chambers to obtain an account and to have your IP address registered. 
 
 1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
 
 2. Prepare files to upload. The files must be unnested (i.e. no subfolders or zipped files).
 
 3. Open FTP client and connect to server  
-    * DEV: compass-dev.fivecolleges.edu
-    * PROD: compass.fivecolleges.edu 
+    * DEV: [https://compass-dev.fivecolleges.edu](https://compass-dev.fivecolleges.edu/)
+    * PROD: [https://compass.fivecolleges.edu](https://compass.fivecolleges.edu) 
 
-Note: This method requires access to the Hampshire VPN with a Hampshire account. You may upload files to the FTP server without connecting to the Hampshire VPN by having your workstation's IP address registered (this should be a wired workstation, you should not attempt to upload files on wifi). Once you have been registered you may upload files directly from a Smith networked server (such as LibStaging) to the Compass server. Contact Tristan Chambers to obtain an account and have your IP address registered.  
+Note: If you have an account but are working from a computer that has _not_ been registered, then you need to first connect to the Hampshire VPN before you can access the FTP server. And since you cannot be connected to the Hampshire VPN and Smith storage servers at the same time, you will have to copy the files to a local directory or portable hard drive before uploading.
 
-If you have an account and are working from a computer that has _not _ been registered, then you need to first connect to the Hampshire VPN before you can access the FTP server. And since you cannot be connected to the Hampshire VPN and Smith storage servers at the same time, you will have to copy the files to a local directory or portable hard drive before uploading. How to connect to the Hampshire VPN:
-
-    * In the bottom right of your screen, click on the Network icon.
-    * Click Hampshire DUO VPN
-    * Click Connect
-    * Login with your username and password
-    * You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
+How to connect to the Hampshire VPN:
+* In the bottom right of your screen, click on the Network icon.
+* Click Hampshire DUO VPN
+* Click Connect
+* Login with your username and password
+* You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
 
 4. Once connected to the FTP server, navigate to /mnt/ingest/smith (same pathway in DEV and PROD) *
 
