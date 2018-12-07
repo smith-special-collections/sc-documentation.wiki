@@ -152,6 +152,8 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 14. Depending on the size of your ingest, processing may take some time.  Once completed, conduct quality assurance on objects ([See Compass QC instructions](https://docs.google.com/document/d/1rGi5m_0zOkHDc0RS5_PAaXnwkGw3VFKDhLG0YKri7Io/edit?usp=sharing)-draft)
 
+15. After ingest is complete and QC is done, remove files from the FTP server location on DEV or PROD.
+
 # Bulk ingest: CSV and FTP
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, this requires access to the Hampshire VPN and a Hampshire account.
 
