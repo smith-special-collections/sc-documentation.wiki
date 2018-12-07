@@ -196,11 +196,12 @@ After the ingest is complete:
 * If the window has returned to the Compass homepage, scroll to bottom of page and select “Islandora Batch Sets” tab.
 * Click “view items in list” next to most recent set. 
 * In the Batch Queue window ensure all objects say State: “Ingested”
-* Click on the ID links to view each object.  
+* Click on the ID links to view each object.   
+* Verify that there is a thumbnail and large image for each object.
+* Scroll down to view the metadata and check for typos or missing metadata.
+* For multi-page items, click through each page to ensure all images display 
 
-If you have a large batch, you can spot check objects throughout the set (beginning, middle, end of batch).  But be sure to check the _last object_ on the list and all it's components/pages to ensure each derivative image has been generated  (this is a known issue).
-
-See "Troubleshooting section for how generate missing derivatives.
+If you have a large batch, you can spot check objects throughout the set (beginning, middle, end of batch).  But be sure to check the _last object_ on the list, and each of it's pages/components to ensure each derivative image has been generated  (this is a known issue).   See "Troubleshooting section for how generate missing derivatives.
 
  ([See additional QC instructions](https://docs.google.com/document/d/1rGi5m_0zOkHDc0RS5_PAaXnwkGw3VFKDhLG0YKri7Io/edit?usp=sharing)-draft)
 
