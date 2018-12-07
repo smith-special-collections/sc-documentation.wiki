@@ -40,6 +40,11 @@ Add columns to end of cells:
 2. `value + cells['COLUMN NAME'].value`
 3. Remove column
 
+Move data to different column:
+1. Facet for appropriate rows
+2. Select column to move to
+3. `cells['COLUMN TO MOVE FROM'].value`
+
 ### Other
 Create blank column (using add column based on column):
 `value.replace(value,"")`
