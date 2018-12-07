@@ -9,7 +9,7 @@ This checklist is intended to cover all the necessary tasks to update a legacy f
 * Create a [revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
 * Update/add [Conditions Governing Access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).  Use the following text for collections without restrictions:
 > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
-* Update/add Conditions Governing Use note using the following format:
+* Update/add [Conditions Governing Use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use).  Use the following text for collections from unspecified sources:
 > Smith College retains copyright of materials created as part of its business operations; however, copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by Smith College, researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
 * If there is no Immediate Source of Acquisition note, create one with the text "Source unknown."
 * Delete Language of Materials note if it only lists English
