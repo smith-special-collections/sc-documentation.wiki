@@ -150,9 +150,11 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 ![batch-zip-import-ingest-in-process](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-ingest-in-process.png)
 
-14. Depending on the size of your ingest, processing may take some time.  Once completed, conduct quality assurance on objects ([See Compass QC instructions](https://docs.google.com/document/d/1rGi5m_0zOkHDc0RS5_PAaXnwkGw3VFKDhLG0YKri7Io/edit?usp=sharing)-draft)
+14. Depending on the size of your ingest, processing may take some time. 
 
-15. After ingest is complete and QC is done, remove files from the FTP server location on DEV or PROD.
+15. See Quality Control steps below.
+
+16. After ingest is complete and QC is done, remove files from the FTP server location on DEV or PROD.
 
 # Bulk ingest: CSV and FTP
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, this requires access to the Hampshire VPN and a Hampshire account.
@@ -183,5 +185,21 @@ After staging on PROD or DEV:
 
 ![batch-ftp-remote-ds-sources](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-ftp-remote-ds-sources.png)
 
-2. Follow steps 10-13 to complete ingest of objects and their metadata.
-3. After ingest is complete remove files from their staging locations on DEV or PROD.
+2. Follow steps 10-16 to complete ingest of objects and their metadata.
+
+
+# Quality Control 
+ 
+After the ingest is complete:
+
+* If the window has returned to the Compass homepage, scroll to bottom of page and select “Islandora Batch Sets” tab.
+* Click “view items in list” next to most recent set. 
+* In the Batch Queue window ensure all objects say State: “Ingested”
+* Click on the ID links to view each object.  
+
+If you have a large batch, you can spot check objects throughout the set (beginning, middle, end of batch).  But be sure to check the _last object_ on the list and all it's components/pages to ensure each derivative image has been generated  (this is a known issue).
+
+See "Troubleshooting section for how generate missing derivatives.
+
+ ([See additional QC instructions](https://docs.google.com/document/d/1rGi5m_0zOkHDc0RS5_PAaXnwkGw3VFKDhLG0YKri7Io/edit?usp=sharing)-draft)
+
