@@ -31,6 +31,11 @@ Add text to beginning of cell:
 Add text to end of cell:
 `value + "Text"`
 
+Add columns to end of cells:
+1. Filter out null values
+2. `value + cells['COLUMN NAME'].value`
+3. Remove column
+
 ### Other
 Create blank column (using add column based on column):
 `value.replace(value,"")`
