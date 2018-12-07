@@ -40,8 +40,6 @@ How to connect to the Hampshire VPN:
 
 5. Drag the files from their local location to the smith folder. Smith's staging folder is **/mnt/ingest/smith** Files structure must be flat, with no subfolders. 
 
-![batch-ftp-remote-ds-sources](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-ftp-remote-ds-sources.png)
-
 ## Complete batch ingest in Compass:
 
 1. Once you have uploaded your files to the FTP server, or prepared your zip folder for upload, login to Compass [DEV](https://compass-dev.fivecolleges.edu/browse-collections) or [PROD](https://compass.fivecolleges.edu)
