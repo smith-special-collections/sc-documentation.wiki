@@ -23,6 +23,10 @@ Separator:
 * Add column based on column
 * `value.replace(value,"Approximate")`
 
+### Extract dates from mixed title/date field
+Separator (regular expression and only split into 2 columns):
+`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])`
+
 ## General
 ### Transformations
 Add text to beginning of cell:
