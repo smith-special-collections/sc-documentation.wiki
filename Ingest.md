@@ -141,7 +141,8 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-batch-ingest-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_batch_view_files.png)
 
-13. On the page for the set's batch queue, you should see a list of your items with State: "Ready to ingest. Select "Process Set" (at top, next to Delete button), then, on the next page, Start Batch Processing. This will begin the ingest and object record creation process.
+13. On the page for the set's batch queue, you should see a list of your items with State: "Ready to ingest. 
+Click "Process Set" at top, then, on the next page, click "Start Batch Processing" at the bottom. This will begin the ingest and object record creation process.
 
 ![batch-zip-import-process-set](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch_process-set.png)
 
@@ -149,6 +150,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 ![batch-zip-import-ingest-in-process](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-ingest-in-process.png)
 
+14. Depending on the size of your ingest, processing may take some time.  Once completed, conduct quality assurance on objects ([See Compass QC instructions](https://docs.google.com/document/d/1rGi5m_0zOkHDc0RS5_PAaXnwkGw3VFKDhLG0YKri7Io/edit?usp=sharing)-draft)
 
 # Bulk ingest: CSV and FTP
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, this requires access to the Hampshire VPN and a Hampshire account.
