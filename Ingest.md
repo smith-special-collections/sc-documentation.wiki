@@ -1,12 +1,22 @@
 # Page Table of Contents
 
+- [Batch ingest with zip file](#batch-ingest-with-zip-file)
 - [Batch ingest with FTP](#batch-ingest-with-ftp)
-- [Batch ingest: CSV and zip file](#batch-ingest-with-zip-file)
-- [Set up batch ingest in Compass
 - [One-off ingest](#one-off-ingest)
+- [Quality Control](#quality-control)
+
 ***
 
-# Bulk ingest with FTP
+# Batch ingest with zip file
+Zip ingest is limited to zip files that are less than 4096 MB. If performing a larger batch ingest, the FTP method is recommended.
+
+1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
+
+2. Prepare your zip file by 1) placing all files into a single directory; 2) selecting them all; 3) and then creating a zip archive from them. (_Note: Do not make the zip archive by selecting and compressing the parent directory. The files must be at the top level of the archive._)
+
+3. Once metadata and zip file are prepared, follow steps under [Complete ingest of objects and metadata in Compass](##complete-ingest-in-compass)
+
+# Batch ingest with FTP
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. 
 
 1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
@@ -17,7 +27,9 @@ This is the preferred method for ingest. It allows for a much larger set of digi
     * DEV: compass-dev.fivecolleges.edu
     * PROD: compass.fivecolleges.edu 
 
-Note: This method requires access to the Hampshire VPN with a Hampshire account. You may upload files to the FTP server without connecting to the Hampshire VPN by having your workstation's IP address registered (this should be a wired workstation, you should not attempt to upload files on wifi). Once you have been registered you may upload files directly from a Smith networked server (such as LibStaging) to the Compass server. Contact Tristan Chambers to obtain an account and have your IP address registered.  If you have an account and are working from a computer that has _not _ been registered, then you need to first connect to the Hampshire VPN before you can access the FTP server.  How to connect to the Hampshire VPN:
+Note: This method requires access to the Hampshire VPN with a Hampshire account. You may upload files to the FTP server without connecting to the Hampshire VPN by having your workstation's IP address registered (this should be a wired workstation, you should not attempt to upload files on wifi). Once you have been registered you may upload files directly from a Smith networked server (such as LibStaging) to the Compass server. Contact Tristan Chambers to obtain an account and have your IP address registered.  
+
+If you have an account and are working from a computer that has _not _ been registered, then you need to first connect to the Hampshire VPN before you can access the FTP server. And since you cannot be connected to the Hampshire VPN and Smith storage servers at the same time, you will have to copy the files to a local directory or portable hard drive before uploading. How to connect to the Hampshire VPN:
 
     * In the bottom right of your screen, click on the Network icon.
     * Click Hampshire DUO VPN
@@ -25,34 +37,33 @@ Note: This method requires access to the Hampshire VPN with a Hampshire account.
     * Login with your username and password
     * You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
 
-Note: since you cannot be connected to the Hampshire VPN and Smith storage servers at the same time, you will have to copy the files to a local directory or portable hard drive before uploading.
-
-4. Once connected to server, navigate to /mnt/ingest/smith (same for DEV and PROD) *
+4. Once connected to the FTP server, navigate to /mnt/ingest/smith (same pathway in DEV and PROD) *
 
 5. Drag the files from their local location to the smith folder. Smith's staging folder is **/mnt/ingest/smith** Files structure must be flat, with no subfolders. 
 
 ![batch-ftp-remote-ds-sources](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-ftp-remote-ds-sources.png)
 
-@@@@@
-# Set up ingest in Compass:
+## Complete batch ingest in Compass:
 
-1. scroll to the footer menu, and select Multi Import Objects.
+1. Once you have uploaded your files to the FTP server, or prepared your zip folder for upload, login to Compass [DEV](https://compass-dev.fivecolleges.edu/browse-collections) or [PROD](https://compass.fivecolleges.edu)
 
-![footer-menue](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
+2. Scroll to the footer menu, and select "Multi Import Objects."
 
-4. Choose the metadata CSV file,select Upload, then, once uploaded, select Preprocess.
+![footer-menu](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
+
+3. Browse to find your metadata CSV file, select "Upload," then, once uploaded, select "Preprocess."
 
 ![batch-zip-import-metadata-ingest](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-metadata-ingest.png)
 
-5. Once the metadata has been preprocessed, you will be taken to a page to define the metadata template, datastream and object properties mappings.
+4. Once the metadata has been preprocessed, you will be taken to a page to define the metadata template, datastream and object properties mappings.
 
 ![batch-zip-import-mapping-tabs](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-mapping-tabs.png)
 
-6. From the tabbed menu, select the Templating tab. Under Load Existing Template, select Twig_Temp_2018_08_22.
+5. From the tabbed menu, select the "Templating" tab. Under "Load Existing Template," select **Twig_Temp_2018_08_22**.
 
 ![batch-zip-import-templating](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-templating.png)
 
-7. Then, from the tabbed menu, select CMODEL Mapping. Via this tab, you will be configuring the content models for the objects, as defined in the metadata CSV. 
+6. Then, from the tabbed menu, select "CMODEL Mapping." Via this tab, you will be configuring the content models for the objects, as defined in the metadata CSV. 
 
    a. From the drop-down menu, select cmodel, then click Check CMODELS.
 
@@ -99,7 +110,7 @@ Note: since you cannot be connected to the Hampshire VPN and Smith storage serve
 | JPG2 | Select "build using derivative from OBJ". |
 
 
-8. Once you have designated how to build each datastream, select the Object Properties Mapping tab. For each field, select the following:
+7. Once you have designated how to build each datastream, select the Object Properties Mapping tab. For each field, select the following:
 
 ![batch-zip-import-obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-ingest-csv-zip-pt8.png)
 
@@ -109,9 +120,11 @@ Note: since you cannot be connected to the Hampshire VPN and Smith storage serve
 | Parent object | In this field, specify which field from the metadata CSV is to be used as the parent object. | Select "parent". |
 | Object label | In this field, designate which field from the metadata CSV is used as a label for the object. | Select "title". |
 | Sequence and ordering | In this field, designate which field from the metadata CSV is used as an index of sequence order for multi-child objects. | Select "sequence". |
-| Remote DS sources | In this field, specify the location from which the objects are being made accessible for ingest. | Select "zip". For FTP ingests, select "local"|
+| Remote DS sources | In this field, specify the location from which the objects are being made accessible for ingest. | For zip file upload select "zip"; for FTP ingests, select "local"|
 
-9.  Select Ingest. On the next page, choose the zip file containing the associated metadata's digital objects. Select Upload, then, once uploaded, select Ingest.
+8.  Click "Ingest."
+
+9. (for zip file uploads only) On the next page, browse to your zip file on your computer, click "Upload," then, once uploaded, click "Ingest."
 
 ![batch-zip-import-zip-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-zip-upload.png)
 
@@ -119,15 +132,15 @@ Note: since you cannot be connected to the Hampshire VPN and Smith storage serve
 
 ![batch-zip-import-objects-queued](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-objects-queued.png)
 
-11. To complete the ingest process, select Islandora Batch Sets in the Footer.
+11. To complete the ingest process, select "Islandora Batch Sets" in the Footer.
 
 ![batch-zip-import-reports-batch-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_footer_batch_sets.png)
 
-12. On the Islandora Batch Ingest Sets page, find the set that you just created. Select View Items. 
+12. On the Islandora Batch Ingest Sets page, find the set that you just created. On the right, select "View Items." 
 
 ![batch-zip-import-batch-ingest-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_batch_view_files.png)
 
-13. On the page for the set's batch queue, you should see a list of your items with State: "Ready to ingest. 
+13. On the Batch Queue page for the set, you should see a list of your items with the State: "Ready to ingest. 
 Click "Process Set" at top, then, on the next page, click "Start Batch Processing" at the bottom. This will begin the ingest and object record creation process.
 
 ![batch-zip-import-process-set](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch_process-set.png)
@@ -136,22 +149,11 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 ![batch-zip-import-ingest-in-process](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-ingest-in-process.png)
 
-14. Depending on the size of your ingest, processing may take some time. 
+14. Wait.... depending on the size of your ingest, processing may take some time. 
 
-15. See Quality Control steps below.
+15. See [Quality Control](#quality-control) steps below.
 
-16. After ingest is complete and QC is done, remove files from the FTP server location on DEV or PROD.
-
-
-@@@@@@@@@@@@@@@@@@@@@@@@@@
-# Bulk ingest: CSV and zip file
-Zip ingest is limited to zip files that are less than 4096 MB. If performing a large batch ingest, other methods are recommended.
-
-1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
-
-2. Prepare your zip file by 1) placing all files into a single directory; 2) selecting them all; 3) and then creating a zip archive from them. (_Note: Do not make the zip archive by selecting and compressing the parent directory. The files must be at the top level of the archive._)
-
-3. Once metadata and zip file are prepared, follow steps under [Bulk ingest csv and ftp](#bulk-ingest-csv-and-ftp) above to complete ingest of objects and their metadata.
+16. After ingest is complete and QC is done, delete the files from the FTP server location on DEV or PROD.
 
 # One-off ingest
 This approach should be used when ingesting one or a small number of objects into Compass. This approach utilizes the metadata forms that are available in Compass. The forms available are out-of-the-box and have not yet been customized to Compass and the partner institutions. Guidelines for creating and working with XML forms may be found here: https://github.com/Islandora/islandora/wiki/Creating-and-Working-With-XML-Forms. Creation of new forms and updates to existing forms must be done in conversation with the Compass Metadata Committee.
@@ -189,7 +191,7 @@ This method is not recommended for archival collections, as metadata for archiva
 
 ![one-off-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-ingest-complete.png)
 
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+
 # Quality Control 
  
 After the ingest is complete:
