@@ -1,56 +1,42 @@
 # Page Table of Contents
 
+- [Batch ingest with FTP](#batch-ingest-with-ftp)
+- [Batch ingest: CSV and zip file](#batch-ingest-with-zip-file)
+- [Set up batch ingest in Compass
 - [One-off ingest](#one-off-ingest)
-- [Bulk ingest: CSV and zip file](#bulk-ingest-csv-and-zip-file)
-- [Bulk ingest: CSV and FTP](#bulk-ingest-csv-and-ftp)
-
-
 ***
 
-# One-off ingest
-This approach should be used when ingesting one or a small number of objects into Compass. This approach utilizes the metadata forms that are available in Compass. The forms available are out-of-the-box and have not yet been customized to Compass and the partner institutions. Guidelines for creating and working with XML forms may be found here: https://github.com/Islandora/islandora/wiki/Creating-and-Working-With-XML-Forms. Creation of new forms and updates to existing forms must be done in conversation with the Compass Metadata Committee.
-
-This method is not recommended for archival collections, as metadata for archival components, including their component URI, should be exported from ArchivesSpace, then ingested into Compass. 
-
-1. Scroll to the footer menu, and select Islandora Repository.
-
-2. Choose a top-level collection from the silver folder icons. At this level, the collections correspond with the partner institution.
-
-3. Continue to drill down into the partner institution's folder to the specific collection folder, within which you would like to add an object.
-
-4. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
-
-![manage-tab](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/manage-tab.png)
-
-5. Select Add an Object to this Collection.
-
-![islandora-add-collection-object](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-add-collection-object.png)
-
-6. On the next page, select a content model to ingest from the drop-down list. Click Next.
-   - Note: If the content model you wish to associate with an object does not appear in the drop-down list, you must update the collections' collection policy.
-
-![one-off-select-content-model](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-select-content-model.png)
-
-7. Then enter metadata in the form. (Title is required.) Click Next.
-
-![one-off-metadata-form](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-metadata-form.png)
-
-8. Choose the file, associated with the metadata, that you wish to upload. Once chosen, select Upload. When the file has been uploaded, select Ingest.
-
-![one-off-object-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-object-upload.png)
-
-9. When ingest is complete, you will be taken to the object's record.
-
-![one-off-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-ingest-complete.png)
-
-# Bulk ingest: CSV and zip file
-Zip ingest is limited to zip files that are less than 4096 MB. If performing a large batch ingest, other methods are recommended.
+# Bulk ingest with FTP
+This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. 
 
 1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
 
-2. Prepare your zip file by 1) placing all files into a single directory; 2) selecting them all; 3) and then creating a zip archive from them. (_Note: Do not make the zip archive by selecting and compressing the parent directory. The files must be at the top level of the archive._)
+2. Prepare files to upload. The files must be unnested (i.e. no subfolders or zipped files).
 
-3. Once metadata and zip file is prepared, scroll to the footer menu, and select Multi Import Objects.
+3. Open FTP client and connect to server  
+    * DEV: compass-dev.fivecolleges.edu
+    * PROD: compass.fivecolleges.edu 
+
+Note: This method requires access to the Hampshire VPN with a Hampshire account. You may upload files to the FTP server without connecting to the Hampshire VPN by having your workstation's IP address registered (this should be a wired workstation, you should not attempt to upload files on wifi). Once you have been registered you may upload files directly from a Smith networked server (such as LibStaging) to the Compass server. Contact Tristan Chambers to obtain an account and have your IP address registered.  If you have an account and are working from a computer that has _not _ been registered, then you need to first connect to the Hampshire VPN before you can access the FTP server.  How to connect to the Hampshire VPN:
+
+    * In the bottom right of your screen, click on the Network icon.
+    * Click Hampshire DUO VPN
+    * Click Connect
+    * Login with your username and password
+    * You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
+
+Note: since you cannot be connected to the Hampshire VPN and Smith storage servers at the same time, you will have to copy the files to a local directory or portable hard drive before uploading.
+
+4. Once connected to server, navigate to /mnt/ingest/smith (same for DEV and PROD) *
+
+5. Drag the files from their local location to the smith folder. Smith's staging folder is **/mnt/ingest/smith** Files structure must be flat, with no subfolders. 
+
+![batch-ftp-remote-ds-sources](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-ftp-remote-ds-sources.png)
+
+@@@@@
+# Set up ingest in Compass:
+
+1. scroll to the footer menu, and select Multi Import Objects.
 
 ![footer-menue](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
 
@@ -156,38 +142,54 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 16. After ingest is complete and QC is done, remove files from the FTP server location on DEV or PROD.
 
-# Bulk ingest: CSV and FTP
-This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, this requires access to the Hampshire VPN and a Hampshire account.
 
-1. Prepare the files and IMI spreadsheets. Files should be flat (no sub folders). Note: You cannot be connected to Smith storage servers and Hampshire VPN at the same time, so you will have to copy the files to a local directory or portable hard drive before uploading. 
+@@@@@@@@@@@@@@@@@@@@@@@@@@
+# Bulk ingest: CSV and zip file
+Zip ingest is limited to zip files that are less than 4096 MB. If performing a large batch ingest, other methods are recommended.
 
-2. Connect to the Hampshire VPN:
+1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
 
-    * In the bottom right of your screen, click on the Network icon.
-    * Click Hampshire DUO VPN
-    * Click Connect
-    * Login with your username and password
-    * You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
+2. Prepare your zip file by 1) placing all files into a single directory; 2) selecting them all; 3) and then creating a zip archive from them. (_Note: Do not make the zip archive by selecting and compressing the parent directory. The files must be at the top level of the archive._)
 
-**Update (as of Sep 2018): ** you may now upload files via FTP without being connected to Hampshire VPN by having your workstation's IP address registered.  Contact Tristan Chambers with the IP address of a wired workstation from which you intend to upload files. Once you have been granted access you may upload files directly from a Smith networked server to the Compass server without having to first transfer the files to a local drive.
+3. Once metadata and zip file are prepared, follow steps under [Bulk ingest csv and ftp](#bulk-ingest-csv-and-ftp) above to complete ingest of objects and their metadata.
 
+# One-off ingest
+This approach should be used when ingesting one or a small number of objects into Compass. This approach utilizes the metadata forms that are available in Compass. The forms available are out-of-the-box and have not yet been customized to Compass and the partner institutions. Guidelines for creating and working with XML forms may be found here: https://github.com/Islandora/islandora/wiki/Creating-and-Working-With-XML-Forms. Creation of new forms and updates to existing forms must be done in conversation with the Compass Metadata Committee.
 
-3. Open FTP client and connect to server using a private key to connect to DEV [see [instructions](https://docs.google.com/document/d/1W1D8MLA12tv06QmFyNICs4yNvYbPROK9iEh1hqOzLCk/edit?usp=sharing) on how to set this up]
-    * DEV: compass-dev.fivecolleges.edu
-    * PROD: compass.fivecolleges.edu 
-4. Once connected to server, navigate to /mnt/ingest/smith (same for DEV and PROD) *
+This method is not recommended for archival collections, as metadata for archival components, including their component URI, should be exported from ArchivesSpace, then ingested into Compass. 
 
-5. Drag the files from their local location to the staging folder. The files should be unnested (i.e. not be in a folder or zipped). Smith's staging folder is /mnt/ingest/smith
+1. Scroll to the footer menu, and select Islandora Repository.
 
-After staging on PROD or DEV:
+2. Choose a top-level collection from the silver folder icons. At this level, the collections correspond with the partner institution.
 
-1. Proceed to Compass to complete ingest. Follow steps 3-8 from the _Bulk ingest: CSV and Zip file_ section. However, in step 8, under the Object Properties Mapping tab, select _local_ for the field Remote DS Sources. Select ingest.
+3. Continue to drill down into the partner institution's folder to the specific collection folder, within which you would like to add an object.
 
-![batch-ftp-remote-ds-sources](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-ftp-remote-ds-sources.png)
+4. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
 
-2. Follow steps 10-16 to complete ingest of objects and their metadata.
+![manage-tab](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/manage-tab.png)
 
+5. Select Add an Object to this Collection.
 
+![islandora-add-collection-object](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-add-collection-object.png)
+
+6. On the next page, select a content model to ingest from the drop-down list. Click Next.
+   - Note: If the content model you wish to associate with an object does not appear in the drop-down list, you must update the collections' collection policy.
+
+![one-off-select-content-model](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-select-content-model.png)
+
+7. Then enter metadata in the form. (Title is required.) Click Next.
+
+![one-off-metadata-form](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-metadata-form.png)
+
+8. Choose the file, associated with the metadata, that you wish to upload. Once chosen, select Upload. When the file has been uploaded, select Ingest.
+
+![one-off-object-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-object-upload.png)
+
+9. When ingest is complete, you will be taken to the object's record.
+
+![one-off-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-ingest-complete.png)
+
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 # Quality Control 
  
 After the ingest is complete:
