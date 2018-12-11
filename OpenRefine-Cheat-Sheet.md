@@ -9,20 +9,30 @@ Replace n.d. and no date with undated:
 `value.replace("n.d.","undated").replace("no date","undated")`
 
 Replace c. and ca. with approximately:
-`value.replace("c.","approximately").replace("ca.","approximately")`
+`value.replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec")`
 
 Remove periods:
 `value.replace(".","")`
 
-Replace text for months with numbers:
-`value.replace("January ","01/").replace("Jan ","01/").replace("February ","02/").replace("Feb ","02/").replace("March ","03/").replace("Mar ","03/").replace("April ","04/").replace("Apr ","04/").replace("May ","05/").replace("June ","06/").replace("Jun ","06/").replace("July ","07/").replace("Jul ","07/").replace("August ","08/").replace("Aug ","08/").replace("September ","09/").replace("Sep ","09/").replace("October ","10/").replace("Oct ","10/").replace("November ","11/").replace("Nov ","11/").replace("December ","12/").replace("Dec ","12/")`
-
 ### Split Date Expression into Begin and End
-Separator:
-`,|-`
+* Text filter with regular expression: `^\d{4}\s\w{3,}-\D`
+* Add year after dash (could probably be automated)
+* Text filter with regular expression: `^\D{3,}\s\d+-\d{1,2}`
+* Add year/month after dash (could probably be automated)
+* Separator (split into 2 columns and do not delete column): `-`
+* Rename new columns Date Begin and Date End
+* Find and replace `, undated` with blank on both new columns
+* Cluster and edit both columns to identify and cleanup messy data
+* Text Facet both columns to identify and cleanup messy data
 
-### Create certainty column
-* Text filter for "approximately"
+### Changing Date Begin and End Columns to Standard Date Format (once data is format "1950 Mar 1")
+* Text filter with regular expression: `^\d{4} \w{3} \d+`
+* Transform with `value.toDate("yyyy MMM dd").toString("yyyy-MM-dd")`
+* Text filter with regular expression: `^\d{4} \w{3}`
+* Transform with `value.toDate("yyyy MMM").toString("yyyy-MM")`
+
+### Create certainty column from Date Expression
+* Text filter with regular expression `approximately|\?`
 * Add column based on column
 * `value.replace(value,"Approximate")`
 
