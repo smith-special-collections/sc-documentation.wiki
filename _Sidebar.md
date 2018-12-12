@@ -85,3 +85,4 @@
   * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
   * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
   * [OpenRefine Cheat Sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
+  * [Description Survey (SSC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(SSC))
