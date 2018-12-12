@@ -1,0 +1,30 @@
+## Checklist for updating legacy Sophia Smith Collection finding aids for A2C project
+This checklist is intended to cover all the necessary tasks to update a Sophia Smith Collection legacy finding aid as part of the Access to Collections (A2C) project.  Some finding aids may have other issues, particularly with container lists.
+
+Due to confidential information being included in some unpublished SSC notes, **DO NOT** use the "Publish All" function.  Instead, remember to check the "Publish?" box(es) when adding new notes or archival objects.
+
+* Basic Information
+  * Make sure Level of Description is "Collection"
+  * Make sure the "Publish?" box is checked
+  * Make sure the "Restrictions Apply?" box is checked if there are special restrictions on the collection
+* Finding Aid Data
+  * Finding Aid Title should be "Finding aid to [name of the resource]" or Finding aid to the [name of the resource]."  Do not include the date span.
+  * Finding Aid Subtitle should be blank
+  * Finding Aid Status should be "Legacy Finding Aid (updated)"
+* Create a [revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
+* Notes
+  * Accruals
+    * If an Accruals note has been migrated from In-Magic, check whether each of the accessions listed has been linked to the Resource as a Related Accession.  Move information about any non-linked accessions to the [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition), then delete the Accruals note.
+    * Many collections have accruals notes stating that periodic additions are expected; do a gut-check to see if this is true, and delete the note if it is no longer true (for example, the donor/creator is now deceased, or the collection was first donated over a decade ago and no additions have been received)
+  * Update/add [Conditions Governing Access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).  Use the following text for collections without restrictions:
+    > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
+  * Update/add [Conditions Governing Use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use).
+  * If there is no [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition), create one with the text "Source unknown."
+  * Delete Language of Materials note if it only lists English
+  * Update/add Preferred Citation note using the following format:
+    > [name of the resource], Sophia Smith Collection, [MS number], Smith College Special Collections, Northampton, Massachusetts.
+* Run the [extent calculator](https://github.com/smith-special-collections/sc-documentation/wiki/Extent-calculator) and delete the old extent sub-record
+* Run the date calculator and delete the old date sub-record.  If a date sub-record with bulk dates exists, move it to after the new date sub-record.
+* [Publish](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid) the finding aid
+* Send for review
+* After approval, move Trello card to "Done" column.
