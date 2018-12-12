@@ -1,4 +1,4 @@
-# Phase I: Comparison of Electronic and Paper Description to ArchivesSpace [early draft, need to integrate accessions listings; were all files in the SSC-ACC folder checked?]
+# Phase I: Comparison of Electronic and Paper Description to ArchivesSpace [need to integrate accessions listings, but not all files in the SSC-ACC folder were checked as part of work by Scott and Ellice]
 1. Open file on S drive
 2. Find matching collection on ArchivesSpace
 3. Compare notes and inventory to determine if description in electronic file is missing from ArchivesSpace record
