@@ -8,6 +8,7 @@ Due to confidential information being included in some unpublished SSC notes, **
   * Make sure the "Publish?" box is checked
   * Make sure the "Restrictions Apply?" box is checked if there are special restrictions on the collection
 * Finding Aid Data
+  * Generate [Asteria number](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers) if no EAD ID yet assigned
   * Finding Aid Title should be "Finding aid to [name of the resource]" or Finding aid to the [name of the resource]."  Do not include the date span.
   * Finding Aid Subtitle should be blank
   * Finding Aid Status should be "Legacy Finding Aid (updated)"
