@@ -15,7 +15,7 @@ Identify approach based on cost/benefit considerations
 3. (Re)publish finding aid
 
 ## Approach 3: Data Cleanup and Transformation
-1. Scan paper inventory (if no electronic version exists)
+1. Scan paper inventory (if no electronic version exists) and use Adobe Acrobat Pro to run OCR
 2. Convert to Excel spreadsheet
 3. Clean and parse data using OpenRefine (see [cheat sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet))
 4. Download as Excel spreadsheet
