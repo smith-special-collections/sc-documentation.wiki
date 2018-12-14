@@ -24,7 +24,6 @@ Due to confidential information being included in some unpublished SSC notes, **
   * Delete Language of Materials note if it only lists English
   * Update/add Preferred Citation note using the following format:
     > [name of the resource], Sophia Smith Collection, [MS number], Smith College Special Collections, Northampton, Massachusetts.
-* Run the [extent calculator](https://github.com/smith-special-collections/sc-documentation/wiki/Extent-calculator) and delete the old extent sub-record
 * Run the date calculator and delete the old date sub-record.  If a date sub-record with bulk dates exists, move it to after the new date sub-record.
 * [Publish](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid) the finding aid
 * Send for review
