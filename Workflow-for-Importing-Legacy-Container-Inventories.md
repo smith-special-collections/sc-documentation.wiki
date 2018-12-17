@@ -23,3 +23,8 @@ Identify approach based on cost/benefit considerations
 6. Test import on ArchivesSpace test site
 7. Import into ArchivesSpace production site
 8. (Re)publish finding aid
+
+# Future Work
+* Automate initial OpenRefine steps for standard types of inventories
+* Complete import of MRBC finding aid used as test for OpenRefine
+* Investigate reconciliation services in OpenRefine
