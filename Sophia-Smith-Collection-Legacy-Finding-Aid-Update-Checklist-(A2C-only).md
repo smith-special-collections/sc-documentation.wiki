@@ -13,6 +13,7 @@ Due to confidential information being included in some unpublished SSC notes, **
   * Finding Aid Subtitle should be blank
   * Finding Aid Status should be "Legacy Finding Aid (updated)"
 * Create a [revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
+* Make sure there is an agent record [linked](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records) linked with the role of creator.
 * Notes
   * Accruals
     * If an Accruals note has been migrated from In-Magic, check whether each of the accessions listed has been linked to the Resource as a Related Accession.  Move information about any non-linked accessions to the [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition), then delete the Accruals note.
