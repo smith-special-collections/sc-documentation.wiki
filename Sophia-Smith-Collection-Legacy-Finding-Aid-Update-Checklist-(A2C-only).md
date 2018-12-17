@@ -1,7 +1,7 @@
 ## Checklist for updating legacy Sophia Smith Collection finding aids for A2C project
 This checklist is intended to cover all the necessary tasks to update a Sophia Smith Collection legacy finding aid as part of the Access to Collections (A2C) project.  Some finding aids may have other issues, particularly with container lists.
 
-Due to confidential information being included in some unpublished SSC notes, **DO NOT** use the "Publish All" function.  Instead, remember to check the "Publish?" box(es) when adding new notes or archival objects.
+Due to confidential information being included in some unpublished SSC notes, **DO NOT** use the "Publish All" function.  Instead, make sure the "Publish?" box(es) are checked for public notes and archival objects.
 
 * Basic Information
   * Make sure Level of Description is "Collection"
