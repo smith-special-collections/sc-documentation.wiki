@@ -21,6 +21,7 @@ A non-exhaustive list of the collection level fields that are likely to require 
     * Many collections have accruals notes stating that periodic additions are expected; do a gut-check to see if this is true, and delete the note if it is no longer true (for example, the donor/creator is now deceased, or the collection was first donated over a decade ago and no additions have been received)
   * [Biographical/Historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
+    * Text relating to technical access restrictions on audiovisual or digital materials should be moved to the [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements).
   * [Conditions Governing Use](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
   * Information in General notes probably belongs in a different place
   * [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition) updated to reflect recent accessions
