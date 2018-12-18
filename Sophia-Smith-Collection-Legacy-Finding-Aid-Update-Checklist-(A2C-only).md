@@ -15,6 +15,7 @@ Due to confidential information being included in some unpublished SSC notes, **
 * Create a [revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
 * Make sure there is an agent record [linked](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records) with the role of creator.
 * Notes
+  * Add [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract) if none exists
   * Accruals
     * If an Accruals note has been migrated from In-Magic, check whether each of the accessions listed has been linked to the Resource as a Related Accession.  Move information about any non-linked accessions to the [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition), then delete the Accruals note.
     * Many collections have accruals notes stating that periodic additions are expected; do a gut-check to see if this is true, and delete the note if it is no longer true (for example, the donor/creator is now deceased, or the collection was first donated over a decade ago and no additions have been received)
