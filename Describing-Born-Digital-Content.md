@@ -6,11 +6,11 @@
 
 [Current description locations](#Current-description-locations)
 
-[Description guidelines](##Description-guidelines)
+[Description guidelines](#Description-guidelines)
 
-[Recommended workflow](##Recommended-workflow)
+[Recommended workflow](#Recommended-workflow)
 
-[APPENDICES](##APPENDICES)
+[APPENDICES](#APPENDICES)
 
  * [I. Adding file lists and log files](##Adding-file-lists-and-log-files)
 
@@ -87,11 +87,23 @@ Follow the instructions for creating a [Minimum resource record](https://github.
 
 ### Field:  Title
 
-Instructions:  in most cases the container lists currently lists computer media by format.  The title of the archival object should be changed to describe the contents, not the media.  
+Instructions:  Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media.  The original format is noted in the Extent container summary (see below). If there are multiple media items the title can describe the contents in aggregate.
 
-For example, an accession in the Mary Mackey papers lists “1 flash drive” in box 1.  The title for this object should be changed to:   "Mary Mackey's digital files."   
+Examples:
+*  an accession in the Mary Mackey papers lists “1 flash drive” in box 1.  The title for this object should be changed to:  "Mary Mackey's digital files." 
+*  5 CDs containing digital images in the [Dyke TV Records](https://archivesspace.smith.edu/resources/894#tree::archival_object_167349) are described together as a group. 
 
-The original format is then noted in the Extent container summary (see below).
+### Field: Extents
+
+Instructions:  
+* Add a new extent for born-digital content, as Portion: “Part” and enter extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
+* Change the existing physical extent to Portion: "Part"
+* Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like this one (https://goodcalculators.com/data-storage-conversion-calculator/)
+* At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
+* Note in the container summary if you are providing the number of individual digital files or disc images.  In a few cases there may be both disc images and extracted files.
+* If the extent is not recorded anywhere in the documentation, or you need the total extent for multiple objects, you will need to look it up as follows: 
+  * In Windows Explorer: right click on Objects/Data folder -Properties
+  * In Mac Finder: - Rt-click on Objects/Data folder- Get Info 
 
 
 
