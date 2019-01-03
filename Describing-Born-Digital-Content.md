@@ -1,24 +1,24 @@
 ## Table of contents
 
-[Introduction](#Introduction)
+[Introduction](#introduction)
 
-[Levels of description](#Levels-of-description)
+[Levels of description](#levels-of-description)
 
-[Current description locations](#Current-description-locations)
+[Current description locations](#current-description-locations)
 
-[Description guidelines](#Description-guidelines)
+[Description guidelines](#description-guidelines)
 
-[Recommended workflow](#Recommended-workflow)
+[Recommended workflow](#recommended-workflow)
 
 [APPENDICES](#APPENDICES)
 
   [I. Adding file lists and log files](#i-adding-file-lists-and-log-files)
 
-  [II. When collections should be flagged](##ii-when-collections-should-be-flagged)
+  [II. When collections should be flagged](#ii-when-collections-should-be-flagged)
 
-  [III. Interpreting the Archival Information Package (AIP)](##III-Interpreting-the-Archival-Information-Package)
+  [III. Interpreting the Archival Information Package (AIP)](#iii-interpreting-the-archival-information-package)
 
-  [IV. Additional resources](##IV-Additional-resources)
+  [IV. Additional resources](#iv-additional-resources)
 
 ***
 # Introduction
