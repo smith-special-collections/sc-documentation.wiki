@@ -270,15 +270,13 @@ Instructions:
 
 ## II. When collections should be flagged 
 
-Collections with born-digital content should be flagged for further appraisal and/or processing <sup>1<sup> by the Digital Preservation Archivist when one or more of the following conditions are met:
-* If the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction but you’re not sure  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open)
-* If there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
-* If there are unknown or obscure file formats  and more information is needed about file formats and technical requirements.
-* If there is deleted content, systems files, etc. 
-* Example: Prison Birth Project records; Joann Aalfs computer backups:
-   * L:\SSC\aalfs_479\smith_ssc_479_16s-79\smith_ssc_479_16S-079_box012_cd\metadata\smith_ssc_479_16S-079_box012_cd-0001.csv
+Collections with born-digital content should be flagged for further appraisal and/or processing <sup>1<sup> by the Digital Preservation Archivist (DPA) if they have one or more of the following conditions:
 
-To flag the collection, add a note to the Master Spreadsheet describing the issue and let the DPA know either via email or comment in the spreadsheet.
+* If there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
+* If the collection carries access restrictions and you think the digital content might fall within the area of restriction (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
+* If there are unknown or obscure file formats and more information is needed about file formats and technical requirements for access.
+
+To flag a collection, add a note to the Master Spreadsheet describing the issue and inform the DPAeither via email or comment in the spreadsheet.
 
 (<sup>1<sup> For information about what processing of digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
 
