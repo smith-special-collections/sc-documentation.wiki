@@ -1,4 +1,4 @@
-# Page table of contents
+## Table of contents
 
 [Introduction](#Introduction)
 
@@ -12,13 +12,13 @@
 
 [APPENDICES](#APPENDICES)
 
- * [I. Adding file lists and log files](##Adding-file-lists-and-log-files)
+ * [I Adding file lists and log files](##I-Adding-file-lists-and-log-files)
 
- * [II. When content should be flagged](##When-content-should-be-flagged)
+ * [II When content should be flagged](##II-When-content-should-be-flagged)
 
- * [III. Interpreting the Archival Information Package (AIP)](##Interpreting-the-Archival-Information-Package)
+ * [III Interpreting the Archival Information Package (AIP)](##III-Interpreting-the-Archival-Information-Package)
 
- * [IV. Additional resources](##Additional-resources)
+ * [IV Additional resources](##IV-Additional-resources)
 
 ***
 # Introduction
@@ -230,7 +230,7 @@ Examples:
 
 # APPENDICES
 
-## I. Adding file lists and log files
+## I Adding file lists and log files
 
 * Lists and logs may be linked to the finding aid from Google drive.  They need to be added as digital objects, since “External documents” do not publish to Asteria. 
 * For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids): “Digital file lists for these discs are available upon request.”
@@ -267,7 +267,7 @@ Instructions:
 
 * Create a new Digital Object record at the same level as the digital object for the preservation files (see example above)
 
-## II. When content should be flagged for further appraisal and/or processing 
+## II When content should be flagged for further appraisal and/or processing 
 
 * If the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction but you’re not sure  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open)
 * If there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
@@ -278,7 +278,7 @@ Instructions:
 
 (For information about what processing of digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
 
-## III. Interpreting the Archival Information Package (AIP)
+## III Interpreting the Archival Information Package (AIP)
 
 Born digital content, whether received electronically from donors, or recovered from  physical computer media, is processed using the same basic workflow: 
 
@@ -289,7 +289,6 @@ Born digital content, whether received electronically from donors, or recovered 
 5. Disk images or files are “packaged” together with the documentation to form the Archival Submission Package (AIP).  One AIP typically corresponds to a single accession, and therefore may represent multiple media items. 
 6. A unique identifier is assigned to the AIP, according to Special Collections file-naming protocols. 
 7. The AIP is uploaded to Special Collections’ secure networked storage server (“LibPres”).
-
 
 The Archival Information Package (AIP)  contains three sub-folders called:
 * Objects (or Data) - contains the actual digital objects which may include:
@@ -315,7 +314,7 @@ The Archival Information Package (AIP)  contains three sub-folders called:
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
 
-## IV. Additional resources
+## IV Additional resources
 
 For more examples of born-digital description, see:
 * [UC Guidelines for Born-Digital Archival Description ](https://github.com/uc-borndigital-ckg/uc-guidelines)
