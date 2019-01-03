@@ -286,3 +286,38 @@ Born digital content, whether received electronically from donors, or recovered 
 7. The AIP is uploaded to Special Collections’ secure networked storage server (“LibPres”).
 
 
+The Archival Information Package (AIP)  contains three sub-folders called:
+* Objects (or Data) - contains the actual digital objects which may include:
+  * individual digital files
+  * a hierarchy of folders and files 
+  * disk images 
+  * extracted files from disk images 
+* Metadata: contains directory/file lists plus captured technical metadata in the form of a spreadsheet (csv or xls) and often an xml version of the same metadata
+* Documentation - may contain:
+  * log file created by staff including a list of all the media by title/label (xls)
+  * preservation metadata stored in log files created by disk imaging software (txt)
+  * photos of media and inserts (jpg)
+  * email correspondence, release forms, and possibly lists or additional description provided by donor
+  * file checksums (.md5 or .txt) - this can also serve as a file list if needed)
+
+[Examples of Archival Information Packages](https://drive.google.com/drive/folders/1ok8zS8c7YuLEIRXM0MMBNcye1DeOSX2R?usp=sharing)
+* 52.48 Clark Science Center Office:  "Harriman Expedition":  includes extracted files from one compact disc preserved in their original directory structure.
+* Dyke TV Records still images:  contains an unprocessed disc image (ISO file) of a compact disc; plus related metadata (file listings) and documentation for each disc
+* 32. Presidents Jill Ker Conway Papers: “A Woman’s Education”: includes disk images of 16 floppy disks (E01 files), documentation, and metadata (csv file lists)
+
+**Other things to note:**
+* File lists for disc images display system files and sometimes deleted content.  That content can be ignored for description purposes; the actual content is usually found in the “root” folder. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
+* Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
+* Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
+
+## IV. Additional resources
+
+For more examples of born-digital description, see:
+* [UC Guidelines for Born-Digital Archival Description ](https://github.com/uc-borndigital-ckg/uc-guidelines)
+* [SUNY Buffalo description guidelines for digital objects](https://research.lib.buffalo.edu/processing/as-digitalobjects)
+* [The Digital Processing Framework](https://ecommons.cornell.edu/handle/1813/57659) (Cornell U.) suggests a minimum processing standard for digital archival content including description recommendations (see section: “Determine Level of Description”). 
+* [“Let the Bits Describe Themselves”](https://saaers.wordpress.com/2016/01/07/let-the-bits-describe-themselves/) (SAA BloggERS, part of [Born-Digital Access](https://saaers.wordpress.com/tag/born-digital-access-blog-series/page/1/) series)
+
+
+
+
