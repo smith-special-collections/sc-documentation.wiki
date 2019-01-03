@@ -247,11 +247,11 @@ Instructions:
 * Assign a unique file or folder name using the identifier for the digital object, and add _filelist to the end  (example: smith_ssc_728_2018-S-0005_filelist)
 * (optional) for xls or csv files, you can open the file in Google sheets for easier online viewing. Remove the original file from Team Drive to avoid duplication.
 
-![open-in-google](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-open-with-google.png)
+![open-spreadsheet-in-google](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-drive-share.png)
 
 * Right-click on the filename and select “Share”
 
-![screen shot 2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team%20drive-share.png)
+![screen shot 2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-drive-share.png)
 
 * Click "Who has Access" at bottom
 
