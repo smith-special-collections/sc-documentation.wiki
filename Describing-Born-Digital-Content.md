@@ -12,13 +12,13 @@
 
 [APPENDICES](##APPENDICES)
 
-[I. Adding file lists and log files](##Adding-file-lists-and-log-files)
+ * [I. Adding file lists and log files](##Adding-file-lists-and-log-files)
 
-[II. When content should be flagged](##When-content-should-be-flagged)
+ * [II. When content should be flagged](##When-content-should-be-flagged)
 
-[III. Interpreting the Archival Information Package (AIP)](##Interpreting-the-Archival-Information-Package)
+ * [III. Interpreting the Archival Information Package (AIP)](##Interpreting-the-Archival-Information-Package)
 
-[Additional resources](##Additional-resources)
+ * [IV. Additional resources](##Additional-resources)
 
 ***
 
@@ -68,9 +68,28 @@ This collection includes several accessions that are entirely digital and receiv
 | Aalfs, Joann | 16S-79 | Compact disc | Box 1 | 2 |
 
 ### Digital file lists 
-Electronically produced file lists (spreadsheet or csv file) which typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  Each file list corresponds to one media item. File lists are stored with the preservation objects in the “Metadata” subfolder in LibPres (see Appendix III. "Interpreting the Archival Information Package (AIP)").  
+Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files on the storage server in the Archival Information Package under the “Metadata” subfolder  (see [Appendix III. Interpreting the AIP](##Interpreting-the-Archival-Information-Package)).  
 
 ### Collection finding aid and accession box lists
-Finding aids and accession lists for the collection will provide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
+
+Finding aids and accession lists for the collection rovide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
+
+### Documentation: Logs and photos of media
+
+The following can be found in the “Documentation” subfolder of the Archival Information Package (AIP) (for more information see Appendix):
+* The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see master spreadsheet).  
+* Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
+
+## Description guidelines
+
+In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content as outlined below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).
+ 
+Follow the instructions for creating a [Minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records), making sure to include the following information that is specific to digital content: 
+
+### Field:  Title
+
+Instructions:  in most cases the container lists currently lists computer media by format.  The title of the archival object should be changed to describe the contents, not the media.  
+
+For example, an accession in the Mary Mackey papers lists “1 flash drive” in box 1.  The title for this object should be changed to:   "Mary Mackey's digital files."   
 
 
