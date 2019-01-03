@@ -247,18 +247,24 @@ Instructions:
 * Assign a unique file or folder name using the identifier for the digital object, and add _filelist to the end  (example: smith_ssc_728_2018-S-0005_filelist)
 * (optional) for xls or csv files, you can open the file in Google sheets for easier online viewing. Remove the original file from Team Drive to avoid duplication.
 
-![open-in-google](sc-documentation/aspace-manual-images/bd-team-drive-open-with-google.png)
+![open-in-google](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-open-with-google.png)
+
 * Right-click on the filename and select “Share”
 
-[screen shot 2]
+![screen shot 2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team%20drive-share.png)
+
+* Click "Who has Access" at bottom
+
+![screen shot 3](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-access.png)
 
 * Change permissions for the file to “Anyone with link can view” and “Allow external access” 
 
-[screen shot 3]
+![screenshot 4](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-share.png)
 
   (Note: you cannot change permissions at the folder level in Team Drive, you must set each file’s permissions individually) 
 
-* Copy the link for the file or folder to add to the Digital Object record in ArchivesSpace:
+* Copy the link for the file or folder to add to the Digital Object record in ArchivesSpace
+
 * Create a new Digital Object record at the same level as the digital object for the preservation files (see example above)
 
 ## II. When content should be flagged for further appraisal and/or processing 
