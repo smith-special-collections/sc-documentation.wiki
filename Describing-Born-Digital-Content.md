@@ -245,9 +245,10 @@ Instructions:
 * Technical Services > [Lists_linked_to_ASpace](https://drive.google.com/drive/folders/1FV73tEF6B0b6Ka5dTwpJCqxrOEZ7ATsj)
 * Technical Services > Lists_linked_to_ASpace > staff-only
 * Assign a unique file or folder name using the identifier for the digital object, and add _filelist to the end  (example: smith_ssc_728_2018-S-0005_filelist)
-* (optional) for xls or csv files, you can open the file in Google sheets for easier online viewing. Remove the original file from Team Drive to avoid duplication.
 
-![open-spreadsheet-in-google](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-drive-share.png)
+* (optional) open the spreadsheet in Google sheets and save for easier online viewing. Remove the original file from Team Drive to avoid duplication of files.
+
+![open-spreadsheet-in-google](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-open-with-google.png)
 
 * Right-click on the filename and select “Share”
 
@@ -259,7 +260,7 @@ Instructions:
 
 * Change permissions for the file to “Anyone with link can view” and “Allow external access” 
 
-![screenshot 4](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-share.png)
+![screenshot 4](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-settings.png)
 
   (Note: you cannot change permissions at the folder level in Team Drive, you must set each file’s permissions individually) 
 
