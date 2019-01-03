@@ -12,13 +12,13 @@
 
 [APPENDICES](#APPENDICES)
 
- * [I Adding file lists and log files](##I-Adding-file-lists-and-log-files)
+  [I. Adding file lists and log files](###i-adding-file-lists-and-log-files)
 
- * [II When content should be flagged](##II-When-content-should-be-flagged)
+  [II. When content should be flagged](##II-When-content-should-be-flagged)
 
- * [III Interpreting the Archival Information Package (AIP)](##III-Interpreting-the-Archival-Information-Package)
+  [III. Interpreting the Archival Information Package (AIP)](##III-Interpreting-the-Archival-Information-Package)
 
- * [IV Additional resources](##IV-Additional-resources)
+  [IV. Additional resources](##IV-Additional-resources)
 
 ***
 # Introduction
@@ -230,7 +230,7 @@ Examples:
 
 # APPENDICES
 
-## I Adding file lists and log files
+## I. Adding file lists and log files
 
 * Lists and logs may be linked to the finding aid from Google drive.  They need to be added as digital objects, since “External documents” do not publish to Asteria. 
 * For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids): “Digital file lists for these discs are available upon request.”
