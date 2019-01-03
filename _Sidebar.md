@@ -55,6 +55,7 @@
   * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
+  * [Describing Born-Digital Content](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital)
   * [Documenting Deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
   * [Minimum and Enhanced Resource Records](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
