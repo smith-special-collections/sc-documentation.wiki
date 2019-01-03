@@ -204,17 +204,85 @@ Examples:
   * Caption:  “Link to file list” (or log file)
   * Check all “Publish” boxes
 
-## Recommended workflow
+# Recommended workflow
 
 [See Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit)
 
-[ ] From the Master spreadsheet (sorted by collection and accession), identify all of the entries for a collection; retrieve identifier(s) and digital location
-[ ] Locate digital objects in LibPres; review metadata and documentation (log file, file lists) and note subject areas, file types, date ranges of digital content
-* Open (or create) Resource record in ArchivesSpace and review the general collection description
-* Update Resource-level fields to reflect the digital materials
-* Determine what level of description is appropriate for this collection and content (see Levels of description above).
-* Add the digital object(s) for preservation files at the appropriate level 
+[ ] From the Master spreadsheet (sorted by collection and accession), identify all of the entries for a collection; retrieve identifier(s) and digital location.
 
+[ ] Locate digital objects in LibPres; review metadata and documentation (log file, file lists) and note subject areas, file types, date ranges of digital content.
 
+[ ] Open (or create) Resource record in ArchivesSpace and review the general collection description.
+
+[ ] Update Resource-level fields to reflect the digital materials.
+
+[ ] Add/update description at the same level as DO (extent and notes).
+
+[ ] Add digital object record for the preservation files.
+
+[ ] Add file lists or log files as additional digital objects (see [instructions](##Adding-file-lists-and-log-files)).
+
+[ ] If collection includes restrictions on access, or if there are any questions about providing access to the digital content, flag the content for further appraisal and/or processing  (see [Appendix II. When content should be flagged](##When-content-should-be-flagged)].
+
+[ ] Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
+
+[ ] Publish finding aid.
+
+# APPENDICES
+
+## I. Adding file lists and log files
+
+* Lists and logs may be linked to the finding aid from Google drive.  They need to be added as digital objects, since “External documents” do not publish to Asteria. 
+* For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids): “Digital file lists for these discs are available upon request.”
+* If media items are listed individually by title then just attached the file list, there is no need for the log file.  
+* If a document is being added for internal staff use only, you can attach it as an “External Document.”   Upload the file to the subfolder “staff-only” (viewable only by team members).
+* Note: some log files may contain preservation and appraisal notes intended for internal use only that may not be suitable for publishing.  If attaching the log file to the finding aid, this information should be deleted from the public copy. This will mostly be true for digital materials that require further appraisal and processing and should be flagged as such.  
+
+Instructions:
+
+* Copy the log file and/or filelist(s) to your computer
+* Upload the file(s) to one of these locations in the Special Collections Team Drive:
+* Technical Services > [Lists_linked_to_ASpace](https://drive.google.com/drive/folders/1FV73tEF6B0b6Ka5dTwpJCqxrOEZ7ATsj)
+* Technical Services > Lists_linked_to_ASpace > staff-only
+* Assign a unique file or folder name using the identifier for the digital object, and add _filelist to the end  (example: smith_ssc_728_2018-S-0005_filelist)
+* (optional) for xls or csv files, you can open the file in Google sheets for easier online viewing. Remove the original file from Team Drive to avoid duplication.
+
+[screen shot 1]
+
+* Right-click on the filename and select “Share”
+
+[screen shot 2]
+
+* Change permissions for the file to “Anyone with link can view” and “Allow external access” 
+
+[screen shot 3]
+
+  (Note: you cannot change permissions at the folder level in Team Drive, you must set each file’s permissions individually) 
+
+* Copy the link for the file or folder to add to the Digital Object record in ArchivesSpace:
+* Create a new Digital Object record at the same level as the digital object for the preservation files (see example above)
+
+## II. When content should be flagged for appraisal and/or processing 
+
+* If the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction but you’re not sure  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open)
+* If there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
+* If there are unknown or obscure file formats  and more information is needed about file formats and technical requirements.
+* If there is deleted content, systems files, etc. 
+* Example: Prison Birth Project records; Joann Aalfs computer backups:
+   * L:\SSC\aalfs_479\smith_ssc_479_16s-79\smith_ssc_479_16S-079_box012_cd\metadata\smith_ssc_479_16S-079_box012_cd-0001.csv
+
+(For information about what processing of digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
+
+## III. Interpreting the Archival Information Package (AIP)
+
+Born digital content, whether received electronically from donors, or recovered from  physical computer media, is processed using the same basic workflow: 
+
+1. Depending on the contents and media format, a disk image may be created to ensure we have an true copy of the original.  For other media a “logical copy” is made using digital preservation software that maintains the directory structure and integrity of the files, and captures technical metadata.
+2. A log file (spreadsheet) is created by the staff when there is more than 2-3 items of the same format.  The log  includes a list of the media item labels (if any), the unique object identifier, preservation events, and the results (if the item was copied successfully, or not). 
+3. In addition, the original media is photographed to capture label information and any inserts.
+4. A directory/file listing is created automatically during disk imaging or file transfer.
+5. Disk images or files are “packaged” together with the documentation to form the Archival Submission Package (AIP).  One AIP typically corresponds to a single accession, and therefore may represent multiple media items. 
+6. A unique identifier is assigned to the AIP, according to Special Collections file-naming protocols. 
+7. The AIP is uploaded to Special Collections’ secure networked storage server (“LibPres”).
 
 
