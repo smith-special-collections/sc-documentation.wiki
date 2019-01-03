@@ -10,6 +10,14 @@
 
 [Recommended workflow](##Recommended-workflow)
 
+[APPENDICES](##APPENDICES)
+
+[I. Adding file lists and log files](##Adding-file-lists-and-log-files)
+
+[II. When content should be flagged](##When-content-should-be-flagged)
+
+[III. Interpreting the Archival Information Package (AIP)](##Interpreting-the-Archival-Information-Package)
+
 [Additional resources](##Additional-resources)
 
 ***
@@ -48,10 +56,9 @@ This collection includes several accessions that are entirely digital and receiv
 
 ### Master Spreadsheet
 * For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google “Master spreadsheet” for this project.  Each row in the Master spreadsheet represents a separate database record. 
-* These records are based on AV/Media collection surveys and therefore provide aggregate descriptions of media with minimal description of the contents. 
+* These databases are based on general AV/Media surveys and therefore descriptive metadata is minimal. Most records describe content at the aggregate level. 
 * There are separate records for each media type and each accession. Depending on the collection, one record may refer to 1 or more media items of the same format in one or more boxes.
 * For example, there are 4 records/rows for the Joann Aalfs papers in two different accessions:
-
 
 | Collection | Accession | Original format | Box | No. of items |
 | ----------- | --------- | ------------- | ------ | --- |
@@ -60,6 +67,10 @@ This collection includes several accessions that are entirely digital and receiv
 | Aalfs, Joann | 16S-79 | Zip disk | Box 12 | 8 |
 | Aalfs, Joann | 16S-79 | Compact disc | Box 1 | 2 |
 
+### Digital file lists 
+Electronically produced file lists (spreadsheet or csv file) which typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  Each file list corresponds to one media item. File lists are stored with the preservation objects in the “Metadata” subfolder in LibPres (see Appendix III. "Interpreting the Archival Information Package (AIP)").  
 
+### Collection finding aid and accession box lists
+Finding aids and accession lists for the collection will provide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
 
 
