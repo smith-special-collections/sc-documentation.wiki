@@ -16,7 +16,7 @@
 
   [II. When collections should be flagged](#ii-when-collections-should-be-flagged)
 
-  [III. Interpreting the Archival Information Package (AIP)](#iii-interpreting-the-archival-information-package)
+  [III. Understanding the Archival Information Package (AIP)](#iii-understanding-the-archival-information-package)
 
   [IV. Additional resources](#iv-additional-resources)
 
@@ -270,17 +270,17 @@ Instructions:
 
 ## II. When collections should be flagged 
 
-Collections with born-digital content should be flagged for further appraisal and/or processing <sup>1<sup> by the Digital Preservation Archivist (DPA) if they have one or more of the following conditions:
+Collections with born-digital content should be flagged for further appraisal and/or processing <sup>1</sup> by the Digital Preservation Archivist (DPA) if they have fall under one or more of the following categories:
 
-* If there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
-* If the collection carries access restrictions and you think the digital content might fall within the area of restriction (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
-* If there are unknown or obscure file formats and more information is needed about file formats and technical requirements for access.
+* there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
+* the collection carries access restrictions and you think the digital content might fall within the area of restriction (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
+* there are many unknown or obscure file formats and more information is needed about how to access the content.
 
 To flag a collection, add a note to the Master Spreadsheet describing the issue and inform the DPAeither via email or comment in the spreadsheet.
 
-(<sup>1<sup> For information about what processing of digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
+(<sup>1</sup> For information about what processing digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
 
-## III. Interpreting the Archival Information Package (AIP)
+## III. Understanding the Archival Information Package (AIP)
 
 Born digital content, whether received electronically from donors, or recovered from  physical computer media, is processed using the same basic workflow: 
 
