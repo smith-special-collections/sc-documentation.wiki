@@ -247,8 +247,7 @@ Instructions:
 * Assign a unique file or folder name using the identifier for the digital object, and add _filelist to the end  (example: smith_ssc_728_2018-S-0005_filelist)
 * (optional) for xls or csv files, you can open the file in Google sheets for easier online viewing. Remove the original file from Team Drive to avoid duplication.
 
-[screen shot 1]
-
+![open-in-google](sc-documentation/aspace-manual-images/bd-team-drive-open-with-google.png)
 * Right-click on the filename and select “Share”
 
 [screen shot 2]
@@ -262,7 +261,7 @@ Instructions:
 * Copy the link for the file or folder to add to the Digital Object record in ArchivesSpace:
 * Create a new Digital Object record at the same level as the digital object for the preservation files (see example above)
 
-## II. When content should be flagged for appraisal and/or processing 
+## II. When content should be flagged for further appraisal and/or processing 
 
 * If the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction but you’re not sure  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open)
 * If there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
