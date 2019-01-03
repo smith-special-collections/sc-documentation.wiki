@@ -1,10 +1,10 @@
-## Page table of contents
+# Page table of contents
 
-[Introduction](##Introduction)
+[Introduction](#Introduction)
 
-[Levels of description](##Levels-of-description)
+[Levels of description](#Levels-of-description)
 
-[Current description locations](##Current-description-locations)
+[Current description locations](#Current-description-locations)
 
 [Description guidelines](##Description-guidelines)
 
@@ -21,8 +21,7 @@
  * [IV. Additional resources](##Additional-resources)
 
 ***
-
-## Introduction
+# Introduction
 
 These description guidelines focus primarily on digital content recovered from physical computer media, primarily content addressed in the [Computer Media Preservation Project](https://drive.google.com/open?id=1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk) (2016-18), in which a large backlog of computer media in Special Collections (hard drives, flash drives, floppy disks, data CDs, etc.) was surveyed, prioritized, and the contents copied to the preservation storage server ( Note: audio compact discs and video dvds were not within the scope of  the computer media preservation project, only data storage discs were copied).  A  small portion of born-digital content was received electronically so there is no physical media associated with it.
 
@@ -30,10 +29,10 @@ While physical computer media is usually listed in container lists, the descript
 
 All of this content is currently described outside of ArchivesSpace and the finding aids.  Metadata can be found in the SSC and CA AV/Media (Inmagic) databases, as well as in the documentation that is stored with files in the Archival Information Package (AIP) on the server.  
 
-### Scope
+## Scope
 These guidelines address describing born-digital records, with the following exceptions:  they do not cover accessioning new digital content; or describing physical computer media,  archived websites, or oral histories, all of which have separate  guidelines. 
 
-## Levels of description
+# Levels of description
 
 The initial goal of this backlog description project, as with the the Access to Collections project, is to provide baseline description for all born-digital content in Special Collections.  Due to the large number of records to be updated, and amount of digital content, for the most part it will be described at the aggregate level as outlined in the guidelines for [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records#general-description-guidelines).  
 
@@ -52,9 +51,9 @@ The contents from a flash drive are described at the resource and file level wit
 [The Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988)
 This collection includes several accessions that are entirely digital and received electronically (via Google Drive). They are described at the series level. Also listed are two accessions of mixed physical and digital where the digital records are described at the file level.
 
-## Current description locations
+# Current description locations
 
-### Master Spreadsheet
+## 1) Master Spreadsheet
 * For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google “Master spreadsheet” for this project.  Each row in the Master spreadsheet represents a separate database record. 
 * These databases are based on general AV/Media surveys and therefore descriptive metadata is minimal. Most records describe content at the aggregate level. 
 * There are separate records for each media type and each accession. Depending on the collection, one record may refer to 1 or more media items of the same format in one or more boxes.
@@ -67,20 +66,20 @@ This collection includes several accessions that are entirely digital and receiv
 | Aalfs, Joann | 16S-79 | Zip disk | Box 12 | 8 |
 | Aalfs, Joann | 16S-79 | Compact disc | Box 1 | 2 |
 
-### Digital file lists 
+## 2) Digital file lists 
 Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files on the storage server in the Archival Information Package under the “Metadata” subfolder  (see [Appendix III. Interpreting the AIP](##Interpreting-the-Archival-Information-Package)).  
 
-### Collection finding aid and accession box lists
+## 3) Collection finding aid and accession box lists
 
 Finding aids and accession lists for the collection rovide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
 
-### Documentation: Logs and photos of media
+## 4) Documentation: Logs and photos of media
 
 The following can be found in the “Documentation” subfolder of the Archival Information Package (AIP) (for more information see Appendix):
 * The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see master spreadsheet).  
 * Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
 
-## Description guidelines
+# Description guidelines
 
 In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content as outlined below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).
  
@@ -91,5 +90,8 @@ Follow the instructions for creating a [Minimum resource record](https://github.
 Instructions:  in most cases the container lists currently lists computer media by format.  The title of the archival object should be changed to describe the contents, not the media.  
 
 For example, an accession in the Mary Mackey papers lists “1 flash drive” in box 1.  The title for this object should be changed to:   "Mary Mackey's digital files."   
+
+The original format is then noted in the Extent container summary (see below).
+
 
 
