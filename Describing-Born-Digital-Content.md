@@ -1,15 +1,16 @@
-## Page Table of Contents
+## Page table of contents
+
 [Introduction](##Introduction)
 
-[Levels of description](##Levels of description)
+[Levels of description](##Levels-of-description)
 
-[Current description locations](##Current description locations)
+[Current description locations](##Current-description-locations)
 
-[Description guidelines](##Description guidelines)
+[Description guidelines](##Description-guidelines)
 
-[Recommended workflow](##Recommended workflow)
+[Recommended workflow](##Recommended-workflow)
 
-[Additional resources](##Additional resources)
+[Additional resources](##Additional-resources)
 
 ***
 
@@ -26,26 +27,38 @@ These guidelines address describing born-digital records, with the following exc
 
 ## Levels of description
 
-The goal of this project is to provide baseline description for all born-digital content in all Special Collections.   Due to the large number of records to be updated, and amount of digital content, as much as possible this material should be described at the aggregate level as outlined in the guidelines for [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records#general-description-guidelines).  
+The initial goal of this backlog description project, as with the the Access to Collections project, is to provide baseline description for all born-digital content in Special Collections.  Due to the large number of records to be updated, and amount of digital content, for the most part it will be described at the aggregate level as outlined in the guidelines for [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records#general-description-guidelines).  
 
-Determining the appropriate level of description will depend on the status of the finding aid, current arrangement and nature of the digital content.  As a rule of thumb, the level of description for digital content should match the current level of description for the physical materials, in other words it will be added to wherever the computer media is listed in the container list (note: accession container lists should be added to the resource record before adding description of born digital content). 
+It is assumed that accession container lists will have been added to the resource records before born-digital content is added. As a rule of thumb, the description of digital content should be added wherever the physical media is described in the container list.  If the physical media is not listed, add the digital content at the file level within the appropriate accession and box location, and describe the media as part of the extent. 
 
 A small portion of born-digital content does not have physical media associated with it because it was received electronically.  If this content represents an entire accession, and there is no existing description in the resource record, then it should be added as a new series (see example 2 below).  If the digital content is part of a larger physical accession, it should be added at the file level within the series for that accession.
 
-Digital file lists and/or log files may be attached to a record to provide more detailed description and context for researchers.  
+In a future phase of the Access to Collections project, some collections will receive more enhanced description and at that point the description of digital content may be integrated into the intellectual arrangement (regardless of the location of the physical media).  
 
 ### Example 1: 
-
-The contents from a flash drive are described at the resource and file level in the [Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102).  The title was changed from "Flash drive" to a more descriptive title of the contents:"Susan Wiseheart OLOC digital files." Since the flash drive is still in the collection it is described in the Extent.
+[Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
+The contents from a flash drive are described at the resource and file level within the container list.  The title was changed from "Flash drive" to a more descriptive title of the contents: "Susan Wiseheart OLOC digital files." Since the flash drive is still in the collection, it is described in the Extent.
 
 ### Example 2: 
 
-The [Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988) includes several accessions that are entirely digital and were received by the SSC via Google Drive --these are described at the series level. Note that this example also includes two accessions that are mixed physical and digital accessions where the digital content is described at the file level.
+[The Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988)
+This collection includes several accessions that are entirely digital and received electronically (via Google Drive). They are described at the series level. Also listed are two accessions of mixed physical and digital where the digital records are described at the file level.
+
+## Current description locations
+
+### Master Spreadsheet
+* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google “Master spreadsheet” for this project.  Each row in the Master spreadsheet represents a separate database record. 
+* These records are based on AV/Media collection surveys and therefore provide aggregate descriptions of media with minimal description of the contents. 
+* There are separate records for each media type and each accession. Depending on the collection, one record may refer to 1 or more media items of the same format in one or more boxes.
+* For example, there are 4 records/rows for the Joann Aalfs papers in two different accessions:
 
 
-Note:  in a future phase of the Access to Collections project, some collections may receive more detailed description of digital content that will be integrated into the intellectual arrangement.  
-
-
+| Collection | Accession | Original format | Box | No. of items |
+| ----------- | --------- | ------------- | ------ | --- |
+| Aalfs, Joann | 16S-79 | Compact disc | Box 12 | 8 |
+| Aalfs, Joann | 16S-79 | Floppy disk, 3.5" | Boxes 12 & 14 | 83 |
+| Aalfs, Joann | 16S-79 | Zip disk | Box 12 | 8 |
+| Aalfs, Joann | 16S-79 | Compact disc | Box 1 | 2 |
 
 
 
