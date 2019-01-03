@@ -4,7 +4,7 @@
 
 [Levels of description](#levels-of-description)
 
-[Current description locations](#current-description-locations)
+[Current description locations](#locations-of-digital-assets-and-metadata)
 
 [Description guidelines](#description-guidelines)
 
@@ -51,8 +51,11 @@ The contents from a flash drive are described at the resource and file level wit
 [The Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988)
 This collection includes several accessions that are entirely digital and received electronically (via Google Drive). They are described at the series level. Also listed are two accessions of mixed physical and digital where the digital records are described at the file level.
 
-# Current description locations
+# Locations of digital assets and metadata
 
+Born digital assets are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Packages (AIP) which includes the files, file lists and other documentations (see [Appendix III. Interpreting the AIP](##Interpreting-the-Archival-Information-Package) for more information).  The Digital Preservation Archivist will assist you accessing the storage server. 
+
+**Metadata can currently be found in the following locations:**
 ## 1) Master Spreadsheet
 * For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google “Master spreadsheet” for this project.  Each row in the Master spreadsheet represents a separate database record. 
 * These databases are based on general AV/Media surveys and therefore descriptive metadata is minimal. Most records describe content at the aggregate level. 
@@ -67,7 +70,7 @@ This collection includes several accessions that are entirely digital and receiv
 | Aalfs, Joann | 16S-79 | Compact disc | Box 1 | 2 |
 
 ## 2) Digital file lists 
-Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files on the storage server in the Archival Information Package under the “Metadata” subfolder  (see [Appendix III. Interpreting the AIP](##Interpreting-the-Archival-Information-Package)).  
+Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files in the Archival Information Package under the “Metadata” subfolder.  
 
 ## 3) Collection finding aid and accession box lists
 
@@ -210,15 +213,15 @@ Examples:
 
 [ ] From the Master spreadsheet (sorted by collection and accession), identify all of the entries for a collection; retrieve identifier(s) and digital location.
 
-[ ] Locate digital objects in LibPres; review metadata and documentation (log file, file lists) and note subject areas, file types, date ranges of digital content.
+[ ] Locate digital objects on the storage server (LibPres) and review documentation (log file, file lists). Note the major subject areas, types of content (text, images, email, etc.), and date ranges.
 
-[ ] Open (or create) Resource record in ArchivesSpace and review the general collection description.
+[ ] Open (or create) Resource record in ArchivesSpace and review the general collection description. Note whether the content of the digital files is reflected in the overall collection description.
 
-[ ] Update Resource-level fields to reflect the digital materials.
+[ ] Update the ArchivesSpace record at the resource-level as necessary to reflect the digital materials.
 
-[ ] Add/update description at the same level as DO (extent and notes).
+[ ] Locate the physical media in the container list and update the description of the digital content.
 
-[ ] Add digital object record for the preservation files.
+[ ] Add a digital object record for the preservation files and access copies, if any.
 
 [ ] Add file lists or log files as additional digital objects (see [instructions](##Adding-file-lists-and-log-files)).
 
