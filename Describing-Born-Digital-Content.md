@@ -12,9 +12,9 @@
 
 [APPENDICES](#APPENDICES)
 
-  [I. Adding file lists and log files](###i-adding-file-lists-and-log-files)
+  [I. Adding file lists and log files](#i-adding-file-lists-and-log-files)
 
-  [II. When content should be flagged](##II-When-content-should-be-flagged)
+  [II. When collections should be flagged](##ii-when-collections-should-be-flagged)
 
   [III. Interpreting the Archival Information Package (AIP)](##III-Interpreting-the-Archival-Information-Package)
 
@@ -267,8 +267,9 @@ Instructions:
 
 * Create a new Digital Object record at the same level as the digital object for the preservation files (see example above)
 
-## II When content should be flagged for further appraisal and/or processing 
+## II. When collections should be flagged 
 
+Collections with born-digital content should be flagged for further appraisal and/or processing <sup>1<sup> by the Digital Preservation Archivist when one or more of the following conditions are met:
 * If the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction but you’re not sure  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open)
 * If there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
 * If there are unknown or obscure file formats  and more information is needed about file formats and technical requirements.
@@ -276,9 +277,11 @@ Instructions:
 * Example: Prison Birth Project records; Joann Aalfs computer backups:
    * L:\SSC\aalfs_479\smith_ssc_479_16s-79\smith_ssc_479_16S-079_box012_cd\metadata\smith_ssc_479_16S-079_box012_cd-0001.csv
 
-(For information about what processing of digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
+To flag the collection, add a note to the Master Spreadsheet describing the issue and let the DPA know either via email or comment in the spreadsheet.
 
-## III Interpreting the Archival Information Package (AIP)
+(<sup>1<sup> For information about what processing of digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
+
+## III. Interpreting the Archival Information Package (AIP)
 
 Born digital content, whether received electronically from donors, or recovered from  physical computer media, is processed using the same basic workflow: 
 
@@ -314,7 +317,7 @@ The Archival Information Package (AIP)  contains three sub-folders called:
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
 
-## IV Additional resources
+## IV. Additional resources
 
 For more examples of born-digital description, see:
 * [UC Guidelines for Born-Digital Archival Description ](https://github.com/uc-borndigital-ckg/uc-guidelines)
