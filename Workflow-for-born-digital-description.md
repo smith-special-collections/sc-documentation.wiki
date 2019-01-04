@@ -1,4 +1,4 @@
-1. From the Master spreadsheet (sorted by collection and accession), identify all of the entries for a collection; retrieve identifier(s) and digital location.
+1. From the Master spreadsheet {LINK}, identify all of the entries for a collection; retrieve identifier(s) and digital location.
 
 2. Locate digital objects on the storage server (LibPres) and review documentation (log file, file lists). Note the major subject areas, types of content (text, images, email, etc.), and date ranges.
 
