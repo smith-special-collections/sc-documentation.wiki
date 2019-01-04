@@ -1,5 +1,3 @@
-### [See visual workflow](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit?usp=sharing)
-
 1. From the Master spreadsheet (sorted by collection and accession), identify all of the entries for a collection; retrieve identifier(s) and digital location.
 
 2. Locate digital objects on the storage server (LibPres) and review documentation (log file, file lists). Note the major subject areas, types of content (text, images, email, etc.), and date ranges.
@@ -30,6 +28,8 @@
 10. Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
 
 11. Publish the finding aid ([instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)).
+
+### [See also visual workflow](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit?usp=sharing)
 
 
 ## When collections should be flagged 
