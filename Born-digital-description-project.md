@@ -1,6 +1,6 @@
 ## Table of contents
 
-[Overview of project](#overview-of-project)
+[Overview and scope of project](#overview-and-scope-of-project)
 
 [Levels of description](#levels-of-description)
 
@@ -16,19 +16,22 @@
 
   [Adding file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
 
-  [Additional resources](#https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#additional-resources)
-
 ***
-# Overview of project
+# Overview and scope of project
 
-These description guidelines focus primarily on digital content recovered from physical computer media, primarily content addressed in the [Computer Media Preservation Project](https://drive.google.com/open?id=1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk) (2016-18), in which a large backlog of computer media in Special Collections (hard drives, flash drives, floppy disks, data CDs, etc.) was surveyed, prioritized, and the contents copied to the preservation storage server ( Note: audio compact discs and video dvds were not within the scope of  the computer media preservation project, only data storage discs were copied).  A  small portion of born-digital content was received electronically so there is no physical media associated with it.
+The project focuses on the description of the backlog of born-digital content in Special Collections, primarily recovered from physical computer media during the [Computer Media Preservation Project](https://drive.google.com/open?id=1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk) (2016-18).  Media formats copied in-house included hard drives, flash drives, floppy disks, data CDs and DVDs.  Older floppy disk formats and a few damaged hard drives were outsourced to data recovery specialists. The recovered electronic files were copied to the Libraries' preservation storage server, and file lists and technical metadata were created and stored with the digital assets.  
 
-While physical computer media is usually listed in container lists, the description of the contents needs to be added or enhanced, and availability of digital files made known to users, for discoverability and access.  
+While the physical computer media is usually listed in container lists, the description of the contents needs to be added or enhanced, and availability of digital files made known to users, for discoverability and access.  
+
+A small portion of older born-digital accessions are included in this description project, some of which were received electronically (via Google Drive, Dropbox or email), so there is no physical media associated with it. This project will not cover updating those accession records, only the resource records. 
+
+Audio CDs and video DVDs were not within the scope of the computer media preservation project, only data storage discs were copied.  
 
 All of this content is currently described outside of ArchivesSpace and the finding aids.  Metadata can be found in the SSC and CA AV/Media (Inmagic) databases, as well as in the documentation that is stored with files in the Archival Information Package (AIP) on the server (see [Interpreting the AIP](#interpreting-the-AIP) below).  
 
-## Scope
-These guidelines address describing born-digital records, with the following exceptions:  they do not cover accessioning new digital content; or describing physical computer media,  archived websites, or oral histories, all of which have separate  guidelines. 
+The project will not address the following types of digital content (they are being addressed separately):
+* [archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
+* [oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 
 # Levels of description
 
