@@ -23,11 +23,11 @@ The project focuses on the description of the backlog of born-digital content in
 
 While the physical computer media is usually listed in container lists, the description of the contents needs to be added or enhanced, and availability of digital files made known to users, for discoverability and access.  
 
-A small portion of older born-digital accessions are included in this description project, some of which were received electronically (via Google Drive, Dropbox or email), so there is no physical media associated with it (note: this project will not cover updating accession records, only the resource records). 
-
 All of this content is currently described outside of ArchivesSpace and the finding aids.  Metadata can be found in the SSC and CA AV/Media (Inmagic) databases, as well as in the documentation that is stored with files in the Archival Information Package (AIP) on the server (see [Interpreting the AIP](#interpreting-the-AIP) below).  
 
-The project will not address the following types of digital content (they are being addressed separately):
+The project will not address accessioning digital content or updating accession records.  
+
+The following types of digital content are not included in this project as they are being addressed separately:
 * [archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * [oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 
