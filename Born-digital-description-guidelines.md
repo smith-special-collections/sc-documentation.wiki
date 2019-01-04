@@ -1,9 +1,9 @@
+In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content as outlined below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).
+
 These guidelines do not address the following types of digital content which have separate guidelines:
 * [Archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * [Oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
-
-In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content as outlined below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).
  
 Follow the instructions for creating a [Minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records), making sure to include the following information that is specific to digital content: 
 
