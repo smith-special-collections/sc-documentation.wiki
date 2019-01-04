@@ -13,10 +13,26 @@
 
 [ ] Add a digital object record for the preservation files and access copies, if any.
 
-[ ] Add file lists or log files as additional digital objects (see [instructions](##Adding-file-lists-and-log-files)).
+[ ] Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)).
 
-[ ] If collection includes restrictions on access, or if there are any questions about providing access to the digital content, flag the content for further appraisal and/or processing  (see [Appendix II. When content should be flagged](##When-content-should-be-flagged)].
+[ ] If collection includes restrictions on access, or if there are any questions about providing access to the digital content, flag the content for further appraisal and/or processing  (see [When collections should be flagged](##When-collections-should-be-flagged) below].
 
 [ ] Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
 
 [ ] Publish finding aid.
+
+## When collections should be flagged 
+
+Collections with born-digital content should be flagged for further appraisal and/or processing <sup>1</sup> by the Digital Preservation Archivist (DPA) if they have fall under one or more of the following categories:
+
+* there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
+* the collection carries access restrictions and you think the digital content might fall within the area of restriction (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
+* there are many unknown or obscure file formats and more information is needed about how to access the content.
+
+To flag a collection, add a note to the Master Spreadsheet describing the issue and inform the DPA, either via email or comment in the spreadsheet _{or comment in Trello board?}_.
+
+(<sup>1</sup> For information about what processing digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
+
+
+
+
