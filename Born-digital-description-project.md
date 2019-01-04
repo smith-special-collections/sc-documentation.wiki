@@ -2,8 +2,6 @@
 
 [Overview and scope of project](#overview-and-scope-of-project)
 
-[Levels of description](#levels-of-description)
-
 [Locations of metadata and digital assets](#locations-of-metadata-and-digital-assets)
 
 * [Interpreting the Archival Information Package (AIP)](#interpreting-the-archival-information-package-aip)
@@ -13,6 +11,7 @@
 * [Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit?usp=sharing)
 
 [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+  [Levels of description](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#levels-of-description)
 
   [Adding file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
 
@@ -30,25 +29,6 @@ All of this content is currently described outside of ArchivesSpace and the find
 The project will not address the following types of digital content (they are being addressed separately):
 * [archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * [oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
-
-# Levels of description
-
-The initial goal of this backlog description project, as with the the Access to Collections project, is to provide baseline description for all born-digital content in Special Collections.  Due to the large number of records to be updated, and amount of digital content, for the most part it will be described at the aggregate level as outlined in the guidelines for [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records#general-description-guidelines).  
-
-It is assumed that accession container lists will have been added to the resource records before born-digital content is added. As a rule of thumb, the description of digital content should be added wherever the physical media is described in the container list.  If the physical media is not listed, add the digital content at the file level within the appropriate accession and box location, and describe the media as part of the extent. 
-
-A small portion of born-digital content does not have physical media associated with it because it was received electronically.  If this content represents an entire accession, and there is no existing description in the resource record, then it should be added as a new series (see example 2 below).  If the digital content is part of a larger physical accession, it should be added at the file level within the series for that accession.
-
-In a future phase of the Access to Collections project, some collections will receive more enhanced description and at that point the description of digital content may be integrated into the intellectual arrangement (regardless of the location of the physical media).  
-
-### Example 1: 
-[Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
-The contents from a flash drive are described at the resource and file level within the container list.  The title was changed from "Flash drive" to a more descriptive title of the contents: "Susan Wiseheart OLOC digital files." Since the flash drive is still in the collection, it is described in the Extent.
-
-### Example 2: 
-
-[The Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988)
-This collection includes several accessions that are entirely digital and received electronically (via Google Drive). They are described at the series level. Also listed are two accessions of mixed physical and digital where the digital records are described at the file level.
 
 # Locations of metadata and digital assets
 
