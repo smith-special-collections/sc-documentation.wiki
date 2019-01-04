@@ -16,7 +16,7 @@
 
 7. Add a digital object record for the preservation files. Add a file version for access copies, if any.
 
-8. If collection includes restrictions on access, or there are any questions about providing access to the digital content, flag the content for Digital Preservation Archivist (DPA) to do further assessment (see [When collections should be flagged[(#when-collections-should-be-flagged) below). If there are no restrictions on the digital content proceed to step 9
+8. If collection includes restrictions on access, or there are any questions about providing access to the digital content, flag the content for Digital Preservation Archivist (DPA) to do further assessment and go on to the next collection (see [When collections should be flagged[(#when-collections-should-be-flagged) below). If there are no restrictions on the digital content proceed to step 9
 
     * add a note to the Master Spreadsheet describing the issue
     * inform DPA via comment in the spreadsheet _{or in Trello board?}_. 
