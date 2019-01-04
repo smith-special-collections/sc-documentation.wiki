@@ -13,17 +13,13 @@ The initial goal of this backlog description project, as with the the Access to 
 
 It is assumed that accession container lists will be added to the resource records before the description of digital content is added. As a rule of thumb, the description of digital content should be added wherever the physical media is described in the container list.  If the physical media is not listed, the media should be described in extent field with the digital content, under the appropriate accession and box(es) in the container list. 
 
-A small portion of born-digital content does not have physical media associated with it because it was received electronically.  If this content represents an entire accession, and there is no existing description in the resource record, then it should be added as a new series (see example 2 below).  If the digital content is part of a larger physical accession, it should be added at the file level within the series for that accession.
-
-Example 1:
+Examples
 
 * [Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
 The contents from a flash drive are described at the resource and file level within the container list.  The title was changed from "Flash drive" to a more descriptive title of the contents: "Susan Wiseheart OLOC digital files." Since the flash drive is still in the collection, it is described in the Extent.
 
-Example 2: 
-
 * [The Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988)
-This collection includes several accessions that are entirely digital and received electronically (via Google Drive). They are described at the series level. Also listed are two accessions of mixed physical and digital where the digital records are described at the file level.
+This collection includes several accessions: two accessions contain mixed physical and digital where the digital records are described at the file level. Some accessions are entirely digital and are described at the series level (note: some of this content was received electronically rather than on computer media).
 
 ## Data-entry instructions
 
