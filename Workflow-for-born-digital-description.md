@@ -14,10 +14,6 @@
 
     *  If the physical media is not listed, describe both media and digital content under appropriate accession and container (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
 
-    * If the digital content does not have physical media associated with it (original format in spreadsheet is "digital files"):
-      * and part of a larger physical accession, describe it at the file level at the end of the accession list.
-      * if the entire accession is digital _{how will they know this?_}, and there is no existing description in the resource record, add as a new series (see Levels of description - [example 2](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#levels-of-description)).
-
 7. Add a digital object record for the preservation files. Add a file version for access copies, if any.
 
 8. If collection includes restrictions on access, or there are any questions about providing access to the digital content, flag the content for Digital Preservation Archivist (DPA) to do further assessment (see [When collections should be flagged[(#when-collections-should-be-flagged) below). If there are no restrictions on the digital content proceed to step 9
