@@ -90,4 +90,6 @@
   * [Sophia Smith Collection Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Sophia-Smith-Collection-Legacy-Finding-Aid-Update-Checklist-(A2C-only))
   * [Oral History Description Update Project](https://github.com/smith-special-collections/sc-documentation/wiki/Oral-History-Description-Update-Project)
   * [Born-digital description project](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Content)
-     * [Born-digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+    * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
+    * [Born-digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+
