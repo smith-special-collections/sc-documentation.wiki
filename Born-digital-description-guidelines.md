@@ -7,6 +7,8 @@ These guidelines do not address the following types of digital content which hav
  
 Follow the instructions for creating a [Minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records), making sure to include the following information that is specific to digital content: 
 
+***
+
 ## Field:  Title
 
 Instructions:  Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media.  The original format is noted in the Extent container summary (see below). If there are multiple media items the title can describe the contents in aggregate.
@@ -129,6 +131,8 @@ Examples:
   * Check all “Publish” boxes
 
 
+
+***
 
 # Additional resources
 
