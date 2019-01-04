@@ -1,9 +1,8 @@
-
-* Lists and logs may be linked to the finding aid from Google drive.  They need to be added as digital objects, since “External documents” do not publish to Asteria. 
-* For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids): “Digital file lists for these discs are available upon request.”
-* If media items are listed individually by title then just attached the file list, there is no need for the log file.  
-* If a document is being added for internal staff use only, you can attach it as an “External Document.”   Upload the file to the subfolder “staff-only” (viewable only by team members).
-* Note: some log files may contain preservation and appraisal notes intended for internal use only that may not be suitable for publishing.  If attaching the log file to the finding aid, this information should be deleted from the public copy. This will mostly be true for digital materials that require further appraisal and processing and should be flagged as such.  
+* Lists and logs can be uploaded to  Google drive then linked from the finding aid as digital objects. 
+* For large amounts of media,  rather than uploading and linking to multiple file lists, it is better to upload and link to the log file, which lists the media items by title/label, then add an ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids), such as: “Digital file lists for these discs are available upon request.”
+* If media items are already listed individually by title in the container then attach the file list to each item. There is no need to include the log file.  
+* _Important_: some log files may contain preservation and appraisal notes intended for internal use only and should be deleted from the public copy. If unsure, consult with your supervisor.  
+* A document may be added for staff use as an “External Document.”  Upload the file to the subfolder “staff-only” (viewable only by team members) in Google Drive.
 
 ## Instructions:
 
