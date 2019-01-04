@@ -33,7 +33,8 @@ Collections with born-digital content should be flagged for further appraisal an
 
 To flag a collection, add a note to the Master Spreadsheet describing the issue and inform the DPA, either via email or comment in the spreadsheet _{or comment in Trello board?}_.
 
-(<sup>1</sup> For information about what processing digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
+
+<sup>1</sup> For information about what processing digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4)
 
 
 
