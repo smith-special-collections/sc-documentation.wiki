@@ -1,3 +1,8 @@
+These guidelines do not address the following types of digital content which have separate guidelines:
+* [Archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
+* [Oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
+* [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
+
 In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content as outlined below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).
  
 Follow the instructions for creating a [Minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records), making sure to include the following information that is specific to digital content: 
@@ -13,12 +18,13 @@ Examples:
 ## Field: Extent
 
 Instructions:  
+* Enter digital files as a separate extent from the physical computer media.  If the extent for media has not added see instructions for describing [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media). Portion: “Part” 
+* Do not include unrecovered media in the total number of media items; partially recovered items should be counted.  
 * Add a new extent for born-digital content, as Portion: “Part” and enter extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
 * Change the existing physical extent to Portion: "Part"
 * Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
 * At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
-* Note in the container summary if you are providing the number of individual digital files or disc images (See [Appendix III]((##Interpreting-the-Archival-Information-Package) for more about disc images).  In a few cases there may be both disc images and extracted files.
-* Do not include unrecovered media in the extent (number of media items); partially recovered items should be counted.  
+* In the container summary provide the number of individual digital files or disc images (See ((##Interpreting-the-Archival-Information-Package) for more about disc images).  In a few cases there may be both disc images and extracted files.
 * If the extent is not recorded anywhere in the documentation, or you need the total extent for multiple objects, you will need to look it up as follows: 
   * In Windows Explorer: right click on Objects/Data folder -Properties
   * In Mac Finder: - Rt-click on Objects/Data folder- Get Info
