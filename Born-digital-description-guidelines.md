@@ -17,13 +17,14 @@ Examples:
 *  an accession in the Mary Mackey papers lists “1 flash drive” in box 1.  The title for this object should be changed to:  "Mary Mackey's digital files." 
 *  5 CDs containing digital images in the [Dyke TV Records](https://archivesspace.smith.edu/resources/894#tree::archival_object_167349) are described together as a group. 
 
-## Field: Extent
+## Field: [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
 
 Instructions:  
-* Enter digital files as a separate extent from the physical computer media.  If the extent for media has not added see instructions for describing [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media). Portion: “Part” 
+* Enter digital files as a separate extent from the physical computer media.  Change the existing physical extent to Portion: "Part"
+* If the extent for the media has not yet been added, see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
 * Do not include unrecovered media in the total number of media items; partially recovered items should be counted.  
-* Add a new extent for born-digital content, as Portion: “Part” and enter extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
-* Change the existing physical extent to Portion: "Part"
+* Add a new extent for the digital content, as Portion: “Part”
+* Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
 * Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
 * At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
 * In the container summary provide the number of individual digital files or disc images (See ((##Interpreting-the-Archival-Information-Package) for more about disc images).  In a few cases there may be both disc images and extracted files.
