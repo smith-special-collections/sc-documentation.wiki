@@ -54,11 +54,11 @@ This collection includes several accessions that are entirely digital and receiv
 
 # Locations of metadata and digital assets
 
-**Born digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) along with file lists and other documentation.  The Digital Preservation Archivist will provide information on how to access the storage server. 
+**Born-digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) along with file lists and other documentation.  The Digital Preservation Archivist will provide information on how to access the storage server. 
 
 ## Interpreting the Archival Information Package (AIP)
 
-Born digital content, whether received electronically, or copied from physical computer media, is processed using the same basic workflow: 
+Born-digital content, whether received electronically, or copied from physical computer media, is processed using the same basic workflow: 
 
 1. Depending on the contents and media format, a disk image may be created to ensure we have an true copy of the original.  For other media a “logical copy” is made using digital preservation software that maintains the directory structure and integrity of the files, and captures technical metadata.
 2. A log file (spreadsheet) is created by the staff when there is more than 2-3 items of the same format.  The log  includes a list of the media item labels (if any), the unique object identifier, preservation events, and the results (if the item was copied successfully, or not). 
