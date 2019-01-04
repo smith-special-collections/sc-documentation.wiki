@@ -2,7 +2,7 @@
 
 * [Overview and scope of project](#overview-and-scope-of-project)
 
-* [Locations of metadata and digital assets](#locations-of-metadata-and-digital-assets)
+* [Locations of digital assets and metadata](#locations-of-digital-assets-and-metadata)
 
   * [Interpreting the Archival Information Package (AIP)](#interpreting-the-archival-information-package-aip)
 
@@ -31,7 +31,7 @@ The project will not address the following types of digital content (they are be
 * [archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * [oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 
-# Locations of metadata and digital assets
+# Locations of digital assets and metadata
 
 **Born-digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) along with file lists and other documentation.  The Digital Preservation Archivist will provide information on how to access the storage server. 
 
@@ -71,7 +71,7 @@ The AIP contains three sub-folders called:
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
 
-###Metadata currently lives in the following locations:
+**Metadata currently lives in the following locations:**
 
 **1) Master Spreadsheet**
 * For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google “Master spreadsheet” for this project.  Each row in the Master spreadsheet represents a separate database record. 
