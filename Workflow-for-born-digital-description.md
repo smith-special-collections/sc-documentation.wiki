@@ -6,7 +6,13 @@
 
 [ ] Update the ArchivesSpace record at the resource-level as necessary to reflect the digital materials.
 
-[ ] Locate the physical media in the container list and update the description of the digital content.
+[ ] Locate the physical media in the container list and add the description of the digital content.
+
+  *  If the physical media is not listed, add the digital content description under the appropriate accession and container in the list; describe the media in the Extent (container summary).
+
+  * If the digital content does not have physical media associated with it because it was received electronically:
+    * and part of a larger physical accession, describe it at the file level at the end of the series/accession list.
+    * if the entire accession is digital, and there is no existing description in the resource record, add as a new series (see Levels of description - [example 2](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#levels-of-description)).
 
 [ ] Add a digital object record for the preservation files and access copies, if any.
 
