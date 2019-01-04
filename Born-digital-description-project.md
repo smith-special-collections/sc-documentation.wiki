@@ -71,7 +71,7 @@ The AIP contains three sub-folders called:
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
 
-**Metadata currently lives in the following locations:**
+**Metadata for born digital content currently lives in the following locations:**
 
 **1) Master Spreadsheet**
 * For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google “Master spreadsheet” for this project.  Each row in the Master spreadsheet represents a separate database record. 
