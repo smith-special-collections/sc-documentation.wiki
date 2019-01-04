@@ -1,0 +1,123 @@
+In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content as outlined below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).
+ 
+Follow the instructions for creating a [Minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records), making sure to include the following information that is specific to digital content: 
+
+## Field:  Title
+
+Instructions:  Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media.  The original format is noted in the Extent container summary (see below). If there are multiple media items the title can describe the contents in aggregate.
+
+Examples:
+*  an accession in the Mary Mackey papers lists “1 flash drive” in box 1.  The title for this object should be changed to:  "Mary Mackey's digital files." 
+*  5 CDs containing digital images in the [Dyke TV Records](https://archivesspace.smith.edu/resources/894#tree::archival_object_167349) are described together as a group. 
+
+## Field: Extent
+
+Instructions:  
+* Add a new extent for born-digital content, as Portion: “Part” and enter extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
+* Change the existing physical extent to Portion: "Part"
+* Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
+* At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
+* Note in the container summary if you are providing the number of individual digital files or disc images (See [Appendix III]((##Interpreting-the-Archival-Information-Package) for more about disc images).  In a few cases there may be both disc images and extracted files.
+* Do not include unrecovered media in the extent (number of media items); partially recovered items should be counted.  
+* If the extent is not recorded anywhere in the documentation, or you need the total extent for multiple objects, you will need to look it up as follows: 
+  * In Windows Explorer: right click on Objects/Data folder -Properties
+  * In Mac Finder: - Rt-click on Objects/Data folder- Get Info
+
+Examples:
+
+* Number: 15
+* Type: Gigabytes
+* Container summary: 5,439 digital files copied from 1 flash drive
+
+* Number: .006
+* Type: Gigabytes
+* Container summary: 27 digital files copied from 1 floppy disk
+
+* Number: 44.5
+* Type: Gigabytes
+* Container summary: 49 disc images copied from 49 data CD
+
+## Field:  [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
+
+Instructions:  
+* Add the genre term “Electronic records” at Resource level.  
+* (optional) Add any additional subjects reflecting digital content, if different from paper files.
+
+## NOTES
+
+### Field:  [Physical Characteristics & Tech Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements)
+
+Instructions:  
+
+* Enter a general statement about existence of digital material at both the Resource and digital object level.
+* Staff are not expected to add Physical characteristics & Tech Requirements notes beyond the general notes shown here.  The Digital Preservation Archivist  will add information regarding any special technical requirements.   
+
+Examples:
+
+* (at resource level):  This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
+(at the digital object level): This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.
+
+* (if applicable, at DO level): Note that Special Collections may not be able to provide required software or system specifications for all file formats.
+
+### Field: [Processing information](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
+
+Instructions:
+
+* Add brief processing statement at the digital object level about the digital files being copied from computer media.
+* Unrecovered media should be noted in Processing Info note. This information can be found in log file, or master spreadsheet.  
+
+Examples: 
+
+* (at Resource level):  The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
+  * (Add at Resource level, if applicable): Some floppy disks were unable to be copied (see attached log file for more information).
+
+* (at DO level): The contents of the flash drive has been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
+
+### Field:  [Scope and content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
+
+Instructions: 
+* Generally, in the Smith College Special Collections we use Scope and Contents notes at the collection- and series- level to describe meaningful aggregations of information. Exceptions include for digital content where a large amount of digital content may need to be described in more detail at the digital object level.
+* Update the description if necessary, to reflect subject matter of digital materials. 
+
+Example: 
+
+1. "The Prison Birth Project administrative files from Lisa Andrew's computer include leadership and collective meetings; organizational planning documents; program planning; anti-shackling legislation materials; correspondence; financial and fundraising records; print and web promotional materials; and files related to PBP's closing and legacy project. Images of PBP events include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper."
+
+### Field:  [Conditions governing access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
+
+Instructions: 
+* Update at the the Resource only if access is different for digital content.   Digital content should generally fall under the same access conditions as the physical materials in a collection, but some content may need to be examined further and possibly weeded or otherwise processed before access can be provided  (see [Appendix II. “When content should be flagged”](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).
+* Add note at digital object level as well.
+
+Example:  "Digital content is closed until it can be processed."
+
+### Field:  [Other finding aids](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids)
+
+Instructions: For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add a note referring to the file lists.
+
+Example:
+* "Digital file lists for these discs are available upon request."
+
+## [Digital Object record](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
+
+* Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record. 
+* Digital objects for preservation files should not be published, since those files are not accessible online. 
+* If there are access files available online, create a separate published DO record with a link.
+* Add file lists and log files as separate digital objects (see instructions below)
+
+Examples:
+
+* Preservation files
+  * Title:  Dee Mosbacher personal files and photos
+  * Identifier:  smith_ssc_740_15S-09_fd3
+  * File URI:  \\ad.smith.edu\libpres\SSC\mosbacher_740\smith_ssc_740_15S-09\smith_ssc_740_15S-09_fd3
+  * Caption:  Preservation files
+  * Leave Publish boxes unchecked
+
+* File list
+  * Title:  File list for Dee Mosbacher personal files and photos
+  * Identifier:  smith_ssc_740_15S-09_fd3_filelist
+  * File version:
+  * URI:  [link to document in Team Drive]
+  * Caption:  “Link to file list” (or log file)
+  * Check all “Publish” boxes
