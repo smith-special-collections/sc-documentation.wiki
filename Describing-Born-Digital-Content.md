@@ -1,10 +1,13 @@
 ## Table of contents
 
-[Introduction](#introduction)
+[Overview of project](#overview-of-project)
 
 [Levels of description](#levels-of-description)
 
-[Current description locations](#locations-of-digital-assets-and-metadata)
+[Locations of metadata and digital assets](#locations-of-digital-assets-and-metadata)
+
+  [Interpreting the Archival Information Package (AIP)](#interpreting-the-AIP)
+
 
 [Description guidelines](#description-guidelines)
 
@@ -16,9 +19,7 @@
 
   [II. When collections should be flagged](#ii-when-collections-should-be-flagged)
 
-  [III. Understanding the Archival Information Package (AIP)](#iii-understanding-the-archival-information-package)
-
-  [IV. Additional resources](#iv-additional-resources)
+  [III. Additional resources](#iv-additional-resources)
 
 ***
 # Introduction
@@ -27,7 +28,7 @@ These description guidelines focus primarily on digital content recovered from p
 
 While physical computer media is usually listed in container lists, the description of the contents needs to be added or enhanced, and availability of digital files made known to users, for discoverability and access.  
 
-All of this content is currently described outside of ArchivesSpace and the finding aids.  Metadata can be found in the SSC and CA AV/Media (Inmagic) databases, as well as in the documentation that is stored with files in the Archival Information Package (AIP) on the server.  
+All of this content is currently described outside of ArchivesSpace and the finding aids.  Metadata can be found in the SSC and CA AV/Media (Inmagic) databases, as well as in the documentation that is stored with files in the Archival Information Package (AIP) on the server (see [Interpreting the AIP](#interpreting-the-AIP) below).  
 
 ## Scope
 These guidelines address describing born-digital records, with the following exceptions:  they do not cover accessioning new digital content; or describing physical computer media,  archived websites, or oral histories, all of which have separate  guidelines. 
@@ -51,9 +52,46 @@ The contents from a flash drive are described at the resource and file level wit
 [The Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988)
 This collection includes several accessions that are entirely digital and received electronically (via Google Drive). They are described at the series level. Also listed are two accessions of mixed physical and digital where the digital records are described at the file level.
 
-# Locations of digital assets and metadata
+# Locations of metadata and digital assets
 
-Born digital assets are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Packages (AIP) which includes the files, file lists and other documentations (see [Appendix III. Interpreting the AIP](##Interpreting-the-Archival-Information-Package) for more information).  The Digital Preservation Archivist will assist you accessing the storage server. 
+**Born digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) along with file lists and other documentation.  The Digital Preservation Archivist will provide information on how to access the storage server. 
+
+## Interpreting the Archival Information Package (AIP)
+
+Born digital content, whether received electronically, or copied from physical computer media, is processed using the same basic workflow: 
+
+1. Depending on the contents and media format, a disk image may be created to ensure we have an true copy of the original.  For other media a “logical copy” is made using digital preservation software that maintains the directory structure and integrity of the files, and captures technical metadata.
+2. A log file (spreadsheet) is created by the staff when there is more than 2-3 items of the same format.  The log  includes a list of the media item labels (if any), the unique object identifier, preservation events, and the results (if the item was copied successfully, or not). 
+3. In addition, the original media is photographed to capture label information and any inserts.
+4. A directory/file listing is created automatically during disk imaging or file transfer.
+5. Disk images or files are “packaged” together with the documentation to form the Archival Submission Package (AIP).  One AIP typically corresponds to a single accession, and therefore may represent multiple media items. 
+6. A unique identifier is assigned to the AIP, according to Special Collections file-naming protocols. 
+7. The AIP is uploaded to Special Collections’ secure networked storage server (“LibPres”).
+
+The AIP contains three sub-folders called:
+* Objects (or Data) - contains the actual digital objects which may include:
+  * individual digital files
+  * a hierarchy of folders and files 
+  * disk images 
+  * extracted files from disk images 
+* Metadata: contains directory/file lists plus captured technical metadata in the form of a spreadsheet (csv or xls) and often an xml version of the same metadata
+* Documentation - may contain:
+  * log file created by staff including a list of all the media by title/label (xls)
+  * preservation metadata stored in log files created by disk imaging software (txt)
+  * photos of media and inserts (jpg)
+  * email correspondence, release forms, and possibly lists or additional description provided by donor
+  * file checksums (.md5 or .txt) - this can also serve as a file list if needed)
+
+[Examples of Archival Information Packages](https://drive.google.com/drive/folders/1ok8zS8c7YuLEIRXM0MMBNcye1DeOSX2R?usp=sharing)
+* 52.48 Clark Science Center Office:  "Harriman Expedition":  includes extracted files from one compact disc preserved in their original directory structure.
+* Dyke TV Records still images:  contains an unprocessed disc image (ISO file) of a compact disc; plus related metadata (file listings) and documentation for each disc
+* 32. Presidents Jill Ker Conway Papers: “A Woman’s Education”: includes disk images of 16 floppy disks (E01 files), documentation, and metadata (csv file lists)
+
+**Other things to note:**
+* File lists for disc images display system files and sometimes deleted content.  That content can be ignored for description purposes; the actual content is usually found in the “root” folder. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
+* Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
+* Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
+
 
 **Metadata can currently be found in the following locations:**
 ## 1) Master Spreadsheet
@@ -78,134 +116,10 @@ Finding aids and accession lists for the collection rovide context and descripti
 
 ## 4) Documentation: Logs and photos of media
 
-The following can be found in the “Documentation” subfolder of the Archival Information Package (AIP) (for more information see Appendix):
+The following can be found in the “Documentation” subfolder of the AIP:
 * The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see master spreadsheet).  
 * Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
 
-# Description guidelines
-
-In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content as outlined below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).
- 
-Follow the instructions for creating a [Minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records), making sure to include the following information that is specific to digital content: 
-
-### Field:  Title
-
-Instructions:  Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media.  The original format is noted in the Extent container summary (see below). If there are multiple media items the title can describe the contents in aggregate.
-
-Examples:
-*  an accession in the Mary Mackey papers lists “1 flash drive” in box 1.  The title for this object should be changed to:  "Mary Mackey's digital files." 
-*  5 CDs containing digital images in the [Dyke TV Records](https://archivesspace.smith.edu/resources/894#tree::archival_object_167349) are described together as a group. 
-
-### Field: Extents
-
-Instructions:  
-* Add a new extent for born-digital content, as Portion: “Part” and enter extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
-* Change the existing physical extent to Portion: "Part"
-* Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
-* At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
-* Note in the container summary if you are providing the number of individual digital files or disc images (See [Appendix III]((##Interpreting-the-Archival-Information-Package) for more about disc images).  In a few cases there may be both disc images and extracted files.
-* If the extent is not recorded anywhere in the documentation, or you need the total extent for multiple objects, you will need to look it up as follows: 
-  * In Windows Explorer: right click on Objects/Data folder -Properties
-  * In Mac Finder: - Rt-click on Objects/Data folder- Get Info
-
-Examples:
-
-* Number: 15
-* Type: Gigabytes
-* Container summary: 5,439 digital files copied from 1 flash drive
-
-* Number: .006
-* Type: Gigabytes
-* Container summary: 27 digital files copied from 1 floppy disk
-
-* Number: 44.5
-* Type: Gigabytes
-* Container summary: 49 disc images copied from 49 data CD
-
-### Field:  [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
-
-Instructions:  
-* Add the genre term “Electronic records” at Resource level.  
-* (optional) Add any additional subjects reflecting digital content, if different from paper files.
-
-### NOTES
-
-### Field:  [Physical Characteristics & Tech Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements)
-
-Instructions:  
-
-* Enter a general statement about existence of digital material at both the Resource and digital object level.
-* Staff are not expected to add Physical characteristics & Tech Requirements notes beyond the general notes shown here.  The Digital Preservation Archivist  will add information regarding any special technical requirements.   
-
-Examples:
-
-* (at resource level):  This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
-(at the digital object level): This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.
-
-* (if applicable, at DO level): Note that Special Collections may not be able to provide required software or system specifications for all file formats.
-
-### Field: [Processing information](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
-
-Instructions:
-
-* Add brief processing statement at the digital object level about the digital files being copied from computer media.
-* Unrecovered media should be noted in Processing Info note. This information can be found in log file, or master spreadsheet.  
-
-Examples: 
-
-* (at Resource level):  The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
-  * (Add at Resource level, if applicable): Some floppy disks were unable to be copied (see attached log file for more information).
-
-* (at DO level): The contents of the flash drive has been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
-
-Field:  [Scope and content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
-
-Instructions: 
-* Generally, in the Smith College Special Collections we use Scope and Contents notes at the collection- and series- level to describe meaningful aggregations of information. Exceptions include for digital content where a large amount of digital content may need to be described in more detail at the digital object level.
-* Update the description if necessary, to reflect subject matter of digital materials. 
-
-Example: 
-
-1. "The Prison Birth Project administrative files from Lisa Andrew's computer include leadership and collective meetings; organizational planning documents; program planning; anti-shackling legislation materials; correspondence; financial and fundraising records; print and web promotional materials; and files related to PBP's closing and legacy project. Images of PBP events include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper."
-
-### Field:  [Conditions governing access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
-
-Instructions: 
-* Update at the the Resource only if access is different for digital content.   Digital content should generally fall under the same access conditions as the physical materials in a collection, but some content may need to be examined further and possibly weeded or otherwise processed before access can be provided  (see [Appendix II. “When content should be flagged”](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).
-* Add note at digital object level as well.
-
-Example:  "Digital content is closed until it can be processed."
-
-### Field:  [Other finding aids](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids)
-
-Instructions: For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add a note referring to the file lists.
-
-Example:
-* "Digital file lists for these discs are available upon request."
-
-### [Digital Object record](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
-
-* Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record. 
-* Digital objects for preservation files should not be published, since those files are not accessible online. 
-* If there are access files available online, create a separate published DO record with a link.
-* Add file lists and log files as separate digital objects (see instructions below)
-
-Examples:
-
-* Preservation files
-  * Title:  Dee Mosbacher personal files and photos
-  * Identifier:  smith_ssc_740_15S-09_fd3
-  * File URI:  \\ad.smith.edu\libpres\SSC\mosbacher_740\smith_ssc_740_15S-09\smith_ssc_740_15S-09_fd3
-  * Caption:  Preservation files
-  * Leave Publish boxes unchecked
-
-* File list
-  * Title:  File list for Dee Mosbacher personal files and photos
-  * Identifier:  smith_ssc_740_15S-09_fd3_filelist
-  * File version:
-  * URI:  [link to document in Team Drive]
-  * Caption:  “Link to file list” (or log file)
-  * Check all “Publish” boxes
 
 # Recommended workflow
 
@@ -283,43 +197,8 @@ To flag a collection, add a note to the Master Spreadsheet describing the issue 
 
 (<sup>1</sup> For information about what processing digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
 
-## III. Understanding the Archival Information Package (AIP)
 
-Born digital content, whether received electronically from donors, or recovered from  physical computer media, is processed using the same basic workflow: 
-
-1. Depending on the contents and media format, a disk image may be created to ensure we have an true copy of the original.  For other media a “logical copy” is made using digital preservation software that maintains the directory structure and integrity of the files, and captures technical metadata.
-2. A log file (spreadsheet) is created by the staff when there is more than 2-3 items of the same format.  The log  includes a list of the media item labels (if any), the unique object identifier, preservation events, and the results (if the item was copied successfully, or not). 
-3. In addition, the original media is photographed to capture label information and any inserts.
-4. A directory/file listing is created automatically during disk imaging or file transfer.
-5. Disk images or files are “packaged” together with the documentation to form the Archival Submission Package (AIP).  One AIP typically corresponds to a single accession, and therefore may represent multiple media items. 
-6. A unique identifier is assigned to the AIP, according to Special Collections file-naming protocols. 
-7. The AIP is uploaded to Special Collections’ secure networked storage server (“LibPres”).
-
-The Archival Information Package (AIP)  contains three sub-folders called:
-* Objects (or Data) - contains the actual digital objects which may include:
-  * individual digital files
-  * a hierarchy of folders and files 
-  * disk images 
-  * extracted files from disk images 
-* Metadata: contains directory/file lists plus captured technical metadata in the form of a spreadsheet (csv or xls) and often an xml version of the same metadata
-* Documentation - may contain:
-  * log file created by staff including a list of all the media by title/label (xls)
-  * preservation metadata stored in log files created by disk imaging software (txt)
-  * photos of media and inserts (jpg)
-  * email correspondence, release forms, and possibly lists or additional description provided by donor
-  * file checksums (.md5 or .txt) - this can also serve as a file list if needed)
-
-[Examples of Archival Information Packages](https://drive.google.com/drive/folders/1ok8zS8c7YuLEIRXM0MMBNcye1DeOSX2R?usp=sharing)
-* 52.48 Clark Science Center Office:  "Harriman Expedition":  includes extracted files from one compact disc preserved in their original directory structure.
-* Dyke TV Records still images:  contains an unprocessed disc image (ISO file) of a compact disc; plus related metadata (file listings) and documentation for each disc
-* 32. Presidents Jill Ker Conway Papers: “A Woman’s Education”: includes disk images of 16 floppy disks (E01 files), documentation, and metadata (csv file lists)
-
-**Other things to note:**
-* File lists for disc images display system files and sometimes deleted content.  That content can be ignored for description purposes; the actual content is usually found in the “root” folder. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
-* Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
-* Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
-
-## IV. Additional resources
+## III. Additional resources
 
 For more examples of born-digital description, see:
 * [UC Guidelines for Born-Digital Archival Description ](https://github.com/uc-borndigital-ckg/uc-guidelines)
