@@ -4,17 +4,17 @@
 
 [Levels of description](#levels-of-description)
 
-[Locations of metadata and digital assets](#locations-of-digital-assets-and-metadata)
+[Locations of metadata and digital assets](#locations-of-metadata-and-digital-assets)
 
-  [Interpreting the Archival Information Package (AIP)](#interpreting-the-AIP)
+* [Interpreting the Archival Information Package (AIP)](#interpreting-the-archival-information-package-aip)
 
 [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
 
-  [Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit?usp=sharing)
+* [Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit?usp=sharing)
 
 [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
 
-  [Adding file lists and log files]()
+  [Adding file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
 
   [Additional resources](#additional-resources)
 
@@ -116,32 +116,4 @@ Finding aids and accession lists for the collection rovide context and descripti
 The following can be found in the “Documentation” subfolder of the AIP:
 * The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see master spreadsheet).  
 * Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
-
-
-
-@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
-
-## II. When collections should be flagged 
-
-Collections with born-digital content should be flagged for further appraisal and/or processing <sup>1</sup> by the Digital Preservation Archivist (DPA) if they have fall under one or more of the following categories:
-
-* there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
-* the collection carries access restrictions and you think the digital content might fall within the area of restriction (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
-* there are many unknown or obscure file formats and more information is needed about how to access the content.
-
-To flag a collection, add a note to the Master Spreadsheet describing the issue and inform the DPAeither via email or comment in the spreadsheet.
-
-(<sup>1</sup> For information about what processing digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4))
-
-
-## III. Additional resources
-
-For more examples of born-digital description, see:
-* [UC Guidelines for Born-Digital Archival Description ](https://github.com/uc-borndigital-ckg/uc-guidelines)
-* [SUNY Buffalo description guidelines for digital objects](https://research.lib.buffalo.edu/processing/as-digitalobjects)
-* [The Digital Processing Framework](https://ecommons.cornell.edu/handle/1813/57659) (Cornell U.) suggests a minimum processing standard for digital archival content including description recommendations (see section: “Determine Level of Description”). 
-* [“Let the Bits Describe Themselves”](https://saaers.wordpress.com/2016/01/07/let-the-bits-describe-themselves/) (SAA BloggERS, part of [Born-Digital Access](https://saaers.wordpress.com/tag/born-digital-access-blog-series/page/1/) series)
-
-
-
 
