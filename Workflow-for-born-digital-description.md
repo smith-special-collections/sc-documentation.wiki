@@ -12,15 +12,14 @@
 
 [ ] Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)).
 
-[ ] If collection includes restrictions on access, or if there are any questions about providing access to the digital content, flag the content for further appraisal and/or processing  (see [When collections should be flagged](##When-collections-should-be-flagged) below].
+[ ] If collection includes restrictions on access, or if there are any questions about providing access to the digital content, flag the content for further appraisal and/or processing  (see [When collections should be flagged[(#when-collections-should-be-flagged) below).
 
 [ ] Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
 
 [ ] Publish finding aid.
 
 
-**[Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit)**
-
+**[Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit?usp=sharing)**
 
 
 ## When collections should be flagged 
@@ -32,6 +31,7 @@ Collections with born-digital content should be flagged for further appraisal an
 * there are many unknown or obscure file formats and more information is needed about how to access the content.
 
 To flag a collection, add a note to the Master Spreadsheet describing the issue and inform the DPA, either via email or comment in the spreadsheet _{or comment in Trello board?}_.
+
 
 
 <sup>1</sup> For information about what processing digital content entails, see [Computer Media Preservation project final report -- ”Recommendations and Next steps”](https://docs.google.com/document/d/1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk/edit#heading=h.thv21qjm55m4)
