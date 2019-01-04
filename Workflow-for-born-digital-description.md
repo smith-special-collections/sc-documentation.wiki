@@ -1,19 +1,19 @@
-1. From the Master spreadsheet {LINK}, identify all of the entries for a collection; retrieve identifier(s) and digital location.
+1. Open project spreadsheet {LINK}, identify all of the entries for a collection; note unique identifier(s) and digital location.
 
 2. Locate digital objects on the storage server (LibPres) and review documentation (log file, file lists). Note the major subject areas, types of content (text, images, email, etc.), and date ranges.
 
 3. Open (or create) Resource record in ArchivesSpace and review the general collection description. Note whether the content of the digital files is reflected in the overall collection description.
 
-4. Update the ArchivesSpace record at the resource-level as necessary to reflect the digital [ ] materials.
+4. Update the ArchivesSpace record at the resource-level as necessary to reflect the digital materials.
 
 5. If there is no container list for the accession, create one ([see instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)).
 
 6. Locate the physical media in the container list and add description of the digital content.
 
-    *  If the physical media is not listed, add the digital content description under the appropriate accession and container in the list; describe the media in the Extent (container summary).
+    *  If the physical media is not listed, describe both media and digital content under appropriate accession and container (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
 
     * If the digital content does not have physical media associated with it because it was received electronically:
-      * and part of a larger physical accession, describe it at the file level at the end of the series/accession list.
+      * and part of a larger physical accession, describe it at the file level at the end of the accession list.
       * if the entire accession is digital, and there is no existing description in the resource record, add as a new series (see Levels of description - [example 2](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#levels-of-description)).
 
 7. Add a digital object record for the preservation files. Add a file version for access copies, if any.
