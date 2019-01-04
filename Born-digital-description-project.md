@@ -8,21 +8,16 @@
 
   [Interpreting the Archival Information Package (AIP)](#interpreting-the-AIP)
 
+[Recommended workflow]()
 
-[Description guidelines](#description-guidelines)
+[Description guidelines]()
 
-[Recommended workflow](#recommended-workflow)
+  [Adding file lists and log files]()
 
-[APPENDICES](#APPENDICES)
-
-  [I. Adding file lists and log files](#i-adding-file-lists-and-log-files)
-
-  [II. When collections should be flagged](#ii-when-collections-should-be-flagged)
-
-  [III. Additional resources](#iv-additional-resources)
+  [Additional resources](#additional-resources)
 
 ***
-# Introduction
+# Overview of project
 
 These description guidelines focus primarily on digital content recovered from physical computer media, primarily content addressed in the [Computer Media Preservation Project](https://drive.google.com/open?id=1KuBronnsfBL9_nyCVTe4AmGdHDShMCYp7yIdkQi5uGk) (2016-18), in which a large backlog of computer media in Special Collections (hard drives, flash drives, floppy disks, data CDs, etc.) was surveyed, prioritized, and the contents copied to the preservation storage server ( Note: audio compact discs and video dvds were not within the scope of  the computer media preservation project, only data storage discs were copied).  A  small portion of born-digital content was received electronically so there is no physical media associated with it.
 
@@ -92,9 +87,9 @@ The AIP contains three sub-folders called:
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
 
+###Metadata currently lives in the following locations:
 
-**Metadata can currently be found in the following locations:**
-## 1) Master Spreadsheet
+**1) Master Spreadsheet**
 * For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google “Master spreadsheet” for this project.  Each row in the Master spreadsheet represents a separate database record. 
 * These databases are based on general AV/Media surveys and therefore descriptive metadata is minimal. Most records describe content at the aggregate level. 
 * There are separate records for each media type and each accession. Depending on the collection, one record may refer to 1 or more media items of the same format in one or more boxes.
@@ -107,45 +102,22 @@ The AIP contains three sub-folders called:
 | Aalfs, Joann | 16S-79 | Zip disk | Box 12 | 8 |
 | Aalfs, Joann | 16S-79 | Compact disc | Box 1 | 2 |
 
-## 2) Digital file lists 
+**2) Digital file lists **
 Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files in the Archival Information Package under the “Metadata” subfolder.  
 
-## 3) Collection finding aid and accession box lists
+**3) Collection finding aid and accession box lists**
 
 Finding aids and accession lists for the collection rovide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
 
-## 4) Documentation: Logs and photos of media
+**4) Documentation: Logs and photos of media**
 
 The following can be found in the “Documentation” subfolder of the AIP:
 * The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see master spreadsheet).  
 * Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
 
 
-# Recommended workflow
 
-[See Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit)
-
-[ ] From the Master spreadsheet (sorted by collection and accession), identify all of the entries for a collection; retrieve identifier(s) and digital location.
-
-[ ] Locate digital objects on the storage server (LibPres) and review documentation (log file, file lists). Note the major subject areas, types of content (text, images, email, etc.), and date ranges.
-
-[ ] Open (or create) Resource record in ArchivesSpace and review the general collection description. Note whether the content of the digital files is reflected in the overall collection description.
-
-[ ] Update the ArchivesSpace record at the resource-level as necessary to reflect the digital materials.
-
-[ ] Locate the physical media in the container list and update the description of the digital content.
-
-[ ] Add a digital object record for the preservation files and access copies, if any.
-
-[ ] Add file lists or log files as additional digital objects (see [instructions](##Adding-file-lists-and-log-files)).
-
-[ ] If collection includes restrictions on access, or if there are any questions about providing access to the digital content, flag the content for further appraisal and/or processing  (see [Appendix II. When content should be flagged](##When-content-should-be-flagged)].
-
-[ ] Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
-
-[ ] Publish finding aid.
-
-# APPENDICES
+@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
 
 ## I. Adding file lists and log files
 
