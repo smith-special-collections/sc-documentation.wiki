@@ -86,7 +86,7 @@ Example:
 ### Field:  [Conditions governing access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
 
 Instructions: 
-* Update at the the Resource only if access is different for digital content.   Digital content should generally fall under the same access conditions as the physical materials in a collection, but some content may need to be examined further and possibly weeded or otherwise processed before access can be provided  (see [Appendix II. “When content should be flagged”](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).
+* Update at the the Resource only if access is different for digital content.   Digital content should generally fall under the same access conditions as the physical materials in a collection, but some content may need to be examined further and possibly weeded or otherwise processed before access can be provided  (see [When collections should be flagged](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description#when-collections-should-be-flagged).
 * Add note at digital object level as well.
 
 Example:  "Digital content is closed until it can be processed."
