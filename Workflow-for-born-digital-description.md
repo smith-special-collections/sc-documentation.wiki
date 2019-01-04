@@ -1,10 +1,12 @@
 1. Open project spreadsheet {LINK}, identify all of the entries for a collection; note unique identifier(s) and digital location.
 
-2. Locate digital objects on the storage server (LibPres) and review documentation (log file, file lists). Note the major subject areas, types of content (text, images, email, etc.), and date ranges.
+2. Locate digital objects on the storage server (LibPres) and open the documentation and metadata subfolders. Copy appropriate documentation to desktop.
+    * If there is a log file listing multiple media items, copy it to your desktop. Edit the copy for public viewing (if necessary)
+    * If there is no log file, copy the file list(s) for each object to your desktop  
 
-3. Open (or create) Resource record in ArchivesSpace and review the general collection description. Note whether the content of the digital files is reflected in the overall collection description.
+3. Open (or create) Resource record in ArchivesSpace and review the general collection description.  
 
-4. Update the ArchivesSpace record at the resource-level as necessary to reflect the digital materials.
+4. Update the collection (resource)-level description as appropriate, and according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
 
 5. If there is no container list for the accession, create one ([see instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)).
 
@@ -12,9 +14,9 @@
 
     *  If the physical media is not listed, describe both media and digital content under appropriate accession and container (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
 
-    * If the digital content does not have physical media associated with it because it was received electronically:
+    * If the digital content does not have physical media associated with it (original format in spreadsheet is "digital files"):
       * and part of a larger physical accession, describe it at the file level at the end of the accession list.
-      * if the entire accession is digital, and there is no existing description in the resource record, add as a new series (see Levels of description - [example 2](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#levels-of-description)).
+      * if the entire accession is digital _{how will they know this?_}, and there is no existing description in the resource record, add as a new series (see Levels of description - [example 2](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#levels-of-description)).
 
 7. Add a digital object record for the preservation files. Add a file version for access copies, if any.
 
