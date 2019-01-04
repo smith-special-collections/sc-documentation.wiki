@@ -17,12 +17,12 @@ A small portion of born-digital content does not have physical media associated 
 
 Example 1:
 
-  [Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
+* [Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
 The contents from a flash drive are described at the resource and file level within the container list.  The title was changed from "Flash drive" to a more descriptive title of the contents: "Susan Wiseheart OLOC digital files." Since the flash drive is still in the collection, it is described in the Extent.
 
 Example 2: 
 
-  [The Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988)
+* [The Prison Birth Project Records](https://archivesspace.smith.edu/resources/988#tree::resource_988)
 This collection includes several accessions that are entirely digital and received electronically (via Google Drive). They are described at the series level. Also listed are two accessions of mixed physical and digital where the digital records are described at the file level.
 
 ## Data-entry instructions
