@@ -121,3 +121,18 @@ Examples:
   * URI:  [link to document in Team Drive]
   * Caption:  “Link to file list” (or log file)
   * Check all “Publish” boxes
+
+
+
+# Additional resources
+
+For more examples of born-digital description, see:
+
+* [UC Guidelines for Born-Digital Archival Description ](https://github.com/uc-borndigital-ckg/uc-guidelines)
+* [SUNY Buffalo description guidelines for digital objects](https://research.lib.buffalo.edu/processing/as-digitalobjects)
+* [The Digital Processing Framework](https://ecommons.cornell.edu/handle/1813/57659) (Cornell U.) suggests a minimum processing standard for digital archival content including description recommendations (see section: “Determine Level of Description”). 
+* [“Let the Bits Describe Themselves”](https://saaers.wordpress.com/2016/01/07/let-the-bits-describe-themselves/) (SAA BloggERS, part of [Born-Digital Access](https://saaers.wordpress.com/tag/born-digital-access-blog-series/page/1/) series)
+
+
+
+
