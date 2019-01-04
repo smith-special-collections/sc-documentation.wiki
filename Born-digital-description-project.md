@@ -73,8 +73,8 @@ The AIP contains three sub-folders called:
 
 **Metadata for born digital content currently lives in the following locations:**
 
-**1) Master Spreadsheet**
-* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google “Master spreadsheet” for this project.  Each row in the Master spreadsheet represents a separate database record. 
+**1) Project Spreadsheet**
+* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google sheet for this project.  Each row in the spreadsheet represents a separate database record. 
 * These databases are based on general AV/Media surveys and therefore descriptive metadata is minimal. Most records describe content at the aggregate level. 
 * There are separate records for each media type and each accession. Depending on the collection, one record may refer to 1 or more media items of the same format in one or more boxes.
 * For example, there are 4 records/rows for the Joann Aalfs papers in two different accessions:
@@ -96,6 +96,6 @@ Finding aids and accession lists for the collection rovide context and descripti
 **4) Documentation: Logs and photos of media**
 
 The following can be found in the “Documentation” subfolder of the AIP:
-* The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see master spreadsheet).  
+* The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see project spreadsheet).  
 * Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
 
