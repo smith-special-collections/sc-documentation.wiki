@@ -16,7 +16,7 @@
 
   [Adding file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
 
-  [Additional resources](#additional-resources)
+  [Additional resources](#https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#additional-resources)
 
 ***
 # Overview of project
