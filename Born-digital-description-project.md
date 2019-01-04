@@ -1,19 +1,20 @@
 ## Table of contents
 
-[Overview and scope of project](#overview-and-scope-of-project)
+* [Overview and scope of project](#overview-and-scope-of-project)
 
-[Locations of metadata and digital assets](#locations-of-metadata-and-digital-assets)
+* [Locations of metadata and digital assets](#locations-of-metadata-and-digital-assets)
 
-* [Interpreting the Archival Information Package (AIP)](#interpreting-the-archival-information-package-aip)
+  * [Interpreting the Archival Information Package (AIP)](#interpreting-the-archival-information-package-aip)
 
-[Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
+* [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
 
-* [Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit?usp=sharing)
+  * [Flowchart](https://docs.google.com/drawings/d/13mQ6g94q3jKH-AoJsgk4ZBkyuuWebQLGEk639G1Lums/edit?usp=sharing)
 
-[Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
-  [Levels of description](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#levels-of-description)
+* [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
 
-  [Adding file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
+  * [Levels of description](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#levels-of-description)
+
+*   [Adding file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
 
 ***
 # Overview and scope of project
