@@ -91,5 +91,5 @@
   * [Oral History Description Update Project](https://github.com/smith-special-collections/sc-documentation/wiki/Oral-History-Description-Update-Project)
   * [Born-digital description project](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Content)
     * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
-    * [Born-digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+    * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
 
