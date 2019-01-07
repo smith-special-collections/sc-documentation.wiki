@@ -10,7 +10,7 @@ Compare electronic and paper collection description to ArchivesSpace in order to
 * S:\LIB\Special Collections\SSMITH\SSC-FA
 * S:\LIB\Special Collections\SSMITH\SSC-ACC
 * Open collection guides in Reading Room drawers
-* Closed collection guides in manuscript boxes on cabinets outside Beth's office (to be moved to Reading Room for survey)
+* Closed collection guides in manuscript boxes on table in reading room
 
 ## Phase I: Comparison of Electronic and Paper Description to ArchivesSpace
 1. Open file in S:\LIB\Special Collections\SSMITH\SSC-FA
