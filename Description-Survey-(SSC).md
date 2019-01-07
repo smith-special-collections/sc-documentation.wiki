@@ -26,7 +26,7 @@ Skipping collections checked as part of Phase I, compare paper description in re
 
 ## What can be ignored
 When comparing Word and paper guides to ArchivesSpace, the following can be ignored:
-* Background material (photocopies of reference works, etc.)
+* Background material (photocopies of reference works, finding aids to related collections, etc.)
 * Printouts of InMagic records
 * Printouts of MARC records
 * Formatting differences
