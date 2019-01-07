@@ -15,6 +15,7 @@ Compare electronic and paper collection description to ArchivesSpace in order to
 ## Phase I: Comparison of Electronic and Paper Description to ArchivesSpace
 1. Open file in S:\LIB\Special Collections\SSMITH\SSC-FA
 2. Find matching collection on ArchivesSpace
+2A. Check [spreadsheet](https://docs.google.com/spreadsheets/d/1t7scK9fqa5SZnjcITyVPDl35WtEedffiCvcPepDBQGw/edit#gid=0) to make sure it doesn't need to be skipped
 3. Pull paper file(s) for this collection
 4. Compare Word finding aid and paper guides to ArchivesSpace to determine if description is missing from ArchivesSpace record
 5. If paper file(s) contains accession inventories that are not included in ArchivesSpace, use the accession number to check that inventory against the Word inventories in S:\LIB\Special Collections\SSMITH\SSC-ACC
