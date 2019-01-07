@@ -30,7 +30,7 @@ When comparing Word and paper guides to ArchivesSpace, the following can be igno
   * For example, if there are two accession inventories (2001 and 2008) for collection that has a finding aid written in 2004, the 2001 accession is assumed to have been incorporated in the finding aid.
 * Background material (photocopies of reference works, finding aids to related collections, etc.)
 * Printouts of InMagic records
-* Printouts of MARC records
+* Printouts or copies of catalog records (including online catalog, card catalog, and National Union Catalog of Manuscript Collections)
 * Formatting differences
 * Location information
 * Agent and subject differences (unless ArchivesSpace record has no subjects listed)
