@@ -17,7 +17,7 @@ Compare electronic and paper collection description to ArchivesSpace in order to
 2. Find matching collection on ArchivesSpace
 3. Check [spreadsheet](https://docs.google.com/spreadsheets/d/1t7scK9fqa5SZnjcITyVPDl35WtEedffiCvcPepDBQGw/edit#gid=0) to make sure it doesn't need to be skipped
 4. Pull paper file(s) for this collection
-5. Compare Word finding aid and paper guides to ArchivesSpace to determine if description is missing from ArchivesSpace record
+5. Compare Word finding aid and paper guides to ArchivesSpace to determine if description is missing from ArchivesSpace record (we're looking for significant differences, so spot-check inventories and notes, don't compare them line-by-line)
 6. If paper file(s) contains accession inventories that are not included in ArchivesSpace, use the accession number to check that inventory against the Word inventories in S:\LIB\Special Collections\SSMITH\SSC-ACC
 7. On [spreadsheet](https://docs.google.com/spreadsheets/d/1t7scK9fqa5SZnjcITyVPDl35WtEedffiCvcPepDBQGw/edit#gid=0), note file names containing information not in ArchivesSpace and whether there is any description in the paper files not on ArchivesSpace _or_ shared drive.  For an example entry, see line 353 of the spreadsheet (SSC-MS-00332).
 
