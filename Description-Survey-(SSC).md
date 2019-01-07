@@ -26,6 +26,8 @@ Skipping collections checked as part of Phase I, compare paper description in re
 
 ## What can be ignored
 When comparing Word and paper guides to ArchivesSpace, the following can be ignored:
+* Accession inventories dated prior to a full finding aid.
+  * For example, if there are two accession inventories (2001 and 2008) for collection that has a finding aid written in 2004, the 2001 accession is assumed to have been incorporated in the finding aid.
 * Background material (photocopies of reference works, finding aids to related collections, etc.)
 * Printouts of InMagic records
 * Printouts of MARC records
