@@ -24,8 +24,9 @@ Compare electronic and paper collection description to ArchivesSpace in order to
 ## Phase II: Comparison of Remaining Paper Description to ArchivesSpace
 Skipping collections checked as part of Phase I, compare paper description in reading room to ArchivesSpace description following steps above.
 
-## Differences that can be ignored
+## What can be ignored
 When comparing Word and paper guides to ArchivesSpace, the following can be ignored:
 * Background material (photocopies of reference works, etc.)
+* Printouts of InMagic records
 * Printouts of MARC records
 * Formatting differences
