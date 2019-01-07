@@ -31,3 +31,4 @@ When comparing Word and paper guides to ArchivesSpace, the following can be igno
 * Printouts of MARC records
 * Formatting differences
 * Location information
+* Agent and subject differences (unless ArchivesSpace record has no subjects listed)
