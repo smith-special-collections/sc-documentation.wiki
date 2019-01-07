@@ -34,3 +34,4 @@ When comparing Word and paper guides to ArchivesSpace, the following can be igno
 * Formatting differences
 * Location information
 * Agent and subject differences (unless ArchivesSpace record has no subjects listed)
+* Access and use restrictions
