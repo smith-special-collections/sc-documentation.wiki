@@ -30,3 +30,4 @@ When comparing Word and paper guides to ArchivesSpace, the following can be igno
 * Printouts of InMagic records
 * Printouts of MARC records
 * Formatting differences
+* Location information
