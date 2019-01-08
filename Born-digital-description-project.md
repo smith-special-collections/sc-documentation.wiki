@@ -86,12 +86,13 @@ The AIP contains three sub-folders called:
 | Aalfs, Joann | 16S-79 | Zip disk | Box 12 | 8 |
 | Aalfs, Joann | 16S-79 | Compact disc | Box 1 | 2 |
 
-**2) Digital file lists **
+**2) Digital file lists**
+
 Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files in the Archival Information Package under the “Metadata” subfolder.  
 
 **3) Collection finding aid and accession box lists**
 
-Finding aids and accession lists for the collection rovide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
+Finding aids and accession lists for the collection provide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
 
 **4) Documentation: Logs and photos of media**
 
