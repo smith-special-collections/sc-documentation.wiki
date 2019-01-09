@@ -147,6 +147,8 @@ Examples:
   * Identifier:  smith_ssc_740_15S-09_fd3_filelist
   * File version:
   * URI:  [link to document in Team Drive]
+  * XLink Actuate Attribute: select "onRequest" from dropdown list (for online access files only)
+  * XLink Show Attribute: select "new" from dropdown list (for online access files only)
   * Caption:  “Link to file list” (or log file)
   * Check all “Publish” boxes
 
