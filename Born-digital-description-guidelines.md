@@ -81,8 +81,9 @@ Instructions:
 
 Examples:
 
-* (at resource and DO level):  This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
-(at the digital object level): This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.
+* (at resource):  This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
+
+* (at the digital object level): This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.
 
 * (if applicable, at DO level): Note that Special Collections may not be able to provide required software or system specifications for all file formats.
 
