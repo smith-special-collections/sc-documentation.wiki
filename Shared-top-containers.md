@@ -6,7 +6,7 @@ If you have not yet added any top containers to the record, simply type the box 
 
 However, if you have already added a top container to the record, the search box will only show those containers.  This is to prevent accidentally linking to a top container with the same number in a different resource.  In this case, click the down arrow next to the search box and select "Browse."  This will open a pop-up that allows searching across all resource records.
 
-## Numbering System for Shared Boxes [DRAFT]
+## Numbering System for Shared Boxes
 Shared boxes should be numbered in the style CA/MRBC/SSC Shared #.
 > SSC Shared 5
 
