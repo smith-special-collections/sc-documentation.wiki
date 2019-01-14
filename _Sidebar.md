@@ -9,6 +9,7 @@
   * [Container profiles](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profiles)
   * [Dates sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
+  * [Events records](https://github.com/smith-special-collections/sc-documentation/wiki/Events-records)
   * [Extent calculator](https://github.com/smith-special-collections/sc-documentation/wiki/Extent-calculator)
   * [Extents sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
   * [Location records](https://github.com/smith-special-collections/sc-documentation/wiki/Location-records)
