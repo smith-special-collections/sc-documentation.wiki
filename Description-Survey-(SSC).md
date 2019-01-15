@@ -22,7 +22,12 @@ Compare electronic and paper collection description to ArchivesSpace resource re
 7. On [spreadsheet](https://docs.google.com/spreadsheets/d/1t7scK9fqa5SZnjcITyVPDl35WtEedffiCvcPepDBQGw/edit#gid=0), note file names containing information not in ArchivesSpace and whether there is any description in the paper files not on ArchivesSpace _or_ shared drive.  For an example entry, see line 353 of the spreadsheet (SSC-MS-00332).
 
 ## Phase II: Comparison of Remaining Paper Description to ArchivesSpace Resource Records
-Skipping collections checked as part of Phase I, compare paper description in reading room to ArchivesSpace resource records following steps above.
+1. Pull paper file(s)
+2. Check [spreadsheet](https://docs.google.com/spreadsheets/d/1t7scK9fqa5SZnjcITyVPDl35WtEedffiCvcPepDBQGw/edit#gid=0) to see if it still needs to be examined
+3. Find matching resource record on ArchivesSpace
+4. Compare paper guides to ArchivesSpace resource record to determine if description is missing (we're looking for significant differences, so spot-check inventories and notes, don't compare them line-by-line)
+5. If paper file(s) contains accession inventories that are not included in ArchivesSpace, use the accession number to check that inventory against the Word inventories in S:\LIB\Special Collections\SSMITH\SSC-ACC
+6. On [spreadsheet](https://docs.google.com/spreadsheets/d/1t7scK9fqa5SZnjcITyVPDl35WtEedffiCvcPepDBQGw/edit#gid=0), note file names containing information not in ArchivesSpace and whether there is any description in the paper files not on ArchivesSpace _or_ shared drive.
 
 ## What can be ignored
 When comparing Word and paper guides to ArchivesSpace resource records, the following can be ignored:
@@ -35,3 +40,4 @@ When comparing Word and paper guides to ArchivesSpace resource records, the foll
 * Location information
 * Agent and subject differences (unless ArchivesSpace resource has no subjects listed)
 * Access and use restrictions
+* Extents
