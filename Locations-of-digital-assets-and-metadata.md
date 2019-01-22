@@ -49,7 +49,7 @@ The AIP contains three sub-folders called:
 | Aalfs, Joann | 16S-79 | Compact disc | Box 12 | 8 |
 | Aalfs, Joann | 16S-79 | Floppy disk, 3.5" | Boxes 12 & 14 | 83 |
 | Aalfs, Joann | 16S-79 | Zip disk | Box 12 | 8 |
-| Aalfs, Joann | 16S-79 | Compact disc | Box 1 | 2 |
+| Aalfs, Joann | 17S-12 | Compact disc | Box 1 | 2 |
 
 **2) Digital file lists**
 
