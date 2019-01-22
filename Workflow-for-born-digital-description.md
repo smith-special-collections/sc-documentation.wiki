@@ -23,7 +23,7 @@
 
 11. Publish the finding aid ([instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)).
 
-![](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-description-workflow.pdf)
+![flowchart](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/Born-digital-description-flowchart.jpg)
 
 ## When collections should be flagged 
 
