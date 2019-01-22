@@ -1,12 +1,7 @@
 ## Overview
 
-In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content as outlined below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).
+In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content and those differences are noted below. For example, the Physical Characteristics & Technical note is optional for physical materials but required for digital.
 
-These guidelines do not address the following types of digital content which have separate guidelines:
-* [Archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
-* [Oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
-* [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
- 
 ## Levels of description
 
 The initial goal of this backlog description project, as with the the Access to Collections project, is to provide baseline description for all born-digital content in Special Collections.  Due to the large number of records to be updated, and amount of digital content, for the most part it will be described at the aggregate level as outlined in the guidelines for [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records#general-description-guidelines).  In a future phase of the Access to Collections project, some collections will receive more enhanced description and at that point the description of digital content may be integrated into the intellectual arrangement (regardless of the location of the physical media).  
@@ -151,8 +146,6 @@ Examples:
   * XLink Show Attribute: select "new" from dropdown list (for online access files only)
   * Caption:  “Link to file list” (or log file)
   * Check all “Publish” boxes
-
-
 
 ***
 
