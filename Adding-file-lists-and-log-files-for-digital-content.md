@@ -17,18 +17,17 @@
 6) Right-click on the filename and select “Share” 
     * Note: you cannot change permissions at the folder level in Team Drive, you must set each file’s permissions individually 
 
-![screen shot 2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-drive-share.png)
+    ![screen shot 2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-drive-share.png)
 
 
 7) Click "Who has Access" at bottom
 
-![screen shot 3](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-access.png)
+    ![screen shot 3](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-access.png)
 
 
 8) Change permissions for the file to “Anyone with link can view” and “Allow external access” 
 
-![screenshot 4](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-settings.png)
-
+    ![screenshot 4](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-settings.png)
 
 9) Copy the link for the file or folder to add to the Digital Object record in ArchivesSpace
 
