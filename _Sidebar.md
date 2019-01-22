@@ -92,7 +92,7 @@
   * [Oral History Description Update Project](https://github.com/smith-special-collections/sc-documentation/wiki/Oral-History-Description-Update-Project)
   * [Born-Digital Description](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description)
     * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
-    * [Locations of digital assets and metadata]()
+    * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
     * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
     * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
     * [Adding digital file lists](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
