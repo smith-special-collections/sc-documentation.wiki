@@ -1,14 +1,12 @@
 1. Open project spreadsheet {LINK}, identify all of the entries for a collection; note unique identifier(s) and digital location.
 
-2. Locate digital objects on the storage server (LibPres) and open the documentation and metadata subfolders. Copy appropriate documentation to desktop.
-    * If there is a log file listing multiple media items, copy it to your desktop. Edit the copy for public viewing (if necessary)
-    * If there is no log file, copy the file list(s) for each object to your desktop  
+2. Locate digital objects on the storage server (LibPres); locate "documentation" and "metadata" subfolders (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information). 
 
-3. Open (or create) Resource record in ArchivesSpace and review the general collection description.  
+3. Open and review the  log file (if there is one) and the file list(s) to get a sense of the digital materials being described.
 
-4. Update the collection (resource)-level description as appropriate, and according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
+4. Open (or create) Resource record in ArchivesSpace and review the general collection description.  
 
-5. If there is no container list for the accession, create one ([see instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)).
+5. Update the collection (resource)-level description as appropriate, and according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
 
 6. Locate the physical media in the container list and add description of the digital content.
 
