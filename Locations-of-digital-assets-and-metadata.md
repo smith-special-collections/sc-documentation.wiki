@@ -1,5 +1,3 @@
-# Locations of digital assets and metadata
-
 **Born-digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) along with file lists and other documentation.  The Digital Preservation Archivist will provide information on how to access the storage server. 
 
 ## Interpreting the Archival Information Package (AIP)
