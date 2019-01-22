@@ -2,7 +2,7 @@ The project focuses on the description of the backlog of born-digital content in
 
 While the physical computer media is usually listed in container lists, the description of the contents needs to be added or enhanced, and availability of digital files made known to users, for discoverability and access.  
 
-All of this content is currently described outside of ArchivesSpace and the finding aids.  Metadata can be found in the SSC and CA AV/Media (Inmagic) databases, as well as in the documentation that is stored with files in the Archival Information Package (AIP) on the server (see [Interpreting the AIP]https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip)).  
+All of this content is currently described outside of ArchivesSpace and the finding aids.  Metadata can be found in the SSC and CA AV/Media (Inmagic) databases, as well as in the documentation that is stored with files in the Archival Information Package (AIP) on the server (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip)).  
 
 The project will not address accessioning digital content or updating accession records.  
 
