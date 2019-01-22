@@ -12,11 +12,8 @@
 * Technical Services > Lists_linked_to_ASpace > staff-only
 * Assign a unique file or folder name using the identifier for the digital object, and add _filelist to the end  (example: smith_ssc_728_2018-S-0005_filelist)
 
-* (optional) open the spreadsheet in Google sheets and save for easier online viewing. Remove the original file from Team Drive to avoid duplication of files.
-
-![open-spreadsheet-in-google](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-open-with-google.png)
-
-* Right-click on the filename and select “Share”
+* Right-click on the filename and select “Share” 
+    (Note: you cannot change permissions at the folder level in Team Drive, you must set each file’s permissions individually) 
 
 ![screen shot 2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-drive-share.png)
 
@@ -27,8 +24,6 @@
 * Change permissions for the file to “Anyone with link can view” and “Allow external access” 
 
 ![screenshot 4](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-settings.png)
-
-  (Note: you cannot change permissions at the folder level in Team Drive, you must set each file’s permissions individually) 
 
 * Copy the link for the file or folder to add to the Digital Object record in ArchivesSpace
 
