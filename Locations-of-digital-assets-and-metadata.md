@@ -1,4 +1,6 @@
-**Born-digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) along with file lists and other documentation.  The Digital Preservation Archivist will provide information on how to access the storage server. 
+**Born-digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) along with file lists and other documentation. These are the preservation copies. There are also access copies for some content stored in a separate location on the server (LibAccess).  
+
+The Digital Preservation Archivist can provide information on how to access these storage servers. 
 
 ## Interpreting the Archival Information Package (AIP)
 
@@ -55,9 +57,9 @@ The AIP contains three sub-folders called:
 
 Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files in the Archival Information Package under the “Metadata” subfolder.  
 
-**3) Collection finding aid and accession box lists**
+**3) Collection finding aid and container lists**
 
-Finding aids and accession lists for the collection provide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
+Finding aids and container lists for the collection provide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
 
 **4) Documentation: Logs and photos of media**
 
