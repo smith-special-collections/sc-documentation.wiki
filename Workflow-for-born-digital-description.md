@@ -4,15 +4,13 @@
 
 3. Open and review the  log file (if there is one) and the file list(s) to get a sense of the digital materials being described.
 
-4. Open (or create) Resource record in ArchivesSpace and review the general collection description.  
+4. Open the Resource record in ArchivesSpace and review the general collection description.  
 
-5. Update the collection (resource)-level description as appropriate, and according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
+5. Update the collection (resource)-level description as appropriate, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
 
-6. Locate the physical media in the container list and add description of the digital content.
+6. Locate the physical media in the container list and add description of the digital content. If the physical media is not listed, describe both the digital content and media as outlined in the instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
 
-    *  If the physical media is not listed, describe both media and digital content under appropriate accession and container (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
-
-7. Add a digital object record for the preservation files. Add a file version for access copies, if any.
+7. Add a digital object record for the preservation files, as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). Add a file version for access copies, if any.
 
 8. If collection includes restrictions on access, or there are any questions about providing access to the digital content, flag the content for Digital Preservation Archivist (DPA) to do further assessment and go on to the next collection (see [When collections should be flagged](#when-collections-should-be-flagged) below). If there are no restrictions on the digital content proceed to step 9
 
