@@ -1,8 +1,9 @@
 ## Table of contents
 
-* [Project overview]()
+* [Introduction](#Introduction)
+* [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
 
-* [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/Locations-of-digital-assets-and-metadata)
+* [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
 
   * [Interpreting the Archival Information Package (AIP)](https://github.com/smith-special-collections/sc-documentation/wiki/Locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip)
 
