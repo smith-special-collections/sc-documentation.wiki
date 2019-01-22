@@ -2,9 +2,9 @@
 
 * [Project overview]()
 
-* [Locations of digital assets and metadata](#locations-of-digital-assets-and-metadata)
+* [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/Locations-of-digital-assets-and-metadata)
 
-  * [Interpreting the Archival Information Package (AIP)](#interpreting-the-archival-information-package-aip)
+  * [Interpreting the Archival Information Package (AIP)](https://github.com/smith-special-collections/sc-documentation/wiki/Locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip)
 
 * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
 
