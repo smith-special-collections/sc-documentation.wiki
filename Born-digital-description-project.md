@@ -1,6 +1,6 @@
 ## Table of contents
 
-* [Overview and scope of project](#overview-and-scope-of-project)
+* [Project overview]()
 
 * [Locations of digital assets and metadata](#locations-of-digital-assets-and-metadata)
 
