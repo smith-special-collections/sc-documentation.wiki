@@ -16,4 +16,7 @@
 
   * [Adding file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
 
+***
+#Introduction
 
+This documentation includes general guidelines for describing born-digital content in ArchivesSpace, as well as information about the backlog description project for content recovered from computer media. 
