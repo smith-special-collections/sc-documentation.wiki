@@ -1,3 +1,5 @@
+# Digital Preservation Events
+
 For digital accessions, the Digital Preservation Archivist will add an Event to the accession record to document the following processes:
 * migration of content from computer media
 * electronic transfers
@@ -21,4 +23,6 @@ Agents |Link to staff name; if necessary create new Agent record for staff | Jes
 Record link | Should be linked automatically to the Accession record | Linda Burnham digital photos and documents |
 External documents |(optional) Enter location of preservation log file(s) for more details about events. Do not check "Publish" |Title: ssc_736_2018--S-0023 log file; Location: \\ad.smith.edu\resources\files\libpres\SSC\burnham_736\smith_ssc_736_2018--S-0023\documentation |
 
+
+***
 
