@@ -1,1 +1,24 @@
-Text goes here
+For digital accessions, the Digital Preservation Archivist will add an Event to the accession record to document the following processes:
+* migration of content from computer media
+* electronic transfers
+* website captures 
+
+
+## Event record fields
+| Field | Description | Example |
+| ------------- | ------------- | ------------- | 
+Type | Select from drop-down list, "Migration:" for computer media copied or electronic transfer; or "Capture" for archived website | Migration |
+Outcome | Select the appropriate outcome.   | Pass.  If any media was not successfully copied, outcome would be "Partial Pass" |
+Outcome note | | The contents of 3 CDs and 1 flash drive were successfully copied to networked storage |
+Date/Time specifier | Select Date Subrecord| |
+Date label | Select "Event" | |
+Date Expression | Enter date or date range of preservation event, as YYYY Month DD | 2018 October 25-26|
+Date Type | Select "Single" or "Range" | Range |
+Date Begin | |2018-10-25|
+Date End| |2018-10-26|
+Agent role | Select "Implementer"| |
+Agents |Link to staff name; if necessary create new Agent record for staff | Jessup, Margy |
+Record link | Should be linked automatically to the Accession record | Linda Burnham digital photos and documents |
+External documents |(optional) Enter location of preservation log file(s) for more details about events. Do not check "Publish" |Title: ssc_736_2018--S-0023 log file; Location: \\ad.smith.edu\resources\files\libpres\SSC\burnham_736\smith_ssc_736_2018--S-0023\documentation |
+
+
