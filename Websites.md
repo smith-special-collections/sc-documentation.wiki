@@ -28,24 +28,10 @@ For new accessions, follow the general guidelines for [creating an Accession rec
 | XLink Show Attribute | Select "new" from dropdown list (for online public access file only) | Y/N |
 | Caption |Description of what this link goes to--becomes the text of a link to the file URI in EAD exports|"Link to archived website of Mary Mackey"|
 
+### Event record (Accessions only)
 
-### Event record (For Accessions only)
-
-| Field | Instructions | Example |
-| ------------- | ------------- | ------------- | 
-|**Basic Information** |  | | 
-|Type|Select "Capture"||
-|Outcome|Select "Pass" or "Fail"||
-|"Outcome Note|Optional|video from website was sent by donor and is preserved separately on Libraries server|
-|**Event Date/Time**|||
-|Date/Time specifier|Select "Date subrecord"|
-|Label|Select "Event"||
-|Expression|Enter the date of capture, or date range for multiple captures|2017 Feb 7|
-|Type|Select "Single" or "Inclusive"||
-|Begin|Enter normalized date in the form YYYY-MM-DD|2017-02-07|
-|**Agent Links**|||
-|Role|Select "Implementer" ||
-|Agent|Browse and select  staff name (or create new Agent record if necessary)|Margy Jessup| 
+Add an Event record to the accession record for the archived website: see [instructions for creating Events](https://github.com/smith-special-collections/sc-documentation/wiki/Events-records)
+ 
 
 [Example accession record for archived website](https://archivesspace.smith.edu/accessions/5056)
 
