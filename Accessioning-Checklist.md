@@ -22,3 +22,4 @@ All of the following steps must be completed in order for an accession of archiv
      * Each top-level container has an accurate current location
 * The new or revised finding aid has been [published to Asteria](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid).
 * Locations of boxes have been added to the "data" spreadsheets
+* An [Accession "Event"](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Records#accession-event-sub-record) has been added to the accession record
