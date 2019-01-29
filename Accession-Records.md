@@ -18,6 +18,7 @@ Mandatory and Optional Sub-Records
   - [Digital object instance](#digital-object-instance)
 - [Classifications sub-record](#classifications-sub-record)
 - [Deaccession sub-record](#deaccession-sub-record)
+- [Accession Event sub-record](#accession-event-sub-record)
 
 [Optional](#optional)
 - [External documents sub-record](#external-documents-sub-record)
@@ -103,6 +104,29 @@ This section is mandatory when previously-accessioned material is [deaccessioned
 | [Date sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records#dates-sub-record) | | Must be a single date, the date on which the disposition was carried out | N |
 | [Extent sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record) | | Record the extent of the materials deaccessioned | N |
 
+## Accession Event sub-record
+
+Other events are optional but when an accession record has been checked for completeness by the Accessioning Archivist an "Accession" event must be added.
+
+* Click Add Event in upper right corner of accession record
+
+* Select the Accession for the Event type
+
+* Fill in the Event record fields.  The table below shows fields specific for an Accession event.
+
+| Field | Description | Example |
+| ------------- | ------------- | ------------- |
+| Type | Select "Accession" | |
+|**Event Date/Time** | ||
+|Label|Leave "Creation" selected ||
+|Type|Select Single ||
+|Begin|Enter date as YYYY-MM-DD|2018-05-25 |
+|**Agent Links** | ||
+|Role|Select "Implementer" ||
+|Agents|Browse or create agent record for name of staff who performed the event|Kathleen Banks Nutter|
+|**Record Links** |||
+|Role|Leave "Source" selected ||
+|Record|The linked accession record should already be listed here |Carole De Saram papers|
 
 
 
