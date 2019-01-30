@@ -118,12 +118,12 @@ Other events are optional but when an accession record has been checked for comp
 | ------------- | ------------- | ------------- |
 | Type | Select "Accession" | |
 |**Event Date/Time** | ||
-|Label|Leave "Creation" selected ||
+|Label|Select "Event" ||
 |Type|Select Single ||
 |Begin|Enter date as YYYY-MM-DD|2018-05-25 |
 |**Agent Links** | ||
-|Role|Select "Implementer" ||
-|Agents|Browse or create agent record for name of staff who performed the event|Kathleen Banks Nutter|
+|Role|Leave "Implementer" selected ||
+|Agents|Browse for the name of staff who performed the event|Kathleen Banks Nutter|
 |**Record Links** |||
 |Role|Leave "Source" selected ||
 |Record|The linked accession record should already be listed here |Carole De Saram papers|
