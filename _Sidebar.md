@@ -96,4 +96,4 @@
     * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
     * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
     * [Adding digital file lists](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
-
+  * [Description Survey (CA)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(CA))
