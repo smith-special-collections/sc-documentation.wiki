@@ -9,7 +9,7 @@ Identify approach based on cost/benefit considerations
   * Large or well-formatted inventories require multiple tools.
 
 ## Approach 2: Re-key Legacy Inventory
-1. Retype or copy-paste data into template for [Harvard import spreadsheet](https://github.com/harvard-library/aspace-import-excel) (for very short inventories, directly entering into ArchivesSpace may be even easier)
+1. Retype or copy-paste data into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools) (for very short inventories, directly entering into ArchivesSpace may be even easier)
 2. Test import on ArchivesSpace test site
 3. Import into ArchivesSpace production site
 3. (Re)publish finding aid
@@ -19,7 +19,7 @@ Identify approach based on cost/benefit considerations
 2. Convert to Excel spreadsheet
 3. Clean and parse data using OpenRefine (see [cheat sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet))
 4. Download as Excel spreadsheet
-5. Copy and add data as appropriate to template for [Harvard import spreadsheet](https://github.com/harvard-library/aspace-import-excel)
+5. Copy and add data as appropriate to template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
 6. Test import on ArchivesSpace test site
 7. Import into ArchivesSpace production site
 8. (Re)publish finding aid
