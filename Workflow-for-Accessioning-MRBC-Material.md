@@ -10,7 +10,7 @@
 
 4. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
-5. For published books and codices, individual accession records are then created by the staff member accessioning, following [Metadata Requirements for MRBC Bibliographic Records](). Some of this work may be appropriate to assign to students under the staff member’s close supervision.
+5. For published books and codices, individual accession records are then created by the staff member accessioning, following [Metadata Requirements for Individual MRBC Bibliographic Records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-Requirements-for-Individual-MRBC-Bibliographic-Records)). Some of this work may be appropriate to assign to students under the staff member’s close supervision.
 
 6. The book is marked with the following information on the top right verso of the final printed page:
    * Accession number (e.g. #2019-M-0002-0003)
