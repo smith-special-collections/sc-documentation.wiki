@@ -54,6 +54,7 @@
   * [Archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * Workflows & Minimum Record requirements
   * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
+  * [Workflow for Accessioning MRBC Material](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material)
   * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
   * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
   * [Documenting Deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
@@ -74,7 +75,7 @@
   * [Metadata and digital object ingest workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-and-digital-object-ingest-workflow)
   * [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
-* [Workflow for Accessioning MRBC Material](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material)
+* [Workflow for Accessioning MRBC Material]
   * [MRBC Bibliographic Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Bibliographic-Accession-Records)
   * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
