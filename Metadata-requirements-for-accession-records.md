@@ -24,14 +24,14 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory for gifts and purchases from archival creators | Note whether the creator/donor retained copyright, applied a CC license, etc. in the terms of the deed of gift. It may be expedient to enter [conditions governing use language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use) here so that it can be copied directly into the relevant resource record |
 | Creation Dates | Accessioning Archivist | Mandatory | |
 | Extent | Accessioning Archivist | Mandatory | |
-| **Agent: Source** | **Collection Steward** | **Mandatory** | Should include role and contact information |
-| Agent: Creator | Accessioning Archivist | Mandatory | |
+| **Agent: Source** | **Collection Steward or Accessioning Staff** | **Mandatory** | Should include relator term and contact information |
+| Agent: Creator | Accessioning Archivist | Mandatory | Should include relator term |
 | Agent: Subject | Accessioning Archivist | Mandatory if applicable. Do not use for published books in the MRBC | |
 | Subjects | Accessioning Archivist | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
 | Related Resources | Accessioning Archivist | Mandatory if applicable | |
-| Related Accessions | Accessioning Archivist | Mandatory if applicable | | 
-| Instances | Accessioning Archivist | Mandatory for all top-level containers for non-digital accessions or portions. Not applicable for published books in MRBC. | This should be entered as soon as possible in the process so that locations during accessioning can be tracked |
+| Related Accessions | Accessioning Archivist | Mandatory if applicable | Bibliographic accession lots in the MRBC are broken down to individual works in related accession records. | 
+| Instances | Accessioning Archivist | Mandatory for all top-level containers for non-digital accessions or portions. Do not use for published books in the MRBC. | This should be entered as soon as possible in the process so that locations during accessioning can be tracked |
 | Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions |Create a digital object record for the whole digital accession--preservation and access files in storage |
 | Event | Digital Preservation Archivist |Mandatory if applicable |Record migration events and web captures |
-| **Classification** | **Collection Steward** | **Mandatory** | **Used for CA materials only** |
-| Payment | Accessioning Archivist | Mandatory | Used only for MRBC purchases |
+| **Classification** | **Collection Steward** | **Mandatory for CA, not used otherwise** | |
+| Payment | Accessioning Archivist | Mandatory if applicable |
