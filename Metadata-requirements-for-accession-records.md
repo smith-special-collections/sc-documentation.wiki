@@ -1,26 +1,26 @@
-ArchivesSpace is our system of record for information about accessions of materials controlled archivally. See the [guidance on creating ArchivesSpace accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) for specific instructions for creating content for each of these fields.
+ArchivesSpace is our system of record for information about accessions of materials in Special Collections. See the [guidance on creating ArchivesSpace accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) for specific instructions for creating content for each of these fields.
 
 The following charts shows which fields in an accession record must be filled in before an accession is considered complete, depending on whether it is an accession consisting of a rare book purchase, or an accession consisting of archival or manuscript materials. 
 
 Although the collection steward may choose to add any of the information prior to handing off to the accessioning archivist, there are a few required fields for which the collection steward is responsible. These fields are in **bold** below. A collection steward may be responsible for initially providing a piece of information identified below, but it is ultimately the accessioning archivist's responsibility to make sure that all fields are completed accurately.
 
-The term "Accessioning Archivist" below is used to refer to the archivist or librarian who is responsible for accessioning the materials. For fully digital accessions, this will be the Digital Preservation Archivist, while for fully non-digital accessions, it will be the Accessioning Archivist, and for mixed collections it will be a combination of both.
+The term "Accessioning Staff" below is used to refer to the archivist or librarian who is responsible for accessioning the materials. For fully digital accessions, this will be the Digital Preservation Archivist, while for fully non-digital accessions, it will be the Accessioning Archivist, and for mixed collections it will be a combination of both.
 
 ## Requirements for Accessions of Archival and Manuscript Materials
 | ArchivesSpace Field  | Who Initially Responsible  | Mandatory/Optional  | Notes  |
 |---|---|---|---|
-| Title  | Accessioning Archivist  | Mandatory  |   |   
-| **Identifier**  | **Collection Steward**  | **Mandatory**  | Published books in the MRBC are individually assigned identifiers by the librarian accessioning.  |   
-| Accession Date  | Accessioning Archivist  | Mandatory  | ArchivesSpace will not allow the Collection Steward to save a new accession record without entering something in this field. However, it is the Accessioning Archivist's responsibility to ensure this field is updated with an accurate accession date.   |  
-| Content Description | Accessioning Archivist | Mandatory for archival materials, not applicable for published books in MRBC | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
-| Condition Description | Accessioning Archivist | Mandatory if there are any condition issues | If a problem is noted in a condition description note, an [assessment record](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records) with a Conservation Issue sub-record must also be created |
-| Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection or organizational location. This is not required for a collection of published books that will be individually cataloged in the MRBC. | 
+| Title  | Accessioning Staff  | Mandatory  |   |   
+| **Identifier**  | **Collection Steward or Accessioning Staff**  | **Mandatory**  | |   
+| Accession Date  | Accessioning Staff | Mandatory  | ArchivesSpace will not allow the Collection Steward to save a new accession record without entering something in this field. However, it is the Accessioning Staff's responsibility to ensure this field is updated with an accurate accession date.   |  
+| Content Description | Accessioning Staff | Mandatory for archival materials, not applicable for published books in MRBC. | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
+| Condition Description | Accessioning Staff | Mandatory for archival materials if there are any condition issues. Do not use for bibliographic materials in the MRBC. | If a problem is noted in a condition description note, an [assessment record](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records) with a Conservation Issue sub-record must also be created |
+| Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection or organizational location. | MRBC collections that contain both books and archival material must include this note. This is not required for a collection of books that will be individually cataloged in the MRBC. |
 | **Provenance** | **Collection Steward** | **Required**| |
-| **Retention Rule** | **Collection Steward** | **Mandatory for records of Smith College covered by the records retention policy, strongly encouraged for all others** | |
-| **Acquisition Type** | **Collection Steward** | **Mandatory** | |
-| Resource Type | Accessioning Archivist | Mandatory for items in MRBC | |
-| Restrictions Apply Check Box | Accessioning Archivist | Mandatory if applicable | | 
-| Access Restrictions Check Box and Note | Accessioning Archivist | Mandatory for all archival collections. Optional for published books in MRBC | It may be expedient to use boilerplate [conditions governing access language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) here so that it can be copied directly into the relevant resource record |
+| **Retention Rule** | **Collection Steward or Accessioning Staff** | **Mandatory for records of Smith College covered by the records retention policy, strongly encouraged for all others. MRBC books are assumed to have been acquired to support curricular needs unless otherwise indicated in this field.** | |
+| **Acquisition Type** | **Collection Steward or Accessioning Staff** | **Mandatory** | |
+| Resource Type | Accessioning Staff | Mandatory | |
+| Restrictions Apply Checkbox | Accessioning Archivist | Mandatory if applicable | | 
+| Access Restrictions Checkbox and Note | Accessioning Archivist | Mandatory for all archival collections. Optional for published books in MRBC | It may be expedient to use boilerplate [conditions governing access language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) here so that it can be copied directly into the relevant resource record |
 | Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory for gifts and purchases from archival creators | Note whether the creator/donor retained copyright, applied a CC license, etc. in the terms of the deed of gift. It may be expedient to enter [conditions governing use language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use) here so that it can be copied directly into the relevant resource record |
 | Creation Dates | Accessioning Archivist | Mandatory | |
 | Extent | Accessioning Archivist | Mandatory | |
