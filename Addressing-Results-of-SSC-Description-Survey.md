@@ -6,4 +6,4 @@ Update ArchivesSpace with missing description identified in the [SSC Description
 ## Process
 
 ## Notes (for now)
-Divided into Group 1 (requires checking paper files) and Group 2 (does not require checking paper files)
+Divided into Group 1 (requires checking paper files), Group 2 (does not require checking paper files), Group 3 (not to be published)
