@@ -16,13 +16,12 @@ Identify approach based on cost/benefit considerations
 
 ## Approach 3: Data Cleanup and Transformation
 1. Scan paper inventory (if no electronic version exists) and use Adobe Acrobat Pro to run OCR
-2. Convert to Excel spreadsheet
-3. Clean and parse data using OpenRefine (see [cheat sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet))
-4. Download as Excel spreadsheet
-5. Copy and add data as appropriate to template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
-6. Test import on ArchivesSpace test site
-7. Import into ArchivesSpace production site
-8. (Re)publish finding aid
+2. Clean and parse data using OpenRefine (see [cheat sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet))
+3. Download as Excel spreadsheet
+4. Copy and add data as appropriate to template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
+5. Test import on ArchivesSpace test site
+6. Import into ArchivesSpace production site
+7. (Re)publish finding aid
 
 # Future Work
 * Automate initial OpenRefine steps for standard types of inventories
