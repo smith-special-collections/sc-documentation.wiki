@@ -1,3 +1,29 @@
+# Importing Data [IN PROGRESS]
+
+## SSC Accession Inventories in Word
+Most SSC accession inventories were created in Word without tables.  In order to bring it into OpenRefine, it must first be converted to a plain text file as follows:
+1. Open the Word document
+2. Click on File > Save As
+3. Select desired location
+4. Select "Plain Text" under Save as type
+5. Click Save
+6. Click OK
+7. Open text file
+8. Click Edit > Replace
+9. Replace `      ` with `	`
+
+Now we can load it into OpenRefine using the following steps:
+1. Launch OpenRefine
+2. Select Browse...
+3. Select text file
+4. Click Next
+5. Under "Parse data as" click on "CSV / TSV / separator-based files"
+6. Uncheck the boxes labeled "Parse next" and "Store blank rows."
+7. Select Create Project on the top right
+
+
+
+
 # OpenRefine Functions
 
 ## Dates
