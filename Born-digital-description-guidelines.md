@@ -119,7 +119,7 @@ Example:  Digital content is closed until it can be processed.
 Instructions: For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add a note referring to the file lists.
 
 Example:
-* See the attached log file for a list of media that was copied. More detailed digital file lists are available upon request.
+* See the attached log file for a list of media copied. More detailed digital file lists are available upon request.
 
 ## [Digital Object record](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
 
