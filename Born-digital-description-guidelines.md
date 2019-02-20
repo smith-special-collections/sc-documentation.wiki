@@ -104,7 +104,7 @@ Instructions:
 
 Example: 
 
-1. "The Prison Birth Project administrative files from Lisa Andrew's computer include leadership and collective meetings; organizational planning documents; program planning; anti-shackling legislation materials; correspondence; financial and fundraising records; print and web promotional materials; and files related to PBP's closing and legacy project. Images of PBP events include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper."
+ The Prison Birth Project administrative files from Lisa Andrew's computer include leadership and collective meetings; organizational planning documents; program planning; anti-shackling legislation materials; correspondence; financial and fundraising records; print and web promotional materials; and files related to PBP's closing and legacy project. Images of PBP events include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper.
 
 ### Field:  [Conditions governing access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
 
@@ -112,14 +112,14 @@ Instructions:
 * Update at the the Resource only if access is different for digital content.   Digital content should generally fall under the same access conditions as the physical materials in a collection, but some content may need to be examined further and possibly weeded or otherwise processed before access can be provided  (see [When collections should be flagged](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description#when-collections-should-be-flagged).
 * Add note at digital object level as well.
 
-Example:  "Digital content is closed until it can be processed."
+Example:  Digital content is closed until it can be processed.
 
 ### Field:  [Other finding aids](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids)
 
 Instructions: For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add a note referring to the file lists.
 
 Example:
-* "Digital file lists for these discs are available upon request."
+* See the attached log file for a list of media that was copied. More detailed digital file lists are available upon request.
 
 ## [Digital Object record](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
 
