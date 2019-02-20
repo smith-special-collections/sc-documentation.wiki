@@ -123,6 +123,7 @@ Example:
 
 ## [Digital Object record](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
 
+* Add the digital object record to the same file/item where the physical media is described in the container list.  If the physical media is not listed, add it first under the appropriate accession and box(es) in the container list (see instructions for describing physical media) 
 * Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record. Or, if the content has been accessioned recently, a digital object record may already have been created (check Accession record).
 * Digital objects for preservation files should not be published, since those files are not accessible online. 
 * If there are access files available online, create a separate published DO record with a link.
