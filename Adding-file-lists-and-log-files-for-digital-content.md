@@ -8,13 +8,13 @@
 
 ## Instructions:
 
-1) Copy the log file and/or filelist(s) to your computer
-2) Upload the file(s) to one of these locations in the Special Collections Team Drive:
+1) Upload the log file and/or filelist(s) to one of these locations in the Special Collections Team Drive:
 3) Technical Services > [Lists_linked_to_ASpace](https://drive.google.com/drive/folders/1FV73tEF6B0b6Ka5dTwpJCqxrOEZ7ATsj)
 4) Technical Services > Lists_linked_to_ASpace > staff-only
-5) Assign a unique file or folder name using the identifier for the digital object, and add _filelist to the end  (example: smith_ssc_728_2018-S-0005_filelist)
+For a large number of file lists, create a separate subfolder 
+5) Assign a unique file or folder name using the identifier for the digital object, with "_filelist" or "_log" to the end  (example: smith_ssc_728_2018-S-0005_filelist)
 
-6) Right-click on the filename and select “Share” 
+6) In Team Drive, right-click on the file or folder and select “Share” 
     * Note: you cannot change permissions at the folder level in Team Drive, you must set each file’s permissions individually 
 
     ![screen shot 2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-drive-share.png)
@@ -23,7 +23,6 @@
 7) Click "Who has Access" at bottom
 
     ![screen shot 3](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-access.png)
-
 
 8) Change permissions for the file to “Anyone with link can view” and “Allow external access” 
 
