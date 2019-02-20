@@ -86,7 +86,7 @@ Examples:
 
 Instructions:
 
-* Add brief processing statement at the digital object level about the digital files being copied from computer media.
+* Add brief processing statement at the Resource and digital object levels about the digital files being copied from computer media.
 * Unrecovered media should be noted in Processing Info note. This information can be found in log file, or master spreadsheet.  
 
 Examples: 
