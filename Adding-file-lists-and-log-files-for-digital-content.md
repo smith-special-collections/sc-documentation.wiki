@@ -19,15 +19,16 @@ For a large number of file lists, create a separate subfolder
 
     ![screen shot 2](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-drive-share.png)
 
-
 7) Click "Who has Access" at bottom
 
     ![screen shot 3](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-access.png)
 
-8) Change permissions for the file to “Anyone with link can view” and “Allow external access” 
+8) Click to the right of "Link Sharing off" and toggle to on.  
+
+9) Click “Allow external access” 
 
     ![screenshot 4](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-settings.png)
 
-9) Copy the link for the file or folder to add to the Digital Object record in ArchivesSpace
+9) Click "Copy" to copy the link to your clipboard 
 
-10) Create a new Digital Object record at the same level as the digital object for the preservation files (see example above)
+10) In ArchivesSpace create a new Digital Object record for the file list or log, at the same level as the digital object for the preservation files (see example above)
