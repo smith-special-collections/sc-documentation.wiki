@@ -87,6 +87,8 @@
   * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
   * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
   * [Workflow for Importing Legacy Inventories](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)
+    * [Importing Data into OpenRefine](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
+    * [Data Cleanup in OpenRefine](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
     * [OpenRefine Cheat Sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
   * [Description Survey (SSC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(SSC))
   * [Sophia Smith Collection Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Sophia-Smith-Collection-Legacy-Finding-Aid-Update-Checklist-(A2C-only))
