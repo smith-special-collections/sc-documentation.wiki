@@ -46,4 +46,94 @@
 
 [image]
 
-Create a new card in the first column called "Materials Out for Digitization" and record the boxes that are out for digitization (this is for Reference Staff to quickly see what boxes are out). 
+Create a new card in the first column called "Materials Out for Digitization" and record the boxes that are out for digitization (this is for Reference Staff to quickly see what boxes are out).
+
+
+## Metadata creation
+
+@@@Stopped editing here@@
+
+(For detailed data-entry instructions see Inmagic Photo Database Manual )
+Reference staff or Research Services Archivist determines whether any items requested are already digital . If not, a new metadata record is created in the appropriate Inmagic database.   
+If there is an existing record (i.e., if the item has been digitized) review and edit/clean it up the metadata if needed, then skip to Delivering Assets.
+Filenames are assigned to each object by entering them in the database at this time (see Special Collections Filenaming Convention).  
+For items being rescanned:
+Assign a new filename according to current protocols, keep the old filename in the record (unless the old file is deleted from the server, then old filename should be deleted).
+Add a General note that it is being rescanned.
+Note: For large orders:  Digital Production staff can assign the filenames and add them to the Scanning Order spreadsheet, then the Digital Preservation Archivist can import them to the database.  Check off “Add filenames to DB” on the Scanning form and add a comment to the Trello card to alert the DPA.
+
+Creating a Scanning Order Form 
+A Scanning Order Form is created by exporting selected metadata from the Inmagic Database and copying to the Scanning Order Form, following these steps:
+In Inmagic Photo database, retrieve the records for the order by Record ID number
+Choose to view the records in a Report Window.
+
+
+
+In the report window, on the bottom menu, click the icon to “Select Form for this Window 
+
+
+Select “Scanning Order Form (public)” from the list of options.
+
+
+
+In the main menu click File - Write report to file
+
+
+Select  Rich Text Format.  
+Name the file and save it on your computer where you can easily find it, like your Downloads folder. This is a temporary file that can be deleted later.
+
+Open the scanning order form template which lives in the SC’s Digitization Orders folder
+(note: there is also a link to the template on the Trello template card, for your convenience)
+Make a copy of the template:
+Click File - Make a Copy  
+Change the name of the document to the order number and name of the patron, e.g. Order 1810: Merve Esme. 
+Click OK
+
+
+
+Keep the order form open on your computer
+Locate your downloaded Inmagic report (RTF file) and open it; it will open in Word
+Select and copy the entire Word table into the Scanning form, as follows:
+In Word, in the Home menu on the far right, click Select - Select All
+On the far left, click Copy  (or press Ctrl-C) 
+
+
+Return to the Scanning order form that you created (Google sheet)
+Click on the first cell of the template in the first column, under “Item number on green flag”
+In the Menu click Edit - Paste (or press Ctrl-V) 
+The order form should now be populated with the data from the Photo or AV database
+
+Complete the customer and general order information in the top section (highlighted in yellow)
+Delivery method: enter how the files will be delivered as indicated on customer’s form  (Web file sharing  or burn to CD/DVD)
+Add filenames to database?:  check if filenames have not been created in the database and will need to be entered by digital production team and imported to database later (this is an option reserved for very large orders).
+
+
+Edit “Item number” in the first column so they match the actual flag numbers in the box.
+Fill in the remaining information in the yellow highlighted columns:   
+Folder number
+Page range, if applicable
+Total number of pages, if applicable
+JPG requested? Enter only when requested by the customer, otherwise leave blank -- only TIFFs will be created and delivered unless otherwise requested.
+Special scanning instructions specific to the item, such as whether to scan the entire document if customer has only requested a portion.   
+The blue highlighted columns are to be completed by digital production staff.
+Attach the Scanning Order Form from Google Drive:
+In the Scanning Order Form that you created,  copy the URL from the address bar (highlight the whole URL and click Ctrl-C))
+Open the Trello card for the order
+Click “Attachment”
+Paste the link and give it a name, such as “Order form”
+Click Attach
+
+
+
+
+Prepping Containers for Digital Studio
+
+A post-it is added to the front of the boxes with the following information: Name of patron, box N/X, and due date.  [Box N/X is specific to the number of containers in the order. For example, if the patron requests scans from 3 boxes in the YWCA papers, the post-it notes would have 1/3, 2/3, and 3/3, rather than 1/1132.]
+
+       
+
+The box(es) are sent to Digital Production following the West St- Digital Studio Procedures.
+The Trello card on the In-House Digital Reproduction board is moved from  “Order and Material Prep” to “Digital Production” 
+Digital Production staff and Administrative Assistant receive auto alerts from Trello.
+
+ 
