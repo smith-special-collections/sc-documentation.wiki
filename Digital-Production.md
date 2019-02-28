@@ -16,7 +16,7 @@ This section includes workflows and specific instructions for digital production
 
 * [West Street-Digital Studio Workflow](https://docs.google.com/document/d/1q6s6uhmBi6X6UGLukmDWcpHRBqTxDzyznXAd7UNjInk/edit?usp=sharing)
 
-* [Outsourced Digital Reproduction] workflow(https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing)  (DRAFT)
+* [Outsourced Digital Reproduction workflow](https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing)  (DRAFT)
 
 SEE ALSO
 
