@@ -81,7 +81,7 @@
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
   * [Creating Labels](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
-* [Digital Production](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Production)
+* [Digital reproductions and access](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-reproductions-and-access)
   * [Digital reproduction workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
 * A2C Project Processes
   * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
