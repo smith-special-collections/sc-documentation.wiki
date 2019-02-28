@@ -71,10 +71,10 @@ A visualization of the in-house digital reproduction workflow may be found here 
 |3. Files are deleted from LibStaging||
 |4. Trello card is moved to “Completed”|
 
-### Detailed instructions {add link to these pages}
+### Detailed instructions {will be added to Github soon}
 
-* Order preparation
-* Invoicing and delivery
-* General Trello guidelines
+* [Order preparation](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
+* [Invoicing and delivery](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.qy1rqzaz9v88)
+* [General Trello guidelines](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.gyqrwp56gt38)
 
 
