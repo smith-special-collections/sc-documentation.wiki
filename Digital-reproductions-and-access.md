@@ -7,7 +7,7 @@ This section includes workflows and specific instructions for digital production
 **More to be added to this section soon:**
 
 [INSTRUCTIONS](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
-  * Order preparation
+  * [Order preparation (in progress)](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-reproduction-order-instructions)
   * Invoicing and delivery
   * Digital reproduction
   * Digital File-naming convention
