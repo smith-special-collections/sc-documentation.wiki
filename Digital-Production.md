@@ -18,7 +18,8 @@ This section includes workflows and specific instructions for digital production
 
 * [Outsourced Digital Reproduction] workflow(https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing)  (DRAFT)
 
-ADDITIONAL RESOURCES
+SEE ALSO
 
 * [General Trello guidelines](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.gyqrwp56gt38)
 
+* [Special Collections Rights and Reproductions web page](https://libraries.smith.edu/special-collections/services/rights-reproductions)
