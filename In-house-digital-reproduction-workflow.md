@@ -10,7 +10,7 @@ A visualization of the in-house digital reproduction workflow may be found here 
 ## Workflow Overview
 
 ### ORDER IS RECEIVED AND PREPARED
-  (for detailed instructions, see [Order Prep Instructions](link)
+  (for detailed instructions, see [Order preparation instructions](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
 
 
 | Activity | Who | 
@@ -28,7 +28,7 @@ A visualization of the in-house digital reproduction workflow may be found here 
 | 11. Trello card is moved to “Digital Production” (Digital Production staff and Administrative Assistant receive alerts).| |
 
 ### INVOICING 
-(for detailed instructions, see [Preparation of Invoice and Contract](add link)
+(for detailed instructions, see [Invoicing and delivery instructions](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.qy1rqzaz9v88)
 
 | Activity  | Who | 
 | ------------- | ------------- |
@@ -41,7 +41,7 @@ A visualization of the in-house digital reproduction workflow may be found here 
 | Activity  | Who | 
 | ------------- | ------------- |
 |1. Digital production is completed. |Digital Production staff|
-|2. Filenames are assigned to the assets to match those listed in the scanning form  (see [Special Collections Filenaming Convention] (https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit)||
+|2. Filenames are assigned to the assets to match those listed in the scanning form  (see [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing)||
 |3. Derivatives are created for all audiovisual files. Derivatives are created for still images only if requested by patron. ||
 |4. DPI of digitized items, and any additional notes regarding the assets are recorded in the blue fields of the Scanning Order Form.||
 |5. The Digital file location should be entered on the form if different from the standard (for example, in a special project folder in LibStaging) ||
@@ -71,10 +71,11 @@ A visualization of the in-house digital reproduction workflow may be found here 
 |3. Files are deleted from LibStaging||
 |4. Trello card is moved to “Completed”|
 
-### Detailed instructions {will be added to Github soon}
+### Detailed instructions are available in these Google docs:
 
 * [Order preparation](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
 * [Invoicing and delivery](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.qy1rqzaz9v88)
+* [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing)
 * [General Trello guidelines](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.gyqrwp56gt38)
 
 
