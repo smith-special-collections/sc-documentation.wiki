@@ -44,7 +44,7 @@ A visualization of the workflow may be found here (coming soon).
 | Activity  | Who | 
 | ------------- | ------------- |
 |1. Digital production is completed. |Digital Production staff|
-|2. Filenames are assigned to the assets to match those listed in the scanning form  (see [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing)||
+|2. Filenames are assigned to the assets to match those listed in the scanning form  (see [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing))||
 |3. Derivatives are created for all audiovisual files. Derivatives are created for still images only if requested by patron. ||
 |4. DPI of digitized items, and any additional notes regarding the assets are recorded in the blue fields of the Scanning Order Form.||
 |5. The Digital file location should be entered on the form if different from the standard (for example, in a special project folder in LibStaging) ||
