@@ -3,17 +3,17 @@ This workflow applies to the reproduction of special collections materials in an
 * Scanning or overhead photography of manuscript and archival materials, rare books, and photographic materials
 * Some AV media formats:  VHS tapes, miniDV tapes, audio cassettes, DVDs, audio CDs, LP records (12” only)
 
-Other formats must be outsourced to a vendor.  Mass digitization projects may also be outsourced. See separate [Outsourced Digital Reproduction Workflow](https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing) (draft) for more information.
+Other formats must be outsourced to a vendor.  Mass digitization projects may also be outsourced. See separate [Outsourced Digital Reproduction Workflow](https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing) for more information.
 
-For information on Special Collections reproduction policies and fees, [see the website(https://libraries.smith.edu/special-collections/services/rights-reproductions).
+For information on Special Collections reproduction policies and fees, see [Services section on the website](https://libraries.smith.edu/special-collections/services/rights-reproductions).
 
 
 ## Workflow
 
-A visualization of the workflow may be found here [update and add link]. 
+A visualization of the workflow may be found here (coming soon). 
 
 ### ORDER IS RECEIVED AND PREPARED
-  (for detailed instructions, see [Order preparation instructions])(https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
+  (for detailed instructions, see [Order preparation instructions](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
 
 
 | Activity | Who | 
