@@ -83,7 +83,7 @@
   * [Creating Labels](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
 * Digital reproductions and born-digital access
   * [Digital reproductions workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
-  * [Born-digital access workflow](https://docs.google.com/document/d/1VYWW-DR-kia5G_DgotovWlPnCn8EghCuYhAJTNBJyZs/edit?usp=sharing)
+  * [Born-digital access workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Access-to-born-digital)
 * A2C Project Processes
   * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
   * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
