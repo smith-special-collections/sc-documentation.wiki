@@ -5,9 +5,12 @@ This workflow applies to the reproduction of special collections materials in an
 
 Other formats must be outsourced to a vendor.  Mass digitization projects may also be outsourced. See separate [Outsourced Digital Reproduction Workflow](https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing) (draft) for more information.
 
-A visualization of the in-house digital reproduction workflow may be found here [update and add link]. 
-
-## Workflow Overview
+For information on Special Collections reproduction policies and fees, [see the website(https://libraries.smith.edu/special-collections/services/rights-reproductions).
+
+
+## Workflow
+
+A visualization of the workflow may be found here [update and add link]. 
 
 ### ORDER IS RECEIVED AND PREPARED
   (for detailed instructions, see [Order preparation instructions](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
