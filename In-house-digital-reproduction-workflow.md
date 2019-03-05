@@ -38,7 +38,7 @@ If items are born-digital, give order to Digital Preservaion Archivist (see [Bor
 | ------------- | ------------- |
 |1. An invoice is prepared and sent to the patron. |Administrative Assistant|
 |2. Once sent, the “Send Invoice” task is checked off on the Trello card.
-  _Note:  As of July 1, 2018 Invoicing is required for digital reproduction only, there is no charge for items that are already digital._ ||
+  _Note:  As of July 1, 2018 Invoicing is required for digital reproduction only, there is no charge for items that are already digital._ |Administrative Assistant|
 
 ### DIGITAL PRODUCTION
 
