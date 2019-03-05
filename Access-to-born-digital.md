@@ -14,7 +14,7 @@ DRAFT
 * reviews order, identifies content.  If necessary, DPA may contact researcher for clarification; may share file lists with researcher to help narrow down request.
 * if physical media has not yet been copied, DPA pulls media from collections and transfers content to digital files
 * for collections where an access restriction requires pre-screening for potentially sensitive third-party information, the DPA reviews the content and, if necessary, redacts sensitive or restricted files.
-* if necessary, creates access files
+* if necessary and possible, creates access files in a more accessible format (for example, some av formats may need to be converted to a smaller file size for online access and delivery)
 * if necessary, creates digital file list 
 * creates delivery package for LibStaging, containing files and file list
 * Uploads package to LibStaging\Current orders
@@ -24,6 +24,8 @@ DRAFT
 * creates a Reproduction Order Notice for the researcher, pulling description of the content and copyright information from Inmagic AV database or ArchivesSpace  (note: no invoicing is required for already-digital content)
 * uploads package from LibStaging to Dropbox 
 * emails researcher with Reproduction Order notice and Dropbox link
+
+Note:  some content may be ingested to the [Compass](https://compass.fivecolleges.edu/) digital repository and the link is shared with researcher (this is currently done only for special projects but will eventually become the default method of access) 
 
 For more detailed workflow and instructions, see [Digital Production Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow).
 
