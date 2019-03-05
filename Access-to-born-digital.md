@@ -1,9 +1,10 @@
+DRAFT
+
 **Researcher** completes an AV/Media request form; or requests from a distance via email, etc. (online form may be used).
 **Reference staff**:
   * reviews form for completeness and clarity
   * gives order form to Digital Preservation Archivist (DPA)
-  * if the request is for computer media to be copied, flag the media and give box to DPA as well. 
-
+ 
 **Digital Preservation Archivist (DPA)**:
 * adds Inmagic AV database numbers or ArchivesSpace digital object unique ID to the form (if any) 
 * checks for access restrictions for the collection(s) 
