@@ -1,3 +1,5 @@
+DRAFT in PROGRESS 3/2019-- [original document is in Google Drive](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit?usp=sharing)
+
 # ORDER PREPARATION
 
 ## Initializing and Confirming Order
