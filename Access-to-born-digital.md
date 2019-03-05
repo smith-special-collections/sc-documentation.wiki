@@ -13,7 +13,7 @@ DRAFT
 * enters order in Order database and creates a Trello card in the In-house Digital Reproduction Trello board.  Trello card is moved to “Born Digital order (MJ)” list 
 * reviews order, identifies content.  If necessary, DPA may contact researcher for clarification; may share file lists with researcher to help narrow down request.
 * if physical media has not yet been copied, DPA pulls media from collections and transfers content to digital files
-* determines whether a review for sensitive content/PII is necessary  and, if found, creates redacted access copy
+* for collections where an access restriction requires pre-screening for potentially sensitive third-party information, the DPA reviews the content and, if necessary, redacts sensitive or restricted files.
 * if necessary, creates access files
 * if necessary, creates digital file list 
 * creates delivery package for LibStaging, containing files and file list
