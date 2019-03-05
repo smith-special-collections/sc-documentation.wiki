@@ -1,8 +1,10 @@
 DRAFT
 
-**Researcher** completes an AV/Media request form; or requests from a distance via email, etc. (online form may be used).
+**Researcher** completes an AV/Media request form in-house, or makes the request from distance via email, phone, or via [online request form](https://libraries.smith.edu/special-collections/services/rights-reproductions/av-media-requests).
+
 **Reference staff**:
   * reviews form for completeness and clarity
+  * checks the collection record(s) to ensure that the materials are not restricted 
   * gives order form to Digital Preservation Archivist (DPA)
  
 **Digital Preservation Archivist (DPA)**:
@@ -21,7 +23,7 @@ DRAFT
 **Administrative Assistant (AA)**:
 * creates a Reproduction Order Notice for the researcher, pulling description of the content and copyright information from Inmagic AV database or ArchivesSpace  (note: no invoicing is required for already-digital content)
 * uploads package from LibStaging to Dropbox 
-* emails researcher with Reproduction Order notice and Dropbox link.
+* emails researcher with Reproduction Order notice and Dropbox link
 
 For more detailed workflow and instructions, see [Digital Production Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow).
 
