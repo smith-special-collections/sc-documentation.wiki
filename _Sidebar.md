@@ -81,8 +81,9 @@
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
   * [Creating Labels](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
-* [Digital reproduction and born-digital access](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-reproductions-and-access)
-  * [Digital reproduction workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
+Digital reproductions and born-digital access
+* [Overview](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-reproductions-and-born-digital access)
+  * [Digital reproductions workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
   * [Access to Born-Digital: workflow](link)
 * A2C Project Processes
   * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
