@@ -1,7 +1,7 @@
 # [draft]
 
 ## Purpose
-Update ArchivesSpace with missing description identified in the [SSC Description Survey](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(SSC)).  **This will not involve republishing finding aids.**
+Update ArchivesSpace with missing description identified in the [SSC Description Survey](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(SSC)) or identify work necessary to do so.  **This will not involve republishing finding aids.**
 
 ## Process
 * Check [SSC Description Survey results](https://docs.google.com/spreadsheets/d/1t7scK9fqa5SZnjcITyVPDl35WtEedffiCvcPepDBQGw/edit#gid=0) to find missing description. In addition, some cards have comments (indicated by a word balloon icon) added with other changes that need to be made.
