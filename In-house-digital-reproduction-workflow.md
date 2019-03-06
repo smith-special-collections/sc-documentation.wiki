@@ -10,7 +10,7 @@ For information on Special Collections reproduction policies and fees, see [Serv
 
 ## Workflow
 
-A visualization of the workflow can be found [here](https://github.com/smith-special-collections/sc-documentation/blob/master/Digital-Reproduction-workflow.pdf).
+A visualization of the workflow can be found [here](https://github.com/smith-special-collections/sc-documentation/blob/master/Digital-production-flowchart.pdf).
 
 ### ORDER IS RECEIVED AND PREPARED
   (for detailed instructions, see [Order preparation instructions](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
