@@ -10,7 +10,7 @@ For information on Special Collections reproduction policies and fees, see [Serv
 
 ## Workflow
 
-A visualization of the workflow may be found here (coming soon). 
+A visualization of the workflow can be found [here](https://github.com/smith-special-collections/sc-documentation/blob/master/Digital-Reproduction-workflow.pdf).
 
 ### ORDER IS RECEIVED AND PREPARED
   (for detailed instructions, see [Order preparation instructions](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
@@ -81,5 +81,8 @@ If items are born-digital, give order to Digital Preservaion Archivist (see [Bor
 * [Invoicing and delivery](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.qy1rqzaz9v88)
 * [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing)
 * [General Trello guidelines](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.gyqrwp56gt38)
+
+
+
 
 
