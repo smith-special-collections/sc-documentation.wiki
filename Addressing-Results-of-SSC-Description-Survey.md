@@ -13,12 +13,15 @@ Update ArchivesSpace with missing description identified in the [SSC Description
   * Adding large container inventories
   * Combining multiple biographical notes
 * Any simple changes should be made even if the collection also requires complex changes.
-  * As an example, a collection has four Word inventories, but two of them are very brief. Add the brief inventories to the resource and create a card identifying the filename of the inventories that will require importing.
+  * As an example, a collection has four Word inventories, but two of them are very brief. Add the brief inventories to the resource and create a card identifying the filenames of the inventories that will require importing.
+* If any changes are made, create a revision statement describing them.
 * Move the card to done
+
+## When Adding Accession Inventories
+Follow rules for [component unique identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier).
+
+Add a Processing Information note with the text:
+> This inventory was created at time of accessioning and may be incomplete.
 
 ## Notes (for now)
 Cards divided into Group 1 (requires checking paper files), Group 2 (does not require checking paper files), Group 3 (not to be published).
-
-Follow rules for [component unique identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier) when adding accession inventories.
-
-What about revision statements?
