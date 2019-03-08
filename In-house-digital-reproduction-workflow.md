@@ -75,7 +75,7 @@ If items are born-digital, give order to Digital Preservaion Archivist (see [Bor
 |3. Files are deleted from LibStaging|Digital Preservation Archivist|
 |4. Trello card is moved to “Completed”|Digital Preservation Archivist|
 
-### Detailed instructions are available in these Google docs:
+### Additional instructions are provided in these documents:
 
 * [Order preparation](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
 * [Invoicing and delivery](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.qy1rqzaz9v88)
