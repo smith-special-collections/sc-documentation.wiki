@@ -13,7 +13,7 @@ For information on reproduction policies and fees, see the ["Services" section o
 (See a [visualization of the workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart))
 
 ### ORDER IS RECEIVED AND PREPARED
-  (for more information, see [Order preparation instructions])(https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59)
+  (Detailed instructions are [available here](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.1etxk1cbiv59))
 
 
 | Activity | Who | 
