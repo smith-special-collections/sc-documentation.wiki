@@ -25,7 +25,7 @@
 * uploads package from LibStaging to Dropbox 
 * emails researcher with Reproduction Order notice and Dropbox link
 
-For more detailed workflow and instructions, see [Digital Production Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow) and the [digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart).
+For more information, see [Digital Production Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow) and the [digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart).
 
 Note: in some cases, content is added to the [Compass](https://compass.fivecolleges.edu/) digital repository and the link added to the collection finding aid (this is currently done for a few special projects but will eventually become the default method of access for born-digital materials).
 
