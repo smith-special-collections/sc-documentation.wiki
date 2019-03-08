@@ -32,7 +32,8 @@ If items are born-digital, give order to Digital Preservaion Archivist (see [Bor
 | 11. Trello card is moved to “Digital Production” (Digital Production staff and Administrative Assistant receive alerts).|Research Services Archivist |
 
 ### INVOICING 
-(for detailed instructions, see [Invoicing and delivery instructions](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.qy1rqzaz9v88)
+
+   (Detailed instructions [available here](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.qy1rqzaz9v88)
 
 | Activity  | Who | 
 | ------------- | ------------- |
