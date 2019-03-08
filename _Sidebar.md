@@ -84,6 +84,7 @@
 * Digital reproductions and born-digital access
   * [Digital reproductions workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
   * [Born-digital access workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Access-to-born-digital)
+  * [Digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart)
 * A2C Project Processes
   * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
   * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
