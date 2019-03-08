@@ -1,12 +1,12 @@
 ## Scope
-This workflow applies to the reproduction of special collections materials in any format that can be digitized in-house. The following reproduction services can be provided in-house:
+This workflow applies to the reproduction of Special Collections materials in formats that can be done in-house. The following reproduction services are provided in-house:
+
 * Scanning or overhead photography of manuscript and archival materials, rare books, and photographic materials
-* Some AV media formats:  VHS tapes, miniDV tapes, audio cassettes, DVDs, audio CDs, LP records (12” only)
+* Most AV media formats:  VHS tapes, miniDV tapes, audio cassettes, DVDs, audio CDs, LP records (12” only)
 
 Other formats must be outsourced to a vendor.  Mass digitization projects may also be outsourced. See separate [Outsourced Digital Reproduction Workflow](https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit?usp=sharing) for more information.
 
-For information on Special Collections reproduction policies and fees, see [Services section on the website](https://libraries.smith.edu/special-collections/services/rights-reproductions).
-
+For information on reproduction policies and fees, see the ["Services" section on the Special Collections website](https://libraries.smith.edu/special-collections/services/rights-reproductions).
 
 ## Workflow
 
