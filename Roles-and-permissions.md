@@ -10,7 +10,7 @@ Roles: Intended for advanced ArchivesSpace users who have a need to manage users
 Permissions: 
 * All
 
-# Limited staff permissions
+### Limited staff permissions
 
 Code: limited_staff
 
