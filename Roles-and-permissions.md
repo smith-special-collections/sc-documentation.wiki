@@ -1,11 +1,6 @@
-User permissions in ArchivesSpace are managed independently for each repository.
+User permissions in ArchivesSpace are managed independently for each repository. Permissions are additive, that is, if someone is included in two different groups, they will be given the union group of permissions for both groups.
 
-
-### Inactive users
-Description: When a user is no longer actively working with ArchivesSpace, move them to this group in order to retain information about their past actions while removing their ability to make changes.
-
-Permissions:
-* None
+Removing a user from all groups will remove all of their permissions in the system, while retaining a log of their past actions.
 
 ### Full staff permissions
 
@@ -16,6 +11,9 @@ Permissions:
 * All
 
 # Limited staff permissions
+
+Code: limited_staff
+
 Description: Allows staff to see all unsuppressed records, and have CRUD permissions on most record types. Does not grant repository management or user management, nor the ability to manage vocabulary records.
 
 Permissions:
@@ -44,6 +42,8 @@ Permissions:
 * delete assessment records
 
 ### Read only
+
+Code: view-records
 
 Permissions:
 * view the records in this repository
