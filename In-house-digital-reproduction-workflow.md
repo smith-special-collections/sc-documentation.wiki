@@ -22,7 +22,7 @@ For information on reproduction policies and fees, see the ["Services" section o
 | 2. For In-house orders: the order is reviewed for accuracy: flagged materials are checked against the order form. | Reference staff (for in-house researcher); Research Services Archivist (for distance orders); or other staff may sometimes do all or some of these steps |
 | 3. For distance orders: materials are pulled and requested items are flagged (note: items should not be pulled from their boxes but flagged in place; the whole box is sent to Digital Production). | Research Services Archivist|
 | 4. A determination is made re: whether materials can be digitized in-house or need to be outsourced to a vendor.  If the latter, see Outsourced Digital Reproduction workflow (draft).| Research Services Archivist|
-If items are born-digital, give order to Digital Preservaion Archivist (see [Born-digital access](https://github.com/smith-special-collections/sc-documentation/wiki/Access-to-born-digital))
+If items are born-digital, give order to Digital Preservaion Archivist (see [Born-digital access](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Access-Workflow))
 | 5. An order form is created in the InMagic Orders Database.|Research Services Archivist |
 | 6. A Trello card is created in the In-house Digital Reproduction Trello board.|Research Services Archivist |
 | 7. A metadata record is created or updated in the Inmagic Photo or AV Database.  Filenames are assigned and entered in the database.|Research Services Archivist |
