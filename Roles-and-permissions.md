@@ -49,12 +49,13 @@ Permissions:
 * view the records in this repository
 
 ### Student workers in Tech Services
-Description: Use for student workers who will be doing data entry in ArchivesSpace. Does not allow any deletes, does not allow to create new subjects or agents, or do any transfers.
+Description: Use for student workers who will be doing data entry in ArchivesSpace. Does not allow to create new subjects or agents, or do any transfers.
 
 Permissions:
 * Create/update accessions in this repository
 * Create/update resources in this repository
 * Create/update digital objects in this repository
+* Delete the major record types in this repository
 * View records in this repository
 * Create/update top container records
 * create/update assessment records
