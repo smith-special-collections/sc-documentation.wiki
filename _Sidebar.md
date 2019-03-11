@@ -79,6 +79,7 @@
 * Additional MRBC Documentation
   * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
+  * [Transferring books from circulating](https://github.com/smith-special-collections/sc-documentation/wiki/Transferring-books-from-circulating-to-Special-Collecitons)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
   * [Creating Labels](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
 * Digital reproductions and born-digital access
