@@ -66,6 +66,7 @@
   * [Updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid)
   * [Workflow for Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
   * [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen)
+  * [Creating Labels](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
   * [3CDL Resources](https://docs.google.com/document/d/1Ebmyby8zuLYqE3kfUmIkN-4K0_bwVcFXeTESibmIjSU/edit?usp=sharing)
   * [Content models](https://github.com/smith-special-collections/sc-documentation/wiki/Content-models)
@@ -81,7 +82,6 @@
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
   * [Transferring books from circulating](https://github.com/smith-special-collections/sc-documentation/wiki/Transferring-books-from-circulating-to-Special-Collecitons)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
-  * [Creating Labels](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
 * Digital reproductions and born-digital access
   * [Digital reproductions workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
   * [Born-digital access workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Access-Workflow)
