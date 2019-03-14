@@ -8,7 +8,7 @@ For new accessions, follow the general guidelines for [creating an Accession rec
 | --- | --- | --- |
 |Title|Title of website as displayed on the website itself. If there is no title, or it is not sufficient then use creator's name followed by "website"  | Mary Mackey website |
 | Unique identifier | Leave blank to auto generate |   |
-| Level of description | The archived website may be added as a series or, if part of a larger accession, add it as a "File" within the accession.  |  |
+| Level of description  (in Resource record) | An archived website may be added as a series or, if part of a larger accession, add it as a "File" within the accession.  |  |
 |Accession date |Enter the date of first capture of the website |2017-10-09 |
 |Dates|Record any known date or date span associated with the website, including creation date (if known) and capture date. For capture date use the label: “Event.” Always include text to explain the meaning of the date in Date Expression field|“First captured Oct 9, 2017”|
 |Extent|Enter the total number of different websites (or "seeds") captured (usually one). Optional: add size in MB/GB as an additional extent, but only for a one-time crawls. Include number of PDF files if you are capturing only files and not the website |1 |
