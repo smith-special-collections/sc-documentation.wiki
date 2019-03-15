@@ -7,3 +7,21 @@ The pages under "Description Guidelines and Requirements" are the beginning of t
 The "Accessioning Manual" section does the same for workflows and procedures around the accessioning process, which uses both ArchivesSpace and descriptive guidelines.
 
 All of these pages are subject to change as we learn new things, so printing them for reference is probably not a great idea.
+
+
+***
+
+Planned (but not prioritized) Wiki Updates
+* Add instructions for use of:
+  * Accruals note
+  * Collection identifiers (expand existing page on [component unique identifiers?](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier))
+  * Custodial history note
+  * Date calculator
+  * Existence and location of copies/originals notes
+  * Language of materials note
+  * Separated materials note
+  * Setting defaults in ArchivesSpace
+* Revise pages on:
+  * [Documenting deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
+  * Landing page
+  * [Roles and permissions](https://github.com/smith-special-collections/sc-documentation/wiki/Roles-and-permissions)
