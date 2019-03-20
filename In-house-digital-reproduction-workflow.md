@@ -26,7 +26,7 @@ If items are born-digital, give order to Digital Preservaion Archivist (see [Bor
 | 5. An order form is created in the InMagic Orders Database.|Research Services Archivist |
 | 6. A Trello card is created in the In-house Digital Reproduction Trello board.|Research Services Archivist |
 | 7. A metadata record is created or updated in the Inmagic Photo or AV Database.  Filenames are assigned and entered in the database.|Research Services Archivist |
-| 8. If all items requested are already digital, and do not require re-digitizing, skip to [Asset Delivery section](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow/_edit#asset-delivery). | |
+| 8. If all items requested are already digital, and do not require re-digitizing, skip to [Asset Delivery section](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow###asset-delivery). | |
 | 9. A Scanning Order Form is created in Google Drive and attached to Trello card.|Research Services Archivist |
 | 10. Boxes are prepped and sent to Digital Studio following the West St-Digital Studio workflow.| Research Services Archivist|
 | 11. Trello card is moved to “Digital Production” (Digital Production staff and Administrative Assistant receive alerts).|Research Services Archivist |
