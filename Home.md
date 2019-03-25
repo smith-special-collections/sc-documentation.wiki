@@ -22,6 +22,6 @@ Planned (but not prioritized) Wiki Updates
   * Separated materials note
   * Setting defaults in ArchivesSpace
 * Revise pages on:
-  * [Documenting deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
   * Landing page
   * [Roles and permissions](https://github.com/smith-special-collections/sc-documentation/wiki/Roles-and-permissions)
+* Clean up sidebar
