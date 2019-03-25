@@ -92,7 +92,7 @@ Instructions:
 Examples: 
 
 * (at Resource level):  The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
-  * (Add at Resource level, if applicable): Some floppy disks were unable to be copied (see attached log file for more information).
+* (at Resource level, and DO level, if applicable): Some floppy disks were unable to be copied (see attached log file for more information).
 
 * (at DO level): The contents of the flash drive has been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
