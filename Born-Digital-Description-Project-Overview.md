@@ -9,3 +9,11 @@ The project will not address accessioning digital content or updating accession 
 The following types of digital content are not included in this project as they are being addressed separately:
 * [archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * [oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
+
+## CONTENTS
+
+ * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
+ * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
+ * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
+ * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+ * [Adding digital file lists](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)
