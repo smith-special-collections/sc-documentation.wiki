@@ -155,7 +155,7 @@ Examples:
 For more examples of born-digital description, see:
 
 * [UC "Guidelines for Born-Digital Archival Description"](https://github.com/uc-borndigital-ckg/uc-guidelines)
-* [SUNY Buffalo "Processing and Description: Digital Objects"](https://research.lib.buffalo.edu/processing/as-digitalobjects)
+
 
 
 
