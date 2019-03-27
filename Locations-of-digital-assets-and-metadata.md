@@ -38,7 +38,7 @@ The AIP contains three sub-folders called:
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) for sample text)).  
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
 
-**Metadata for born digital content currently lives in the following locations:**
+## Metadata for born digital content currently lives in the following locations:
 
 **1) Project Spreadsheet**
 * For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google sheet for this project.  Each row in the spreadsheet represents a separate database record. 
