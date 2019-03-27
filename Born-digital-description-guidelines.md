@@ -1,6 +1,6 @@
 ## Overview
 
-In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content and those differences are noted below. For example, the Physical Characteristics & Technical note is optional for physical materials but required for digital.
+In general, the [Smith Special Collections ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual) pertains to all archival materials, regardless of format, therefore links to those guidelines are provided below rather than repeating them here.  For some fields, however, the guidelines do differ for digital content and those differences are noted where appropriate. For example, the Physical Characteristics & Technical note is optional for physical materials but required for digital.
 
 ## Levels of description
 
@@ -109,7 +109,7 @@ Example:
 ### Field:  [Conditions governing access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
 
 Instructions: 
-* Update at the the Resource only if access is different for digital content.   Digital content should generally fall under the same access conditions as the physical materials in a collection, but some content may need to be examined further and possibly weeded or otherwise processed before access can be provided  (see [When collections should be flagged](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description#when-collections-should-be-flagged).
+* Update at the the Resource only if access is different for digital content.   Digital content should generally fall under the same access conditions as the physical materials in a collection, but some content may need to be examined further and possibly weeded or otherwise processed before access can be provided  (see [When collections should be flagged](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description#when-collections-should-be-flagged)).
 * Add note at digital object level as well.
 
 Example:  Digital content is closed until it can be processed.
@@ -127,7 +127,7 @@ Example:
 * Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record. Or, if the content has been accessioned recently, a digital object record may already have been created (check Accession record).
 * Digital objects for preservation files should not be published, since those files are not accessible online. 
 * If there are access files available online, create a separate published DO record with a link.
-* Add file lists and log files as separate digital objects (see instructions below)
+* Add file lists and log files as separate digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files))
 
 Examples:
 
