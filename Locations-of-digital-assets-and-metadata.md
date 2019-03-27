@@ -35,7 +35,7 @@ The AIP contains three sub-folders called:
 
 **Other things to note:**
 * File lists for disc images display system files and sometimes deleted content.  That content can be ignored for description purposes; the actual content is usually found in the “root” folder. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
-* Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing) above for sample text).  
+* Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) for sample text)).  
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
 
 **Metadata for born digital content currently lives in the following locations:**
