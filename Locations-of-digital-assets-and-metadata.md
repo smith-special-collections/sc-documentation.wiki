@@ -38,12 +38,14 @@ The AIP contains three sub-folders called:
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) for sample text)).  
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
 
-## Metadata for born digital content currently lives in the following locations:
+## Existing metadata for born digital content:
 
 **1) Project Spreadsheet**
-* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to a Google sheet for this project.  Each row in the spreadsheet represents a separate database record. 
-* These databases are based on general AV/Media surveys and therefore descriptive metadata is minimal. Most records describe content at the aggregate level. 
-* There are separate records for each media type and each accession. Depending on the collection, one record may refer to 1 or more media items of the same format in one or more boxes.
+* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to this spreadsheet {link to be added}.  
+* Each row in the spreadsheet represents a separate database record. 
+* The data is based on very high-level collection surveys, therefore the description is minimal. Most records describe content at the aggregate level, focusing on format and numbers of media items. 
+* There are separate records (or row in the spreadsheet) for each media type and each accession, so depending on the collection, one record/row may refer to 1 or more media items of the same format in one or more boxes.
+
 * For example, there are 4 records/rows for the Joann Aalfs papers in two different accessions:
 
 | Collection | Accession | Original format | Box | No. of items |
