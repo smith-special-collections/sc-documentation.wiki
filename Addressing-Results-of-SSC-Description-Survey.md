@@ -21,3 +21,5 @@ Follow rules for [component unique identifiers](https://github.com/smith-special
 
 Add a Processing Information note with the text:
 > This inventory was created at time of accessioning and may be incomplete.
+
+Only add inventories that can be found in the [SSC locations for paging spreadsheet](https://docs.google.com/spreadsheets/d/1GugcZjyzAg5aNnbJ9gub-rI6VI1O2IlkFkc12fi4hsc/edit)
