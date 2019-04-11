@@ -21,6 +21,7 @@ Planned (but not prioritized) Wiki Updates
   * Language of materials note
   * Separated materials note
   * Setting defaults in ArchivesSpace
+  * Series-level titles (should not include ennumeration, which is part of [component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier)
 * Revise pages on:
   * Landing page
   * [Roles and permissions](https://github.com/smith-special-collections/sc-documentation/wiki/Roles-and-permissions)
