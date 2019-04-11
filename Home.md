@@ -14,7 +14,7 @@ All of these pages are subject to change as we learn new things, so printing the
 Planned (but not prioritized) Wiki Updates
 * Add instructions for use of:
   * Accruals note
-  * Collection identifiers (expand existing page on [component unique identifiers?](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier))
+  * Collection identifiers (expand existing page on [component unique identifiers?](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier)) (note: this info is actually buried in a page about [resource records basic info sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record). It should maybe get moved?)
   * Custodial history note
   * Date calculator
   * Existence and location of copies/originals notes
