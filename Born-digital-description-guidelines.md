@@ -96,6 +96,8 @@ Examples:
 
 * (at DO level): The contents of the flash drive has been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
+* (for media in multiple locations, add one DO): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
+
 ### Field:  [Scope and content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
 
 Instructions: 
