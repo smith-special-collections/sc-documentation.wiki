@@ -38,7 +38,7 @@ Instructions:
   * In Mac Finder: - Rt-click on Objects/Data folder- Get Info
 * Enter digital files as a separate extent from the physical computer media.  Change the existing physical extent to Portion: "Part"
 * If the extent for the media has not yet been added, see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
-* Do not include unrecovered media in the total number of media items; partially recovered items should be counted.  
+* Do not include unrecovered media in the total number of media items; partially recovered items should be counted (see Processing Information note below).  
 * Add a new extent for the digital content, as Portion: “Part”
 * Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
 * Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
