@@ -33,6 +33,9 @@ Examples:
 ## Field: [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
 
 Instructions:  
+* In some cases the total extent of the Archival Information Package (AIP) is recorded in the spreadsheet data, but in most cases it will have to be obtained as follows: 
+  * In Windows Explorer: right click on Objects/Data folder -Properties to see size of folder and number of files.
+  * In Mac Finder: - Rt-click on Objects/Data folder- Get Info
 * Enter digital files as a separate extent from the physical computer media.  Change the existing physical extent to Portion: "Part"
 * If the extent for the media has not yet been added, see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
 * Do not include unrecovered media in the total number of media items; partially recovered items should be counted.  
@@ -41,9 +44,6 @@ Instructions:
 * Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
 * At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
 * In the container summary provide the number of individual digital files or disc images (See [Interpreting the Archival Information Package](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-project#interpreting-the-archival-information-package-aip) for more about disc images).  
-* If the extent is not recorded anywhere in the documentation, you can look up the size and number of files in any folder or directory as follows: 
-  * In Windows Explorer: right click on Objects/Data folder -Properties
-  * In Mac Finder: - Rt-click on Objects/Data folder- Get Info
 
 Examples:
 
