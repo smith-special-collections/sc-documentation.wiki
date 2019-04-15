@@ -1,27 +1,29 @@
-1. Open project spreadsheet {LINK}, identify all of the entries for a collection; note unique identifier(s) and digital location.
+* In the [A2C Project Trello board](https://trello.com/b/1z5RiQLK/a2c-project-backlog) under "Digital content description" list, identify a collection to be described.
 
-2. Locate digital objects on the storage server (LibPres); locate "documentation" and "metadata" subfolders (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information). 
+* In the project [master spreadsheet](https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing) and identify all of the entries for the collection; note unique identifier(s) and digital location.
 
-3. Open and review the  log file (if there is one) and the file list(s) to get a sense of the digital materials being described.
+* Locate digital objects on the storage server (LibPres); locate "documentation" and "metadata" subfolders (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information). 
 
-4. Open the Resource record in ArchivesSpace and review the general collection description.  
+* Open and review the  log file (if there is one) and the file list(s) to get a sense of the digital materials being described.
 
-5. Update the collection (resource)-level description as appropriate, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
+* Open the Resource record in ArchivesSpace and review the general collection description.  
 
-6. Locate the physical media in the container list and add description of the digital content. If the physical media is not listed, describe both the digital content and media as outlined in the instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
+* Update the collection (resource)-level description as appropriate, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
 
-7. Add a digital object record for the preservation files, as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). Add a file version for access copies, if any.
+* Locate the physical media in the container list and add description of the digital content. If the physical media is not listed, describe both the digital content and media as outlined in the instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
 
-8. If collection includes restrictions on access, or there are any questions about providing access to the digital content, flag the content for Digital Preservation Archivist (DPA) to do further assessment and go on to the next collection (see [When collections should be flagged](#when-collections-should-be-flagged) below). If there are no restrictions on the digital content proceed to step 9
+* Add a digital object record for the preservation files, as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). Add a file version for access copies, if any.
+
+* If collection includes restrictions on access, or there are any questions about providing access to the digital content, flag the content for Digital Preservation Archivist (DPA) to do further assessment and go on to the next collection (see [When collections should be flagged](#when-collections-should-be-flagged) below). If there are no restrictions on the digital content proceed to step 9
 
     * add a note to the Master Spreadsheet describing the issue
     * inform DPA via comment in the spreadsheet _{or in Trello board?}_. 
 
-9. Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)).
+* Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)).
 
-10. Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
+* Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
 
-11. Publish the finding aid ([instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)).
+* Publish the finding aid ([instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)).
 
 ![flowchart](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/Born-digital-description-flowchart.jpg)
 
