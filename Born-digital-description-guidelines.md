@@ -41,7 +41,7 @@ Instructions:
 * Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
 * At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
 * In the container summary provide the number of individual digital files or disc images (See [Interpreting the Archival Information Package](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-project#interpreting-the-archival-information-package-aip) for more about disc images).  
-* If the extent is not recorded anywhere in the documentation, or you need the total extent for multiple objects, you will need to look it up as follows: 
+* If the extent is not recorded anywhere in the documentation, you can look up the size and number of files in any folder or directory as follows: 
   * In Windows Explorer: right click on Objects/Data folder -Properties
   * In Mac Finder: - Rt-click on Objects/Data folder- Get Info
 
