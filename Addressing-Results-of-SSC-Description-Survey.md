@@ -10,7 +10,7 @@ Update ArchivesSpace with missing description identified in the [SSC Description
 * If more complex work is required, create a new card on the [backlog board](https://trello.com/b/1z5RiQLK/a2c-project-backlog) explaining what needs to be done (1 card per collection).  Examples of complex changes:
   * Adding large container inventories
   * Combining multiple biographical notes
-* Any simple changes should be made even if the collection also requires complex changes, however aim for spending no more than thirty minutes on a collection.
+* Simple changes should be made even if the collection also requires complex changes, however aim for spending no more than fifteen minutes on a collection.
 * If any changes are made, create a revision statement describing them.
 * Move the card to done
 
