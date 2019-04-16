@@ -6,7 +6,9 @@
 
 * Open and review the  log file (if there is one) and the file list(s) to get a sense of the digital materials being described.
 
-* Open the Resource record in ArchivesSpace and review the general collection description. Note the Location of originals given in the spreadsheet and find the media in the container list (if it is listed at all). 
+* Open the Resource record in ArchivesSpace and review the general collection description. 
+
+* Note the location and format of the original media in the spreadsheet and locate the media in the container list.  If no media is listed, add it to the list under the appropriate accession or series. 
 
 * Update the collection (resource)-level description as appropriate, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
 
