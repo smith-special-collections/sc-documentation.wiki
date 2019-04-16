@@ -1,8 +1,8 @@
 * In the [A2C Project Trello board](https://trello.com/b/1z5RiQLK/a2c-project-backlog) under "Digital description" list, identify a collection to be described {details tbd, the list doesn't exist yet}
 
-* In the project [master spreadsheet](https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing) and identify all of the entries for the collection; note unique identifier(s) and digital location.
+* In the project [master spreadsheet](https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing) identify all of the entries for the collection; noting the digital location.
 
-* Locate digital objects on the storage server (LibPres); locate "documentation" and "metadata" subfolders (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information). 
+* Locate the digital objects on the storage server (LibPres); locate "documentation" and "metadata" subfolders (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information). 
 
 * Open and review the  log file (if there is one) and the file list(s) to get a sense of the digital materials being described.
 
