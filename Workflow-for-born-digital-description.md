@@ -2,9 +2,12 @@
 
 * In the project [master spreadsheet](https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing) identify all of the entries for the collection; note the "Digital Location" given in the spreadsheet.
 
-* Locate the digital objects on the storage server (LibPres); locate "documentation" and "metadata" subfolders (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information). 
+* Locate the digital objects in the digital location (LibPres or LibNAS) shown in the spreadsheet
+   (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information).  
+* Get a sense of the digital materials to be described:  
+   * Open the "documentation" subfolder and review the log file (if there is one) and photographs of media 
+   * Open the "metadata" subfolder and review the file list(s)
 
-* Open and review the  log file (if there is one) and the file list(s) to get a sense of the digital materials being described.
 
 * Open the Resource record in ArchivesSpace and review the general collection description. 
 
