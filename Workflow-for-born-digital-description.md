@@ -1,4 +1,4 @@
-* In the [A2C Project Trello board](https://trello.com/b/1z5RiQLK/a2c-project-backlog) under "Digital description" list, identify a collection to be described.  {note: details tbd, the list doesn't exist yet}
+* In the [A2C Project Trello board](https://trello.com/b/1z5RiQLK/a2c-project-backlog) under "Digital description" list, identify a collection to be described {details tbd, the list doesn't exist yet}
 
 * In the project [master spreadsheet](https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing) and identify all of the entries for the collection; note unique identifier(s) and digital location.
 
