@@ -45,19 +45,15 @@ Instructions:
 * At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
 * In the container summary provide the number of individual digital files or disc images (See [Interpreting the Archival Information Package](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-project#interpreting-the-archival-information-package-aip) for more about disc images).  
 
-Examples:
+Example 1:
+  * Number: 15
+  * Type: Gigabytes
+  * Container summary: 5,439 digital files copied from 1 flash drive
 
-* Number: 15
-* Type: Gigabytes
-* Container summary: 5,439 digital files copied from 1 flash drive
-
-* Number: .006
-* Type: Gigabytes
-* Container summary: 27 digital files copied from 1 floppy disk
-
+Example 2:
 * Number: 44.5
 * Type: Gigabytes
-* Container summary: 49 disc images copied from 49 data CD
+* Container summary: 49 disc images made from 49 floppy disks
 
 ## Field:  [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
 
