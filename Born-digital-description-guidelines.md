@@ -42,7 +42,7 @@ Instructions:
 * Add a new extent for the digital content, as Portion: “Part”
 * Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
 * Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
-* At the Resource level,  the total amount of all digital content  should be totaled and entered given as only one extents. 
+* At the Resource level, the total amount of all digital content for the collection should be entered as one part of the extent. 
 * In the container summary provide the number of individual digital files or disc images (See [Interpreting the Archival Information Package](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-project#interpreting-the-archival-information-package-aip) for more about disc images).  
 
 Example 1:
