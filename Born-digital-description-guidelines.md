@@ -132,7 +132,7 @@ Examples:
 * Preservation files
   * Title:  Dee Mosbacher personal files and photos
   * Identifier:  smith_ssc_740_15S-09_fd3
-  * File URI:  \\ad.smith.edu\libpres\SSC\mosbacher_740\smith_ssc_740_15S-09\smith_ssc_740_15S-09_fd3
+  * File URI:  \\{_filepath for preservation server_}\mosbacher_740\smith_ssc_740_15S-09\smith_ssc_740_15S-09_fd3
   * Caption:  Preservation files
   * Leave Publish boxes unchecked
 
