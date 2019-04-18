@@ -4,7 +4,7 @@ For archival/manuscript boxes, labels should contain just enough information to 
 * Collection number (including the repository designator (CA, MRBC, or SSC)
 * Collection Name
 * Box Number
-* Series or accession number _if_ box number repeat in the collection (for example, there is a series 1 box 1 and a series 2 box 1, or if there are multiple "unprocessed" accessions that each restart numbering)
+* Series or accession number _if_ box numbers repeat in the collection (for example, there is a series 1 box 1 and a series 2 box 1, or if there are multiple "unprocessed" accessions that each restart numbering)
 
 
 ## Part 1
