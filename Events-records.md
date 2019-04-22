@@ -8,7 +8,7 @@ For digital accessions, the Digital Preservation Archivist will add an Event to 
 | Field | Instructions  | Example |
 | --------- | ---------------------- | -------- | 
 |**Basic Information** |   |  | 
-Type | Select "Media reformatting" for computer media copied; [?] for an electronic transfer; or "Capture for archived websites | |
+Type | Select "Media reformatting" for copied computer media; "transfer" for an electronic transfer; or "Capture for archived website | |
 Outcome | Select the appropriate outcome.   | Pass.  If any media was not successfully copied, outcome would be "Partial Pass" |
 Outcome note | | The contents of 3 CDs and 1 flash drive were successfully copied to networked storage"; "1 website captured successfully"|
 |**Event Date/Time**|||
