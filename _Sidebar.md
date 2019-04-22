@@ -67,6 +67,7 @@
   * [Workflow for Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
   * [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen)
   * [Creating Labels](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
+  * [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
   * [3CDL Resources](https://docs.google.com/document/d/1Ebmyby8zuLYqE3kfUmIkN-4K0_bwVcFXeTESibmIjSU/edit?usp=sharing)
   * [Content models](https://github.com/smith-special-collections/sc-documentation/wiki/Content-models)
