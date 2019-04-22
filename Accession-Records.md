@@ -151,11 +151,11 @@ Events can be added to document digital preservation events, e.g. when content i
 
 * Select the Event type
 
-* Fill in the Event record fields.  The table below shows fields specific for a Migration event.
+* Fill in the Event record fields.  
 
 | Field | Description | Example |
 | ------------- | ------------- | ------------- |
-| Type | Select "Migration" | |
+| Type | Select "Media reformatting" (or "Capture" for a website) | |
 | Outcome | Select from list: Pass, Fail, etc. | Pass|
 | Outcome note|Enter general description of the event.  |Content successfully migrated from flash drive to storage server|
 |**Event Date/Time** | ||
