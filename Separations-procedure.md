@@ -43,3 +43,15 @@ All other separations must be approved by the steward using the following proces
 ## Documentation
 
 ## Disposal
+* If deed of gift requires offering material back to donor
+  * Processing archivist notifies steward via e-mail providing the following information (written to be understandable by a non-archivist):
+    * Description of material
+    * Extent of material
+    * Reason for separation
+  * Steward follows up with donor and notifies processing archivist of donor's decision
+* If material is to be returned to the donor
+  * [ADD PROCESS]
+* If material is to be destroyed
+  * [ADD PROCESS]
+* If material is to be transferred
+  * [ADD PROCESS]
