@@ -34,6 +34,7 @@ Now, staying in find and replace, let's get rid of the text that repeats on each
 10. Click "Replace All"
 11. Enter `No.^tNo.` into the first box
 12. Click "Replace All"
+If steps 9-12 don't work, try adding a space before the ^
 
 Word files contain a lot of extra encoding, so save it as plain text:
 1. Click on File > Save As
