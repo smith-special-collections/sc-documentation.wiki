@@ -18,7 +18,7 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 
 6. If during this process the Accessioning Archivist or Digital Preservation Archivist realizes that some follow-up is needed with the donor before the accession can be completed, she puts the Trello card in the "With Steward pending donor follow-up" column, and adds an explanatory note about what is needed.
 
-7. If a College Archives accession requires a new Record-Group level resource record, the Accessioning Archivist duplicates the Trello card and puts the new copy in the "Record Group needs additional description (Scott)" column.
+7. If a College Archives accession requires a new Record-Group level resource record, the Accessioning Archivist confers Access to Collections Project Archivist to see if it is in the queue to be created.
 
 8. When the above steps are done, the accessioning archivist or digital preservation archivist notifies the head of technical services by moving the Trello card to the "Ready for CP review" column. The Head of Technical Services will review the accession and resource records, and may move the card to the "Returned to Accessioning Archivist" column if it needs more work, or may move it to the "Ready for Steward's Review" column.
 
