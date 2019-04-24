@@ -16,19 +16,20 @@ Most SSC accession inventories were created in Word without tables. These requir
 
 First, let's get rid of the text that repeats on each page.
 1. Click on "Replace"
-2. Copy and paste the collection name into the first box
-3. Click "Replace All"
-4. Copy and paste the accession number into the first box
+2. Click on "More"
+3. Select "ignore white-space characters"
+4. Copy and paste the collection name into the first box
 5. Click "Replace All"
-6. Copy and paste the line with the received by date into the first box
+6. Copy and paste the accession number into the first box
 7. Click "Replace All"
-8. Enter `BOX LIST` into the first box
+8. Copy and paste the line with the received by date into the first box
 9. Click "Replace All"
-10. Enter `Box^tFolder` into the first box
+10. Enter `BOX LIST` into the first box
 11. Click "Replace All"
-12. Enter `No.^tNo.` into the first box
+12. Enter `Box^tFolder` into the first box
 13. Click "Replace All"
-If steps 10-13 don't work, try adding a space before the ^
+14. Enter `No.^tNo.` into the first box
+15. Click "Replace All"
 
 Word files contain a lot of extra encoding, so save it as plain text:
 1. Click on File > Save As
