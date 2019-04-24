@@ -14,27 +14,21 @@ Some Word inventories have data already in tables. This makes working with the d
 ## Word Inventories without Tables
 Most SSC accession inventories were created in Word without tables. These require some preparation before we can import them into OpenRefine.
 
-First we need to remove as many of the extra tabs as possible.
+First, let's get rid of the text that repeats on each page.
 1. Click on "Replace"
-2. Enter `^t^t^t^t` in the first box
+2. Copy and paste the collection name into the first box
 3. Click "Replace All"
-4. Delete one of the '^t'
+4. Copy and paste the accession number into the first box
 5. Click "Replace All"
-
-Now, staying in find and replace, let's get rid of the text that repeats on each page.
-1. Copy and paste the collection name into the first box
-2. Click "Replace All"
-3. Copy and paste the accession number into the first box
-4. Click "Replace All"
-5. Copy and paste the line with the received by date into the first box
-6. Click "Replace All"
-7. Enter `BOX LIST` into the first box
-8. Click "Replace All"
-9. Enter `Box^tFolder` into the first box
-10. Click "Replace All"
-11. Enter `No.^tNo.` into the first box
-12. Click "Replace All"
-If steps 9-12 don't work, try adding a space before the ^
+6. Copy and paste the line with the received by date into the first box
+7. Click "Replace All"
+8. Enter `BOX LIST` into the first box
+9. Click "Replace All"
+10. Enter `Box^tFolder` into the first box
+11. Click "Replace All"
+12. Enter `No.^tNo.` into the first box
+13. Click "Replace All"
+If steps 10-13 don't work, try adding a space before the ^
 
 Word files contain a lot of extra encoding, so save it as plain text:
 1. Click on File > Save As
