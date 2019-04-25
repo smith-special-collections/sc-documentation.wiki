@@ -49,9 +49,9 @@ All other separations must be approved by the steward using the following proces
     * Extent of material
     * Reason for separation
   * Steward follows up with donor and notifies processing archivist of donor's decision
-* If material is to be returned to the donor
+* If material is to be discarded
   * [ADD PROCESS]
-* If material is to be destroyed
+* If material is to be returned to the donor
   * [ADD PROCESS]
 * If material is to be transferred
   * [ADD PROCESS]
