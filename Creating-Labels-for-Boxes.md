@@ -12,7 +12,7 @@ For archival collections, label creation first begins with exporting container l
 
 1. Select the resource record for which you would like to print labels. 
 2. Click the "Export" drop-down button and select "Download Container Labels".
-3. The downloaded document will be a .tsv file. Open the file and then copy and paste the text into the Excel spreadsheet that corresponds to the resource record's repository.  
+3. The downloaded document will be a .tsv file. Open the file in notebook, and then copy and paste the text into the Excel spreadsheet that corresponds to the resource record's repository.  
       * The spreadsheets are located in the S:// drive Special Collections file under "Labels".
       * Remember to eliminate the headers from the text you added to the spreadsheet, so that only one set of headers is present. 
 4. Save and close the Excel file. 
