@@ -5,9 +5,8 @@
 Data is in column Title/Date
 
 ### Steps
-1. [NEED TO FLIP MONTHS AND YEARS IN FORMAT Jan 1990 to 1990 Jan OR FIX EXPRESSION BELOW]
-2. Edit Columns > Split into multiple columns with separator (regular expression and only split into 2 columns):
-`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])`
+1. Edit Columns > Split into multiple columns with separator (regular expression and only split into 2 columns):
+`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})`
 
 ## Date transformations
 ### Requirements
