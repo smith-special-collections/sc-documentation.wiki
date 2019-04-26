@@ -38,7 +38,7 @@ Remove periods:
 
 ### Extract dates from mixed title/date field
 Separator (regular expression and only split into 2 columns):
-`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])`
+`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[undated])`
 
 If text remains at end of dates:
 * Separator (regular expression, split into 2 columns, and do not delete column):
