@@ -67,6 +67,10 @@ Move data to different column:
 2. Select column to move to
 3. `cells['COLUMN TO MOVE FROM'].value`
 
+Fill down box numbers
+1. Filter out null values
+2. Edit cells > Fill down
+
 ### Other
 Create blank column (using add column based on column):
 `value.replace(value,"")`
