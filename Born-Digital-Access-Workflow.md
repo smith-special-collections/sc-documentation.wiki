@@ -16,14 +16,14 @@
 * for collections where an access restriction requires pre-screening for potentially sensitive third-party information, the DPA reviews the content and, if necessary, redacts sensitive or restricted files.
 * if necessary and possible, creates access files in a more accessible format (for example, some av formats may need to be converted to a smaller file size for online access and delivery)
 * if necessary, creates digital file list 
-* creates delivery package for LibStaging, containing files and file list
-* Uploads package to LibStaging\Current orders
-* updates Trello card and moves it to Order Delivery 
+* creates a new folder in Dropbox and uploads files and file list
+* updates Trello card and moves it to "Digital Production Completed," and gives order form to Admin Assistant
 
 **Administrative Assistant (AA)**:
-* creates a Reproduction Order Notice for the researcher, pulling description of the content and copyright information from Inmagic AV database or ArchivesSpace  (note: no invoicing is required for already-digital content)
-* uploads package from LibStaging to Dropbox 
+* creates a Reproduction Order Notice for the researcher, pulling description of the content and copyright information from Inmagic AV database or ArchivesSpace (note: no invoicing is required for already-digital content)
+* uploads notice  to Dropbox 
 * emails researcher with Reproduction Order notice and Dropbox link
+* Updates Trello card and moves to "Ingest to LibPres"
 
 For more information, see [Digital Production Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow) and the [digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart).
 
