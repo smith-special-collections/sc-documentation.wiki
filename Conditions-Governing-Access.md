@@ -7,7 +7,9 @@ If the collection is open but there are access restrictions, use the following i
 > This collection is open for use with following restrictions on access: 
 
 Add one or more of the following possible restrictions, each as a new paragraph, as applicable:
-> If the collection is flagged as having student records but it's not easily identifiable as to which boxes contain them, make the collection a "process on demand" collection and use the following language: "This collection must be screened by an archivist for student records before being used by researchers. Please contact the archives a minimum of two weeks in advance of your visit for access."
+
+If the collection is flagged as having student records, potential patient names, or other sensitive materials but it's not easily identifiable as to which boxes contain them, make the collection a "process on demand" collection and use the following language: 
+>"This collection must be screened by an archivist for student records before being used by researchers. Please contact the archives a minimum of two weeks in advance of your visit for access."
 
 If the collection is entirely closed, craft a note that explains why, for how long, and how to request access.
 
