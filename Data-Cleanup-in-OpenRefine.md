@@ -1,26 +1,5 @@
 # Data Cleanup [IN PROGRESS]
 
-## Extract dates from mixed title/date field
-### Requirements
-Data is in column Title/Date
-
-### Steps
-1. Edit Columns > Split into multiple columns with separator (regular expression and only split into 2 columns):
-`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})`
-
-## Date transformations
-### Requirements
-Data is in column Date Expression
-
-### Steps
-1. Edit Cells > Transform on column Date Expression with expression `value.replace(/-$/,"-?").replace("-present","-?")`
-2. Edit Cells > Transform on column Date Expression with expression `value.replace("n.d.","undated").replace("no date","undated")`
-3. Edit Cells > Transform on column Date Expression with expression `value.replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec")`
-
-### JSON
-
-
-
 ## Flattening file levels in SSC accession inventories
 ### Requirements
 Data is in 4 columns
@@ -126,5 +105,146 @@ Data is in 4 columns
       ],
       "mode": "row-based"
     }
+  }
+]`
+
+
+## Extract dates from mixed title/date field
+### Requirements
+Data is in column Title/Date
+
+### Steps
+1. Edit Cells > Transform on column Date Expression with expression `value.replace("n.d.","undated").replace("no date","undated")`
+2. Edit Columns > Split into multiple columns with separator (regular expression and only split into 2 columns):
+`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})`
+3. Rename column Title/Date 1 to Title
+4. Rename column Title/Date 2 to Date Expression
+
+### JSON
+
+## Date transformations
+### Requirements
+Data is in column Date Expression
+
+### Steps
+1. Edit Cells > Transform on column Date Expression with expression `value.replace(/-$/,"-?").replace("-present","-?")`
+2. Edit Cells > Transform on column Date Expression with expression `value.replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec").replace("circa","approximately")`
+3. Edit Cells > Transform on column Date Expression with expression `value.replace(".","")`
+
+### JSON
+`[
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date Expression using expression grel:value.replace(/-$/,\"-?\").replace(\"-present\",\"-?\")",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Date Expression",
+    "expression": "grel:value.replace(/-$/,\"-?\").replace(\"-present\",\"-?\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date Expression using expression grel:value.replace(\"c.\",\"approximately\").replace(\"ca.\",\"approximately\").replace(\"Deapproximately\",\"Dec\").replace(\"circa\",\"approximately\")",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Date Expression",
+    "expression": "grel:value.replace(\"c.\",\"approximately\").replace(\"ca.\",\"approximately\").replace(\"Deapproximately\",\"Dec\").replace(\"circa\",\"approximately\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date Expression using expression grel:value.replace(\".\",\"\")",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Date Expression",
+    "expression": "grel:value.replace(\".\",\"\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  }
+]`
+
+## Split Date Expression into Begin and End
+### Requirements
+Data is in column Date Expression
+
+### Steps
+1. Edit Columns > Split into multiple columns with separator `-` (only split into 2 columns and do not remove column)
+2. Rename Date Expression 1 to Date Begin
+3. Rename Date Expression 2 to Date End
+4. Text filter (regular expression) on Date Begin `^19\d{2}`
+5. Text filter (regular expression) on Date End `^\d{2}$`
+6. Edit Cells > Transform on column Date End with expression `"19" + value`
+
+### JSON
+`[
+  {
+    "op": "core/column-split",
+    "description": "Split column Date Expression by separator",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Date Expression",
+    "guessCellType": false,
+    "removeOriginalColumn": false,
+    "mode": "separator",
+    "separator": "-",
+    "regex": false,
+    "maxColumns": 2
+  },
+  {
+    "op": "core/column-rename",
+    "description": "Rename column Date Expression 1 to Date Begin",
+    "oldColumnName": "Date Expression 1",
+    "newColumnName": "Date Begin"
+  },
+  {
+    "op": "core/column-rename",
+    "description": "Rename column Date Expression 2 to Date End",
+    "oldColumnName": "Date Expression 2",
+    "newColumnName": "Date End"
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date End using expression grel:\"19\" + value",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Date Begin",
+          "columnName": "Date Begin",
+          "query": "^19\\d{2}",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        },
+        {
+          "name": "Date End",
+          "columnName": "Date End",
+          "query": "^\\d{2}$",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Date End",
+    "expression": "grel:\"19\" + value",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
   }
 ]`
