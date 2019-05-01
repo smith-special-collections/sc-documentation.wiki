@@ -515,28 +515,28 @@ Data is in 6 columns
 3. Facet Date End for blanks
 4. Edit Columns > Add column based on column Date End with expression `"Single"` (column name Dates Type)
 5. Move column Title to position 0
-6. Add column based on column Title with expression `value.replace(value,"")` (column name Component Unique Identifier)
-7. Add column based on column Component Unique Identifier with expression `"2"` (column name Hierarchical Relationship)
-8. Add column based on column Hierarchical Relationship with expression `"File"` (column name Description Level)
-9. Add column based on column Description Level with expression `value.replace(value,"")` (column name Publish?)
-10. Add column based on column Publish? with expression `value.replace(value,"")` (column name Restrictions Apply?)
+6. Edit Columns > Add column based on column Title with expression `value.replace(value,"")` (column name Component Unique Identifier)
+7. Edit Columns > Add column based on column Component Unique Identifier with expression `"2"` (column name Hierarchical Relationship)
+8. Edit Columns > Add column based on column Hierarchical Relationship with expression `"File"` (column name Description Level)
+9. Edit Columns > Add column based on column Description Level with expression `value.replace(value,"")` (column name Publish?)
+10. Edit Columns > Add column based on column Publish? with expression `value.replace(value,"")` (column name Restrictions Apply?)
 11. Move column Date Begin to position 6
 12. Move column Date End to position 7
 13. Move column Dates Type to position 8
 14. Move column Date Expression to position 9
 15. Move column Date Certainty to position 10
-16. Add column based on column Date Certainty with expression `value.replace(value,"")` (column name Extent portion)
-17. Add column based on column Extent portion with expression `value.replace(value,"")` (column name Extent number)
-18. Add column based on column Extent number with expression `value.replace(value,"")` (column name Extent type)
-19. Add column based on column Extent type with expression `value.replace(value,"")` (column name Container Summary)
-20. Add column based on column Container Summary with expression `value.replace(value,"")` (column name Physical Details)
-21. Add column based on column Physical Details with expression `value.replace(value,"")` (column name Dimensions)
-22. Add column based on column Dimensions with expression `"mixed_materials"` (column name Container Instance Type)
-23. Add column based on column Container Instance Type with expression `"box"` (column name Top Container type)
+16. Edit Columns > Add column based on column Date Certainty with expression `value.replace(value,"")` (column name Extent portion)
+17. Edit Columns > Add column based on column Extent portion with expression `value.replace(value,"")` (column name Extent number)
+18. Edit Columns > Add column based on column Extent number with expression `value.replace(value,"")` (column name Extent type)
+19. Edit Columns > Add column based on column Extent type with expression `value.replace(value,"")` (column name Container Summary)
+20. Edit Columns > Add column based on column Container Summary with expression `value.replace(value,"")` (column name Physical Details)
+21. Edit Columns > Add column based on column Physical Details with expression `value.replace(value,"")` (column name Dimensions)
+22. Edit Columns > Add column based on column Dimensions with expression `"mixed_materials"` (column name Container Instance Type)
+23. Edit Columns > Add column based on column Container Instance Type with expression `"box"` (column name Top Container type)
 24. Rename column Box to Top Container [indicator]
-25. Add column based on column Top Container [indicator] with expression `value.replace(value,"")` (column name barcode)
+25. Edit Columns > Add column based on column Top Container [indicator] with expression `value.replace(value,"")` (column name barcode)
 26. Facet out blanks on column Folder
-27. Add column based on column barcode with expression `"folder"` (column name Child type)
+27. Edit Columns > Add column based on column barcode with expression `"folder"` (column name Child type)
 28. Rename column Folder to Child indicator
 
 ### JSON
