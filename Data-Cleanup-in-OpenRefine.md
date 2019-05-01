@@ -287,15 +287,214 @@ Data is in column Date Expression
 ## Change dates to standard format
 ### Requirements
 Data is in columns Date Begin and Date End
-Note: Only changes dates in following formats
+Note: Currently only changes dates in following formats
 * Jan 22, 1980
+* January 22, 1980
 * Jan 1980
+* January 1980
 * 22 Jan 1980
+* 22 January 1980
 
 ### Steps (done to each column)
-1. Text filter (regular expression) `^\d+ \w{3} \d{4}`
-2. Edit Cells > Transform with expression `value.toDate("dd MMM yyyy").toString("yyyy-MM-dd")`
-3. Text filter (regular expression) `^\w{3} \d{4}`
-4. Edit Cells > Transform with expression `value.toDate("MMM yyyy").toString("yyyy-MM")`
-3. Text filter (regular expression) `^\w{3} \d+, \d{4}`
-4. Edit Cells > Transform with expression `value.toDate("MMM dd, yyyy").toString("yyyy-MM-dd")`
+1. Edit Cells > Transform with expression `value.replace("January","Jan").replace("February","Feb").replace("March","Mar").replace("April","Apr").replace("June","Jun").replace("July","Jul").replace("August","Aug").replace("September","Sep").replace("October","Oct").replace("November","Nov").replace("December","Dec")`
+2. Text filter (regular expression) `^\d+ \w{3} \d{4}`
+3. Edit Cells > Transform with expression `value.toDate("dd MMM yyyy").toString("yyyy-MM-dd")`
+4. Text filter (regular expression) `^\w{3} \d{4}`
+5. Edit Cells > Transform with expression `value.toDate("MMM yyyy").toString("yyyy-MM")`
+6. Text filter (regular expression) `^\w{3} \d+, \d{4}`
+7. Edit Cells > Transform with expression `value.toDate("MMM dd, yyyy").toString("yyyy-MM-dd")`
+
+### JSON
+`[
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date Begin using expression grel:value.replace(\"January\",\"Jan\").replace(\"February\",\"Feb\").replace(\"March\",\"Mar\").replace(\"April\",\"Apr\").replace(\"June\",\"Jun\").replace(\"July\",\"Jul\").replace(\"August\",\"Aug\").replace(\"September\",\"Sep\").replace(\"October\",\"Oct\").replace(\"November\",\"Nov\").replace(\"December\",\"Dec\")",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Date Begin",
+    "expression": "grel:value.replace(\"January\",\"Jan\").replace(\"February\",\"Feb\").replace(\"March\",\"Mar\").replace(\"April\",\"Apr\").replace(\"June\",\"Jun\").replace(\"July\",\"Jul\").replace(\"August\",\"Aug\").replace(\"September\",\"Sep\").replace(\"October\",\"Oct\").replace(\"November\",\"Nov\").replace(\"December\",\"Dec\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date End using expression grel:value.replace(\"January\",\"Jan\").replace(\"February\",\"Feb\").replace(\"March\",\"Mar\").replace(\"April\",\"Apr\").replace(\"June\",\"Jun\").replace(\"July\",\"Jul\").replace(\"August\",\"Aug\").replace(\"September\",\"Sep\").replace(\"October\",\"Oct\").replace(\"November\",\"Nov\").replace(\"December\",\"Dec\")",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Date End",
+    "expression": "grel:value.replace(\"January\",\"Jan\").replace(\"February\",\"Feb\").replace(\"March\",\"Mar\").replace(\"April\",\"Apr\").replace(\"June\",\"Jun\").replace(\"July\",\"Jul\").replace(\"August\",\"Aug\").replace(\"September\",\"Sep\").replace(\"October\",\"Oct\").replace(\"November\",\"Nov\").replace(\"December\",\"Dec\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date Begin using expression grel:value.toDate(\"dd MMM yyyy\").toString(\"yyyy-MM-dd\")",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Date Begin",
+          "columnName": "Date Begin",
+          "query": "^\\d+ \\w{3} \\d{4}",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Date Begin",
+    "expression": "grel:value.toDate(\"dd MMM yyyy\").toString(\"yyyy-MM-dd\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date End using expression grel:value.toDate(\"dd MMM yyyy\").toString(\"yyyy-MM-dd\")",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Date End",
+          "columnName": "Date End",
+          "query": "^\\d+ \\w{3} \\d{4}",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Date End",
+    "expression": "grel:value.toDate(\"dd MMM yyyy\").toString(\"yyyy-MM-dd\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date Begin using expression grel:value.toDate(\"MMM yyyy\").toString(\"yyyy-MM\")",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Date Begin",
+          "columnName": "Date Begin",
+          "query": "^\\w{3} \\d{4}",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Date Begin",
+    "expression": "grel:value.toDate(\"MMM yyyy\").toString(\"yyyy-MM\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date End using expression grel:value.toDate(\"MMM yyyy\").toString(\"yyyy-MM\")",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Date Begin",
+          "columnName": "Date Begin",
+          "query": "",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        },
+        {
+          "name": "Date End",
+          "columnName": "Date End",
+          "query": "^\\w{3} \\d{4}",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Date End",
+    "expression": "grel:value.toDate(\"MMM yyyy\").toString(\"yyyy-MM\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date Begin using expression grel:value.toDate(\"MMM dd, yyyy\").toString(\"yyyy-MM-dd\")",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Date Begin",
+          "columnName": "Date Begin",
+          "query": "^\\w{3} \\d+, \\d{4}",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        },
+        {
+          "name": "Date End",
+          "columnName": "Date End",
+          "query": "",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Date Begin",
+    "expression": "grel:value.toDate(\"MMM dd, yyyy\").toString(\"yyyy-MM-dd\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date End using expression grel:value.toDate(\"MMM dd, yyyy\").toString(\"yyyy-MM-dd\")",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Date Begin",
+          "columnName": "Date Begin",
+          "query": "",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        },
+        {
+          "name": "Date End",
+          "columnName": "Date End",
+          "query": "^\\w{3} \\d+, \\d{4}",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Date End",
+    "expression": "grel:value.toDate(\"MMM dd, yyyy\").toString(\"yyyy-MM-dd\")",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  }
+]`
