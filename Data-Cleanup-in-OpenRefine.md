@@ -185,6 +185,9 @@ Data is in column Date Expression
 4. Text filter (regular expression) on Date Begin `^19\d{2}`
 5. Text filter (regular expression) on Date End `^\d{2}$`
 6. Edit Cells > Transform on column Date End with expression `"19" + value`
+7. Text filter (regular expression) on Date Begin `^20\d{2}`
+8. Text filter (regular expression) on Date End `^\d{2}$`
+9. Edit Cells > Transform on column Date End with expression `"20" + value`
 
 ### JSON
 `[
@@ -246,5 +249,53 @@ Data is in column Date Expression
     "onError": "keep-original",
     "repeat": false,
     "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Date End using expression grel:\"20\" + value",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Date Begin",
+          "columnName": "Date Begin",
+          "query": "^20\\d{2}",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        },
+        {
+          "name": "Date End",
+          "columnName": "Date End",
+          "query": "^\\d{2}$",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Date End",
+    "expression": "grel:\"20\" + value",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
   }
 ]`
+
+## Change dates to standard format
+### Requirements
+Data is in columns Date Begin and Date End
+Note: Only changes dates in following formats
+* Jan 22, 1980
+* Jan 1980
+* 22 Jan 1980
+
+### Steps (done to each column)
+1. Text filter (regular expression) `^\d+ \w{3} \d{4}`
+2. Edit Cells > Transform with expression `value.toDate("dd MMM yyyy").toString("yyyy-MM-dd")`
+3. Text filter (regular expression) `^\w{3} \d{4}`
+4. Edit Cells > Transform with expression `value.toDate("MMM yyyy").toString("yyyy-MM")`
+3. Text filter (regular expression) `^\w{3} \d+, \d{4}`
+4. Edit Cells > Transform with expression `value.toDate("MMM dd, yyyy").toString("yyyy-MM-dd")`
