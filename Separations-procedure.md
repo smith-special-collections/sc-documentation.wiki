@@ -41,6 +41,19 @@ All other separations must be approved by the steward using the following proces
     * Head of Technical Services follows up at regular check-in meeting
 
 ## Documentation
+* Separations of entire accessions are subject to more rigorous documentation than below, see separate page on [documenting deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions).
+* Appraisal note
+  * Use at the most immediately relevant level of description.
+    * For example, if material was only separated from a single series, the appraisal note should be used at the series level.
+  * Include the following information:
+    * Types of material
+    * Disposition of material
+    * Date(s) of separation (approximate)
+    * Extent of material (approximate)
+    * Optionally, provide specific examples of material that researchers may find useful to know existed
+    * If a detailed listing of separated material is available, it can be uploaded to the Team Drive and linked to (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Uploading-files-to-be-linked-from-ArchivesSpace))
+* Deaccession sub-record (current practice is subject to revision)
+  * Create [sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#deaccessions-sub-record) at the collection level documenting disposal.
 
 ## Disposal
 * If deed of gift requires offering material back to donor
