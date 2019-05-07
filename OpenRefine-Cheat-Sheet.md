@@ -75,6 +75,11 @@ Fill down box numbers
 Create blank column (using add column based on column):
 `value.replace(value,"")`
 
+Create blank row(s):
+1. Download [GOKb Utilities extension](https://github.com/ostephens/refine-gokbutils)
+2. Install (see [instructions](https://github.com/OpenRefine/OpenRefine/wiki/Installing-Extensions))
+3. All > Edit rows > Prepend rows
+
 ### Extract (item) extents from mixed title/extent field
 Separator (regular expression and only split into 2 columns):
 `[.][ ](?=[0-9]+[ ][i][t][e][m])`
