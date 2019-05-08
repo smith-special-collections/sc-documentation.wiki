@@ -8,8 +8,8 @@ Replace dates without end with question marks:
 Replace n.d. and no date with undated:
 `value.replace("n.d.","undated").replace("no date","undated")`
 
-Replace c. and ca. with approximately:
-`value.replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec").replace("circa","approximately")`
+Replace circa (and abbreviations) with approximately:
+`value.replace("misc.","miscellaneous").replace("c.a.","approximately").replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec").replace("circa","approximately")`
 
 Remove periods:
 `value.replace(".","")`
