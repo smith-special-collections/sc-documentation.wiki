@@ -286,63 +286,53 @@ Date is in 3 columns
 Data is in column Title/Date
 
 ### Steps
-1. Edit Cells > Transform on column Date Expression with expression `value.replace("n.d.","undated").replace("no date","undated")`
+1. Edit Cells > Transform on column Title/Date with expression `value.replace("n.d.","undated").replace("no date","undated")`
 2. Edit Columns > Split into multiple columns with separator (regular expression and only split into 2 columns):
 `[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})`
-3. Rename column Title/Date 1 to Title
-4. Rename column Title/Date 2 to Date Expression
-
-### JSON
-
-## Date transformations
-### Requirements
-Data is in column Date Expression
-
-### Steps
-1. Edit Cells > Transform on column Date Expression with expression `value.replace(/-$/,"-?").replace("-present","-?")`
-2. Edit Cells > Transform on column Date Expression with expression `value.replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec").replace("circa","approximately")`
-3. Edit Cells > Transform on column Date Expression with expression `value.replace(".","")`
+4. Rename column Title/Date 1 to Title
+5. Rename column Title/Date 2 to Date Expression
 
 ### JSON
 `[
   {
     "op": "core/text-transform",
-    "description": "Text transform on cells in column Date Expression using expression grel:value.replace(/-$/,\"-?\").replace(\"-present\",\"-?\")",
+    "description": "Text transform on cells in column Title/Date using expression grel:value.replace(\"n.d.\",\"undated\").replace(\"no date\",\"undated\")",
     "engineConfig": {
       "facets": [],
       "mode": "row-based"
     },
-    "columnName": "Date Expression",
-    "expression": "grel:value.replace(/-$/,\"-?\").replace(\"-present\",\"-?\")",
+    "columnName": "Title/Date",
+    "expression": "grel:value.replace(\"n.d.\",\"undated\").replace(\"no date\",\"undated\")",
     "onError": "keep-original",
     "repeat": false,
     "repeatCount": 10
   },
   {
-    "op": "core/text-transform",
-    "description": "Text transform on cells in column Date Expression using expression grel:value.replace(\"c.\",\"approximately\").replace(\"ca.\",\"approximately\").replace(\"Deapproximately\",\"Dec\").replace(\"circa\",\"approximately\")",
+    "op": "core/column-split",
+    "description": "Split column Title/Date by separator",
     "engineConfig": {
       "facets": [],
       "mode": "row-based"
     },
-    "columnName": "Date Expression",
-    "expression": "grel:value.replace(\"c.\",\"approximately\").replace(\"ca.\",\"approximately\").replace(\"Deapproximately\",\"Dec\").replace(\"circa\",\"approximately\")",
-    "onError": "keep-original",
-    "repeat": false,
-    "repeatCount": 10
+    "columnName": "Title/Date",
+    "guessCellType": false,
+    "removeOriginalColumn": true,
+    "mode": "separator",
+    "separator": "[,][ ](?=[\\[\\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})",
+    "regex": true,
+    "maxColumns": 2
   },
   {
-    "op": "core/text-transform",
-    "description": "Text transform on cells in column Date Expression using expression grel:value.replace(\".\",\"\")",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "columnName": "Date Expression",
-    "expression": "grel:value.replace(\".\",\"\")",
-    "onError": "keep-original",
-    "repeat": false,
-    "repeatCount": 10
+    "op": "core/column-rename",
+    "description": "Rename column Title/Date 1 to Title",
+    "oldColumnName": "Title/Date 1",
+    "newColumnName": "Title"
+  },
+  {
+    "op": "core/column-rename",
+    "description": "Rename column Title/Date 2 to Date Expression",
+    "oldColumnName": "Title/Date 2",
+    "newColumnName": "Date Expression"
   }
 ]`
 
@@ -351,110 +341,29 @@ Data is in column Date Expression
 Data is in column Date Expression
 
 ### Steps
-1. Edit Columns > Split into multiple columns with separator `-` (only split into 2 columns and do not remove column)
-2. Rename Date Expression 1 to Date Begin
-3. Rename Date Expression 2 to Date End
-4. Text filter (regular expression) on Date Begin `^19\d{2}`
-5. Text filter (regular expression) on Date End `^\d{2}$`
-6. Edit Cells > Transform on column Date End with expression `"19" + value`
-7. Text filter (regular expression) on Date Begin `^20\d{2}`
+1. Edit Cells > Transform on column Date Expression with expression `value.replace(/-$/,"-?").replace("-present","-?")`
+2. Edit Cells > Transform on column Date Expression with expression `value.replace.replace("c.a.","approximately").replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec").replace("circa","approximately")`
+3. Edit Cells > Transform on column Date Expression with expression `value.replace(".","")`
+4. Edit Columns > Add column based on column Date Expression with expression `value` (column name Temp Date Expression)
+5. Edit Cells > Transform on column Temp Date Expression with expression `value.replace(", undated","").replace("undated","").replace("approximately","")`
+6. Trim leading and trailing whitespace on column Temp Date Expression
+7. Text filter (regular expression) on column Temp Date Expression `^\d{4}s$`
+8. Edit Cells > Transform on column Temp Date Expression with expression `value.replace("s","-") + value.replace("0s","9")`
+9. Edit Columns > Split into multiple columns with separator `-` on Temp Date Expression (only split into 2 columns)
+10. Rename Temp Date Expression 1 to Date Begin
+11. Rename Temp Date Expression 2 to Date End
+12. Text filter on Date End `0s`
+12. Edit Cells > Transform on column Date Begin with expression `value.replace("0s","0")`
+13. Edit Cells > Transform on column Date End with expression `value.replace("0s","9")`
+[UP TO HERE]
+7. Text filter (regular expression) on Date Begin `^19\d{2}`
 8. Text filter (regular expression) on Date End `^\d{2}$`
-9. Edit Cells > Transform on column Date End with expression `"20" + value`
+9. Edit Cells > Transform on column Date End with expression `"19" + value`
+10. Text filter (regular expression) on Date Begin `^20\d{2}`
+11. Text filter (regular expression) on Date End `^\d{2}$`
+12. Edit Cells > Transform on column Date End with expression `"20" + value`
 
 ### JSON
-`[
-  {
-    "op": "core/column-split",
-    "description": "Split column Date Expression by separator",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "columnName": "Date Expression",
-    "guessCellType": false,
-    "removeOriginalColumn": false,
-    "mode": "separator",
-    "separator": "-",
-    "regex": false,
-    "maxColumns": 2
-  },
-  {
-    "op": "core/column-rename",
-    "description": "Rename column Date Expression 1 to Date Begin",
-    "oldColumnName": "Date Expression 1",
-    "newColumnName": "Date Begin"
-  },
-  {
-    "op": "core/column-rename",
-    "description": "Rename column Date Expression 2 to Date End",
-    "oldColumnName": "Date Expression 2",
-    "newColumnName": "Date End"
-  },
-  {
-    "op": "core/text-transform",
-    "description": "Text transform on cells in column Date End using expression grel:\"19\" + value",
-    "engineConfig": {
-      "facets": [
-        {
-          "name": "Date Begin",
-          "columnName": "Date Begin",
-          "query": "^19\\d{2}",
-          "mode": "regex",
-          "caseSensitive": false,
-          "invert": false,
-          "type": "text"
-        },
-        {
-          "name": "Date End",
-          "columnName": "Date End",
-          "query": "^\\d{2}$",
-          "mode": "regex",
-          "caseSensitive": false,
-          "invert": false,
-          "type": "text"
-        }
-      ],
-      "mode": "row-based"
-    },
-    "columnName": "Date End",
-    "expression": "grel:\"19\" + value",
-    "onError": "keep-original",
-    "repeat": false,
-    "repeatCount": 10
-  },
-  {
-    "op": "core/text-transform",
-    "description": "Text transform on cells in column Date End using expression grel:\"20\" + value",
-    "engineConfig": {
-      "facets": [
-        {
-          "name": "Date Begin",
-          "columnName": "Date Begin",
-          "query": "^20\\d{2}",
-          "mode": "regex",
-          "caseSensitive": false,
-          "invert": false,
-          "type": "text"
-        },
-        {
-          "name": "Date End",
-          "columnName": "Date End",
-          "query": "^\\d{2}$",
-          "mode": "regex",
-          "caseSensitive": false,
-          "invert": false,
-          "type": "text"
-        }
-      ],
-      "mode": "row-based"
-    },
-    "columnName": "Date End",
-    "expression": "grel:\"20\" + value",
-    "onError": "keep-original",
-    "repeat": false,
-    "repeatCount": 10
-  }
-]`
 
 ## Change dates to standard format
 ### Requirements
