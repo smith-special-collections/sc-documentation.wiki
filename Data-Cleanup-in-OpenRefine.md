@@ -947,7 +947,52 @@ Note: Currently only changes dates in following formats
   }
 ]`
 
-## Add additional columns for Excel importer
+## Add additional columns for Excel importer (box inventory)
+### Requirements
+Data is in 5 columns
+1. Box
+2. Title
+3. Date Expression
+4. Date Begin
+5. Date End
+
+### Steps
+1. Text filter on column Date Expression with regular expression `approximately|\?`
+2. Edit Columns > Add column based on column Date Expression with expression `value.replace(value,"Approximate")` (column name Date Certainty)
+3. Facet Date Expression for non-blanks
+4. Facet Date End for blanks
+5. Edit Columns > Add column based on column Date End with expression `"Single"` (column name Dates Type)
+5. Move column Title to position 0
+6. Edit Columns > Add column based on column Title with expression `value.replace(value,"")` (column name Component Unique Identifier)
+7. Edit Columns > Add column based on column Component Unique Identifier with expression `"2"` (column name Hierarchical Relationship)
+8. Edit Columns > Add column based on column Hierarchical Relationship with expression `"File"` (column name Description Level)
+9. Edit Columns > Add column based on column Description Level with expression `value.replace(value,"")` (column name Publish?)
+10. Edit Columns > Add column based on column Publish? with expression `value.replace(value,"")` (column name Restrictions Apply?)
+11. Move column Date Begin to position 6
+12. Move column Date End to position 7
+13. Move column Dates Type to position 8
+14. Move column Date Expression to position 9
+15. Move column Date Certainty to position 10
+16. Edit Columns > Add column based on column Date Certainty with expression `value.replace(value,"")` (column name Extent portion)
+17. Edit Columns > Add column based on column Extent portion with expression `value.replace(value,"")` (column name Extent number)
+18. Edit Columns > Add column based on column Extent number with expression `value.replace(value,"")` (column name Extent type)
+19. Edit Columns > Add column based on column Extent type with expression `value.replace(value,"")` (column name Container Summary)
+20. Edit Columns > Add column based on column Container Summary with expression `value.replace(value,"")` (column name Physical Details)
+21. Edit Columns > Add column based on column Physical Details with expression `value.replace(value,"")` (column name Dimensions)
+22. Edit Columns > Add column based on column Dimensions with expression `"mixed_materials"` (column name Container Instance Type)
+23. Edit Columns > Add column based on column Container Instance Type with expression `"box"` (column name Top Container type)
+24. Rename column Box to Top Container [indicator]
+25. Edit Columns > Add column based on column Top Container [indicator] with expression `value.replace(value,"")` (column name barcode)
+26. Facet out blanks on column Folder
+27. Edit Columns > Add column based on column barcode with expression `"folder"` (column name Child type)
+28. Rename column Folder to Child indicator
+29. Edit Columns > Add column based on column Description Level with expression `value.replace(value,"")` (column name Other Level)
+30. Edit Columns > Add column based on column Restrictions Apply? with expression `value.replace(value,"")` (column name Processing Note)
+31. Edit Columns > Add column based on column Processing Note with expression `value.replace(value,"")` (column name Dates Label)
+
+
+
+## Add additional columns for Excel importer (box/folder inventory)
 ### Requirements
 Data is in 6 columns
 1. Box
@@ -986,6 +1031,9 @@ Data is in 6 columns
 26. Facet out blanks on column Folder
 27. Edit Columns > Add column based on column barcode with expression `"folder"` (column name Child type)
 28. Rename column Folder to Child indicator
+29. Edit Columns > Add column based on column Description Level with expression `value.replace(value,"")` (column name Other Level)
+30. Edit Columns > Add column based on column Restrictions Apply? with expression `value.replace(value,"")` (column name Processing Note)
+31. Edit Columns > Add column based on column Processing Note with expression `value.replace(value,"")` (column name Dates Label)
 
 ### JSON
 `[
@@ -1372,6 +1420,45 @@ Data is in 6 columns
     "description": "Rename column Folder to Child indicator",
     "oldColumnName": "Folder",
     "newColumnName": "Child indicator"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Create column Other Level at index 4 based on column Description Level using expression grel:value.replace(value,\"\")",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "newColumnName": "Other Level",
+    "columnInsertIndex": 4,
+    "baseColumnName": "Description Level",
+    "expression": "grel:value.replace(value,\"\")",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Create column Processing Note at index 7 based on column Restrictions Apply? using expression grel:value.replace(value,\"\")",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "newColumnName": "Processing Note",
+    "columnInsertIndex": 7,
+    "baseColumnName": "Restrictions Apply?",
+    "expression": "grel:value.replace(value,\"\")",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Create column Dates Label at index 8 based on column Processing Note using expression grel:value.replace(value,\"\")",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "newColumnName": "Dates Label",
+    "columnInsertIndex": 8,
+    "baseColumnName": "Processing Note",
+    "expression": "grel:value.replace(value,\"\")",
+    "onError": "set-to-blank"
   }
 ]`
 
