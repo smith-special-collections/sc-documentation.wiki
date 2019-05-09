@@ -1005,35 +1005,36 @@ Data is in 6 columns
 ### Steps
 1. Text filter on column Date Expression with regular expression `approximately|\?`
 2. Edit Columns > Add column based on column Date Expression with expression `value.replace(value,"Approximate")` (column name Date Certainty)
-3. Facet Date End for blanks
-4. Edit Columns > Add column based on column Date End with expression `"Single"` (column name Dates Type)
-5. Move column Title to position 0
-6. Edit Columns > Add column based on column Title with expression `value.replace(value,"")` (column name Component Unique Identifier)
-7. Edit Columns > Add column based on column Component Unique Identifier with expression `"2"` (column name Hierarchical Relationship)
-8. Edit Columns > Add column based on column Hierarchical Relationship with expression `"File"` (column name Description Level)
-9. Edit Columns > Add column based on column Description Level with expression `value.replace(value,"")` (column name Publish?)
-10. Edit Columns > Add column based on column Publish? with expression `value.replace(value,"")` (column name Restrictions Apply?)
-11. Move column Date Begin to position 6
-12. Move column Date End to position 7
-13. Move column Dates Type to position 8
-14. Move column Date Expression to position 9
-15. Move column Date Certainty to position 10
-16. Edit Columns > Add column based on column Date Certainty with expression `value.replace(value,"")` (column name Extent portion)
-17. Edit Columns > Add column based on column Extent portion with expression `value.replace(value,"")` (column name Extent number)
-18. Edit Columns > Add column based on column Extent number with expression `value.replace(value,"")` (column name Extent type)
-19. Edit Columns > Add column based on column Extent type with expression `value.replace(value,"")` (column name Container Summary)
-20. Edit Columns > Add column based on column Container Summary with expression `value.replace(value,"")` (column name Physical Details)
-21. Edit Columns > Add column based on column Physical Details with expression `value.replace(value,"")` (column name Dimensions)
-22. Edit Columns > Add column based on column Dimensions with expression `"mixed_materials"` (column name Container Instance Type)
-23. Edit Columns > Add column based on column Container Instance Type with expression `"box"` (column name Top Container type)
-24. Rename column Box to Top Container [indicator]
-25. Edit Columns > Add column based on column Top Container [indicator] with expression `value.replace(value,"")` (column name barcode)
-26. Facet out blanks on column Folder
-27. Edit Columns > Add column based on column barcode with expression `"folder"` (column name Child type)
-28. Rename column Folder to Child indicator
-29. Edit Columns > Add column based on column Description Level with expression `value.replace(value,"")` (column name Other Level)
-30. Edit Columns > Add column based on column Restrictions Apply? with expression `value.replace(value,"")` (column name Processing Note)
-31. Edit Columns > Add column based on column Processing Note with expression `value.replace(value,"")` (column name Dates Label)
+3. Facet Date Expression for non-blanks
+4. Facet Date End for blanks
+5. Edit Columns > Add column based on column Date End with expression `"Single"` (column name Dates Type)
+6. Move column Title to position 0
+7. Edit Columns > Add column based on column Title with expression `value.replace(value,"")` (column name Component Unique Identifier)
+8. Edit Columns > Add column based on column Component Unique Identifier with expression `"2"` (column name Hierarchical Relationship)
+9. Edit Columns > Add column based on column Hierarchical Relationship with expression `"File"` (column name Description Level)
+10. Edit Columns > Add column based on column Description Level with expression `value.replace(value,"")` (column name Publish?)
+11. Edit Columns > Add column based on column Publish? with expression `value.replace(value,"")` (column name Restrictions Apply?)
+12. Move column Date Begin to position 6
+13. Move column Date End to position 7
+14. Move column Dates Type to position 8
+15. Move column Date Expression to position 9
+16. Move column Date Certainty to position 10
+17. Edit Columns > Add column based on column Date Certainty with expression `value.replace(value,"")` (column name Extent portion)
+18. Edit Columns > Add column based on column Extent portion with expression `value.replace(value,"")` (column name Extent number)
+19. Edit Columns > Add column based on column Extent number with expression `value.replace(value,"")` (column name Extent type)
+20. Edit Columns > Add column based on column Extent type with expression `value.replace(value,"")` (column name Container Summary)
+21. Edit Columns > Add column based on column Container Summary with expression `value.replace(value,"")` (column name Physical Details)
+22. Edit Columns > Add column based on column Physical Details with expression `value.replace(value,"")` (column name Dimensions)
+23. Edit Columns > Add column based on column Dimensions with expression `"mixed_materials"` (column name Container Instance Type)
+24. Edit Columns > Add column based on column Container Instance Type with expression `"box"` (column name Top Container type)
+25. Rename column Box to Top Container [indicator]
+26. Edit Columns > Add column based on column Top Container [indicator] with expression `value.replace(value,"")` (column name barcode)
+27. Facet out blanks on column Folder
+28. Edit Columns > Add column based on column barcode with expression `"folder"` (column name Child type)
+29. Rename column Folder to Child indicator
+30. Edit Columns > Add column based on column Description Level with expression `value.replace(value,"")` (column name Other Level)
+31. Edit Columns > Add column based on column Restrictions Apply? with expression `value.replace(value,"")` (column name Processing Note)
+32. Edit Columns > Add column based on column Processing Note with expression `value.replace(value,"")` (column name Dates Label)
 
 ### JSON
 `[
@@ -1067,16 +1068,45 @@ Data is in 6 columns
       "facets": [
         {
           "type": "list",
-          "name": "Date End",
-          "expression": "value",
-          "columnName": "Date End",
+          "name": "Date Expression",
+          "expression": "isBlank(value).toString()",
+          "columnName": "Date Expression",
           "invert": false,
-          "selection": [],
+          "selection": [
+            {
+              "v": {
+                "v": "false",
+                "l": "false"
+              }
+            }
+          ],
           "selectNumber": false,
           "selectDateTime": false,
           "selectBoolean": false,
           "omitBlank": false,
-          "selectBlank": true,
+          "selectBlank": false,
+          "omitError": false,
+          "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "Date End",
+          "expression": "isBlank(value).toString()",
+          "columnName": "Date End",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "true",
+                "l": "true"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": false,
           "omitError": false,
           "selectError": false
         }
