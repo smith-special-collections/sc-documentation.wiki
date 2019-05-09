@@ -128,6 +128,10 @@ How to connect to the Hampshire VPN:
 
 ![batch-zip-import-objects-queued](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-objects-queued.png)
 
+For large ingests, at this point you will let the Compass point person for back-end ingests know that the batch is ready for ingest (currently that is Rachel Leach at MHC).  Add the Set ID number to the Islandora ingest queue and send her a message on Slack.   
+
+If you are performing the ingest from the front end, proceed to next step below: 
+
 11. To complete the ingest process, select "Islandora Batch Sets" in the Footer.
 
 ![batch-zip-import-reports-batch-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_footer_batch_sets.png)
