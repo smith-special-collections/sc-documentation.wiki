@@ -74,10 +74,7 @@ How to connect to the Hampshire VPN:
 | ------------- | ------------- |
 | DC | Select "default XSLT". |
 | MODS | Select "Twig_Temp_2018_08_22". |
-| OBJ | Select "obj_file". |
-| JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
-| JPG | Select "build using derivative from OBJ". |
 | PDF| Select “build using derivative from OBJ”  |
 
 **Islandora Page Content Model** or **Islandora Newspaper Page Content Model** 
@@ -85,6 +82,7 @@ How to connect to the Hampshire VPN:
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
 | DC | Select "default XSLT". |
+| MODS | Select "Twig_Temp_2018_08_22". |
 | OBJ | Select "obj_file". |
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
