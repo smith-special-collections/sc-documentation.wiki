@@ -63,7 +63,8 @@ All other separations must be approved by the steward using the following proces
     * Reason for separation
   * Steward follows up with donor and notifies processing archivist of donor's decision
 * If material is to be discarded
-  * [ADD PROCESS]
+  * Put any paper materials into the recycling bin.  Books should be pulled aside to donate to the League of Women Voters book sale, and should be put in row 195 D in the West St basement.  Any other discards can be placed in the metal recycling or trash.
+  *Materials that contain sensitive financial, medical, or student information should be shredded.  Paper may be placed into the InfoShred bin in the West St workroom.  AV and digital media should be saved and given to the InfoShred worker when they do their regular pick-up.
 * If material is to be returned to the donor
   * [ADD PROCESS]
 * If material is to be transferred
