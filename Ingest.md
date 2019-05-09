@@ -68,7 +68,7 @@ How to connect to the Hampshire VPN:
 
    b. For each available field, under each content model section, select the ways that you want to build each datastream. For example:
 
-**Islandora Internet Archive Book Content Model and Page Content Model**
+**Islandora Internet Archive Book Content Model**
 
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
