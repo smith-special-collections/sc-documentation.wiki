@@ -1,5 +1,3 @@
-# IN PROGRESS
-
 ## Overview
 The following document outlines the procedure for separating material when processing archival collections.  It applies regardless of the level at which a collection is processed.  Note that the terms of a deed of gift or purchase agreement may require some variation to this procedure.
 
