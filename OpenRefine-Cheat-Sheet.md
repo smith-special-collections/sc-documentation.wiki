@@ -83,3 +83,152 @@ Create blank row(s):
 ### Extract (item) extents from mixed title/extent field
 Separator (regular expression and only split into 2 columns):
 `[.][ ](?=[0-9]+[ ][i][t][e][m])`
+
+### Holding space for that dumb python thing I did for some reason
+`[
+  {
+    "op": "core/column-addition",
+    "description": "Create column id at index 3 based on column Title/Date 2 using expression grel:1",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "newColumnName": "id",
+    "columnInsertIndex": 3,
+    "baseColumnName": "Title/Date 2",
+    "expression": "grel:1",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/column-move",
+    "description": "Move column id to position 0",
+    "columnName": "id",
+    "index": 0
+  },
+  {
+    "op": "core/blank-down",
+    "description": "Blank down cells in column id",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "id"
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Create column Title/Date 1 Temp at index 3 based on column Title/Date 1 using expression grel:value",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "newColumnName": "Title/Date 1 Temp",
+    "columnInsertIndex": 3,
+    "baseColumnName": "Title/Date 1",
+    "expression": "grel:value",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 1 Temp using expression grel:\"TEMP\" + row.index",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Title/Date 1 Temp",
+          "expression": "isBlank(value).toString()",
+          "columnName": "Title/Date 1 Temp",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "true",
+                "l": "true"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": false,
+          "omitError": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 1 Temp",
+    "expression": "grel:\"TEMP\" + row.index",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/column-addition",
+    "description": "Create column Title/Date 1 Temp 2 at index 4 based on column Title/Date 1 Temp using expression jython:values = row['record']['cells']['Title/Date 1 Temp']['value']\nfor i, element in enumerate(values):\n    if value == element and i !=0:\n        return values[i - 1]",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "newColumnName": "Title/Date 1 Temp 2",
+    "columnInsertIndex": 4,
+    "baseColumnName": "Title/Date 1 Temp",
+    "expression": "jython:values = row['record']['cells']['Title/Date 1 Temp']['value']\nfor i, element in enumerate(values):\n    if value == element and i !=0:\n        return values[i - 1]",
+    "onError": "set-to-blank"
+  },
+  {
+    "op": "core/fill-down",
+    "description": "Fill down cells in column Title/Date 1",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 1"
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 1 Temp using expression grel:\"\"",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Title/Date 1 Temp",
+          "columnName": "Title/Date 1 Temp",
+          "query": "TEMP",
+          "mode": "text",
+          "caseSensitive": true,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 1 Temp",
+    "expression": "grel:\"\"",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 1 Temp 2 using expression grel:\"\"",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Title/Date 1 Temp 2",
+          "columnName": "Title/Date 1 Temp 2",
+          "query": "TEMP",
+          "mode": "text",
+          "caseSensitive": true,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 1 Temp 2",
+    "expression": "grel:\"\"",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  }
+]`
