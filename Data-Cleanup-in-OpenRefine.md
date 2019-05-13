@@ -345,7 +345,7 @@ Data is in column Date Expression
 2. Edit Cells > Transform on column Date Expression with expression `value.replace.replace("c.a.","approximately").replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec").replace("circa","approximately")`
 3. Edit Cells > Transform on column Date Expression with expression `value.replace(".","")`
 4. Edit Columns > Add column based on column Date Expression with expression `value` (column name Temp Date Expression)
-5. Edit Cells > Transform on column Temp Date Expression with expression `value.replace(", undated","").replace("undated","").replace("approximately","")`
+5. Edit Cells > Transform on column Temp Date Expression with expression `value.replace(", undated","").replace("undated","").replace("approximately","").replace("Fall","").replace("Winter","").replace("Spring","").replace("Summer","")`
 6. Trim leading and trailing whitespace on column Temp Date Expression
 7. Text filter (regular expression) on column Temp Date Expression `^\d{4}s$`
 8. Edit Cells > Transform on column Temp Date Expression with expression `value.replace("s","-") + value.replace("0s","9")`
@@ -418,13 +418,13 @@ Data is in column Date Expression
   },
   {
     "op": "core/text-transform",
-    "description": "Text transform on cells in column Temp Date Expression using expression grel:value.replace(\", undated\",\"\").replace(\"undated\",\"\").replace(\"approximately\",\"\")",
+    "description": "Text transform on cells in column Temp Date Expression using expression grel:value.replace(\", undated\",\"\").replace(\"undated\",\"\").replace(\"approximately\",\"\").replace(\"Fall\",\"\").replace(\"Winter\",\"\").replace(\"Spring\",\"\").replace(\"Summer\",\"\")",
     "engineConfig": {
       "facets": [],
       "mode": "row-based"
     },
     "columnName": "Temp Date Expression",
-    "expression": "grel:value.replace(\", undated\",\"\").replace(\"undated\",\"\").replace(\"approximately\",\"\")",
+    "expression": "grel:value.replace(\", undated\",\"\").replace(\"undated\",\"\").replace(\"approximately\",\"\").replace(\"Fall\",\"\").replace(\"Winter\",\"\").replace(\"Spring\",\"\").replace(\"Summer\",\"\")",
     "onError": "keep-original",
     "repeat": false,
     "repeatCount": 10
