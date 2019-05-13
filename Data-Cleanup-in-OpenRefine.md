@@ -1,36 +1,30 @@
 # Data Cleanup [IN PROGRESS]
 
-## Flattening file levels in SSC accession inventories (box/folder method)
+## Moving titles out of box column
 ### Requirements
-Data is in 4 columns
+Date is in 3 columns
 1. Box
-2. Folder
-3. Title/Date 1
-4. Title/Date 2
+2. Title/Date 1
+3. Title/Date 2
 
 ### Steps
-1. Fill down column Title/Date 1
-2. Facet out null values in column Title/Date 2
-3. Edit Cells > Transform on column Title/Date 1 with expression `value + " -- " + cells['Title/Date 2'].value`
-4. Remove column Title/Date 2
-5. Rename column Title/Date 1 to Title/Date
-6. Facet for null values in column Box
-7. Remove matching rows
+1. Facet for null values in column Title/Date 2
+2. Edit Cells > Transform > Common transforms > To empty string on column Title/Date 2
+3. Facet for null values in column Title/Date 1
+4. Edit Cells > Transform > Common transforms > To empty string on column Title/Date 1
+5. Trim whitespace on column Title/Date 2
+6. Trim whitespace on column Title/Date 1
+7. Text filter on column Box with regular expression `^\D`
+8. Edit Cells > Transform on column Title/Date 2 with expression `cells['Title/Date 1'].value + " " + value`
+9. Trim whitespace on column Title/Date 2
+10. Edit Cells > Transform on column Title/Date 1 with expression `cells['Box'].value`
+11. Edit Cells > Transform > Common transforms > To null on column Box
 
 ### JSON
 `[
   {
-    "op": "core/fill-down",
-    "description": "Fill down cells in column Title/Date 1",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "columnName": "Title/Date 1"
-  },
-  {
     "op": "core/text-transform",
-    "description": "Text transform on cells in column Title/Date 1 using expression grel:value + \" -- \" + cells['Title/Date 2'].value",
+    "description": "Text transform on cells in column Title/Date 2 using expression \"\"",
     "engineConfig": {
       "facets": [
         {
@@ -38,53 +32,6 @@ Data is in 4 columns
           "name": "Title/Date 2",
           "expression": "isNull(value).toString()",
           "columnName": "Title/Date 2",
-          "invert": false,
-          "selection": [
-            {
-              "v": {
-                "v": "false",
-                "l": "false"
-              }
-            }
-          ],
-          "selectNumber": false,
-          "selectDateTime": false,
-          "selectBoolean": false,
-          "omitBlank": false,
-          "selectBlank": false,
-          "omitError": false,
-          "selectError": false
-        }
-      ],
-      "mode": "row-based"
-    },
-    "columnName": "Title/Date 1",
-    "expression": "grel:value + \" -- \" + cells['Title/Date 2'].value",
-    "onError": "keep-original",
-    "repeat": false,
-    "repeatCount": 10
-  },
-  {
-    "op": "core/column-removal",
-    "description": "Remove column Title/Date 2",
-    "columnName": "Title/Date 2"
-  },
-  {
-    "op": "core/column-rename",
-    "description": "Rename column Title/Date 1 to Title/Date",
-    "oldColumnName": "Title/Date 1",
-    "newColumnName": "Title/Date"
-  },
-  {
-    "op": "core/row-removal",
-    "description": "Remove rows",
-    "engineConfig": {
-      "facets": [
-        {
-          "type": "list",
-          "name": "Box",
-          "expression": "isNull(value).toString()",
-          "columnName": "Box",
           "invert": false,
           "selection": [
             {
@@ -104,11 +51,170 @@ Data is in 4 columns
         }
       ],
       "mode": "row-based"
-    }
+    },
+    "columnName": "Title/Date 2",
+    "expression": "\"\"",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 1 using expression \"\"",
+    "engineConfig": {
+      "facets": [
+        {
+          "type": "list",
+          "name": "Title/Date 1",
+          "expression": "isNull(value).toString()",
+          "columnName": "Title/Date 1",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "true",
+                "l": "true"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": false,
+          "omitError": false,
+          "selectError": false
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 1",
+    "expression": "\"\"",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 2 using expression value.trim()",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 2",
+    "expression": "value.trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 1 using expression value.trim()",
+    "engineConfig": {
+      "facets": [],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 1",
+    "expression": "value.trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 2 using expression grel:cells['Title/Date 1'].value + \" \" + value",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Box",
+          "columnName": "Box",
+          "query": "^\\D",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 2",
+    "expression": "grel:cells['Title/Date 1'].value + \" \" + value",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 2 using expression value.trim()",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Box",
+          "columnName": "Box",
+          "query": "^\\D",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 2",
+    "expression": "value.trim()",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Title/Date 1 using expression grel:cells['Box'].value",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Box",
+          "columnName": "Box",
+          "query": "^\\D",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Title/Date 1",
+    "expression": "grel:cells['Box'].value",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
+  },
+  {
+    "op": "core/text-transform",
+    "description": "Text transform on cells in column Box using expression null",
+    "engineConfig": {
+      "facets": [
+        {
+          "name": "Box",
+          "columnName": "Box",
+          "query": "^\\D",
+          "mode": "regex",
+          "caseSensitive": false,
+          "invert": false,
+          "type": "text"
+        }
+      ],
+      "mode": "row-based"
+    },
+    "columnName": "Box",
+    "expression": "null",
+    "onError": "keep-original",
+    "repeat": false,
+    "repeatCount": 10
   }
 ]`
 
-## Flattening file levels in SSC accession inventories (box only method)
+## Flattening file levels in SSC accession inventories (method 1)
 ### Requirements
 Date is in 3 columns
 1. Box
@@ -280,6 +386,24 @@ Date is in 3 columns
     "newColumnName": "Title/Date"
   }
 ]`
+
+## Flattening file levels in SSC accession inventories (method 2) [INCOMPLETE]
+### Requirements
+Data is in 3 columns
+1. Box
+2. Title/Date 1
+3. Title/Date 2
+
+### Steps
+1. Fill down column Title/Date 1
+2. Facet out null values in column Title/Date 2
+3. Edit Cells > Transform on column Title/Date 1 with expression `value + " -- " + cells['Title/Date 2'].value`
+4. Remove column Title/Date 2
+5. Rename column Title/Date 1 to Title/Date
+6. Facet for null values in column Box
+7. Remove matching rows
+
+### JSON
 
 ## Extract dates from mixed title/date field
 ### Requirements
@@ -1898,154 +2022,5 @@ Data is in 6 columns
     "baseColumnName": "Processing Note",
     "expression": "grel:value.replace(value,\"\")",
     "onError": "set-to-blank"
-  }
-]`
-
-## Holding space for that dumb python thing I did for some reason
-`[
-  {
-    "op": "core/column-addition",
-    "description": "Create column id at index 3 based on column Title/Date 2 using expression grel:1",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "newColumnName": "id",
-    "columnInsertIndex": 3,
-    "baseColumnName": "Title/Date 2",
-    "expression": "grel:1",
-    "onError": "set-to-blank"
-  },
-  {
-    "op": "core/column-move",
-    "description": "Move column id to position 0",
-    "columnName": "id",
-    "index": 0
-  },
-  {
-    "op": "core/blank-down",
-    "description": "Blank down cells in column id",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "columnName": "id"
-  },
-  {
-    "op": "core/column-addition",
-    "description": "Create column Title/Date 1 Temp at index 3 based on column Title/Date 1 using expression grel:value",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "newColumnName": "Title/Date 1 Temp",
-    "columnInsertIndex": 3,
-    "baseColumnName": "Title/Date 1",
-    "expression": "grel:value",
-    "onError": "set-to-blank"
-  },
-  {
-    "op": "core/text-transform",
-    "description": "Text transform on cells in column Title/Date 1 Temp using expression grel:\"TEMP\" + row.index",
-    "engineConfig": {
-      "facets": [
-        {
-          "type": "list",
-          "name": "Title/Date 1 Temp",
-          "expression": "isBlank(value).toString()",
-          "columnName": "Title/Date 1 Temp",
-          "invert": false,
-          "selection": [
-            {
-              "v": {
-                "v": "true",
-                "l": "true"
-              }
-            }
-          ],
-          "selectNumber": false,
-          "selectDateTime": false,
-          "selectBoolean": false,
-          "omitBlank": false,
-          "selectBlank": false,
-          "omitError": false,
-          "selectError": false
-        }
-      ],
-      "mode": "row-based"
-    },
-    "columnName": "Title/Date 1 Temp",
-    "expression": "grel:\"TEMP\" + row.index",
-    "onError": "keep-original",
-    "repeat": false,
-    "repeatCount": 10
-  },
-  {
-    "op": "core/column-addition",
-    "description": "Create column Title/Date 1 Temp 2 at index 4 based on column Title/Date 1 Temp using expression jython:values = row['record']['cells']['Title/Date 1 Temp']['value']\nfor i, element in enumerate(values):\n    if value == element and i !=0:\n        return values[i - 1]",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "newColumnName": "Title/Date 1 Temp 2",
-    "columnInsertIndex": 4,
-    "baseColumnName": "Title/Date 1 Temp",
-    "expression": "jython:values = row['record']['cells']['Title/Date 1 Temp']['value']\nfor i, element in enumerate(values):\n    if value == element and i !=0:\n        return values[i - 1]",
-    "onError": "set-to-blank"
-  },
-  {
-    "op": "core/fill-down",
-    "description": "Fill down cells in column Title/Date 1",
-    "engineConfig": {
-      "facets": [],
-      "mode": "row-based"
-    },
-    "columnName": "Title/Date 1"
-  },
-  {
-    "op": "core/text-transform",
-    "description": "Text transform on cells in column Title/Date 1 Temp using expression grel:\"\"",
-    "engineConfig": {
-      "facets": [
-        {
-          "name": "Title/Date 1 Temp",
-          "columnName": "Title/Date 1 Temp",
-          "query": "TEMP",
-          "mode": "text",
-          "caseSensitive": true,
-          "invert": false,
-          "type": "text"
-        }
-      ],
-      "mode": "row-based"
-    },
-    "columnName": "Title/Date 1 Temp",
-    "expression": "grel:\"\"",
-    "onError": "keep-original",
-    "repeat": false,
-    "repeatCount": 10
-  },
-  {
-    "op": "core/text-transform",
-    "description": "Text transform on cells in column Title/Date 1 Temp 2 using expression grel:\"\"",
-    "engineConfig": {
-      "facets": [
-        {
-          "name": "Title/Date 1 Temp 2",
-          "columnName": "Title/Date 1 Temp 2",
-          "query": "TEMP",
-          "mode": "text",
-          "caseSensitive": true,
-          "invert": false,
-          "type": "text"
-        }
-      ],
-      "mode": "row-based"
-    },
-    "columnName": "Title/Date 1 Temp 2",
-    "expression": "grel:\"\"",
-    "onError": "keep-original",
-    "repeat": false,
-    "repeatCount": 10
   }
 ]`
