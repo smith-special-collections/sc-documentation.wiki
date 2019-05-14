@@ -70,12 +70,12 @@ How to connect to the Hampshire VPN:
 
 **Islandora Internet Archive Book Content Model**
 
-| Datastream | Drop-down selection |
-| ------------- | ------------- |
+| Datastream | Drop-down selection | Notes
+| ------------- | ------------- | ---------------- |
 | DC | Select "default XSLT". |
 | MODS | Select "Twig_Temp_2018_08_22". |
-| TN | Select "build using derivative from OBJ".|
-| PDF| Select “build using derivative from OBJ”  |
+| TN | Select "build using islandora generated derivative".|
+| PDF| Select “build using islandora generated derivative”  | Optional (will take longer to process; alternatively create PDFs after ingest)
 
 **Islandora Page Content Model** or **Islandora Newspaper Page Content Model** 
 
@@ -87,7 +87,7 @@ How to connect to the Hampshire VPN:
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
 | JPG | Select "build using derivative from OBJ". |
-| OCR | For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create”. |
+| OCR | For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create”. Can also process after ingest to save time.|
 | HOCR |For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create”. |
 
 ![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
@@ -99,8 +99,8 @@ How to connect to the Hampshire VPN:
 | DC | Select "default XSLT". |
 | MODS | Select "Twig_Temp_2018_08_22". |
 | OBJ | Select "obj_file". |
-| JP | Select "build using derivative from OBJ". |
-| TN | Select "build using derivative from OBJ".|
+| JP |  Select "build using derivative from OBJ". |
+| TN |  Select "build using derivative from OBJ".|
 | JPG2 | Select "build using derivative from OBJ". |
 
 
