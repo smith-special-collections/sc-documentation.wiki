@@ -1,4 +1,4 @@
-# Data Cleanup in OpenRefine (draft)
+# Data Cleanup (draft)
 
 ## Moving titles out of box column
 ### Requirements
