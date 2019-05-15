@@ -13,3 +13,5 @@
 5) Click “Allow external access” 
 
     ![screenshot 4](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/bd-team-drive-settings.png)
+
+6) Click "Copy" to copy the link to your clipboard
