@@ -1,4 +1,4 @@
-# Importing Data [IN PROGRESS]
+# Importing Data (draft)
 
 ## Word Inventories with Tables
 Some Word inventories have data already in tables. This makes working with the data much easier.
