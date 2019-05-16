@@ -33,7 +33,7 @@ There are four types of agent records in ArchivesSpace:
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
 | Agent type | This is a pre-populated field based on the agent type you have chosen to create. | Person | Y |
-| Publish | Check if this agent record may be made accessible to the public.  For more information see Management of Agents page {link}|  |  |
+| Publish | Check if this agent record may be made accessible to the public.  For more information see [Agent management](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-management)|  |  |
 
 ### Name forms sub-record
 This sub-record records the different forms of an agent’s name. Each agent record must have at least one name form sub-record. 
