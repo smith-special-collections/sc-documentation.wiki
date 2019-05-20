@@ -13,7 +13,7 @@ For digital content received from donors via electronic transfer, [see separate 
 * Flag all computer media with a “Computer media” flag so that it can be easily located.  
 * Describe the contents of the media in ArchivesSpace according to the [Computer Media description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media). 
 * Once accessioning or processing is completed and the boxes are labelled, the accessioning or processing archivist delivers all box(es) containing computer media to Digital Preservation Archivist (do not pull the media from the box).
-*For accessions, the Accessioning Archivist adds a comment regarding the digital media to the Trello card in the Accession Workflow [Trello board](https://trello.com/b/v675VZgA/accessioning-work-flow) and moves the card to "In progress with Digital Preservation Archivist"; the DPA is automatically alerted by Trello.
+* For accessions, the Accessioning Archivist adds a comment regarding the digital media to the Trello card in the Accession Workflow [Trello board](https://trello.com/b/v675VZgA/accessioning-work-flow) and moves the card to "In progress with Digital Preservation Archivist"; the DPA is automatically alerted by Trello.
 
 **The Digital Preservation Archivist will: **
 * Migrate the digital content off the media according to [Digital Accession guidelines](link) {in progress} 
