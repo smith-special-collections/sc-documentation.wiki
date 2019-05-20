@@ -82,7 +82,6 @@ How to connect to the Hampshire VPN:
 | Datastream | Drop-down selection |
 | ------------- | ------------- |
 | DC | Select "default XSLT". |
-| MODS | Select "Twig_Temp_2018_08_22". |
 | OBJ | Select "obj_file". |
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
