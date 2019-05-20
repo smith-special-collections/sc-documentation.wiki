@@ -19,7 +19,7 @@ For digital content received from donors via electronic transfer, [see separate 
 * Migrate the digital content off the media according to [Digital Accession guidelines](link) {in progress} 
 * Describe the digital content in ArchivesSpace following [Computer Media description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
 * Refile the media with a report form indicating it has been copied.
-* Shelve the box(es) when done
+* Return box(es) to stacks when done
 
 
 
