@@ -16,6 +16,7 @@ There are a few circumstances under which we should record a pseudonym. This pag
 * Add a note to both Agent records explaining the relationship. If there is an expiration date for pseudonym add it to the note field and Conditions Governing Access note.
 * All published metadata should only refer to the pseudonym.
 * Any transcripts and recordings must be redacted or edited as necessary to reflect the use of the pseudonym, as needed.
+* Example: [Trans Archive oral history project](https://archivesspace.smith.edu/resources/1535#tree::resource_1535)
 
 ### Scenario 3: A donor, who is identified in a collection by a public name, is living under an assumed name for their safety.
 
