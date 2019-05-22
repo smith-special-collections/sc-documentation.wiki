@@ -10,7 +10,12 @@ There are a few circumstances under which we should record a pseudonym. This pag
 
 **Example:** in an oral history project, Berta Jones speaks about private challenges in their life and asks to be identified publicly as "Star"
 
-**Management:** In these cases, the narrator should be asked to provide the pseudonym. We should be very careful about creating pseudonyms for people; if they have not provided one we should use generic titles like 'Narrator A' rather than names. We need to track both names, **but only the pseudonym should be published**. Link the two with a note explaining the relationship, but be sure not to include the person's given name in the note in the pseudonym. If there is an expiration date for pseudonym add it to the note field and Conditions Governing Access note.   Published metadata should only refer to the pseudonym; any transcripts and recordings must be redacted or edited as necessary to reflect the use of the pseudonym, as needed.
+**Management:** 
+* In these cases, the narrator should be asked to provide the pseudonym. We should be very careful about creating pseudonyms for people; if they have not provided one we should use generic titles like 'Narrator A' rather than names. 
+* Two Agent record should be created: the real name should be in an **unpublished** Agent record (as Creator); the pseudonym Agent record should be published.
+* Add a note to both Agent records explaining the relationship. If there is an expiration date for pseudonym add it to the note field and Conditions Governing Access note.
+* All published metadata should only refer to the pseudonym.
+* Any transcripts and recordings must be redacted or edited as necessary to reflect the use of the pseudonym, as needed.
 
 ### Scenario 3: A donor, who is identified in a collection by a public name, is living under an assumed name for their safety.
 
