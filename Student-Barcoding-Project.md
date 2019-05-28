@@ -28,7 +28,35 @@ Assign barcodes, container profiles, and locations to boxes in processed SSC col
 4. Place the barcode over the sticker with the UID number. **Always place the barcode on the short side of the box (e.g., record carton front), regardless of how it is stored on the shelf**
 5. Scan the barcode into ArchivesSpace
 6. While selecting the box on the spreadsheet with UID number, scan the barcode.  This will replace the UID with the barcode number.
-7. Repeat these steps for each box
+7. Repeat these steps for each box.  **Remember to click "Update" in ArchivesSpace when finished.**
 
-### Part 3: Adding container profiles and locations
+### Part 3: Adding locations and container profiles (all entered in ArchivesSpace)
+1. Select the checkbox next to all boxes that are on the same shelf
+2. Click "Bulk Operations" and then select "Update Locations: Single Location"
+3. Type in location and select appropriate location record
+4. Click "Update"
+5. Repeat for each shelf
+6. Select the checkbox next to all boxes that are the same type
+7. Click "Bulk Operations" and then select "Update Container Profiles"
+8. Begin typing in the box type and select the appropriate container profile (see below for identifying box types)
+9. Click "Update"
+10. Repeat for each box type
+11. On the collection [list](https://docs.google.com/spreadsheets/d/1QispBPZATIYLlgIIaVHZ8GPmMcueerTCBuvB7cDatlQ/edit#gid=0), enter "done" in the Status column
 
+## Identifying Box Types
+### Category 1: Standard Boxes
+Most of the boxes you encounter will be one of the following five types:
+* Record carton
+* Letter document box (listed as _Archive letter_ in the data spreadsheet)
+* Half letter document box (listed as _Archive half letter_ in the data spreadsheet)
+* Legal document box (listed as _Archive legal_ in the data spreadsheet)
+* Half legal document box (listed as _Archive half legal_ in the data spreadsheet)
+
+The "Container Type" column in the data spreadsheet will usually identify the appropriate type.
+
+### Category 2: Non-Standard Boxes
+All other types of boxes require measurement.  **Do not use the measurements provided in the data spreadsheet!**  These were approximations that were never checked.
+
+All container profiles in ArchivesSpace have a height, width, and depth measurement.  In order to find the appropriate container profile, enter the number of inches for each of these measurements into the container profile field.  **For our purposes, width and depth are interchangeable.**
+
+If you cannot find an appropriate container profile, e-mail dmichelson@smith.edu with the height, width, and depth measurements (in inches), as well as a description of the type of box (flat box, card file box, etc.).
