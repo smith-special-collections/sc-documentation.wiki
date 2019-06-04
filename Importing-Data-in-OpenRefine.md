@@ -18,6 +18,15 @@ First, let's get rid of the text that repeats on each page.
 3. Click "Replace All"
 4. Repeat steps 2-3 for each of the lines of text before the start of the inventory
 
+In order to preserve italics during transformation, it's necessary to add the appropriate tags.
+1. Click on "Replace"
+2. Click "More" on the bottom left
+3. Click on "Format" on the bottom left and select "Font"
+4. Select "Italic" in the "Font style" menu
+5. Click OK
+6. Add `<title render="italic">^&</title>` to the second box
+7. Click "Replace All"
+
 Word files contain a lot of extra encoding, so save it as plain text:
 1. Click on File > Save As
 2. Select desired location
