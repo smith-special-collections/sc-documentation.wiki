@@ -5,7 +5,7 @@ Assign barcodes, container profiles, and locations to boxes in processed SSC col
 
 ## Supplies Needed
 * Laptop
-* Barcode scanner linked to laptop
+* Barcode scanner linked to laptop (see page 7 of scanner manual for quick start instructions)
 * Barcode sheets
 * Tape measure
 
