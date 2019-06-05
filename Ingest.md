@@ -19,7 +19,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 # Batch ingest with FTP
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, it requires access to the Hampshire VPN with a Hampshire account. You should also have your workstation's IP address registered so that you can upload files to the FTP server without connecting to the Hampshire VPN  (see below). Contact Tristan Chambers to obtain an account and to have your IP address registered. 
 
-1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
+1. Prepare the IMI CSV as outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
 
 2. Prepare files to upload. The files must be unnested (i.e. no subfolders or zipped files).
 
@@ -75,7 +75,7 @@ How to connect to the Hampshire VPN:
 | DC | Select "default XSLT". |
 | MODS | Select "Twig_Temp_2018_08_22". |
 | TN | Select "build using islandora generated derivative".|
-| PDF| Select “build using islandora generated derivative”  | Optional (will take longer to process; alternatively create PDFs after ingest)
+| PDF| Optional: Select “build using islandora generated derivative”  | Not recommended as it slows down ingest.  Alternatively, can create PDFs after ingest.|
 
 **Islandora Page Content Model** or **Islandora Newspaper Page Content Model** 
 
@@ -86,7 +86,8 @@ How to connect to the Hampshire VPN:
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
 | JPG | Select "build using derivative from OBJ". |
-| OCR | For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create”. Can also process after ingest to save time.|
+| OCR | Optional (not recommended as it will slow down ingest): For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create” |
+|
 | HOCR |For printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create”. |
 
 ![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
