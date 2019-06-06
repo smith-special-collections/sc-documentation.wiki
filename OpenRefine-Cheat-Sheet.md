@@ -82,7 +82,7 @@ Create blank row(s):
 
 ### Extract (item) extents from mixed title/extent field
 Separator (regular expression and only split into 2 columns):
-`[.][ ](?=[0-9]+[ ][i][t][e][m])`
+`[ ](?=[0-9]{1,}+[ ][i][t][e][m])`
 
 ### Holding space for that dumb python thing I did for some reason
 `[
