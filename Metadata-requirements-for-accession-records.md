@@ -32,6 +32,6 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Related Accessions | Accessioning Archivist | Mandatory if applicable | Bibliographic accession lots in the MRBC are broken down to individual works in related accession records. | 
 | Instances | Accessioning Archivist | Mandatory for all top-level containers for non-digital accessions or portions. Do not use for published books in the MRBC. | This should be entered as soon as possible in the process so that locations during accessioning can be tracked |
 | Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions |Create a digital object record for the whole digital accession--preservation and access files in storage |
-| Event | Digital Preservation Archivist |Mandatory if applicable |Record migration events and web captures |
+| Event | Digital Preservation Archivist |Mandatory if applicable |Record transfers, media reformatting and web captures |
 | **Classification** | **Collection Steward** | **Mandatory for CA, not used otherwise** | |
 | Payment | Accessioning Archivist | Mandatory if applicable |
