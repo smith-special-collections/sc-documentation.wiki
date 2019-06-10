@@ -1,4 +1,3 @@
-# Testing Workflow for ArchivesSpace API Projects (DRAFT)
 ## Overview
 In order to reduce the chance of error, the following steps must be followed before running new or modified scripts on the production ArchivesSpace server.  This process is in addition to QC done as part of script development.
 
