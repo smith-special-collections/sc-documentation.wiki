@@ -86,8 +86,8 @@ How to connect to the Hampshire VPN:
 | JP2 | Select "build using derivative from OBJ". |
 | TN | Select "build using derivative from OBJ".|
 | JPG | Select "build using derivative from OBJ". |
-| OCR | Optional for printed or typed material, select "build using derivative from OBJ" (note: OCR processing will slow down your ingest considerably). For  manuscript material, select “Don't Create” |
-| HOCR |Optional for printed or typed material, select "build using derivative from OBJ". For  manuscript material, select “Don't Create”. |
+| OCR |  Select "Do nothing"  This option doesn't work in multi-importer |
+| HOCR | Select "Do nothing"  This option doesn't work in multi-importer |
 
 ![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
 
