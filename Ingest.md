@@ -75,7 +75,7 @@ How to connect to the Hampshire VPN:
 | DC | Select "default XSLT". |
 | MODS | Select "Twig_Temp_2018_08_22". |
 | TN | Select "build using islandora generated derivative".|
-| PDF| Optional: Select “build using islandora generated derivative”  | Not recommended as it slows down ingest.  Alternatively, can create PDFs after ingest.|
+| PDF| Select "Do nothing"  | This option doesn't work for BookCM, only if ingesting PDFs.|
 
 **Islandora Page Content Model** or **Islandora Newspaper Page Content Model** 
 
