@@ -412,7 +412,7 @@ Data is in column Title/Date
 ### Steps
 1. Edit Cells > Transform on column Title/Date with expression `value.replace("n.d.","undated").replace("no date","undated")`
 2. Edit Columns > Split into multiple columns with separator (regular expression and only split into 2 columns):
-`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})`
+`[,][ ](?=[\[\(c]*[a]*[.]*[ ]*[0-9]{1})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})`
 4. Rename column Title/Date 1 to Title
 5. Rename column Title/Date 2 to Date Expression
 
@@ -442,7 +442,7 @@ Data is in column Title/Date
     "guessCellType": false,
     "removeOriginalColumn": true,
     "mode": "separator",
-    "separator": "[,][ ](?=[\\[\\(c]*[a]*[.]*[ ]*[0-9]{2})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})",
+    "separator": "[,][ ](?=[\\[\\(c]*[a]*[.]*[ ]*[0-9]{1})|[,][ ](?=[u][n][d][a][t][e][d])|[,][ ](?=[A-Za-z]{3}[.]*[ ][0-9]{2})",
     "regex": true,
     "maxColumns": 2
   },
