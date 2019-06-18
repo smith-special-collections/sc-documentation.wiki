@@ -491,7 +491,7 @@ Data is in column Date Expression
       "mode": "row-based"
     },
     "columnName": "Date Expression",
-    "expression": "grel:value.replace.replace(\"c.a.\",\"approximately\").replace(\"c.\",\"approximately\").replace(\"ca.\",\"approximately\").replace(\"Deapproximately\",\"Dec\").replace(\"circa\",\"approximately\")",
+    "expression": "grel:value.replace(\"c.a.\",\"approximately\").replace(\"c.\",\"approximately\").replace(\"ca.\",\"approximately\").replace(\"Deapproximately\",\"Dec\").replace(\"circa\",\"approximately\")",
     "onError": "keep-original",
     "repeat": false,
     "repeatCount": 10
