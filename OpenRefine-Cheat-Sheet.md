@@ -72,6 +72,9 @@ Fill down box numbers
 2. Edit cells > Fill down
 
 ### Other
+Create null column (using add column based on column):
+`null`
+
 Create blank column (using add column based on column):
 `value.replace(value,"")`
 
