@@ -1,4 +1,4 @@
-# Data Cleanup (draft)
+# Data Cleanup Scripts
 
 ## Moving titles out of box column
 ### Requirements
@@ -214,7 +214,7 @@ Date is in 3 columns
   }
 ]`
 
-## Flattening file levels in SSC accession inventories (method 1)
+## Flattening file levels in SSC accession inventories
 ### Requirements
 Date is in 3 columns
 1. Box
@@ -386,24 +386,6 @@ Date is in 3 columns
     "newColumnName": "Title/Date"
   }
 ]`
-
-## Flattening file levels in SSC accession inventories (method 2) [INCOMPLETE]
-### Requirements
-Data is in 3 columns
-1. Box
-2. Title/Date 1
-3. Title/Date 2
-
-### Steps
-1. Fill down column Title/Date 1
-2. Facet out null values in column Title/Date 2
-3. Edit Cells > Transform on column Title/Date 1 with expression `value + " -- " + cells['Title/Date 2'].value`
-4. Remove column Title/Date 2
-5. Rename column Title/Date 1 to Title/Date
-6. Facet for null values in column Box
-7. Remove matching rows
-
-### JSON
 
 ## Extract dates from mixed title/date field
 ### Requirements
