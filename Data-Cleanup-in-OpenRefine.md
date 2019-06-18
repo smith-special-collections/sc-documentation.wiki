@@ -1196,7 +1196,7 @@ Data is in 5 columns
 `[
   {
     "op": "core/column-addition",
-    "description": "Create column Date Certainty at index 4 based on column Date Expression using expression grel:value.replace(value,\"Approximate\")",
+    "description": "Create column Date Certainty at index 3 based on column Date Expression using expression grel:value.replace(value,\"Approximate\")",
     "engineConfig": {
       "facets": [
         {
@@ -1212,38 +1212,16 @@ Data is in 5 columns
       "mode": "row-based"
     },
     "newColumnName": "Date Certainty",
-    "columnInsertIndex": 4,
+    "columnInsertIndex": 3,
     "baseColumnName": "Date Expression",
     "expression": "grel:value.replace(value,\"Approximate\")",
     "onError": "set-to-blank"
   },
   {
     "op": "core/column-addition",
-    "description": "Create column Dates Type at index 7 based on column Date End using expression grel:\"Single\"",
+    "description": "Create column Dates Type at index 6 based on column Date End using expression grel:\"Single\"",
     "engineConfig": {
       "facets": [
-        {
-          "type": "list",
-          "name": "Date Expression",
-          "expression": "isBlank(value).toString()",
-          "columnName": "Date Expression",
-          "invert": false,
-          "selection": [
-            {
-              "v": {
-                "v": "false",
-                "l": "false"
-              }
-            }
-          ],
-          "selectNumber": false,
-          "selectDateTime": false,
-          "selectBoolean": false,
-          "omitBlank": false,
-          "selectBlank": false,
-          "omitError": false,
-          "selectError": false
-        },
         {
           "type": "list",
           "name": "Date End",
@@ -1265,12 +1243,34 @@ Data is in 5 columns
           "selectBlank": false,
           "omitError": false,
           "selectError": false
+        },
+        {
+          "type": "list",
+          "name": "Date Expression",
+          "expression": "isBlank(value).toString()",
+          "columnName": "Date Expression",
+          "invert": false,
+          "selection": [
+            {
+              "v": {
+                "v": "false",
+                "l": "false"
+              }
+            }
+          ],
+          "selectNumber": false,
+          "selectDateTime": false,
+          "selectBoolean": false,
+          "omitBlank": false,
+          "selectBlank": false,
+          "omitError": false,
+          "selectError": false
         }
       ],
       "mode": "row-based"
     },
     "newColumnName": "Dates Type",
-    "columnInsertIndex": 7,
+    "columnInsertIndex": 6,
     "baseColumnName": "Date End",
     "expression": "grel:\"Single\"",
     "onError": "set-to-blank"
@@ -1564,48 +1564,6 @@ Data is in 5 columns
     "baseColumnName": "Top Container [indicator]",
     "expression": "grel:value.replace(value,\"\")",
     "onError": "set-to-blank"
-  },
-  {
-    "op": "core/column-addition",
-    "description": "Create column Child type at index 21 based on column barcode using expression grel:\"folder\"",
-    "engineConfig": {
-      "facets": [
-        {
-          "type": "list",
-          "name": "Folder",
-          "expression": "isBlank(value).toString()",
-          "columnName": "Folder",
-          "invert": false,
-          "selection": [
-            {
-              "v": {
-                "v": "false",
-                "l": "false"
-              }
-            }
-          ],
-          "selectNumber": false,
-          "selectDateTime": false,
-          "selectBoolean": false,
-          "omitBlank": false,
-          "selectBlank": false,
-          "omitError": false,
-          "selectError": false
-        }
-      ],
-      "mode": "row-based"
-    },
-    "newColumnName": "Child type",
-    "columnInsertIndex": 21,
-    "baseColumnName": "barcode",
-    "expression": "grel:\"folder\"",
-    "onError": "set-to-blank"
-  },
-  {
-    "op": "core/column-rename",
-    "description": "Rename column Folder to Child indicator",
-    "oldColumnName": "Folder",
-    "newColumnName": "Child indicator"
   },
   {
     "op": "core/column-addition",
