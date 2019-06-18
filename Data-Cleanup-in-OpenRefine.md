@@ -448,7 +448,7 @@ Data is in column Date Expression
 
 ### Steps
 1. Edit Cells > Transform on column Date Expression with expression `value.replace(/-$/,"-?").replace("-present","-?")`
-2. Edit Cells > Transform on column Date Expression with expression `value.replace.replace("c.a.","approximately").replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec").replace("circa","approximately")`
+2. Edit Cells > Transform on column Date Expression with expression `value.replace("c.a.","approximately").replace("c.","approximately").replace("ca.","approximately").replace("Deapproximately","Dec").replace("circa","approximately")`
 3. Edit Cells > Transform on column Date Expression with expression `value.replace(".","")`
 4. Edit Columns > Add column based on column Date Expression with expression `value` (column name Temp Date Expression)
 5. Edit Cells > Transform on column Temp Date Expression with expression `value.replace(", undated","").replace("undated","").replace("approximately","").replace("Fall","").replace("Winter","").replace("Spring","").replace("Summer","")`
@@ -485,7 +485,7 @@ Data is in column Date Expression
   },
   {
     "op": "core/text-transform",
-    "description": "Text transform on cells in column Date Expression using expression grel:value.replace.replace(\"c.a.\",\"approximately\").replace(\"c.\",\"approximately\").replace(\"ca.\",\"approximately\").replace(\"Deapproximately\",\"Dec\").replace(\"circa\",\"approximately\")",
+    "description": "Text transform on cells in column Date Expression using expression grel:value.replace(\"c.a.\",\"approximately\").replace(\"c.\",\"approximately\").replace(\"ca.\",\"approximately\").replace(\"Deapproximately\",\"Dec\").replace(\"circa\",\"approximately\")",
     "engineConfig": {
       "facets": [],
       "mode": "row-based"
