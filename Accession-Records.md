@@ -22,7 +22,7 @@ Mandatory and Optional Sub-Records
 
 [Optional](#optional)
 - [External documents sub-record](#external-documents-sub-record)
-- [Event sub-record](#event-sub-record)
+- [Digital preservation Event sub-record](#event-sub-record)
 
 Not Used
 - [Rights statements sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Rights-statements-sub-record)
