@@ -1,4 +1,11 @@
-# Digital Preservation Events
+Event records are currently only used to record when a new accession is completed, or for digital preservation events.  
+
+# Accession events
+
+[See instructions for creating and Accession event record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Records#accession-event-sub-record)
+
+
+# Digital preservation events
 
 For digital accessions, the Digital Preservation Archivist will add an Event to the accession record to document the following processes:
 * migration of content from computer media
