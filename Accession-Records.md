@@ -143,7 +143,7 @@ Other events are optional but when an accession record has been checked for comp
 | Location | Enter the location of the external document. | S:/Special Collections/Rarebook/filename **OR** http://drive.google.com/filename | N |
 | Publish | Check this box if information about the external document(s) can be shared via the public user interface. |  |  |
 
-## Event sub-record
+## Event sub-record for digital preservation events
 
 Events can be added to document digital preservation events, e.g. when content is migrated from physical media; or a website is captured.  See also instructions for describing archived websites
 
