@@ -10,12 +10,12 @@ Compare electronic and paper description for all MRBC archival collections to Ar
 
 ## Workflow
 1. Open [spreadsheet](https://docs.google.com/spreadsheets/d/1YE1BfJuBV7PgETa4hhTFnWPTlnsbqBmkHx7tXyakpys/edit#gid=0)
-2. Choose a collection that has the word “Exists” (has ArchivesSpace resource record) or “Required” (needs ArchivesSpace resource record) in column G. If column G is blank, the collection is not part of the project.
-3. If column F is marked with an “X”, open file in S:\LIB\Special Collections\Rarebook\Finding Aids.  
-4. Pull paper file(s) for the collection from the binders in the reading room. 
+2. Choose a collection from your Trello card (note: collections with nothing listing in column G are not part of this project).
+3. If column F is marked with an “X," open file(s) in S:\LIB\Special Collections\Rarebook\Finding Aids.  
+4. If column E is marked with an "X," pull paper file(s) for the collection from the binders in the reading room. 
 5. Check the first box in the collection for a paper finding aid.
 6. Find matching resource record in ArchivesSpace.
-5. Compare Word finding aid and paper guides to ArchivesSpace resource record to determine if description is missing (we're looking for significant differences, so spot-check inventories and notes, don't compare them line-by-line)
+5. Compare Word finding aids and paper guides to ArchivesSpace resource record to determine if description is missing (we're looking for significant differences, so spot-check inventories and notes, don't compare them line-by-line)
 6. On [spreadsheet](https://docs.google.com/spreadsheets/d/1YE1BfJuBV7PgETa4hhTFnWPTlnsbqBmkHx7tXyakpys/edit#gid=0), note file names containing information not in ArchivesSpace (column I) and the nature of the difference (column K) and whether there is any description in the paper files not on ArchivesSpace _or_ shared drive (column J) and the nature of the difference (column L).  
 
 ## What can be ignored
