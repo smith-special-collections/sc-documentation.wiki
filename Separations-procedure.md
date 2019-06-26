@@ -62,9 +62,11 @@ All other separations must be approved by the steward using the following proces
   * Steward follows up with donor and notifies processing archivist of donor's decision
 * If material is to be discarded
   * Put any paper materials into the recycling bin.  Books should be pulled aside to donate to the League of Women Voters book sale, and should be put in row 195 D in the West St basement.  Any other discards can be placed in the metal recycling or trash.
+  * Moldy materials should be sealed in a plastic bag and placed in the trash.
   * Materials that contain sensitive financial, medical, or student information should be shredded.  Paper may be placed into the InfoShred bin in the West St workroom.  AV and digital media (or items such as credit cards) must be handled differently. First, call Infoshred to inform them about this material. The service person will then bring a form to be signed during regular pick-up and the material will be removed.
   * All non-sensitive AV materials and digital media should be sent to ITS for recycling.  Email 4its@smith.edu for more details.
 * If material is to be returned to the donor
   * [ADD PROCESS]
-* If material is to be transferred
-  * [ADD PROCESS]
+* If material is to be transferred to another collection
+  * Attach the accession record to the new collection in ArchivesSpace, create a new series, and describe the transferred material.  The series should have an Immediate Source of Acquisition note explaining the transfer.
+  * In the original collection, create an Appraisal Note explaining the transfer and a deaccession record noting the date, extent, reasoning, and disposition of the material. 
