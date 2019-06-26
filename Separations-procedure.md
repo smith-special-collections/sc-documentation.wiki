@@ -68,5 +68,5 @@ All other separations must be approved by the steward using the following proces
 * If material is to be returned to the donor
   * [ADD PROCESS]
 * If material is to be transferred to another collection
-  * Attach the accession record to the new collection in ArchivesSpace, create a new series, and describe the transferred material.  The series should have an Immediate Source of Acquisition note explaining the transfer.
+  * Link the accession record to the new collection's resource record in ArchivesSpace and describe the transferred material as appropriate.  The series should have an Immediate Source of Acquisition note explaining the transfer.
   * In the original collection, create an Appraisal Note explaining the transfer and a deaccession record noting the date, extent, reasoning, and disposition of the material. 
