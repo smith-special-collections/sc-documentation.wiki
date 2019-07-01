@@ -24,7 +24,7 @@
 ## How to collect and download climate data
 1.  Climate data should be collected and looked at at least three times a week.
 2.  To collect climate data, insert the USB drive into the USB port on the right side of the logger. An hourglass icon on the screen will flash on and off. Remove the flash drive when the hourglass disappears. A data file is now on the flash drive. 
-3.  Once data from all loggers in the building have been collected, insert the flash drive into your computer and go to [eclimatenotebook.com](www.eclimatenotebook.com) to download the data. A login is required (get one from Christie if you don’t have one already). 
+3.  Once data from all loggers in the building have been collected, insert the flash drive into your computer and go to [eclimatenotebook.com](https://eclimatenotebook.com/) to download the data. A login is required (get one from Christie if you don’t have one already). 
 4.  Once logged in, click the “Data Manager” tab. Hit the “Upload” button, and select the files on the USB drive from that day.
 5.  The screen will display a table- hit the “OK” button at the bottom of it- the table should then read “Upload of [location] successful!”
 6.  To view results, hit “GO to Graphs.” Make sure to set the time frame you are interested in- it will not automatically update. You can select any combination of data loggers on the left sidebar, and switch between temperature (T) and relative humidity (RH) readings on the top sidebar. 
