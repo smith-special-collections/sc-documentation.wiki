@@ -33,7 +33,7 @@
 * Our current T and RH standards can be found [here](https://docs.google.com/document/d/1Y6_MzGfetQm0iSnyq-9sOAI0N7v9Zj47L_aAzdJaIv4/edit).
 * The Analysis tab can also give you a helpful synthesis of the data- we particularly want Natural Aging and Mold Risk to be at GOOD or OKAY
 
-## Problem solving
+## Troubleshooting
 * Climate is bad
   * Put in a work order to facilities
 * Logger is broken
