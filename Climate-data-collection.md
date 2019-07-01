@@ -1,7 +1,7 @@
 # Climate Data Collection
 
 ## Where are the data loggers?
-* We use PEM2® Dataloggers put out by the Image Permanence Institute (IPI). There are 7 data loggers at Young Library and 5 at the West Street storage facility, at the following locations: 
+* We use PEM2® Dataloggers put out by the Image Permanence Institute (IPI). There are seven data loggers at Young Library and five at the West Street storage facility, at the following locations: 
 
 | Serial Number | Room | Shelf |
 | ------------- | ------------- | ------------- |
@@ -35,7 +35,7 @@
 
 ## Troubleshooting
 * Climate is bad
-  * Put in a work order to facilities
+  * Put in a work order to facilities (as of 7/2019, Nichole, Christie, and Sylvia can submit work orders)
 * Logger is broken
-  * If the logger screen goes blank, try replacing the batteries- the IPI website has [instructions](https://eclimatenotebook.com/pem2_nl.php) for how to do this, and how to [reset the timestamp](https://eclimatenotebook.com/pdfs/support_resetting_timestamp_pem2.pdf) afterwards.
-  * If there are other issues (logger goes blank again after battery replacement, screen displays an error code, etc. [contact IPI](https://eclimatenotebook.com/contact_nl.php).
+  * If the logger screen goes blank, try replacing the batteries- the IPI website has [instructions](https://eclimatenotebook.com/pem2_nl.php) for how to do this and how to [reset the timestamp](https://eclimatenotebook.com/pdfs/support_resetting_timestamp_pem2.pdf) afterwards.
+  * If there are other issues (logger goes blank again shortly after a battery replacement, screen displays an error code, etc. [contact IPI](https://eclimatenotebook.com/contact_nl.php).
