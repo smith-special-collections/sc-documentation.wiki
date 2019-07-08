@@ -110,3 +110,4 @@
   * [Description Survey (CA)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(CA))
   * [Student Barcoding Project](https://github.com/smith-special-collections/sc-documentation/wiki/Student-Barcoding-Project)
   * [Description Survey (MRBC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(MRBC))
+  * [SSC Accession Inventories Importing Project](https://github.com/smith-special-collections/sc-documentation/wiki/SSC-Accession-Inventories-Importing-Project)
