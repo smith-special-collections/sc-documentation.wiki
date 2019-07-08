@@ -14,4 +14,7 @@ Make legacy SSC accession inventories available to users
     * OpenRefine, copy-paste, or link out to PDF?
   * Excel inventories
     * OpenRefine or copy-paste?
+* Add inventory to ArchivesSpace
+  * If using Excel importer, barcodes must be added to document prior to import
+* Add container profiles and locations to ArchivesSpace
 
