@@ -5,7 +5,7 @@ Make legacy SSC accession inventories available to users
 
 ## Tasks Listing (in order)
 * Match accession inventories to boxes
-* Barcode boxes
+* Barcode boxes (can we renumber as part of this?)
 * Identify best approach to add to appropriate finding aid (factors include file format, description format, length, quality of description, and value of materials)
   * Paper inventories
     * Re-key or scan?
