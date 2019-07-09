@@ -66,7 +66,7 @@ How to connect to the Hampshire VPN:
 
 ![batch-zip-import-check-cmodel](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-check-cmodel.png)
 
-   b. For each available field, under each content model section, select the ways that you want to build each datastream. For example:
+   b. For each available field, under each content model section, select the following entries for each datastream:
 
 **Islandora Internet Archive Book Content Model**
 
@@ -79,43 +79,45 @@ How to connect to the Hampshire VPN:
 
 **Islandora Page Content Model** or **Islandora Newspaper Page Content Model** 
 
-| Datastream | Drop-down selection |
-| ------------- | ------------- |
-| DC | Select "default XSLT". |
-| OBJ | Select "obj_file". |
-| JP2 | Select "build using derivative from OBJ". |
-| TN | Select "build using derivative from OBJ".|
-| JPG | Select "build using derivative from OBJ". |
-| OCR |  Select "Do nothing"  This option doesn't work in multi-importer |
-| HOCR | Select "Do nothing"  This option doesn't work in multi-importer |
+| Datastream | Drop-down selection | Notes
+| ------------- | ------------- | ---------------- |
+| DC | Select "default XSLT". | |
+| OBJ | Select "obj_file". | |
+| JP2 | Select "build using derivative from OBJ". | |
+| TN | Select "build using derivative from OBJ". | |
+| JPG | Select "build using derivative from OBJ". | |
+| OCR |  Select "Do nothing" | This option doesn't work in multi-importer |
+| HOCR | Select "Do nothing" | This option doesn't work in multi-importer |
 
 ![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
 
  **Islandora Large Image Content Model**
 
-| Datastream | Drop-down selection |
-| ------------- | ------------- |
-| DC | Select "default XSLT". |
-| MODS | Select "Twig_Temp_2018_08_22". |
+| Datastream | Drop-down selection | Notes
+| ------------- | ------------- | ---------------- |
+| DC | Select "default XSLT". | |
+| MODS | Select "Twig_Temp_2018_08_22". | |
 | OBJ | Select "obj_file". |
-| JP |  Select "build using derivative from OBJ". |
-| TN |  Select "build using derivative from OBJ".|
-| JPG2 | Select "build using derivative from OBJ". |
+| JP |  Select "build using derivative from OBJ". | |
+| TN |  Select "build using derivative from OBJ". | |
+| JPG2 | Select "build using derivative from OBJ". | |
 
 **Islandora PDF Content Model**
 
-| Datastream | Drop-down selection 
-| ------------- | ------------- 
-| DC | Select "default XSLT". |
-| MODS | Select "Twig_Temp_2018_08_22". |
-| OBJ | Select "obj_file". |
-| PDFA | Select "obj_file" (??) |
-| FULL_TEXT | Select "build using derivative from OBJ".|
-| TN | Select "build using derivative from OBJ". |
-| PREVIEW | Select "build using derivative from OBJ"(??)|
+ **Islandora Large Image Content Model**
+
+| Datastream | Drop-down selection | Notes
+| ------------- | ------------- | ---------------- |
+| DC | Select "default XSLT". | |
+| MODS | Select "Twig_Temp_2018_08_22". | |
+| OBJ | Select "obj_file". | |
+| PDFA | Select "obj_file" (??) | {not sure - verify this} |
+| FULL_TEXT | Select "build using derivative from OBJ". | |
+| TN | Select "build using derivative from OBJ". | |
+| PREVIEW | Select "build using derivative from OBJ"(??)| |
 
 
-7. Once you have designated how to build each datastream, select the Object Properties Mapping tab. For each field, select the following:
+7. Once you have designated how to build each datastream, select the "Object Properties Mapping" tab. For each field, select the following:
 
 ![batch-zip-import-obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-ingest-csv-zip-pt8.png)
 
