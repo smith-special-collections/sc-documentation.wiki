@@ -48,11 +48,11 @@ How to connect to the Hampshire VPN:
 
 ![footer-menu](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
 
-3. Browse to find your metadata CSV file, select "Upload," then, once uploaded, select "Preprocess."
+3. Choose Data type: "Spreadshhet file to be uploaded" and click "Next."   Click "Choose file" and browse to find your metadata CSV file, then click "Upload." Once uploaded, select "Preprocess."
 
 ![batch-zip-import-metadata-ingest](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-metadata-ingest.png)
 
-4. Once the metadata has been preprocessed, you will be taken to a page to define the metadata template, datastream and object properties mappings.
+4. Once the metadata has been preprocessed, you will be taken to the "Import settings" page to define the metadata template, datastream and object properties mappings.
 
 ![batch-zip-import-mapping-tabs](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-mapping-tabs.png)
 
