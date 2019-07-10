@@ -9,9 +9,6 @@ When the donor of a collection conveys copyright to the college and they are **n
 For College Archives materials whose provenance is unknown, use the following statement:
 > Smith College retains copyright of materials created as part of its business operations; however, copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by Smith College, researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
 
-When an interviewer or interviewee retains copyright in an oral history interview, use the following abbreviated statement at the interview level:
->To the extent that she owns copyright, [interviewer/interviewee name] has retained copyright to her work in this oral history interview.
-
 When the donor of a collection explicitly retains copyright [for a period of time], use the following statement:
 > To the extent that she owns copyright, [donor] has retained copyright [until her death, until 2050, etc.] in her works donated to Smith College. [After [period of time], copyright in these works will transfer to Smith College.] Copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For those few instances beyond fair use, or which may regard materials in the collection not created by [donor], researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
 
@@ -26,3 +23,11 @@ When a donor has given her materials to the public domain, use the following sta
 
 When the copyright status of a collection is unknown, use the following statement:
 > Materials in this collection may be governed by copyright. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. Researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
+
+### Oral histories:
+
+When an interviewer and/or interviewee retains copyright in an oral history interview, use the following abbreviated statement at the interview level:
+>To the extent that they own copyright, [interviewer/interviewee name] have retained copyright to this oral history interview.
+
+When an interviewer and/or interviewee grants a Creative Commons license for an oral history interview, use the following abbreviated statement at the interview level:
+>To the extent that they own copyright, [interviewer/interviewee name] have licensed this oral history interview to be freely used, so long as the user attributes original authorship to them. This agreement is governed by a CC-BY (Creative Commons Attribution 4.0 International) license. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required.  Researchers do not need anything further from Smith College Special Collections to move forward with use.
