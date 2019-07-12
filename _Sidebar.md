@@ -6,7 +6,6 @@
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
   * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
-  * [Rights statement sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Rights-statements-sub-record)
   * [Roles and permissions](https://github.com/smith-special-collections/sc-documentation/wiki/Roles-and-permissions)
   * [Search](https://github.com/smith-special-collections/sc-documentation/wiki/Browse-and-Search)
   * [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
