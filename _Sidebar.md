@@ -6,10 +6,6 @@
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
   * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
-  * [Roles and permissions](https://github.com/smith-special-collections/sc-documentation/wiki/Roles-and-permissions)
-  * [Search](https://github.com/smith-special-collections/sc-documentation/wiki/Browse-and-Search)
-  * [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
-  * [Top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Top-Containers)
   * [Italicizing titles](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles)
 * Description Guidelines
   * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
