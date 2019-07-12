@@ -24,9 +24,7 @@
   * [Top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Top-Containers)
   * [Italicizing titles](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles)
 * Description Guidelines
-  * [Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
-   * [Component Unique Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier)
   * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Extents of less than one box](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-of-less-than-one-box)
@@ -46,6 +44,8 @@
     * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
   * [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status)
   * [Finding Aid Title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
+  * [Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
+    * [Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
   * [Retrospective Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Retrospective-accessions)
