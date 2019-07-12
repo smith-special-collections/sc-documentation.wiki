@@ -23,7 +23,7 @@
   * [Subject records](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
   * [Top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Top-Containers)
   * [Italicizing titles](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles)
-* [Description Content Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Content-Guidelines)
+* Description Guidelines
   * [Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
    * [Component Unique Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier)
