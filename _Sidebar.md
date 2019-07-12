@@ -1,5 +1,5 @@
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
-* [SCSC ArchivesSpace Manual](https://github.com/smith-special-collections/sc-documentation/wiki/SCSC-ArchivesSpace-manual)
+* SCSC ArchivesSpace Manual
   * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
   * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
   * [Dates sub-records](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
