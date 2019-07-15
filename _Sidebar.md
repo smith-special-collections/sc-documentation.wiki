@@ -11,7 +11,7 @@
   * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
-  * [Extents of less than one box](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-of-less-than-one-box)
+  * [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
   * Finding aid notes
     * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
     * [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)
