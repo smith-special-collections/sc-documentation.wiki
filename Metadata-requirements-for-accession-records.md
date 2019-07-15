@@ -35,3 +35,54 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Event | Digital Preservation Archivist |Mandatory if applicable |Record transfers, media reformatting and web captures |
 | **Classification** | **Collection Steward** | **Mandatory for CA, not used otherwise** | |
 | Payment | Accessioning Archivist | Mandatory if applicable |
+
+## Accession Event sub-record
+
+Other events are optional but when an accession record has been checked for completeness by the Accessioning Archivist an "Accession" event must be added.
+
+* Click Add Event in upper right corner of accession record
+
+* Select the Accession for the Event type
+
+* Fill in the Event record fields.  The table below shows fields specific for an Accession event.
+
+| Field | Description | Example |
+| ------------- | ------------- | ------------- |
+| Type | Select "Accession" | |
+|**Event Date/Time** | ||
+|Label|Select "Event" ||
+|Type|Select Single ||
+|Begin|Enter date as YYYY-MM-DD|2018-05-25 |
+|**Agent Links** | ||
+|Role|Leave "Implementer" selected ||
+|Agents|Browse for the name of staff who performed the event|Kathleen Banks Nutter|
+|**Record Links** |||
+|Role|Leave "Source" selected ||
+|Record|The linked accession record should already be listed here |Carole De Saram papers|
+
+## Event sub-record for digital preservation events
+
+Events can be added to document digital preservation events, e.g. when content is migrated from physical media; or a website is captured.  See also instructions for describing archived websites
+
+* Click Add Event in upper right corner of accession record
+
+* Select the Event type
+
+* Fill in the Event record fields.  
+
+| Field | Description | Example |
+| ------------- | ------------- | ------------- |
+| Type | Select "Media reformatting" (or "Capture" for a website) | |
+| Outcome | Select from list: Pass, Fail, etc. | Pass|
+| Outcome note|Enter general description of the event.  |Content successfully migrated from flash drive to storage server|
+|**Event Date/Time** | ||
+|Label|Select "Event" ||
+|Expression |Enter date expression as YYYY Month Day |2018 May 25|
+|Type|Select Single ||
+|Begin|Enter date as YYYY-MM-DD|2018-05-25 |
+|**Agent Links** | ||
+|Role|Select "Implementer" ||
+|Agents|Browse or create agent record for name of staff who performed the event|Jessup, Margy|
+|**Record Links** |||
+|Role|Select "Source" ||
+|Record|The linked accession record should already be listed here |Carole De Saram papers|
