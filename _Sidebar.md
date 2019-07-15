@@ -1,6 +1,5 @@
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
 * SCSC ArchivesSpace Manual
-  * [Accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records)
   * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
