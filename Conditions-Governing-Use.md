@@ -1,5 +1,11 @@
+## Overview
+Restrictions on access should be documented in the [Conditions Governing Access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).
+
+Restrictions on material due to technical requirements (playback equipment, etc.) should be documented in the [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements).
+
 Use the Label "Conditions Governing Reproduction and Use" when creating a Conditions Governing Use note in ArchivesSpace.
 
+## Language
 When the donor of a collection conveys copyright to the college and they are the creator, use the following statement:
 > To the extent that she owns copyright, [donor/creator] has assigned the copyright in her works to Smith College; however, copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by [donor/creator], researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
 
