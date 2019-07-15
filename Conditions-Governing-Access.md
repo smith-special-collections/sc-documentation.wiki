@@ -1,5 +1,11 @@
-All resources must have a Conditions Governing Access note. 
+# Overview
+All resources must have a Conditions Governing Access note. In addition, restricted material should have notes at the most appropriate level of description.
 
+Restrictions on material due to technical requirements (playback equipment, etc.) should be documented in the [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements).
+
+Copyright and other reproduction restrictions should be documented in the [Conditions Governing Use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use).
+
+# Language
 If there are no restriction on access to the collection, use the following text for the note:
 > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
 
