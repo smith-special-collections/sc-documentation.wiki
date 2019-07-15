@@ -4,7 +4,6 @@
   * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
   * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
   * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
-  * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
   * [Italicizing titles](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles)
 * Description Guidelines
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
