@@ -7,8 +7,6 @@
   * [Resource records](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records)
   * [Italicizing titles](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles)
 * Description Guidelines
-  * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
-  * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
   * [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
@@ -30,12 +28,15 @@
   * [Finding Aid Title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
   * [Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
     * [Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
-  * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
   * [Retrospective Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Retrospective-accessions)
   * [Shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
+  * Special Formats
+    * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
+    * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
+    * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
+    * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
   * [Undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
-  * [Archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 * Workflows & Minimum Record requirements
   * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
   * [Workflow for Accessioning MRBC Material](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material)
