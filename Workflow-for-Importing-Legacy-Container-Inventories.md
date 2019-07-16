@@ -1,4 +1,4 @@
-# Workflow for Importing Legacy Container Inventories
+# Workflow for Importing Legacy Container Inventories (specifics are somewhat dated)
 ## Preliminary Step
 Identify approach based on cost/benefit considerations
 * Approach 1: Do not import legacy inventory
