@@ -1,4 +1,4 @@
-# Extents of less than 1 box
+## Extents of less than 1 box
 
 Use the following process when creating an extent sub-record for an accession or collection of less than one box (in all other cases, use the extent calculator or follow instructions for special formats):
 
