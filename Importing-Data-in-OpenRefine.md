@@ -1,4 +1,4 @@
-# Importing Data (draft)
+# Importing Data
 
 ## Word Inventories with Tables
 Some Word inventories have data already in tables. This makes working with the data much easier.
@@ -8,6 +8,8 @@ Some Word inventories have data already in tables. This makes working with the d
 4. Click Next
 5. Give project appropriate name on top right
 6. Select Create Project
+
+Note: Depending on how data was entered, it may be useful to convert to Excel for preliminary cleanup prior to bringing into OpenRefine.
 
 ## Word Inventories without Tables
 Most SSC accession inventories were created in Word without tables. These require some preparation before we can import them into OpenRefine.
@@ -34,7 +36,7 @@ Word files contain a lot of extra encoding, so save it as plain text:
 4. Click Save
 5. Click OK
 
-Now that it's plain text, we want to try and make the formatting consistent.
+Now that it's plain text, we want to try and make the formatting consistent. 
 1. Open text file
 2. Click Edit > Replace
 3. In "Find what:" press the spacebar 6 times
