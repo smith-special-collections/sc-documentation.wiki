@@ -3,14 +3,14 @@
 Identify approach based on cost/benefit considerations
 * Approach 1: Do not import legacy inventory
   * If the information is inaccurate or significantly out of date, it may be better to start from scratch.
-* Approach 2: Upload Word or PDF inventory and link out from finding aid
+* Approach 2: Upload PDF inventory and link out from finding aid
   * This is the approach most amendable to large scale automation.
 * Approach 3: Re-key legacy inventory
   * For short inventories, especially those only on paper or in poorly formatted Word documents, this is usually the easiest approach.
 * Approach 4: Data cleanup and transformation
   * Large or well-formatted inventories require multiple tools.
 
-## Approach 2: Upload Word or PDF inventory
+## Approach 2: Upload PDF inventory
 [TO ADD]
 
 ## Approach 3: Re-key legacy inventory
