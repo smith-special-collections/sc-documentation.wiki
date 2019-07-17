@@ -1,7 +1,6 @@
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
 * SCSC ArchivesSpace Manual
   * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
-  * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
 * Description Guidelines
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
@@ -30,6 +29,7 @@
   * Special Formats
     * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
     * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
+    * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
     * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
   * [Undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
@@ -47,6 +47,14 @@
   * [Collecting Climate Data](https://github.com/smith-special-collections/sc-documentation/wiki/Climate-data-collection)
   * [Computer Media Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
   * [Deaccession Documentation](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
+  * Digital reproductions and born-digital access
+    * [Digital reproductions workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
+    * [Born-digital access workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Access-Workflow)
+    * [Digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart)
+  * [Importing Legacy Inventories Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)
+    * [OpenRefine: Importing Data into OpenRefine](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
+    * [OpenRefine: Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
+    * [OpenRefine: Cheat Sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
   * [Label Creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
@@ -71,17 +79,9 @@
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
   * [Transferring books from circulating](https://github.com/smith-special-collections/sc-documentation/wiki/Transferring-books-from-circulating-to-Special-Collecitons)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
-* Digital reproductions and born-digital access
-  * [Digital reproductions workflow: in-house](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
-  * [Born-digital access workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Access-Workflow)
-  * [Digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart)
 * A2C Project Processes
   * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
   * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
-  * [Workflow for Importing Legacy Inventories](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)
-    * [Importing Data into OpenRefine](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
-    * [Data Cleanup in OpenRefine](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
-    * [OpenRefine Cheat Sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
   * [Description Survey (SSC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(SSC))
     * [Addressing SSC Description Survey Results](https://github.com/smith-special-collections/sc-documentation/wiki/Addressing-Results-of-SSC-Description-Survey)
   * [Sophia Smith Collection Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Sophia-Smith-Collection-Legacy-Finding-Aid-Update-Checklist-(A2C-only))
