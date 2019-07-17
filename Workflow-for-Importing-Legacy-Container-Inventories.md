@@ -1,4 +1,4 @@
-# Workflow for Importing Legacy Container Inventories (specifics are somewhat dated)
+# Workflow for Importing Legacy Container Inventories
 ## Preliminary Step
 Identify approach based on cost/benefit considerations
 * Approach 1: Do not import legacy inventory
@@ -10,23 +10,20 @@ Identify approach based on cost/benefit considerations
 * Approach 4: Data cleanup and transformation
   * Large or well-formatted inventories require multiple tools.
 
-## Approach 3: Re-key Legacy Inventory
+## Approach 2: Upload Word or PDF inventory
+[TO ADD]
+
+## Approach 3: Re-key legacy inventory
 1. Retype or copy-paste data into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools) (for very short inventories, directly entering into ArchivesSpace may be even easier)
-2. Test import on ArchivesSpace test site
-3. Import into ArchivesSpace production site
+2. Import into ArchivesSpace
 3. (Re)publish finding aid
 
-## Approach 4: Data Cleanup and Transformation
-1. Scan paper inventory (if no electronic version exists) and use Adobe Acrobat Pro to run OCR
-2. Clean and parse data using OpenRefine (see [cheat sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet))
-3. Download as Excel spreadsheet
-4. Copy and add data as appropriate to template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
-5. Test import on ArchivesSpace test site
-6. Import into ArchivesSpace production site
-7. (Re)publish finding aid
-
-# Future Work
-* Automate initial OpenRefine steps for standard types of inventories
-* Complete import of MRBC finding aid used as test for OpenRefine
-* Investigate reconciliation services in OpenRefine
-* Investigate feasibility of large scale use of approaches 2 and 4.
+## Approach 4: Data cleanup and transformation
+1. Clean and parse data using OpenRefine
+    * [Importing Data into OpenRefine](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
+    * [Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
+    * [Cheat Sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
+2. Download as Excel spreadsheet
+3. Copy and add data as appropriate to template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
+4. Import into ArchivesSpace
+5. (Re)publish finding aid
