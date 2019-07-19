@@ -1,6 +1,4 @@
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
-* SCSC ArchivesSpace Manual
-  * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
 * Description Guidelines
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
@@ -24,7 +22,6 @@
   * [Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
     * [Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
-  * [Retrospective Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Retrospective-accessions)
   * [Shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
   * Special Formats
     * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
@@ -32,7 +29,6 @@
     * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
     * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
-  * [Undated materials](https://github.com/smith-special-collections/sc-documentation/wiki/Undated-materials)
 * Workflows & Minimum Record requirements
   * Accessioning
     * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
