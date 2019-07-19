@@ -3,7 +3,7 @@ Accession numbers (identifiers) are composed of up to four fields. The following
 
 | Field | Instructions | Example |
 | ------------- | ------------- | ------------- |
-| Identifier 1 | Enter the current year | 2019 |
+| Identifier 1 | Enter the current year (regardless of when the materials were actually received) | 2019 |
 | Identifier 2 | Enter "A" for CA, "M" for MRBC, or "S" for SSC | A |
 | Identifier 3 | Enter the next available four digit number (restarts at 0001 each year) | 0036 |
 | Identifier 4 | [USED ONLY FOR INDIVIDUAL MRBC BIBLIOGRAPHIC RECORDS](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-Requirements-for-Individual-MRBC-Bibliographic-Records) | |
