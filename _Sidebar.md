@@ -58,6 +58,7 @@
     * [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen)
   * [Resource Record Requirements (minimum and enhanced)](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records)
   * [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
+  * [Storing moldy tapes] (https://github.com/smith-special-collections/sc-documentation/wiki/Storing-Moldy-Tapes)
   * [Updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid)
   * [Uploading files to be linked from ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Uploading-files-to-be-linked-from-ArchivesSpace)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
