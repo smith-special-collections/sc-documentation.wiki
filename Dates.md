@@ -3,7 +3,12 @@ The Date Expression field should only be used when the normalized date fields (D
 
 Examples:
 * Spring 1950
+  * Date Expression: Spring 1950
+  * Date Begin: 1950
 * 1945-1947, 1982
+  * Date Expression: 1945-1947, 1982
+  * Date Begin: 1945
+  * Date End: 1982
 
 ## Undated Material
 When describing undated materials, always endeavor to assign an approximate date using contextual clues and educated guessing. An approximate date that turns out to be wrong is more useful than no date, both to us and to researchers.
