@@ -1,5 +1,7 @@
-## Extents of less than 1 box
+## File level extents
+Extents should only be added at the file level for special formats ([A/V](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials), [computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media), and [websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)) **only**.
 
+## Extents of less than 1 box
 Use the following process when creating an extent sub-record for an accession or collection of less than one box (in all other cases, use the extent calculator or follow instructions for special formats):
 
 * Give a nominal extent of 0.01 linear feet for each file folder and record the number of folders in the container summary
