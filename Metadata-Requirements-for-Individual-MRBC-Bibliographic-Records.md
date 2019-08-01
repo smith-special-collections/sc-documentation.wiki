@@ -30,7 +30,7 @@ This section is used to note the year of the item’s publication or creation.
 
 
 ## Agents sub-record
-Add an agents sub-record for the main entry person or organization (usually the author) of the work. Remember to include the appropriate relator term. Create an [agents sub-record](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records) for persons or organizations not present in ArchivesSpace. 
+Add an agents sub-record for the main entry person or organization (usually the author) of the work. Remember to include the appropriate relator term. Create an agents sub-record for persons or organizations not present in ArchivesSpace. Do not publish agent records.
 
 
 ## Related accessions sub-record
