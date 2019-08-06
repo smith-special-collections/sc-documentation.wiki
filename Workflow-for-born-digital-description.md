@@ -10,11 +10,9 @@
 
 * Open the Resource record in ArchivesSpace and review the general collection description. 
 
-* Note the location and format of the original media in the spreadsheet and locate the media in the container list.  If no media is listed, add it to the list under the appropriate accession or series. 
+* Update the collection (resource)-level description as appropriate, to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines). 
 
-* Update the collection (resource)-level description as appropriate, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), to reflect the digital materials. 
-
-* Locate the physical media in the container list and add description of the digital content. If the physical media is not listed, describe both the digital content and media as outlined in the instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
+* Locate the physical media in the container list and add the file or item-level description of the digital content. If the physical media is not listed, describe both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
 
 * Add a digital object record for the preservation files, as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). Add a file version for access copies, if any.
 
