@@ -12,16 +12,13 @@
 
 * Update the collection (resource)-level description as appropriate, to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines). 
 
-* Locate the physical media in the container list and add the file or item-level description of the digital content. If the physical media is not listed, describe both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
+* Locate the physical media in the container list and add the description of the digital content th the archival object(s). If the physical media is not listed, describe both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
 
-* Add a digital object record for the preservation files, as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). Add a file version for access copies, if any.
+* Add digital object record(s) to the archival object(s), as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). 
 
-* If collection includes restrictions on access, or there are any questions about providing access to the digital content, flag the content for Digital Preservation Archivist (DPA) to do further assessment and go on to the next collection (see [When collections should be flagged](#when-collections-should-be-flagged) below). If there are no restrictions on the digital content proceed to step 9
+* If collection includes restrictions on access, or there are any questions about providing access to the digital content due to format of materials, add a note to the Master Spreadsheet describing the issue and "flag" the collection by adding a comment addressed to the Digital Preservation Archivist (Margy Jessup) to do further assessment (see [When collections should be flagged](#when-collections-should-be-flagged) below). If there are no restrictions or access issues proceed to step 9.
 
-    * add a note to the Master Spreadsheet describing the issue
-    * inform DPA via comment in the spreadsheet _{or in Trello board?}_. 
-
-* Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)).
+* (optional) Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)).
 
 * Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
 
