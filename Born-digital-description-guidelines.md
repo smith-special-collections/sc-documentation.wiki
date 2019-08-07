@@ -76,7 +76,7 @@ Examples:
 
 * (at the digital object level): This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.
 
-* (if applicable, at DO level): Note that Special Collections may not be able to provide required software or system specifications for all file formats.
+* (if applicable, at DO level):  Please note that Special Collections may not be able to provide access to some content due to lack of the required software to read the files.
 
 ### Field: [Processing information](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
 
