@@ -24,7 +24,7 @@ This is the preferred method for ingest. It allows for a much larger set of digi
 2. Prepare files to upload. The files must be unnested (i.e. no subfolders or zipped files).
 
 3. Open FTP client and connect to server  
-    * DEV: [https://compass-dev.fivecolleges.edu](https://compass-dev.fivecolleges.edu/)
+    * STAGE: [https://compass-stage.fivecolleges.edu](https://compass-stage.fivecolleges.edu/)
     * PROD: [https://compass.fivecolleges.edu](https://compass.fivecolleges.edu) 
 
 Note: If you have an account but are working from a computer that has _not_ been registered, then you need to first connect to the Hampshire VPN before you can access the FTP server. And since you cannot be connected to the Hampshire VPN and Smith storage servers at the same time, you will have to copy the files to a local directory or portable hard drive before uploading.
@@ -36,13 +36,13 @@ How to connect to the Hampshire VPN:
 * Login with your username and password
 * You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
 
-4. Once connected to the FTP server, navigate to /mnt/ingest/smith (same pathway in DEV and PROD) *
+4. Once connected to the FTP server, navigate to /mnt/ingest/smith (same pathway in DEV, STAGE, and PROD) *
 
 5. Drag the files from their local location to the smith folder. Smith's staging folder is **/mnt/ingest/smith** Files structure must be flat, with no subfolders. 
 
 ## Complete batch ingest in Compass:
 
-1. Once you have uploaded your files to the FTP server, or prepared your zip folder for upload, login to Compass [DEV](https://compass-dev.fivecolleges.edu/browse-collections) or [PROD](https://compass.fivecolleges.edu)
+1. Once you have uploaded your files to the FTP server, or prepared your zip folder for upload, login to Compass [STAGE](https://compass-stage.fivecolleges.edu/browse-collections) or [PROD](https://compass.fivecolleges.edu)
 
 2. Scroll to the footer menu, and select "Multi Import Objects."
 
@@ -164,7 +164,7 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 15. See [Quality Control](#quality-control) steps below.
 
-16. After ingest is complete and QC is done, delete the files from the FTP server location on DEV or PROD.
+16. After ingest is complete and QC is done, delete the files from the FTP server location on STAGE or PROD.
 
 # One-off ingest
 This approach should be used when ingesting one or a small number of objects into Compass. This approach utilizes the metadata forms that are available in Compass. The forms available are out-of-the-box and have not yet been customized to Compass and the partner institutions. Guidelines for creating and working with XML forms may be found here: https://github.com/Islandora/islandora/wiki/Creating-and-Working-With-XML-Forms. Creation of new forms and updates to existing forms must be done in conversation with the Compass Metadata Committee.
