@@ -1,7 +1,7 @@
 Labels are created for boxes containing archival and rare book materials.
 
 For archival/manuscript boxes, labels should contain just enough information to uniquely identify the container in a human-readable way. Specifically, box labels in collections should contain:
-* Collection number (including the repository designator (CA, MRBC, or SSC)
+* Collection number, including the repository designator (CA, MRBC, or SSC)
 * Collection Name
 * Box Number
 * Series or accession number _if_ box numbers repeat in the collection (for example, there is a series 1 box 1 and a series 2 box 1, or if there are multiple "unprocessed" accessions that each restart numbering)
