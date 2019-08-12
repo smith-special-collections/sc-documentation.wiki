@@ -36,5 +36,5 @@ If you did not input your data in Part 1, then open the appropriate Excel spread
       * Adjust “Layout Options” 
           * For Document and Half-Document box labels: Side margin -- 0.5” ; Top margin -- 0.25” ; Vertical gap -- 0.5”
           * For Oversize labels: Side margin -- 0.25” ; Top margin -- 0.5” ; Vertical gap -- 0.5”  
-9. Print the document onto archival friendly labels. 
+9. Print the document onto archival friendly labels. Take the paper out of the printer, load labels into the bypass tray, go to the job status page on the printer menu, select the print job, and select other paper source (i.e. tell the printer to print on the labels instead of on regular paper).
 10. Once you are finished, go back to the Excel spreadsheet in step 1 and delete the information _only you_ entered. (Be kind, rewind!)
