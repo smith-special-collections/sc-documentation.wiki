@@ -7,8 +7,8 @@ At the time of publishing, top-level resource records (usually collection record
   * Language
   * Publish?
   * Restrictions Apply?
-* [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
-* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
+* [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
+* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
 * Finding Aid Data
   * [Finding aid title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
   * EADID (use [Asteria Number](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers))
