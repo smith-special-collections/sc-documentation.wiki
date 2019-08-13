@@ -58,4 +58,4 @@ At the series level, the **minimum** elements required are:
 At the most appropriate level of description
 * [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)
 
-After the finding aid is [published](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid), change the [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status) as appropriate.
+After the finding aid is published, change the [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status) as appropriate.
