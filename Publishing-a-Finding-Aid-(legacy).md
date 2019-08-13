@@ -1,3 +1,5 @@
+# DISCONTINUED
+
 Our unit goal is to implement the [ArchivesSpace Public User Interface](http://public.archivesspace.org/) in early 2020. Until then, we will continue to publish finding aids on [Asteria](https://asteria.fivecolleges.edu/). We may be able to [automate this process](https://github.com/hudmol/archivesspace_export_service) to some extent in the near future, but for the moment it is a manual process consisting of the following steps:
 
 1. EAD exported from ArchivesSpace
