@@ -1,3 +1,5 @@
+# DO NOT USE
+
 Assessment records should be used to note the presence of materials needing preservation reformatting or having other preservation issues.
 
 Assessment records should not be used for any other purpose at this time (see also Collection Management sub-records).
