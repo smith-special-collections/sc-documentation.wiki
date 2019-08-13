@@ -49,7 +49,7 @@ An **enhanced resource record** in the Smith Special Collections will also conta
 At the series level, the **minimum** elements required are:
 * Title
 * [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier)
-* [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
+* [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
 * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
 * [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) (if needed to provide context particular to the series)
