@@ -1,6 +1,6 @@
 At the time of publishing, top-level resource records (usually collection records) must have the following minimum data elements. This is a **minimum resource record** for the Smith Special Collections.
 
-* [Basic Information](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#basic-information-sub-record)
+* Basic Information
   * Title
   * Identifier
   * Level of Description
