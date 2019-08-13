@@ -54,7 +54,6 @@
   * [Label Creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
-    * [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen)
   * [Resource Record Requirements (minimum and enhanced)](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records)
   * [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
   * [Storing moldy tapes](https://github.com/smith-special-collections/sc-documentation/wiki/Storing-Moldy-Tapes)
