@@ -1,4 +1,4 @@
-ArchivesSpace is our system of record for information about accessions of materials in Special Collections. See the [guidance on creating ArchivesSpace accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) for specific instructions for creating content for each of these fields.
+ArchivesSpace is our system of record for information about accessions of materials in Special Collections.
 
 The following charts shows which fields in an accession record must be filled in before an accession is considered complete, depending on whether it is an accession consisting of a rare book purchase, or an accession consisting of archival or manuscript materials. 
 
