@@ -1,6 +1,6 @@
 Each MRBC donation, purchase, or transfer receives an accession lot level accession record. Once this record is created, then additional accession records are created (or spawned from the accession lot level accession record) for each book or codex. 
  
-The following instructions are intended for individual book or codex records after an [accession lot level record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Records) is produced. If a single item is acquired, then only an accession lot level record is created and data relevant to individual records is included (i.e. title of the item, author, etc.).  
+The following instructions are intended for individual book or codex records after an [accession lot level record](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material) is produced. If a single item is acquired, then only an accession lot level record is created and data relevant to individual records is included (i.e. title of the item, author, etc.).  
 
 All individual bibliographic records require the following information. Some of this information can be spawned from the accession lot level record previously created. 
 
