@@ -8,7 +8,7 @@ The same rules about collection- and series-level descriptions that apply to oth
 > Several of the oral histories in this series have restrictions on access to the full interview. Please see the notes attached to an individual interview for information about restrictions that apply to it.
 * The scope and contents note should include information about what topics are covered in the interview. If this is not provided by the interviewer, it may be gleaned by looking at the background file for the interviewer's planned questions.
 
-Descriptive elements for oral histories like [biographical notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) and [agent records](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-records) should be attached at the highest level for which they apply to the entire unit. 
+Descriptive elements for oral histories like [biographical notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) and agent records should be attached at the highest level for which they apply to the entire unit. 
 
 **Examples**
 
