@@ -33,13 +33,13 @@ At the time of publishing, top-level resource records (usually collection record
   * [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if AV materials or electronic records are present
   * [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
   * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
-  * [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#note-types) if known
+  * [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure) if known
 * Classifications for College Archives only
 
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
 * Accruals note if applicable
 * [Arrangement note](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
-* [Custodial history note](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#note-types)
+* Custodial history note
 * [Related materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
 * A customized [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
 * Multiple [biographical or historical notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes), for example, an organizational history and a biography of a founder
