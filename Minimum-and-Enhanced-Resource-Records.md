@@ -16,8 +16,8 @@ At the time of publishing, top-level resource records (usually collection record
   * Author
   * Language (should always be English)
   * Sponsor if applicable
-* [Agent links](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records) for: creator, source (if known), subject of materials
-* [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subject-records)
+* Agent links for: creator, source (if known), subject of materials
+* Subjects
   * At least one pre-existing controlled access term (subject heading).  Not required for College Archives, which use classifications.  
   * Appropriate genre/form terms if AV materials or electronic records are present
 * Notes
@@ -48,7 +48,7 @@ An **enhanced resource record** in the Smith Special Collections will also conta
 
 At the series level, the **minimum** elements required are:
 * Title
-* [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Component-unique-identifier)
+* [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifier)
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
 * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
