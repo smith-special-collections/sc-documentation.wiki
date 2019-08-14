@@ -34,7 +34,7 @@ At the time of publishing, top-level resource records (usually collection record
   * [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
   * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
   * [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#note-types) if known
-* [Classifications](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records#classifications-sub-record) for College Archives only
+* Classifications for College Archives only
 
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
 * Accruals note if applicable
