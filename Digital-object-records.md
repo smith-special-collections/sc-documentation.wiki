@@ -26,7 +26,7 @@ In some cases more detailed description may be required and digital objects will
 # Container instance sub-record: Mandatory
 | Field | Description | Example | PUI* |
 | ------------- | ------------- | ------------- | ------------- |
-| Digital Object | Enter the digital object associated with the accession, resource, or archival object record. If the digital object record already exists in ArchivesSpace, type the digital object title into the box and the field will autocomplete or choose to Browse to select a digital object record using the browse function. If the digital object record doesn’t exist, follow instructions for creating a digital object record in the section on [digital object record creation and management](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-Object-Record-Creation-and-Management) and the section below for how to enter data appropriately into a digital object record. |  | Y |
+| Digital Object | Enter the digital object associated with the accession, resource, or archival object record. If the digital object record already exists in ArchivesSpace, type the digital object title into the box and the field will autocomplete or choose to Browse to select a digital object record using the browse function. If the digital object record doesn’t exist, follow instructions for creating a digital object record in the section on digital object record creation and management and the section below for how to enter data appropriately into a digital object record. |  | Y |
 
 # Digital object record: Mandatory
 
