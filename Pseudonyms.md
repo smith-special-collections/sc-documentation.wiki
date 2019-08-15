@@ -16,7 +16,7 @@ There are a few circumstances under which we should record a pseudonym. This pag
  *  Only one Agent record should be created, for the pseudonym. Add “(pseudonym)” after the name in the Agent record.  Example, “Star (pseudonym)”
  *  Add a statement to the Conditions Governing Access note explaining that the person has requested that their real name not be made public.
  *  Any transcripts and recordings must be redacted or edited as necessary to reflect the use of the pseudonym, as needed.
- *  Digital file names should not include the real name, even if unpublished or restricted.
+ *  The real name should not be used in digital filenames or folder names, even if the files are unpublished or restricted.
  *  No online documentation, including file lists and log files should include the real name.
  *  Documentation linking the real name to the pseudonym should be kept in the donor file, offline.
 
