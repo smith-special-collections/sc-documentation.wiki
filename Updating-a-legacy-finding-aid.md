@@ -7,12 +7,12 @@ A non-exhaustive list of the collection level fields that are likely to require 
   * Make sure the "Publish?" box is checked
   * Make sure the "Restrictions Apply?" box is checked if there are special restrictions on the collection
   * Any text in the Repository Processing Note probably belongs in a different place
-* [Dates of creation](https://github.com/smith-special-collections/sc-documentation/wiki/Dates-sub-records)
-* [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record)
+* [Dates of creation](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
+* [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
 * Finding Aid Data
   * [Finding aid title and subtitle](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
 * [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
-* [Agent Links](https://github.com/smith-special-collections/sc-documentation/wiki/Agent-link-sub-records)
+* Agent Links
   * Make sure at least one creator and (if known) one source is present
 * Notes
   * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
@@ -29,7 +29,7 @@ A non-exhaustive list of the collection level fields that are likely to require 
   * Add an [Other Finding Aids](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) note if there is an older container list that is not yet added to ArchivesSpace
   * [Preferred Citation](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
   * [Scope and Contents](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) should be updated to reflect new materials, but an existing note does not need to be entirely rewritten to meet current standards
-* [Classifications](https://github.com/smith-special-collections/sc-documentation/wiki/Classification-Records) (College Archives only)
+* Classifications (College Archives only)
   * Make sure at least one classification is linked
 * Some collections imported with double-listed series, one set with the inventory and one set with the series level notes.  If this is the case, consolidate all the data into one set and delete the other.
 * Some collections also imported with series titles listed twice (see image below). Correct this by deleting the second title.
