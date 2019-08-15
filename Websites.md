@@ -2,7 +2,7 @@
 
 Smith Libraries subscribe to [Archive-It](https://www.archive-it.org), a web archiving service administered by the Internet Archive that allows organizations to capture, manage, and provide access to archived web content (For more information see the [Smith Web Archiving Policy](https://docs.google.com/document/d/1_Zpytsy9_bavq2PPaNLZs46ufij3xalMF6RcC35OTEg/edit?usp=sharing)). Although users can access the Smith Web Archive directly in [Archive-It](https://www.archive-it.org/organizations/1008), Special Collections will provide primary access to users through collection finding aids, according to the following guidelines.
 
-For new accessions, follow the general guidelines for [creating an Accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-records) in ArchivesSpace.  
+For new accessions, follow the general guidelines for [creating an Accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives) in ArchivesSpace.  
 
 Enter the following information in these fields, for both the accession and resource records: 
 
