@@ -36,7 +36,7 @@ Enter the following information in these fields, for both the accession and reso
 
 ### Event record (Accessions only)
 
-Add an Event record to the accession record for the archived website: see [instructions for creating Events](https://github.com/smith-special-collections/sc-documentation/wiki/Events-records)
+Add an Event record to the accession record for the archived website: see [instructions for creating Events](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
  
 
 [Example accession record for archived website](https://archivesspace.smith.edu/accessions/5056)
