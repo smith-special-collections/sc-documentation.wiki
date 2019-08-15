@@ -37,7 +37,7 @@
     * [Metadata Requirements for Individual MRBC Bibliographic Records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-Requirements-for-Individual-MRBC-Bibliographic-Records)
     * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
   * ArchivesSpace Tips and Tricks
-    * [Italicizing titles](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles)
+    * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
     * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
   * [Bulk Changes Testing Workflow for ArchivesSpace API Projects](https://github.com/smith-special-collections/sc-documentation/wiki/Bulk-Changes-Testing-Workflow-for-ArchivesSpace-API-Projects)
   * [Collecting Climate Data](https://github.com/smith-special-collections/sc-documentation/wiki/Climate-data-collection)
