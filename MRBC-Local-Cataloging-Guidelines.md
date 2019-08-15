@@ -15,6 +15,7 @@ Provenance of all materials, whether donated, purchased, or transferred, is note
 | 541 | ǂc [Type of acquisition] ; ǂa [Name], class of [year] OR [name of fund], ǂd [year accessioned]. ǂ5 MNS | Mandatory  | For the type of acquisition, use one of these terms: Gift, Purchase, or Transfer. |
 | 500 | ǂa SC/MRBC: [note]. ǂ5 MNS | Optional |   |
 | 690 | ǂa Women [contribution type] | Mandatory | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, and binders. |
+| 710 2# |  ǂa [Name of Named Book Collection]. ǂ5 MNS | Mandatory when applicable | When donors stipulate as part of their donation that their book collection must be called something specific, this field is used for the collection name as a means of collocating the titles in their donation. |
 | 949 | ǂc SNNR ǂa [accession record number] | Mandatory  |   |
 | 928 | ǂa AUTHORITY | Mandatory  |   |
 
@@ -40,3 +41,34 @@ These size and location names must be followed:
 
 Occasionally, there will be books too fragile to stand upright that may be under 45 cm in height. If this is the case, mark them as “Flat” and shelve accordingly.
 
+## Named Book Collections
+
+As of August 2019 there are 17 distinct named book collections in the MRBC. These include:
+* Beatrice Oenslager Chace Collection of Ernest Hemingway
+* Beatrice Oenslager Chace Collection of Willa Cather
+* Beatrice Oenslager Chace Collection of William Faulkner
+* Charles E. Skaggs Collection
+* Constance Morrow Morgan Collection of Sir Kenelm Digby Books and Manuscripts
+* Elizabeth Power Richardson Bloomsbury Iconography Collection
+* Frances Hooper Collection of Virginia Woolf Books and Manuscripts
+* Frank H. Ellis Collection
+* George Salter Collection
+* Gundersheimer Collection of Italian Travel
+* Isabel Bruce Baldwin Nichols deKay Collection of J. Ross Browne
+* Leonore Lane Paneyko Collection of Vladimir Nabokov
+* Mortimer Frankenstein Collection
+* Myrtle and Harvey Finison Collection
+* Professor Stone Class Selections
+* Susan Silliman Pearson Collection
+* Willard A. Baldwin Collection of George Bernard Shaw
+
+For details on the Summer 2019 Named Book Collections Project see the [detailed documentation](https://docs.google.com/document/d/19KEp3W5naxVAIloC68W4bVtLMk_J8k0KzcNVplacWgc).
+
+### Professor Stone Class Selections
+
+Books selected by students in Professor Andrea Stone's class must contain the following specific fields:
+
+| MARC field | Entry |
+|---|---|
+| 500 | ǂa SC/MRBC: This item was selected by Smith College students in a course taught by Professor Andrea Stone. ǂ5 MNS |
+| 710 2# |  ǂa Professor Stone Class Selections. ǂ5 MNS |
