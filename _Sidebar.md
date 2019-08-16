@@ -92,4 +92,5 @@
   * [Student Barcoding Project](https://github.com/smith-special-collections/sc-documentation/wiki/Student-Barcoding-Project)
   * [Description Survey (MRBC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(MRBC))
   * [SSC Accession Inventories Importing Project](https://github.com/smith-special-collections/sc-documentation/wiki/SSC-Accession-Inventories-Importing-Project)
+  * [Student Dyke TV Transcription Project](https://github.com/smith-special-collections/sc-documentation/wiki/Dyke-TV-Show-Logs-Transcription-Project)
 * [Discontinued or never implemented (for reference only)](https://github.com/smith-special-collections/sc-documentation/wiki/Legacy-List)
