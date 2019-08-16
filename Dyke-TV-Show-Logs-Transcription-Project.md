@@ -1,4 +1,4 @@
-These are intended as instructions for the student workers working on transcribing Dyke TV's pdf show logs into the ArchivesSpace finding aid.  
+These are intended as instructions for the student workers working on transcribing Dyke TV's pdf show logs into the ArchivesSpace finding aid.  The Show Logs can be found [here](https://drive.google.com/file/d/1uJ6OxwWTOWV8ZpX_LwvHKN1K99B1Ywap/view)if you are conected to the Special Collections Google Drive.
 * The show number in the logs should match the finding aid, so the first thing to do is to locate the right show.   If there is no episode already in ASpace, this means that we never received that episode tape from the donor, so it doesn’t need description.
 * Add the date from the show log.  If there are multiple dates, go with the earliest air date.  Write this date in [a date note](https://github.com/smith-special-collections/sc-documentation/wiki/Dates).
 * Open scope and content note and set to publish.  The text in the scope not should be “Full episode # of Dyke TV; a total time of # minutes.”  
