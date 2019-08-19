@@ -16,7 +16,6 @@ Identify approach based on cost/benefit considerations
 ## Approach 3: Re-key legacy inventory
 1. Retype or copy-paste data into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools) (for very short inventories, directly entering into ArchivesSpace may be even easier)
 2. Import into ArchivesSpace
-3. (Re)publish finding aid
 
 ## Approach 4: Data cleanup and transformation
 1. Clean and parse data using OpenRefine
@@ -24,6 +23,6 @@ Identify approach based on cost/benefit considerations
     * [Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
     * [Cheat Sheet](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
 2. Download as Excel spreadsheet
-3. Copy and add data as appropriate to template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
-4. Import into ArchivesSpace
-5. (Re)publish finding aid
+3. Copy and paste (make sure to paste values only) into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
+4. If appropriate, add additional data.
+5. Import into ArchivesSpace
