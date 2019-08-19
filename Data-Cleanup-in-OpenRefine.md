@@ -1,5 +1,11 @@
 # Data Cleanup Scripts
 
+## Overview
+Below you will find various scripts that allow automating many steps in cleaning up legacy container inventories in OpenRefine.  The description of each script is in three parts:
+1. _Requirements_: Your data must meet these requirements (usually a set of columns with specific names) in order for the script to run properly.  If you have other columns in the OpenRefine project they will not be altered by the script and, except where noted, they will not cause problems with the script.
+2. _Steps_: This shows the steps that the script carries out.  **Do not actually follow these steps!**  That's what the script is for.
+3. _JSON_: This is the script that should be pasted into the box created when you click "Apply..." in OpenRefine under Undo/Redo.
+
 ## Contents
 * [Moving titles out of box column](#moving-titles-out-of-box-column)
 * [Flattening file levels in SSC accession inventories](#flattening-file-levels-in-ssc-accession-inventories)
@@ -1164,7 +1170,7 @@ Note: Currently only changes dates in following formats
 
 ## Add additional columns for Excel importer (box inventory)
 ### Requirements
-Data is in 5 columns
+Data is in **exactly** 5 columns
 1. Box
 2. Title
 3. Date Expression
@@ -1618,7 +1624,7 @@ Data is in 5 columns
 
 ## Add additional columns for Excel importer (box/folder inventory) [Probably could be combined with above]
 ### Requirements
-Data is in 6 columns
+Data is in **exactly** 6 columns
 1. Box
 2. Folder
 3. Title
