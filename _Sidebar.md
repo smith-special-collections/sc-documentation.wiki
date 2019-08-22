@@ -50,7 +50,7 @@
   * [Importing Legacy Inventories Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)
     * [OpenRefine: Importing Data](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
     * [OpenRefine: Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
-    * [OpenRefine: Other Helpful Functions](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
+    * [OpenRefine: Other Helpful Resources and Functions](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
   * [Label Creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
