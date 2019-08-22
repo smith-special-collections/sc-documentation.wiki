@@ -1,4 +1,4 @@
-Collections containing AV materials or computer media that have not been transferred to digital use copies should have the following note attached:
+Collections containing AV materials that have not been transferred to digital use copies should have the following note attached:
 > As a preservation measure, researchers must use digital copies of audiovisual materials in this collection. Please consult with Special Collections staff to request the creation of and access to digital copies.
 
 Collections containing AV materials that *have* been transferred to digital use copies should have the following note attached:
