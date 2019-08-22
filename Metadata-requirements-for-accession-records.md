@@ -72,7 +72,7 @@ Events can be added to document digital preservation events, e.g. when content i
 
 | Field | Description | Example |
 | ------------- | ------------- | ------------- |
-| Type | Select "Media reformatting" (or "Capture" for a website) | |
+| Type | Select "Media_reformatted" (or "Capture" for a website) | |
 | Outcome | Select from list: Pass, Fail, etc. | Pass|
 | Outcome note|Enter general description of the event.  |Content successfully migrated from flash drive to storage server|
 |**Event Date/Time** | ||
