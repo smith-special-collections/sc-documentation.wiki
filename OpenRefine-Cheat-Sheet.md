@@ -1,3 +1,8 @@
+# Other Helpful Resources for OpenRefine
+* [Regular Expressions Tutorial](https://medium.com/factory-mind/regex-tutorial-a-simple-cheatsheet-by-examples-649dc1c3f285)
+* [RegExr](https://regexr.com/) is an interactive reference and testing tool for regular expressions
+* [Basic tips](https://docs.google.com/document/d/1QOmff2Y1gVxNd8ae6WnG5KaCSwau-gc74UTFsj3-BNA/edit#heading=h.rmetpjfd3nmd) put together by Michelle to introduce staff to OpenRefine in December 2018 
+
 # OpenRefine Functions not included in JSON Scripts
 
 ## Dates
