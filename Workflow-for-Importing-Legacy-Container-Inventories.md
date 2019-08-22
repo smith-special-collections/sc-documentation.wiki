@@ -20,7 +20,7 @@ Identify approach based on cost/benefit considerations
 1. Clean and parse data using OpenRefine
     * [Importing Data into OpenRefine](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
     * [Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
-    * [Other Helpful Functions](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
+    * [Other Helpful Resources and Functions](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
 2. Download as Excel spreadsheet
 3. Copy and paste (make sure to paste values only) into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
 4. If appropriate, add additional data.
