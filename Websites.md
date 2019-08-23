@@ -41,7 +41,7 @@ Add an Event record to the accession record for the archived website: see [instr
 
 [Sample accession record for archived website](https://archivesspace.smith.edu/accessions/5056)
 
-[Sample resource record with archived website](https://archivesspace.smith.edu/resources/1222/edit#tree::resource_1222)
+[Sample resource record with archived website](https://findingaids.smith.edu/repositories/2/resources/968)
 
 
 [For more information see  [Descriptive Metadata for Web Archiving](https://www.oclc.org/content/dam/research/publications/2018/oclcresearch-wam-recommendations.pdf) (OCLC report, 2018)]
