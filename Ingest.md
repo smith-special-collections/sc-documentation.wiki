@@ -119,8 +119,6 @@ How to connect to the Hampshire VPN:
 
 7. Once you have designated how to build each datastream, select the "Object Properties Mapping" tab. For each field, select the following:
 
-![batch-zip-import-obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-ingest-csv-zip-pt8.png)
-
 | Field | Description |Source field mapping |
 | ------------- | ------------- | ------------- |
 | Object PID | In this field, specify which field from the metadata CSV is to be used as the object PID. | Select "parent". And check the box to let Islandora build a PID for you. |
