@@ -46,11 +46,7 @@ How to connect to the Hampshire VPN:
 
 2. Scroll to the footer menu, and select "Multi Import Objects."
 
-![footer-menu](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
-
-3. Choose Data type: "Spreadshhet file to be uploaded" and click "Next."   Click "Choose file" and browse to find your metadata CSV file, then click "Upload." Once uploaded, select "Preprocess."
-
-![batch-zip-import-metadata-ingest](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-metadata-ingest.png)
+3. Choose Data type: "Spreadsheet file to be uploaded" and click "Next."   Click "Choose file" and browse to find your metadata CSV file, then click "Upload." Once uploaded, select "Preprocess."
 
 4. Once the metadata has been preprocessed, you will be taken to the "Import settings" page to define the metadata template, datastream and object properties mappings.
 
