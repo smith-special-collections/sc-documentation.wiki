@@ -75,7 +75,7 @@ How to connect to the Hampshire VPN:
 | DC | Select "default XSLT". |
 | MODS | Select "Twig_Temp_2018_08_22". |
 | TN | Select "build using islandora generated derivative".|
-| PDF| Select "Don't Create"  | This doesn't work for BookCM, only for PDF ContentModel|
+| PDF| Select "Don't Create" | This doesn't work for BookCM, only for PDF ContentModel|
 
 **Islandora Page Content Model** or **Islandora Newspaper Page Content Model** 
 
@@ -86,8 +86,8 @@ How to connect to the Hampshire VPN:
 | JP2 | Select "build using derivative from OBJ". | |
 | TN | Select "build using derivative from OBJ". | |
 | JPG | Select "build using derivative from OBJ". | |
-| OCR |  Select "Do nothing" | This option doesn't work in multi-importer |
-| HOCR | Select "Do nothing" | This option doesn't work in multi-importer |
+| OCR |  Select "Don't Create" | This option doesn't work in multi-importer |
+| HOCR | Select "Don't Create" | This option doesn't work in multi-importer |
 
 ![batch-zip-import-build-datastream](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-build-datastream.png)
 
