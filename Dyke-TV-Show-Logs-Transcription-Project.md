@@ -2,7 +2,7 @@ These are intended as instructions for the student workers working on transcribi
 * The show number in the logs should match the finding aid, so the first thing to do is to locate the right show.   If there is no episode already in ASpace, this means that we never received that episode tape from the donor, so it doesn’t need description.
 * Add the date from the show log.  If there are multiple dates, go with the earliest air date.  Enter this date in [a date subrecord](https://github.com/smith-special-collections/sc-documentation/wiki/Dates).
 * Open scope and content note and set to publish.  The text in the scope note should be “Full episode # of Dyke TV; a total time of # minutes.”  
-* Add a subnote to the scope note that is an ordered list, publish it, and title it “Segments:”.  Select arabicnumerals (i.e. the list should be numbered with Arabic numbering).  
+* Add a subnote to the scope note that is an ordered list, publish it, and title it “Segments:”.  Select arabic (i.e. the list should be numbered with Arabic numbering).  
 * In the subnote, click “add item” and write each segment in one item line.  Segments should be listed with as much information as possible, in the following order: segment title, run time, introduction, producer, and topic, divided by semi-colons.  You do not need to transcribe editorial comments/marginalia, but if they are particularly interesting they can go in the general scope note.  For example, for show 99 it would look like this:
    * Show Intro; .5 minutes
    * News Intro; .25 minutes
