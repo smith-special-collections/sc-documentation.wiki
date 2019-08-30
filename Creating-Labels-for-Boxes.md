@@ -6,6 +6,7 @@ For archival/manuscript boxes, labels should contain just enough information to 
 * Box Number
 * Series or accession number _if_ box numbers repeat in the collection (for example, there is a series 1 box 1 and a series 2 box 1, or if there are multiple "unprocessed" accessions that each restart numbering)
 
+To create labels:
 1.   Open the appropriate Excel spreadsheet that corresponds to the repository for which you want to create labels. (S://LIB/Special Collections/Label Templates). _Each spreadsheet is tied to a specific template, so it is important to select the correct spreadsheet before you enter data.  You will need to repeat this process for each size of label._
 2. In the spreadsheet, enter the data in the appropriate columns. Save and then close the document. 
 3. Open the appropriate Publisher label template from the “Label Templates” folder you recently opened. 
