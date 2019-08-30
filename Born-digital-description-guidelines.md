@@ -67,14 +67,14 @@ Instructions:
 
 Instructions:  
 
-* Enter a general statement about existence of digital material at both the Resource and digital object level.
+* Enter a general statement about existence of digital material at both the Resource and archival object level.
 * Staff are not expected to add Physical characteristics & Tech Requirements notes beyond the general notes shown here.  The Digital Preservation Archivist  will add information regarding any special technical requirements.   
 
 Examples:
 
 * (at resource):  This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
 
-* (at the digital object level): This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.
+* (at the archival object level): This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.
 
 * (if applicable, at DO level):  Please note that Special Collections may not be able to provide access to some content due to lack of the required software to read the files.
 
@@ -82,7 +82,7 @@ Examples:
 
 Instructions:
 
-* Add brief processing statement at the Resource and digital object levels about the digital files being copied from computer media.
+* Add brief processing statement at the Resource and archival object levels about the digital files being copied from computer media.
 * Unrecovered media should be noted in Processing Info note. This information can be found in log file, or master spreadsheet.  
 
 Examples: 
@@ -97,7 +97,7 @@ Examples:
 ### Field:  [Scope and content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
 
 Instructions: 
-* Generally, in the Smith College Special Collections we use Scope and Contents notes at the collection- and series- level to describe meaningful aggregations of information. Exceptions include for digital content where a large amount of digital content may need to be described in more detail at the digital object level.
+* Generally, in the Smith College Special Collections we use Scope and Contents notes at the collection- and series- level to describe meaningful aggregations of information. Exceptions include for digital content where a large amount of digital content may need to be described in more detail at the archival object level.
 * Update the description if necessary, to reflect subject matter of digital materials. 
 
 Example: 
@@ -108,7 +108,7 @@ Example:
 
 Instructions: 
 * Update at the the Resource only if access is different for digital content.   Digital content should generally fall under the same access conditions as the physical materials in a collection, but some content may need to be examined further and possibly weeded or otherwise processed before access can be provided  (see [When collections should be flagged](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description#when-collections-should-be-flagged)).
-* Add note at digital object level as well.
+* Add note at archival object level as well.
 
 Example:  Digital content is closed until it can be processed.
 
@@ -121,11 +121,11 @@ Example:
 
 ## [Digital Object record](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
 
-* Add the digital object record to the same file/item where the physical media is described in the container list.  If the physical media is not listed, add it first under the appropriate accession and box(es) in the container list (see [instructions for describing physical media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)) 
+* Add the digital object record to the archival object level--the file or item where the content and physical media (if any) is described in the container list.  If the physical media is not listed, add it first under the appropriate accession and box(es) in the container list (see [instructions for describing physical media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)) 
 * Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record. Or, if the content has been accessioned recently, a digital object record may already have been created (check Accession record).
-* Digital objects for preservation files should not be published, since those files are not accessible online. 
+* Digital objects records for preservation files should not be published, since those files are not accessible online. 
 * If there are access files available online, create a separate published DO record with a link.
-* Add file lists and log files as separate digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files))
+* Add file lists and log files as separate digital objects linked to the same archival object (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files))
 
 Examples:
 
