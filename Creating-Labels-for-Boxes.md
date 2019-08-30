@@ -6,6 +6,7 @@ For archival/manuscript boxes, labels should contain just enough information to 
 * Box Number
 * Series or accession number _if_ box numbers repeat in the collection (for example, there is a series 1 box 1 and a series 2 box 1, or if there are multiple "unprocessed" accessions that each restart numbering)
 
+
 To create labels:
 1.   Open the appropriate Excel spreadsheet that corresponds to the repository for which you want to create labels. (S://LIB/Special Collections/Label Templates). _Each spreadsheet is tied to a specific template, so it is important to select the correct spreadsheet before you enter data.  You will need to repeat this process for each size of label._
 2. In the spreadsheet, enter the data in the appropriate columns. Save and then close the document. 
@@ -23,6 +24,7 @@ To create labels:
           * For Document and Half-Document box labels: Side margin -- 0.5” ; Top margin -- 0.25” ; Vertical gap -- 0.5”
           * For Oversize labels: Side margin -- 0.25” ; Top margin -- 0.5” ; Vertical gap -- 0.5”  
 9. Print the document onto archival friendly labels. If the printer tries to print on regular paper, the work around is to take the paper out of the printer and go to the job status page on the printer menu to select the print job and select other paper source (i.e. tell the printer to print on the labels instead of on regular paper manually).
+
 
 If you need to edit the label templates:
 1. First check the existing labels.  Data you entered into the Excel spreadsheet will be placed into any double bracket (<<Data>>) fields. Double check that all the fields needed are present and correctly placed. If you wish, click “Preview results” at the "Mailings" tab at the top to help you double check placement.
