@@ -76,7 +76,7 @@ Examples:
 
 * (at the archival object level): This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.
 
-* (if applicable, at DO level):  Please note that Special Collections may not be able to provide access to some content due to lack of the required software to read the files.
+* (if applicable, at archival object level):  Please note that Special Collections may not be able to provide access to some content due to lack of the required software to read the files.
 
 ### Field: [Processing information](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
 
@@ -88,9 +88,9 @@ Instructions:
 Examples: 
 
 * (at Resource level):  The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
-* (at Resource level, and DO level, if applicable): Some floppy disks were unable to be copied (see attached log file for more information).
+* (at Resource level, and archival object level, if applicable): Some floppy disks were unable to be copied (see attached log file for more information).
 
-* (at DO level): The contents of the flash drive has been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
+* (at archival object level): The contents of the flash drive has been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
 * (for media in multiple locations, add one DO): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
