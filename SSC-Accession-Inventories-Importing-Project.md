@@ -15,7 +15,6 @@
   * Approach 6: Renumbering N/A, importing N/A
   * Approach 7: Renumber boxes, importing N/A
 
-
 ## Approach 1 (Renumber boxes, import description)
 * Step 3: Staff member or advanced student adds description to import spreadsheet
 * Step 4: Staff member or advanced student identifies box numbers to change
@@ -33,9 +32,10 @@
 * Step 3: Claire creates top containers in bulk with dummy barcodes for each accession
 * Step 4: Students add barcodes, container profiles, and locations
 
-## Approach 4 (Renumbering N/A, import description)
+## Approach 4 (Renumbering N/A, import description) 
 * Step 3: Staff member or advanced student adds description to ArchivesSpace
 * Step 4: Students add barcodes, container profiles, and locations
+* NOTE: **Cards for these have already been created**
 
 ## Approaches 5 (Renumbering N/A, don't import description) and 6 (Renumbering N/A, importing N/A)
 * Step 3: Claire creates top containers in bulk
