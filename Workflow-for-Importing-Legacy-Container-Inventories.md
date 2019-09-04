@@ -1,10 +1,10 @@
 ## Preliminary Step
-Identify approach based on cost/benefit considerations
+Identify approach based on cost/benefit considerations (factors include file format, description format, length, quality of description, and value of materials)
 * Approach 1: Do not import legacy inventory
   * If the information is inaccurate or significantly out of date, it may be better to start from scratch.
 * Approach 2: Upload PDF inventory and link out from finding aid
   * This is the approach most amendable to large scale automation.
-* Approach 3: Re-key legacy inventory
+* Approach 3: Re-key or copy/paste legacy inventory
   * For short inventories, especially those only on paper or in poorly formatted Word documents, this is usually the easiest approach.
 * Approach 4: Data cleanup and transformation
   * Large or well-formatted inventories require multiple tools.
@@ -12,7 +12,7 @@ Identify approach based on cost/benefit considerations
 ## Approach 2: Upload PDF inventory
 [TO ADD]
 
-## Approach 3: Re-key legacy inventory
+## Approach 3: Re-key or copy/paste legacy inventory
 1. Retype or copy-paste data into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools) (for very short inventories, directly entering into ArchivesSpace may be even easier)
 2. Import into ArchivesSpace
 
