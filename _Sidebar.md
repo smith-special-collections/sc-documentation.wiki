@@ -39,6 +39,7 @@
   * ArchivesSpace Tips and Tricks
     * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
     * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
+  * [Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Processing)
   * [Bulk Changes Testing Workflow for ArchivesSpace API Projects](https://github.com/smith-special-collections/sc-documentation/wiki/Bulk-Changes-Testing-Workflow-for-ArchivesSpace-API-Projects)
   * [Collecting Climate Data](https://github.com/smith-special-collections/sc-documentation/wiki/Climate-data-collection)
   * [Computer Media Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
