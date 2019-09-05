@@ -1,8 +1,9 @@
 ## Checklist for updating MRBC resources created from catalog records
 
 * Basic Information
-  * Make sure the title is constructed to archival standards.  Consult with Dan if unsure.
+  * Make sure the Title is constructed to archival standards.  Consult with Dan if unsure.
   * Make sure the "Restrictions Apply?" box is checked if there are special restrictions on the collection
+* Update "unspecified" dates if possible (dates are often included in the title or notes)
 * Finding Aid Data
   * Finding Aid Status should be "Legacy Finding Aid (updated)"
 * Create a [revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
