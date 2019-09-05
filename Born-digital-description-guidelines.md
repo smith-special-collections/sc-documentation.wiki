@@ -114,9 +114,12 @@ Example:  Digital content is closed until it can be processed.
 
 ### Field:  [Other finding aids](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids)
 
-Instructions: For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add a note referring to the file lists.
+Instructions: Add a note referring to any additional file lists or logs that provide additional description of the contents.
 
-Example:
+For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add a note referring to the file lists.
+
+Examples:
+* See attached file list for a detailed list of contents.
 * See the attached log file for a list of media copied. More detailed digital file lists are available upon request.
 
 ## [Digital Object record](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
