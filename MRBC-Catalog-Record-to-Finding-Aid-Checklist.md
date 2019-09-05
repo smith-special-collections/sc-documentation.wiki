@@ -10,6 +10,7 @@
 * If the source is known, make sure there is an agent record linked with the role of source.
 * Notes
   * Check the text of any General notes to see if they belong in a more appropriate place.
+  * Check any repeating notes to see if they should be combined.
   * Update/add [Conditions Governing Access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).
     * Use the following text for collections without restrictions:
     > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
