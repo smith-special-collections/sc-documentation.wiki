@@ -96,4 +96,5 @@
   * [Description Survey (MRBC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(MRBC))
   * [SSC Accession Inventories Importing Project](https://github.com/smith-special-collections/sc-documentation/wiki/SSC-Accession-Inventories-Importing-Project)
   * [Student Dyke TV Transcription Project](https://github.com/smith-special-collections/sc-documentation/wiki/Dyke-TV-Show-Logs-Transcription-Project)
+  * [MRBC Catalog Record to Finding Aid Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Catalog-Record-to-Finding-Aid-Checklist)
 * [Discontinued or never implemented (for reference only)](https://github.com/smith-special-collections/sc-documentation/wiki/Legacy-List)
