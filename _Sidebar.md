@@ -49,7 +49,6 @@
     * [Digital reproductions workflow](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
        * [Digitization order prep](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-reproduction-order-prep)
     * [Born-digital access workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Access-Workflow)
-
   * [Importing Legacy Inventories Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)
     * [OpenRefine: Importing Data](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
     * [OpenRefine: Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
