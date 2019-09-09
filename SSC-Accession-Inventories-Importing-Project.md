@@ -4,7 +4,7 @@
 1. Make legacy SSC accession inventories available to users
 2. Gain physical and intellectual control over boxes in preparation for move
 
-![](https://raw.githubusercontent.com/smith-special-collections/sc-documentation/master/SSC%20Accession%20Project.png)
+![](https://raw.githubusercontent.com/smith-special-collections/sc-documentation/master/SSC%20Accession%20Project%20Version%202.png)
 
 ## First Steps
 * Step 1: Dan matches description to boxes
