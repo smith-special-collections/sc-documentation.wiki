@@ -42,7 +42,7 @@
       * None
     * Guidelines
       * Simplest approach
-      * Unless pressed for time, this will only be used for collections without repeating box numbers or inventories
+      * Unless pressed for time, this will only be used for collections without inventories and that either have repeating box numbers already in ArchivesSpace or no repeated numbers
 
 ## Approach 1 (Renumbering unnecessary, import description) 
 * Step 3: Staff member or advanced student adds description to ArchivesSpace
