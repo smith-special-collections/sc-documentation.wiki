@@ -1,4 +1,4 @@
-# Draft Workflow for Importing SSC Accession Inventories
+# Workflow for Importing SSC Accession Inventories
 
 ## Project Goals
 1. Make legacy SSC accession inventories available to users
@@ -9,41 +9,64 @@
 ## First Steps
 * Step 1: Dan matches description to boxes
 * Step 2: Dan identifies approach for adding description in each accession in given collection (whenever possible, all accessions in a collection will follow the same approach)
-  * Approach 1: Renumber boxes, import description
-  * Approach 2: Don't renumber boxes, import description
-  * Approach 3: Don't renumber boxes, don't import description
-  * Approach 4: Renumbering N/A, import description
-  * Approach 5: Renumbering N/A, don't import description
-  * Approach 6: Renumbering N/A, importing N/A
-  * Approach 7: Renumber boxes, importing N/A
+  * Approach 1: Renumbering unnecessary, import description
+    * Requirements
+      * No repeated box numbers
+      * Inventory exists
+    * Guidelines
+      * To be followed whenever possible
+      * Cards have already been created for most applicable collections
+  * Approach 2: Renumber boxes, import description
+    * Requirements
+      * Box numbers repeat
+      * Inventory exists
+    * Guidelines
+      * This results in a collection that has easily discoverable description and no confusing repeating numbers
+      * More complicated than other approaches
+  * Approach 3: Don't renumber boxes, import description
+    * Requirements
+      * Box numbers repeat
+      * Inventory exists
+    * Guidelines
+      * This results in a collection that has easily discoverable description, but can be confusing to use
+      * Should always be followed when there are already repeating box numbers in ArchivesSpace
+      * If approach 2 turns out to be too time-consuming or difficult, it will be necessary to expand this approach to more collections
+  * Approach 4: Renumber boxes, don't import description
+    * Requirements
+      * Box numbers repeat
+      * No inventory
+    * Guidelines
+      * Simple approach, but only applicable to a small number of collections
+  * Approach 5: Don't renumber boxes or renumbering unnecessary, don't import description
+    * Requirements
+      * None
+    * Guidelines
+     * Simplest approach
+     * Unless pressed for time, this will only be used for collections without repeating box numbers or inventories
 
-## Approach 1 (Renumber boxes, import description)
+## Approach 1 (Renumbering unnecessary, import description) 
+* Step 3: Staff member or advanced student adds description to ArchivesSpace
+* Step 4: Students add barcodes, container profiles, and locations
+
+## Approach 2 (Renumber boxes, import description)
 * Step 3: Staff member or advanced student adds description to import spreadsheet
 * Step 4: Staff member or advanced student identifies box numbers to change
-* Step 5: Staff member or advanced student changes box numbers in spreadsheet
+* Step 5: Staff member or advanced student changes box numbers in import spreadsheet and adds mapping to barcoding project spreadsheet
 * Step 6: Staff member or advanced student imports spreadsheet into ArchivesSpace
 * Step 7: Students renumber as directed (both on physical box and in location spreadsheet) and add barcodes, container profiles, and locations
 
-## Approach 2 (Don't renumber boxes, import description)
+## Approach 3 (Don't renumber boxes, import description)
 * Step 3: Staff member or advanced student adds description to import spreadsheet
 * Step 4: Staff member or advanced student adds dummy barcodes to import spreadsheet
 * Step 5: Staff member or advanced student imports spreadsheet into ArchivesSpace
 * Step 6: Students add barcodes, container profiles, and locations
 
-## Approach 3 (Don't renumber boxes, don't import description)
-* Step 3: Claire creates top containers in bulk with dummy barcodes for each accession
-* Step 4: Students add barcodes, container profiles, and locations
+## Approach 4 (Renumber boxes, importing N/A)
+* Step 3: Dan identifies box numbers to change and adds mapping to barcoding project spreadsheet
+* Step 4: Claire creates top containers in bulk
+* Step 5: Students renumber as directed (both on physical box and in location spreadsheet) and add barcodes, container profiles, and locations
 
-## Approach 4 (Renumbering N/A, import description) 
-* Step 3: Staff member or advanced student adds description to ArchivesSpace
-* Step 4: Students add barcodes, container profiles, and locations
-* NOTE: **Cards for these have already been created**
-
-## Approaches 5 (Renumbering N/A, don't import description) and 6 (Renumbering N/A, importing N/A)
+## Approach 5 (Don't renumber boxes or renumbering unnecessary, don't import description)
 * Step 3: Claire creates top containers in bulk
 * Step 4: Students add barcodes, container profiles, and locations
 
-## Approach 7 (Renumber boxes, importing N/A)
-* Step 3: Dan identifies box numbers to change
-* Step 4: Claire creates top containers in bulk
-* Step 5: Students renumber as directed (both on physical box and in location spreadsheet) and add barcodes, container profiles, and locations
