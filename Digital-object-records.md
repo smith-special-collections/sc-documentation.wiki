@@ -12,9 +12,9 @@ Only minimal metadata is added to the Digital Object Record.  Descriptive and ad
 
 In the accession record, in most cases, the digital object will represent the whole digital accession, which is usually ingested and packaged together in an Archival Information Package (AIP) and assigned one unique identifier.  In the Resource record, the same digital object will be linked to the Resource record as an archival object, if only minimal description is required. 
 
-For example, an accession includes a flash drive containing 10 GB of files. The Digital Object will describe the entire contents of the flash drive with the title "Mary Mackey's digital files." The description will provide more detail as to the contents and types of materials. In the resource record, an archival object is created for the accession, and "Mary Mackey's digital files" is listed as a component with the same Digital Object record linked as an instance. For more information see [Describing computer media)[https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media].
+For example, an accession includes a flash drive containing 10 GB of files. The Digital Object will describe the entire contents of the flash drive with the title "Mary Mackey's digital files." The description will provide more detail as to the contents and types of materials. In the resource record, an archival object is created for the accession, and "Mary Mackey's digital files" is listed as a component with the same Digital Object record linked as an instance. For more information see [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).
 
-In some cases more detailed description may be required and digital objects will be created for the resource record, at the appropriate levels. See for example, [description guidelines for  oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories).
+In some cases more detailed description may be required and digital objects will be created for the resource record, at the appropriate levels. See for example, [description guidelines for oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories).
 
 # Page Table of Contents
 
