@@ -21,6 +21,6 @@
   * Update/add Preferred Citation note using the following format:
     > [name of the resource], Mortimer Rare Book Collection, [collection number], Smith College Special Collections, Northampton, Massachusetts.
 * Click "Publish All"
-* Check the number of agents in the published view to the number in the staff view.  Set unpublished agents to publish.
+* [ADD STEP FOR HAVING CLAIRE PUBLISH ALL AGENTS]
 * Send for review
 * After approval, move Trello card to "Done" column.
