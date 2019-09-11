@@ -1,9 +1,7 @@
-The first time an EAD finding aid is exported from ArchivesSpace since its import, a number of things will need to be updated and changed at the collection-level to ensure that it will publish correctly on Asteria, so that it uses current boilerplate language, and so that it meets requirements for a [minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records).
+The first time a finding aid is updated in ArchivesSpace since its import, a number of things will need to be updated and changed at the collection-level so that adheres to current practices and meets requirements for a [minimum resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records).
 
 A non-exhaustive list of the collection level fields that are likely to require updating and other things to check include:
 * Basic Information
-  * Check accuracy and formatting of the [identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers) (all College Archives identifiers need to be changed)
-  * Level of description should almost always be "Collection"
   * Make sure the "Publish?" box is checked
   * Make sure the "Restrictions Apply?" box is checked if there are special restrictions on the collection
   * Any text in the Repository Processing Note probably belongs in a different place
@@ -14,10 +12,11 @@ A non-exhaustive list of the collection level fields that are likely to require 
 * [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
 * Agent Links
   * Make sure at least one creator and (if known) one source is present
+  * If you link to agents that were not previously linked to the record, make sure that the agents are set to publish.
 * Notes
   * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
   * Accruals
-    * If an Accruals note has been migrated from In-Magic, check whether each of the accessions listed has been linked to the Resource as a Related Accession.  Move information about any non-linked accessions to the [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition), then delete the Accruals note.
+    * If an Accruals note has been migrated from In-Magic, move information not already in the [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition), to that note and then delete the Accruals note.
     * Many collections have accruals notes stating that periodic additions are expected; do a gut-check to see if this is true, and delete the note if it is no longer true (for example, the donor/creator is now deceased, or the collection was first donated over a decade ago and no additions have been received)
   * [Biographical/Historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
   * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
@@ -31,7 +30,4 @@ A non-exhaustive list of the collection level fields that are likely to require 
   * [Scope and Contents](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) should be updated to reflect new materials, but an existing note does not need to be entirely rewritten to meet current standards
 * Classifications (College Archives only)
   * Make sure at least one classification is linked
-* Some collections imported with double-listed series, one set with the inventory and one set with the series level notes.  If this is the case, consolidate all the data into one set and delete the other.
-* Some collections also imported with series titles listed twice (see image below). Correct this by deleting the second title.
-![Series-level title showing double import of text](https://raw.githubusercontent.com/smith-special-collections/sc-documentation/master/finding-aid-publication-images/Screen%20Shot%202018-11-06%20at%202.35.14%20PM.png)
-* After the finding aid is published, change the Finding Aid Status to "Legacy Finding Aid (updated)."
+* After these steps are completed, change the Finding Aid Status to "Legacy Finding Aid (updated)."
