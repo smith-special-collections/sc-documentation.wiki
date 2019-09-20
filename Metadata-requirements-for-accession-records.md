@@ -26,7 +26,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Extent | Accessioning Archivist | Mandatory | |
 | **Agent: Source** | **Collection Steward or Accessioning Staff** | **Mandatory** | Should include relator term and contact information |
 | Agent: Creator | Accessioning Archivist | Mandatory | Should include relator term |
-| Agent: Subject | Accessioning Archivist | Mandatory if applicable. Do not use for published books in the MRBC | |
+| Agent: Subject | Accessioning Archivist | Optional Do not use for published books in the MRBC | |
 | Subjects | Accessioning Archivist | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
 | Related Resources | Accessioning Archivist | Mandatory if applicable | |
 | Related Accessions | Accessioning Archivist | Mandatory if applicable | Bibliographic accession lots in the MRBC are broken down to individual works in related accession records. | 
