@@ -15,7 +15,7 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 4. The collection steward coordinates the delivery of physical materials to the accessioning archivist and/or of digital materials to the digital preservation archivist. 
     * accessions that are mixed physical and digital media should go first to the accessioning archivist (see [Workflow for computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)).
     * there is a designated shelf in the Young basement for this purpose for small amounts of material that come directly to the steward
-    * When materials have been added to the shelf and are ready for accessioning, the Trello card may be moved to the "Queue for Accessioning" column. A note may be added to the card referring to the physical location.
+    * When materials have been added to the shelf and are ready for accessioning, the Trello card may be moved to the "Queue for Accessioning" column. A note will be added to the card with the physical location.
 
 5. The accessioning archivist or digital preservation archivist is responsible for the completion of all activities on the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist), some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the Trello card is moved to the "In progress with Accessioning Archivist," "In progress with Digital Preservation Archivist" or "In progress with Student Assistant" column.
 
