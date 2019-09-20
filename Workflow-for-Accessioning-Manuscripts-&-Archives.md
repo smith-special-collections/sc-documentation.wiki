@@ -9,7 +9,7 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 3. Once this documentation of ownership is in hand, the collection steward
     * creates a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) that documents information they are in a privileged position to know
     * creates a Trello card (if there is not one already)
-    * if an accession has been received but is pending appraisal and initial intake steps by Steward, the card is added to "Submission received, pending steward action" column
+    * if an accession has been received but is pending appraisal and initial intake steps by Steward, the card is added to "Submission received" column
     * once these initial steps are completed the steward moves the Trello card to  "initial intake by steward" column during this period which will alert the accessioning archivist
 
 4. The collection steward coordinates the delivery of physical materials to the accessioning archivist and/or of digital materials to the digital preservation archivist. 
