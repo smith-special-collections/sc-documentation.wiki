@@ -38,7 +38,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 
 ## Accession Event sub-record
 
-Other events are optional but when an accession record has been checked for completeness by the Accessioning Archivist an "Accession" event must be added.
+When an accession record has been checked for completeness by the Accessioning Archivist an "Accession" event must be added. This is the trigger that the metadata archivist uses to pull reports about recent accessions.
 
 * Click Add Event in upper right corner of accession record
 
