@@ -11,7 +11,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 |---|---|---|---|
 | Title  | Accessioning Staff  | Mandatory  |   |   
 | **Identifier**  | **Collection Steward or Accessioning Staff**  | **Mandatory**  | |   
-| Accession Date  | Accessioning Staff | Mandatory  | ArchivesSpace will not allow the Collection Steward to save a new accession record without entering something in this field. However, it is the Accessioning Staff's responsibility to ensure this field is updated with an accurate accession date.   |  
+| Accession Date  | Accessioning Staff | Mandatory  | |  
 | Content Description | Accessioning Staff | Mandatory for archival materials, not applicable for published books in MRBC. | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
 | Condition Description | Accessioning Staff | Mandatory for archival materials if there are any condition issues. Do not use for bibliographic materials in the MRBC. | If a problem is noted in a condition description note, an assessment record with a Conservation Issue sub-record must also be created |
 | Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection or organizational location. | MRBC collections that contain both books and archival material must include this note. This is not required for a collection of books that will be individually cataloged in the MRBC. |
