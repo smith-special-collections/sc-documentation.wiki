@@ -25,4 +25,4 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 
 8. At their discretion, the steward may review the accession and resource record at any point in the process. If the Steward would like additional work done, it is at the discretion of the Head of Technical Services to assign that work immediately or to add it to the [Tech Services backlog](https://trello.com/b/1z5RiQLK/tech-services-backlog).
 
-9. If there are no changes to be made the card is moved to the "Complete" column. 
+9. If there are no changes to be made the card is moved to the "Completed" column. 
