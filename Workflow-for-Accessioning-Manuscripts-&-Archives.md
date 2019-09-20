@@ -21,10 +21,8 @@ The worfklow is managed in a [dedicated Trello board](https://trello.com/b/v675V
 
 6. If during this process the Accessioning Archivist or Digital Preservation Archivist realizes that some follow-up is needed with the donor before the accession can be completed, she puts the Trello card in the "With Steward pending donor follow-up" column, and adds an explanatory note about what is needed.
 
-7. If a College Archives accession requires a new Record-Group level resource record, the Accessioning Archivist confers with the Access to Collections project archivist to see if it is in the queue to be created or in process. If there is only a skeletal record, ask if it is ok to publish the finding aid.
+7. When all steps related to accessioning and minimal description are completed the accessioning archivist publishes the finding aid, moves the Trello card to the "Published/Completed" column, and adds a link to the public finding aid in the card. If, for some reason, the resource record is not to be be published at this time, add a note to the Description section of the Trello card: "Not published because (reason)."
 
-8. When all steps related to accessioning and minimal description are completed the accessioning archivist publishes the finding aid, moves the Trello card to the "Published/Completed" column, and adds a link to the public finding aid in the card. If, for some reason, the resource record is not to be be published at this time, add a note to the Description section of the Trello card: "Not published because (reason)."
+8. At their discretion, the steward may review the accession and resource record at any point in the process. If the Steward would like additional work done, it is at the discretion of the Head of Technical Services to assign that work immediately or to add it to the [Tech Services backlog](https://trello.com/b/1z5RiQLK/tech-services-backlog).
 
-9. At their discretion, the steward may review the accession and resource record at any point in the process. If the Steward would like additional work done, it is at the discretion of the Head of Technical Services to assign that work immediately or to add it to the [Tech Services backlog](https://trello.com/b/1z5RiQLK/tech-services-backlog).
-
-10. If there are no changes to be made the card is moved to the "Reviewed" column. 
+9. If there are no changes to be made the card is moved to the "Reviewed" column. 
