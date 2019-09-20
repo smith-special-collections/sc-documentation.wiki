@@ -12,14 +12,15 @@ All of the following steps must be completed in order for an accession of archiv
      * Housing oversize materials appropriately
      * Identifying materials with specific preservation or conservation needs
      * Arranging materials at the folder level or higher, but only if this is done easily and would significantly improve accessibility of the collection. Whenever it exists, retaining meaningful original order is preferred.
-     * Labeling boxes with the collection number, collection name, accession number, and box numbers.
+     * Labeling boxes with the collection number, collection name, accession number (if relevant), and box numbers.
      * Barcoding boxes
 * An ArchivesSpace accession record containing all [minimum required elements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
-* A [minimal collection-level resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records) has been created, or an existing collection-level resource record has been updated to include the new accession. If a collection-level resource already exists, it will also [need to be updated](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid) so that it uses current boilerplate language and so that it will publish on Asteria without issues. 
+* A [minimal collection-level resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records) has been created, or an existing collection-level resource record has been updated to include the new accession. If a collection-level resource already exists, it will also [need to be updated](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid) so that it uses current boilerplate language. 
 * The contents of the new accession have been adequately described in the Collection-level record. Usually, this will mean that a [new series](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records) has been added representing the new accession, and that a more detailed contents list has been added below that series, but other options are also possible when appropriate.
-* Top-level containers have been created and linked at the appropriate level of the resource record
-     * Each top-level container has been barcoded, and the barcode added to ArchivesSpace
-     * Each top-level container has an accurate current location
-* The new or revised finding aid has been published to Asteria
-* Locations of boxes have been added to the "data" spreadsheets
+* Top-level containers have been created and
+  * Linked at the appropriate level of the resource record
+  * Barcoded
+  * Container profiles added
+  * Locations added in ArchivesSpace and location spreadsheets
+* The new or revised finding aid has been published
 * An Accession "Event" has been added to the accession record
