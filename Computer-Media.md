@@ -1,4 +1,4 @@
-## Describing Computer Media: Overview:
+## Overview:
 * The accessioning or processing archivist enters an aggregate description of the physical media in the Accession and Resource record as an archival object.
 * The Digital Archivist migrates digital content off the media, enhances the description of the content, and adds Digital Object(s) in the Accession and Resource records. 
 
