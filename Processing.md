@@ -1,14 +1,14 @@
 This page is intended as a brief outline of the processing team's workflow.  
-1. The collection steward makes a prioritized list of collections that need to be processed.  
-2. The processing archivist creates a [plan](https://docs.google.com/document/d/1MFfEei0oENO83LvnJFU-qjqkwBP1TNsHo6NjH5570I8/edit) for how the collection will be arranged and described.
-3. The manager and steward reviews, suggests edits, and approves the processing plan.  The collection is added to the backlog to wait for processing.
-4. The processing team meets to discuss the new collection and go over the plan together.  We divide work and decide how we want to start.  
-5. The processing archivist will send out an email informing staff that the boxes are not available to researchers.
-6. Collection gets weeded, arranged, rehoused, and described as discussed in the plan.  
-7. We must send a report on any restrictions or separations that the team wants to propose that were not discussed in the processing plan.
-8. Collection level descriptions are updated, including notes on what was removed or altered in the collection and why.
-9. The separations, once finalized, should be discarded following the [Separation Policy](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure).
-10. When the final organization is complete, we update box labels, barcodes, and locations in the location spreadsheets and ArchivesSpace.  Then boxes are re-shelved.
-11. The finding aid is sent to the collection steward for any further editing.  
-12. The processing team meets for a retrospective, where we discuss what went well, what did not go well, and what we will be changing in our workflow or policies.
-13.  The processing archivists writes a [report](https://docs.google.com/document/d/1lEQY7N2ncG4KYvdWkBNsXMCPKMMHHEWoasNcNawLwCA/edit) on what in the processing deviated from what was written in the plan.  
+1. The processing archivist creates a [plan](https://docs.google.com/document/d/1MFfEei0oENO83LvnJFU-qjqkwBP1TNsHo6NjH5570I8/edit) for how the collection will be arranged and described. To complete this plan, the processing archivist must meet with the steward, and if this is not possible the process pauses here.
+2. The manager and steward reviews, suggests edits, and approves the processing plan.  The collection is added to the backlog to wait for processing.
+3. The processing team meets to discuss the new collection and go over the plan together.  We divide work and decide how we want to start.
+4. The processing archivist will send out an email informing staff that the boxes are not available to researchers and puts a note on the collection to inform researchers.  The text should appear in bold and read:
+> This collection is currently being processed.  All contents of the finding aid are subject to change and researcher access may be limited.  Contact Special Collections for details.
+5. Collection gets weeded, arranged, rehoused, and described as discussed in the plan. Digital materials, like floppy discs or CDs, should be flagged with a purple slip.
+6. We must send a report on any restrictions or separations that the team wants to propose that were not discussed in the processing plan or that are not covered by the [separation policy](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure).  The steward should reply within 3 working days with either a decision or with instruction on how the processing team should handle the material until a decision is made. If there is no reply at the end of the 3 days, the decision goes to the manager.
+7. Once the processing team receives the steward's decision, they will carry out any required actions, update the description, and finish the collection level descriptions, including notes on what was removed or altered in the collection and why.  The separations, once finalized, should be discarded following the [Separation Policy](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure).
+8. When the final organization is complete, we update box labels, barcodes, and locations in the location spreadsheets and ArchivesSpace.  Then boxes are then re-shelved.
+9. Any boxes that contained digital media should be sent to the digital preservation archivist for ingest.  The material should already be noted in the finding aid and flagged in the boxes.  When the boxes are sent to Young, the digital preservation archivist should be tagged in the trello card, to tell her to expect the box.
+10. The processing team meets for a retrospective, where we discuss what went well, what did not go well, and what we will be changing in our workflow or policies.
+11. The processing archivists writes a [report](https://docs.google.com/document/d/1lEQY7N2ncG4KYvdWkBNsXMCPKMMHHEWoasNcNawLwCA/edit) on what in the processing deviated from what was written in the plan.  The report should note any decisions made by the steward about restrictions and separations.
+13. Once the finding aid and the report are complete, the processing archivist sends the steward the report and a link to the finding aid.  The steward can suggest any further edits at this point.  If a major change is required, the decision goes to the manager about how, when, and if the change will be made.
