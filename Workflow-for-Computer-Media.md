@@ -22,9 +22,9 @@ For digital content received from donors via electronic transfer, [see separate 
 
 **The Digital Preservation Archivist will:**
 * Migrate the digital content off the media according to [Digital Accession guidelines](link) {in progress} 
-* Describe the digital content in ArchivesSpace following [Computer Media description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
+* Provide more detailed description of the digital content in ArchivesSpace.  
 * Refile the media with a report form indicating it has been copied.
-* Return box(es) to stacks when done
+* Shelve the box(es).
 
 
 
