@@ -53,7 +53,7 @@
 ## Approach 2 (Renumber boxes, import description)
 * Step 3: Staff member or advanced student adds description to import spreadsheet
 * Step 4: Staff member or advanced student identifies box numbers to change
-* Step 5: Staff member or advanced student changes box numbers in import spreadsheet and adds mapping to barcoding project spreadsheet
+* Step 5: Staff member or advanced student changes box numbers in import spreadsheet and adds mapping to [barcoding project spreadsheet](https://docs.google.com/spreadsheets/d/18rt_f6zLFrVUf16ck9YILK2mS8nIJoj0HAy314n8dWM/edit?usp=sharing)
 * Step 6: Staff member or advanced student imports spreadsheet into ArchivesSpace
 * Step 7: Students renumber as directed (both on physical box and in location spreadsheet) and add barcodes, container profiles, and locations
 
@@ -64,7 +64,7 @@
 * Step 6: Students add barcodes, container profiles, and locations
 
 ## Approach 4 (Renumber boxes, importing N/A)
-* Step 3: Dan identifies box numbers to change and adds mapping to barcoding project spreadsheet
+* Step 3: Dan identifies box numbers to change and adds mapping to [barcoding project spreadsheet](https://docs.google.com/spreadsheets/d/18rt_f6zLFrVUf16ck9YILK2mS8nIJoj0HAy314n8dWM/edit?usp=sharing)
 * Step 4: Claire creates top containers in bulk
 * Step 5: Students renumber as directed (both on physical box and in location spreadsheet) and add barcodes, container profiles, and locations
 
