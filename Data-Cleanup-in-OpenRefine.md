@@ -237,6 +237,8 @@ Date is in 2 columns
 1. Title/Date 1
 2. Title/Date 2
 
+No titles are in box or folder columns (if they exist)
+
 ### Steps
 1. Edit Columns > Add column based on column Title/Date 1 with expression `value` (column name Temp Title/Date 1)
 2. Fill down column Title/Date 1
