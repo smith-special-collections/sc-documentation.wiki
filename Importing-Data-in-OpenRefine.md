@@ -49,5 +49,5 @@ Now we can load it into OpenRefine using the following steps:
 3. Select file
 4. Click Next
 5. Under "Parse data as" click on "CSV / TSV / separator-based files"
-6. Uncheck the boxes labeled "Parse next" and "Store blank rows."
+6. Uncheck the boxes labeled "Parse next," "Use character," and "Store blank rows."
 7. Select Create Project on the top right
