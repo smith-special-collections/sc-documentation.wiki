@@ -1,6 +1,16 @@
-# Workflow for Importing SSC Accession Inventories
+## Overview
+This page outlines the project goals and workflow for importing legacy SSC accession inventories.  It also includes instructions specific to the various approaches.  These instructions should be used in conjunction with the standard processes outlined elsewhere on the wiki.
 
-## Project Goals
+## Contents
+* [Project Goals and Workflow](#project-goals-and-workflow)
+* [First Steps (pre-work)](#first-steps)
+* [Approach 1](#approach-1-renumbering-unnecessary-import-description)
+* [Approach 2](#approach-2-renumber-boxes-import-description)
+* [Approach 3](#approach-3-dont-renumber-boxes-import-description)
+* [Approach 4](#approach-4-renumber-boxes-importing-na)
+* [Approach 5](#approach-5-dont-renumber-boxes-or-renumbering-unnecessary-dont-import-description)
+
+## Project Goals and Workflow
 1. Make legacy SSC accession inventories available to users
 2. Gain physical and intellectual control over boxes in preparation for move
 
@@ -48,7 +58,7 @@
 
 ## Approach 1 (Renumbering unnecessary, import description) 
 * Step 3: Staff member or advanced student adds description to ArchivesSpace
-* Step 4: Students add barcodes, container profiles, and locations
+* Step 4: Students add barcodes, container profiles, and locations (standard barcoding project list)
 
 ## Approach 2 (Renumber boxes, import description)
 * Step 3: Staff member or advanced student adds description to import spreadsheet
@@ -61,7 +71,7 @@
 * Step 3: Staff member or advanced student adds description to import spreadsheet
 * Step 4: Staff member or advanced student adds dummy barcodes to import spreadsheet
 * Step 5: Staff member or advanced student imports spreadsheet into ArchivesSpace
-* Step 6: Students add barcodes, container profiles, and locations
+* Step 6: Students add barcodes, container profiles, and locations (standard barcoding project list)
 
 ## Approach 4 (Renumber boxes, importing N/A)
 * Step 3: Dan identifies box numbers to change and adds mapping to [barcoding project spreadsheet](https://docs.google.com/spreadsheets/d/18rt_f6zLFrVUf16ck9YILK2mS8nIJoj0HAy314n8dWM/edit?usp=sharing)
@@ -70,5 +80,5 @@
 
 ## Approach 5 (Don't renumber boxes or renumbering unnecessary, don't import description)
 * Step 3: Claire creates top containers in bulk
-* Step 4: Students add barcodes, container profiles, and locations
+* Step 4: Students add barcodes, container profiles, and locations (standard barcoding project list)
 
