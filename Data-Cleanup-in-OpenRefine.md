@@ -232,10 +232,10 @@ Date is in 3 columns
 
 ## Flattening file levels in SSC accession inventories
 ### Requirements
-Date is in 3 columns
-1. Box
-2. Title/Date 1
-3. Title/Date 2
+Date is in 2 columns
+
+1. Title/Date 1
+2. Title/Date 2
 
 ### Steps
 1. Edit Columns > Add column based on column Title/Date 1 with expression `value` (column name Temp Title/Date 1)
