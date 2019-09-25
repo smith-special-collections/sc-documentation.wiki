@@ -27,7 +27,7 @@ If text remains at end of dates:
 1. Add column based on second to last column with expression `value` (column name Temp [name of column])
 2. Fill down new column
 3. Facet out blanks on last column
-4. Transform on second to last column with expression `cells['Temp Column'].value + " -- " + cells['Last column'].value`
+4. Transform on second to last column (now third to last) with expression `cells['Temp Column'].value + " -- " + cells['Last column'].value`
 5. Remove last two columns
 6. Repeat as necessary
 
