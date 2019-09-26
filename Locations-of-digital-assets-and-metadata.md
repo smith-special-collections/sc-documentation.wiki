@@ -41,8 +41,8 @@ The AIP contains three sub-folders called:
 ## Existing metadata for born digital content:
 
 **1) Project Spreadsheet**
-* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to this spreadsheet {link to be added}.  
-* Each row in the spreadsheet represents a separate database record. 
+* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to this [master spreadsheet](https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing).  
+* Each row in the spreadsheet represents a separate database record and an individual AIP on the server. 
 * The data is based on very high-level collection surveys, therefore the description is minimal. Most records describe content at the aggregate level, focusing on format and numbers of media items. 
 * There are separate records (or row in the spreadsheet) for each media type and each accession, so depending on the collection, one record/row may refer to 1 or more media items of the same format in one or more boxes.
 
