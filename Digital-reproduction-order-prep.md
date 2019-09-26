@@ -4,7 +4,8 @@ DRAFT in PROGRESS 3/2019-- [original document is in Google Drive](https://docs.g
 
 1. Order is reviewed by Research Services Archivist 
 * For in-house orders:  the submitted order is reviewed; flagged materials are checked against the researcher's order form. 
-* For distance orders:  materials (boxes/volumes/flat file folders) are pulled and items are flagged.  Research Services Archivist determines whether materials can be digitized in-house or need to be outsourced to a vendor ([see Outsourced Digital Reproduction workflow](https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit)).
+* For distance orders:  materials (boxes/volumes/flat file folders) are pulled and items are flagged.  
+* Research Services Archivist determines whether materials can be digitized in-house or need to be outsourced to a vendor ([see Outsourced Digital Reproduction workflow](https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit)).
 
 2. Create order record in Orders Database
 * Open the InMagic Photo Orders Database
