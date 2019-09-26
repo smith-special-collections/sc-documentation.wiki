@@ -1,14 +1,15 @@
 DRAFT in PROGRESS 3/2019-- [original document is in Google Drive](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit?usp=sharing)
 
-## Initializing and Confirming Order
+## 1. Initializing and Confirming Order
 
-1. Order is reviewed by Research Services Archivist 
+Order is reviewed by Research Services Archivist:
  * For in-house orders:  the submitted order is reviewed; flagged materials are checked against the researcher's order form. 
  * For distance orders:  materials (boxes/volumes/flat file folders) are pulled and items are flagged.  
  * Research Services Archivist determines whether materials can be digitized in-house or need to be outsourced to a vendor ([see Outsourced Digital Reproduction workflow](https://docs.google.com/document/d/1KjOy7_Nswr6BgKFjYsR9QETPoSz5pZRJPmO2ZI_AbQQ/edit)).
 
-2. Metadata creation
-(Note: For detailed data-entry instructions see [Inmagic Photo Database Manual](https://drive.google.com/file/d/0B7otztB0Zxu4ZnF6clpXU2ZQVUU/view?usp=sharing). This manual is outdated in terms of the reproduction workflow but the data-entry instructions are still relevant.)
+## 2. Metadata creation
+
+  (Note: For detailed data-entry instructions see [Inmagic Photo Database Manual](https://drive.google.com/file/d/0B7otztB0Zxu4ZnF6clpXU2ZQVUU/view?usp=sharing). This manual is outdated in terms of the reproduction workflow but the data-entry instructions are still relevant.)
  * Reference staff or Research Services Archivist determines whether any items requested are already digital. If not, a new metadata record is created in the appropriate Inmagic database.
  * If the item has been digitized and there is an existing record, review, and edit if needed, then skip to [Delivering Assets below](link).
  * Assign filename(s) for each item, according to the [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing), and enter it in the  filename field.
@@ -17,7 +18,7 @@ DRAFT in PROGRESS 3/2019-- [original document is in Google Drive](https://docs.g
    * Add a General note that it is being rescanned.
  * Note:  For large orders, the Digital Production staff may assign the filenames and add them to the Scanning Order spreadsheet, then the Digital Archivist will import them to the database.  Check off “Add filenames to DB” on the Scanning form, and also add a comment to the Trello card to alert the DPA.
 
-3. Create order record in Orders Database
+## 3. Create order record in Orders Database
 * Open the InMagic Photo Orders Database
 * Click on the "Photo Orders" database (AV orders are also entered here)
 * Click on New Record (or enter the Order Number to find an existing record)
@@ -26,7 +27,7 @@ DRAFT in PROGRESS 3/2019-- [original document is in Google Drive](https://docs.g
 * Enter the Order Number on the Photo or AV order form
 * Check data-entry completed on the Trello card Checklist
 
-4. Create Order card in Trello:
+## 4. Create Order card in Trello:
 * Open the ["In-House Digital Reproduction" Trello board](https://trello.com/b/lX4HZI2Q/in-house-digital-reproduction-workflow)
 * Under Order and Material Prep, select the Template Card.
 * Once in the Template Card, choose the **Copy **option. 
@@ -42,13 +43,11 @@ DRAFT in PROGRESS 3/2019-- [original document is in Google Drive](https://docs.g
    * Enter the Collection name(s) - last name or acronym; For CA collections include the record group (ex: "80. Class 1950") 
 * Add a **Due date** (make sure that the time that the order is due is 3 pm). 
 * Click **Save**
+* Also in the Trello board, create a new card in the first column, "Materials Out for Digitization," and record the boxes that are out for digitization. This is so Reference Staff can quickly see what boxes are out).
 
-Also in the Trello board, create a new card in the first column, "Materials Out for Digitization," and record the boxes that are out for digitization. This is so Reference Staff can quickly see what boxes are out).
+## 5. Creating a Scanning Order Form 
 
-
-5. Creating a Scanning Order Form 
-The Scanning Order Form is created by exporting selected metadata from the Inmagic Database and copying to the Scanning Order Form, following these steps:
-
+ The Scanning Order Form is created by exporting selected metadata from the Inmagic Database and copying to the Scanning Order Form, following these steps:
 * In Inmagic Photo database, retrieve the records for the order by Record ID number
 * Choose to view the records in a Report Window.
 * In the report window, on the bottom menu, click the icon to “Select Form for this Window 
@@ -89,14 +88,16 @@ The Scanning Order Form is created by exporting selected metadata from the Inmag
   * Paste the link and give it a name, such as “Order form”
   * Click Attach
 
-6. Prepping Containers for Digital Studio  
-
-* Attach a post-it note to the front of the boxes with the following information: 
+## 6. Prepping Containers for Digital Studio  
+* Individual volumes should be put in an archival box for transporting
+* Attach a post-it note to the front of each box with the following information: 
   * Name of patron
   * Box n/n
   * Due date
     [note: Box n/n is specific to the number of containers in the order, not in the whole collection. For example, if the patron requests scans from 3 boxes in the Sanger papers, the post-it notes would have 1/3, 2/3, and 3/3, not 1/132.]
-* Send the box(es) to Digital Production following the [West St/Digital Studio Procedures](https://docs.google.com/document/d/1q6s6uhmBi6X6UGLukmDWcpHRBqTxDzyznXAd7UNjInk/edit?usp=sharing).
+
+## 7. Send boxes/materials to Digital Production 
+* See [West St/Digital Studio Procedures](https://docs.google.com/document/d/1q6s6uhmBi6X6UGLukmDWcpHRBqTxDzyznXAd7UNjInk/edit?usp=sharing).
 * Move the Trello card on the In-House Digital Reproduction board from  “Order and Material Prep” to “Digital Production” 
 * Digital Production staff and Administrative Assistant will receive auto alerts from Trello.
 
