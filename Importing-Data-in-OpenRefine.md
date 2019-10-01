@@ -20,7 +20,7 @@ First, let's get rid of the text that repeats on each page.
 3. Click "Replace All"
 4. Repeat steps 2-3 for each of the lines of text before the start of the inventory
 
-In order to preserve italics during transformation, it's necessary to add the appropriate tags.
+Optionally, in order to preserve italics during transformation, it's necessary to add the appropriate tags.
 1. Click on "Replace"
 2. Click "More" on the bottom left
 3. Click on "Format" on the bottom left and select "Font"
