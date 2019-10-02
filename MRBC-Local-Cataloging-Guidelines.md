@@ -14,29 +14,27 @@ Provenance of all materials, whether donated, purchased, or transferred, is note
 | 501 | ǂa SC/MRBC copy bound [first/second, etc.] with: [title] : ǂb [publication information] | Optional  | Use only for bound-withs. |
 | 541 | ǂc [Type of acquisition] ; ǂa [Name], class of [year] OR [name of fund], ǂd [year accessioned]. ǂ5 MNS | Mandatory  | For the type of acquisition, use one of these terms: Gift, Purchase, or Transfer. |
 | 500 | ǂa SC/MRBC: [note]. ǂ5 MNS | Optional |   |
-| 690 | ǂa Women [contribution type] | Mandatory | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, and binders. |
-| 710 2# |  ǂa [Name of Named Book Collection]. ǂ5 MNS | Mandatory when applicable | When donors stipulate as part of their donation that their book collection must be called something specific, this field is used for the collection name as a means of collocating the titles in their donation. |
+| 690 | ǂa Women [contribution type] | Mandatory when applicable | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, and binders. |
+| 710 2# |  ǂa [Title of Named Book Collection]. ǂ5 MNS | Mandatory when applicable | When donors stipulate as part of their donation that their book collection must be called something specific, this field is used for the collection name as a means of collocating the titles in their donation. |
 | 949 | ǂc SNNR ǂa [accession record number] | Mandatory  |   |
-| 928 | ǂa AUTHORITY | Mandatory  |   |
 
 
 ## Local Holdings Records Information
 | MARC field | Entry | Mandatory/Optional | Notes |
-|---|---|---|---|
-| LKR | [Bibliographic record number, assigned by system] | Mandatory  |   |   
-| 852 [#] _ | ǂb SCSPC ǂC SRBR ǂk [size] ǂh [Classification number] ǂi [Cutter number] | Mandatory  | When applicable note the size of the book as: Mini, Oversize, Flat, or Object |
+|---|---|---|---| 
+| 852 [#] _ | ǂb SCSPC ǂC SRBR ǂh [Classification number] ǂi [Cutter number] ǂk [size]  | Mandatory  | When applicable note the size of the book as: Mini, Oversize, or Flat.
 
 
 ##  Determining the location of a book on the basis of its size
 
-Items that do not fit into the standard shelving size should designate the book to a particular size category in the Holdings record.
+Items that do not fit into the standard shelving size should be designated to a particular size category in the Holdings record.
 
 These size and location names must be followed:
-* Books that are 13 cm or less: **Mini**
-* Books that are between 14 cm and 28 cm should be placed into the regular-sized stacks with no location note.
+* Books that are 13 cm or less (with a depth of 13 cm or less): **Mini**
+* Books that are between 14 cm and 28 cm should be placed into the regular-sized stacks with no location note. ("Mini" books that have a depth greater than 13 cm should also be placed in this category.)
 * Books that are 29 cm or greater and less than 45 cm: **Oversize**
 * Books that 45 cm or greater: **Flat**
-* Books or objects that do not fit well on a shelf with other books (large rolled artists' books, doll furniture, games, etc.) should be marked as **Object**
+
 * A book’s depth should be noted in the catalog record if it is larger in size than its' height, as this may affect the location. If a book’s height is only 18 cm, but its depth is 42 cm, then it should be placed in Flat in order to fully support the book. 
 
 Occasionally, there will be books too fragile to stand upright that may be under 45 cm in height. If this is the case, mark them as “Flat” and shelve accordingly.
