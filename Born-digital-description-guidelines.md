@@ -4,7 +4,13 @@ In general, the [Smith Special Collections ArchivesSpace Manual](https://github.
 
 ## Levels of description
 
-The container list should be added to the resource record before the description of digital content is added. Add the description of digital content where the physical media is described in the container list. If media is listed in multiple places within a series or accession, and they are all associated with the same Archival Information Package (AIP) you may create just one digital object(s) at the end of the series or accession, and associate it with the physical media by referring to the box locations in the Processing Information note.  If the physical media is not listed, add both the media and the digital content to the end of the appropriate series or accession. 
+In the accession record, in most cases, the digital object will represent the whole digital accession, which is usually ingested and packaged together in an Archival Information Package (AIP) and assigned one unique identifier.  Then the same digital object can be linked to from an archival object in the Resource record, if only minimal description is required. 
+
+For example, an accession includes a flash drive containing 10 GB of files. The Digital Object will describe the entire contents of the flash drive with the title "Mary Mackey's digital files." The Description field in the Accession record may provide more detail as to the scope and contents of the materials. In the resource record, an archival object is created for the accession, and "Mary Mackey's digital files" is listed as a file within that accession, with the same Digital Object record linked as an Instance. See also [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).
+
+When processing a collection, more detailed description may be desired.  Oral histories also require detailed description for each interview.  See [description guidelines for oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories).
+
+The container list should be added to the resource record before the digital content is added. Add the description of digital content where the physical media is described in the container list. If media is listed in multiple places within a series or accession, and they are all associated with the same Archival Information Package (AIP) you may create one digital object(s) at the end of the series or accession, and associate it with the physical media by referring to the box locations in the Processing Information note.  If the physical media is not listed, add both the media and the digital content to the end of the appropriate series or accession. 
 
 Examples
 
