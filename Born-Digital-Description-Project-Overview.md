@@ -4,6 +4,9 @@ While the physical computer media is usually listed in container lists, the desc
 
 All of this content is currently described outside of ArchivesSpace and the finding aids.  Metadata can be found in the SSC and CA AV/Media (Inmagic) databases, as well as in the documentation that is stored with files in the Archival Information Package (AIP) on the server (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip)).  
 
+The initial goal of this backlog description project, as with the the Access to Collections project in general, is to provide baseline description for all born-digital content in Special Collections.  Due to the large number of records to be updated, and amount of digital content, for the most part it will be described at the aggregate level as outlined in the guidelines for [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records#general-description-guidelines).  In a future phase of the Access to Collections project, some collections will receive more enhanced description.  
+
+## Project Scope:
 The project will not address accessioning digital content or updating accession records.  
 
 The following types of digital content are not included in this project as they are being addressed separately:
