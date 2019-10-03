@@ -25,7 +25,7 @@
   * [Shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
   * Special Formats
     * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
-    * [Born Digital Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+    * [Born Digital](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
     * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
     * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
     * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
