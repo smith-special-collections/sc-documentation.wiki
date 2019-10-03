@@ -13,8 +13,7 @@
 4) Technical Services > Lists_linked_to_ASpace > staff-only
 For a large number of file lists, create a separate subfolder 
 5) Assign a unique file or folder name using the identifier for the digital object, with "_filelist" or "_log" to the end  (example: smith_ssc_728_2018-S-0005_filelist)
-
-See detailed instructions on [Sharing files linked from ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Uploading-files-to-be-linked-from-ArchivesSpace)
+  (See detailed instructions on [Sharing files linked from ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Uploading-files-to-be-linked-from-ArchivesSpace))
 
 6) Once uploaded and shared for public viewing, copy the link to your clipboard 
 
