@@ -15,6 +15,10 @@ Optionally, in order to preserve italics during transformation, it's necessary t
 5. Click OK
 6. Add `<title render="italic">^&</title>` to the second box
 7. Click "Replace All"
+8. Click the "No Formatting" button on the bottom
+9. Change the first box to `<title render="italic">^&</title>`
+10. Delete the contents of the second box
+11. Click "Replace All"
 
 ## Word Inventories with Tables
 Some Word inventories have data already in tables. This makes working with the data much easier.
