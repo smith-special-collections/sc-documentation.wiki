@@ -7,7 +7,7 @@ Smart quotes, while aesthetically pleasing, can cause serious problems, particul
 2. Find and replace all quotation marks (") with quotation marks (")
 3. Find and replace all apostrophes (') with apostrophes (')
 
-Optionally, in order to preserve italics during transformation, it's necessary to add the appropriate tags.
+Optionally, in order to preserve italics during transformation, it's necessary to add the appropriate tags. Note that this process can introduce problems in complex inventories, so use with caution.
 1. Click on "Replace"
 2. Click "More" on the bottom left
 3. Click on "Format" on the bottom left and select "Font"
@@ -19,6 +19,9 @@ Optionally, in order to preserve italics during transformation, it's necessary t
 9. Change the first box to `<title render="italic">^&</title>`
 10. Delete the contents of the second box
 11. Click "Replace All"
+12. Change the first box to `<title render="italic"> </title>`
+11. Press spacebar in the second box
+12. Click "Replace All"
 
 ## Word Inventories with Tables
 Some Word inventories have data already in tables. This makes working with the data much easier.
