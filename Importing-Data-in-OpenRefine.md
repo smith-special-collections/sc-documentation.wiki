@@ -1,4 +1,20 @@
 # Importing Data
+## Common Steps for Word Documents
+The following steps taken in Word before importing will save a lot of trouble down the line.
+
+Smart quotes, while aesthetically pleasing, can cause serious problems, particularly with EAD tags.  They should always be replaced with straight quotes before importing.
+1. [Disable smart quotes in Word](https://support.office.com/en-us/article/change-curly-quotes-to-straight-quotes-and-vice-versa-017963a0-bc5f-486b-9c9d-0ec511a8fb8f) (you may wish to turn them back on after completing the import).
+2. Find and replace all quotation marks (") with quotation marks (")
+3. Find and replace all apostrophes (') with apostrophes (')
+
+Optionally, in order to preserve italics during transformation, it's necessary to add the appropriate tags.
+1. Click on "Replace"
+2. Click "More" on the bottom left
+3. Click on "Format" on the bottom left and select "Font"
+4. Select "Italic" in the "Font style" menu
+5. Click OK
+6. Add `<title render="italic">^&</title>` to the second box
+7. Click "Replace All"
 
 ## Word Inventories with Tables
 Some Word inventories have data already in tables. This makes working with the data much easier.
@@ -12,22 +28,13 @@ Some Word inventories have data already in tables. This makes working with the d
 Note: Depending on how data was entered, it may be useful to convert to Excel for preliminary cleanup prior to bringing into OpenRefine.
 
 ## Word Inventories without Tables
-Most SSC accession inventories were created in Word without tables. These require some preparation before we can import them into OpenRefine.
+SSC accession inventories were created in Word without tables. These require some preparation before we can import them into OpenRefine.
 
-First, let's get rid of the text that repeats on each page.
+First, let's get rid of the text that repeats on each page in most accession inventories.
 1. Click on "Replace"
 2. Copy and paste the line with the collection name into the first box
 3. Click "Replace All"
 4. Repeat steps 2-3 for each of the lines of text before the start of the inventory
-
-Optionally, in order to preserve italics during transformation, it's necessary to add the appropriate tags.
-1. Click on "Replace"
-2. Click "More" on the bottom left
-3. Click on "Format" on the bottom left and select "Font"
-4. Select "Italic" in the "Font style" menu
-5. Click OK
-6. Add `<title render="italic">^&</title>` to the second box
-7. Click "Replace All"
 
 Word files contain a lot of extra encoding, so save it as plain text:
 1. Click on File > Save As
@@ -36,17 +43,10 @@ Word files contain a lot of extra encoding, so save it as plain text:
 4. Click Save
 5. Click OK
 
-Now that it's plain text, we want to try and make the formatting consistent. 
-1. Open text file
-2. Click Edit > Replace
-3. In "Find what:" press the spacebar 6 times
-4. Copy a tab "character" from the text and paste in the "Replace with:" field (you have to copy and paste it, because pressing the tab key moves to the next field)
-5. Click File > Save
-
 Now we can load it into OpenRefine using the following steps:
 1. Launch OpenRefine
 2. Select Browse...
-3. Select file
+3. Select text file
 4. Click Next
 5. Under "Parse data as" click on "CSV / TSV / separator-based files"
 6. Uncheck the boxes labeled "Parse next," "Use character," and "Store blank rows."
