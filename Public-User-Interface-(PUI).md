@@ -1,0 +1,32 @@
+# Settings
+
+As part of our ArchivesSpace PUI Implementation Project we requested Lyrasis do several update/changes to our look and configuration.
+
+## Inheritance Rules
+* Disable Inheritance Rules on:
+** Component ID
+** Dates
+** Extents
+* Change to indirect inheritance
+** Conditions governing access note
+** Scope and contents note
+
+## OAI-PMH
+AppConfig[:oai_ead_options] = { :include_daos => true, :use_numbered_c_tags => true }
+
+## Robots.txt
+* Disallow: /search* 
+* Disallow: /inventory/* 
+* Disallow: /collection_organization/* 
+* Disallow: /repositories/*/top_containers/* 
+* Disallow: /check_session* 
+* Disallow: /repositories/*/resources/*/tree/*
+
+## Cosmetic
+* Remove "Unprocessed material" from the top menu
+* Changed text of "Collection Organization" tab to "Finding Aid View"
+* Added informative text and search tips to home page
+* Added links to other Smith sites in footer
+
+## Search results
+Boosted Collection in results list.
