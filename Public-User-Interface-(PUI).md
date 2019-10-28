@@ -4,12 +4,12 @@ As part of our ArchivesSpace PUI Implementation Project we requested Lyrasis do 
 
 ## Inheritance Rules
 * Disable Inheritance Rules on:
-* * Component ID
-* * Dates
-* * Extents
+ * Component ID
+ * Dates
+ * Extents
 * Change to indirect inheritance
-* * Conditions governing access note
-* * Scope and contents note
+ * Conditions governing access note
+ * Scope and contents note
 
 ## OAI-PMH
 AppConfig[:oai_ead_options] = { :include_daos => true, :use_numbered_c_tags => true }
