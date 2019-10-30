@@ -12,7 +12,7 @@ Provenance of all materials, whether donated, purchased, or transferred, is note
 | 040 | \[creator\] ǂb eng ǂe rda ǂe dcrmb ǂc \[system supplied\] | Mandatory  |   |   
 | 300 | ǂc [size] (format) | Optional | Records pertaining to books before 1801 should note the book's bibliographic format. Follow DCRM(B) 5D1.3 for noting this appropriately in the 300 field. |
 | 501 | ǂa SC/MRBC copy bound [first/second, etc.] with: [title] : ǂb [publication information] | Optional  | Use only for bound-withs. |
-| 541 | ǂc [Type of acquisition] ; ǂa [Name], class of [year] OR [name of fund], ǂd [year accessioned]. ǂ5 MNS | Mandatory  | For the type of acquisition, use one of these terms: Gift, Purchase, or Transfer. |
+| 541 | ǂc [Type of acquisition] ; ǂa [Name] (Class of [year]) OR ([name of fund]), ǂd [year accessioned]. ǂ5 MNS | Mandatory  | For the type of acquisition, use one of these terms: Gift, Purchase, or Transfer. |
 | 500 | ǂa SC/MRBC: [note]. ǂ5 MNS | Optional |   |
 | 690 | ǂa Women [contribution type] | Mandatory when applicable | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, and binders. |
 | 710 2# |  ǂa [Title of Named Book Collection]. ǂ5 MNS | Mandatory when applicable | When donors stipulate as part of their donation that their book collection must be called something specific, this field is used for the collection name as a means of collocating the titles in their donation. |
@@ -68,5 +68,5 @@ Books selected by students in Professor Andrea Stone's class must contain the fo
 
 | MARC field | Entry |
 |---|---|
-| 500 | ǂa SC/MRBC: This item was selected by Smith College students in a course taught by Professor Andrea Stone. ǂ5 MNS |
+| 500 | ǂa SC/MRBC: This item was selected by Smith College students in a course taught by Professor Andrea Stone ([Semester] [Year]). ǂ5 MNS |
 | 710 2# |  ǂa Professor Stone Class Selections. ǂ5 MNS |
