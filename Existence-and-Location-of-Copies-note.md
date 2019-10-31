@@ -1,4 +1,4 @@
-Use the following basic text for Existence and Location of Copies notes, put at relevant aggregate level and at collection level. Include this note at the archival object level only when the digital content is available for use but not online.
+Use the following basic text for Existence and Location of Copies notes for cases where material from a collection has been digitized/is digital and may be used by researchers, but may or may not be available online. Put the note at relevant aggregate level and at collection level. Include this note at the archival object level only when the digital content is available for use but not online.
 
 ## Material is available online
 > [Select] [M]aterial in this [collection/series/sub-series] has been digitized and is available at [link to digital versions.]
