@@ -44,7 +44,7 @@ For distance orders: boxes are pulled and requested items are flagged.  | Resear
 
 | Activity  | Who | 
 | ------------- | ------------- |
-|1. Digital production is completed. | Digital Production staff |
+|1. Digital production is completed.                        | Digital Production staff |
 |2. Filenames are assigned to the assets to match those listed in the scanning form  (see [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing))| Digital Production staff |
 |3. Derivatives are created for all audiovisual files. Derivatives are created for still images only if requested by patron. | Digital Production staff |
 |4. DPI of digitized items, and any additional notes regarding the assets are recorded in the blue fields of the Scanning Order Form. | Digital Production staff |
