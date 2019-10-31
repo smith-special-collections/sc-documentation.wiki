@@ -17,3 +17,8 @@ All material in a series available online, note at series level
 
 Corresponding note at collection level
 ![Existence and Location of copies note at the Collection level](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/existence-and-location-of-copies-backend-collection.png)
+
+All material in a series available, but not online
+![Existence and Location of Copies note material not online](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/existence-and-location-of-copies-series-notavailable.png)
+
+The corresponding note at the collection level would be the same except would say "Select material in this collection" rather than "Material in this series".
