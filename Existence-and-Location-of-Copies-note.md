@@ -10,3 +10,10 @@ Be sure to include the "specialcollection@smith.edu" portion as a mailto link.
 ## If you have a case where some is online and some is not
 Be sure to include the "specialcollection@smith.edu" portion as a mailto link.
 > [Select] [M]aterial in this [collection/series/sub-series] has been digitized and is available at [link to digital versions.] Additional material has been digitized but is not available online. Please consult with Special Collections staff or email specialcollections@smith.edu to request access to digital copies.
+
+## Examples
+All material in a series available online, note at series level
+![Existence and Location of copies note at Series level](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/existence-and-location-of-copies-backend-series.png)
+
+Corresponding note at collection level
+![Existence and Location of copies note at the Collection level](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/existence-and-location-of-copies-backend-collection.png)
