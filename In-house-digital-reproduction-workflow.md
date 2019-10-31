@@ -26,7 +26,7 @@ For distance orders: boxes are pulled and requested items are flagged.  | Resear
 | 5. A determination is made re: whether materials can be digitized in-house or need to be outsourced to a vendor.  If the latter, see Outsourced Digital Reproduction workflow (draft).| Research Services Archivist|
 | 6. An order form is created in the InMagic Orders Database.| Research Services Archivist |
 | 7. A Trello card is created in the In-house Digital Reproduction Trello board.| Research Services Archivist |
-| 8. A metadata record is created or updated and filenames are assigned (see Special Collections Filenaming Convention) | Research Services Archivist |
+| 8. A metadata record is created or updated and filenames are assigned (see [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing)) | Research Services Archivist |
 | 9. A Scanning Order Form is created in Google Drive and attached to Trello card. | Research Services Archivist |
 | 10. Boxes are prepped and sent to Digital Studio following the West St-Digital Studio workflow.  Note: items should not be pulled from their boxes but flagged in place; the whole box is sent to Digital Production.| Research Services Archivist|
 | 11. Trello card is moved to “Digital Production” (Digital Production staff and Administrative Assistant receive alerts).|Research Services Archivist |
