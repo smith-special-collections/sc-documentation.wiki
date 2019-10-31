@@ -10,6 +10,7 @@
     * [Biog/hist notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
     * [Conditions Governing Access](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
     * [Conditions Governing Use](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
+    * [Existence and Location of Copies](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note)
     * [Immediate Source of Acquisition](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition)
     * [Other Finding Aids](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids)
     * [Physical Characteristics & Tech Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements)
