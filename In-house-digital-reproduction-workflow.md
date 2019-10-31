@@ -36,45 +36,44 @@ For distance orders: boxes are pulled and requested items are flagged.  | Resear
    (Detailed instructions [available here](https://docs.google.com/document/d/1Pwv54_xhfZyBebwdJlz80-hREQ6t-eU3St6Zv84Bj3M/edit#heading=h.qy1rqzaz9v88))
 
 | Activity  | Who | 
-| ------------- | ------------- |
-|1. An invoice is prepared and sent to the patron. |Administrative Assistant|
-|2. Once sent, the “Send Invoice” task is checked off on the Trello card.
-  _Note:  As of July 1, 2018 Invoicing is required for digital reproduction only, there is no charge for items that are already digital._ |Administrative Assistant|
+| ------------- | ------------- | 
+|1. An invoice is prepared and sent to the patron. | Administrative Assistant |
+|2. Once sent, the “Send Invoice” task is checked off on the Trello card. | Administrative Assistant|
 
 ### DIGITAL PRODUCTION
 
 | Activity  | Who | 
 | ------------- | ------------- |
-|1. Digital production is completed. |Digital Production staff|
-|2. Filenames are assigned to the assets to match those listed in the scanning form  (see [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing))|Digital Production staff|
-|3. Derivatives are created for all audiovisual files. Derivatives are created for still images only if requested by patron. |Digital Production staff|
-|4. DPI of digitized items, and any additional notes regarding the assets are recorded in the blue fields of the Scanning Order Form.|Digital Production staff|
-|5. The Digital file location should be entered on the form if different from the standard (for example, in a special project folder in LibStaging) |Digital Production staff|
+|1. Digital production is completed. | Digital Production staff |
+|2. Filenames are assigned to the assets to match those listed in the scanning form  (see [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing))| Digital Production staff |
+|3. Derivatives are created for all audiovisual files. Derivatives are created for still images only if requested by patron. | Digital Production staff |
+|4. DPI of digitized items, and any additional notes regarding the assets are recorded in the blue fields of the Scanning Order Form. | Digital Production staff |
+|5. The Digital file location should be entered on the form if different from the standard (for example, in a special project folder in LibStaging). | Digital Production staff |
 |6. Assets are saved to a local drive for quality control. |Digital Production staff|
-|7. The Trello card is moved  to “Asset QC and LibStaging Ingest” (Library Technology Services Specialist is alerted)|Digital Production staff|
-|8. Quality control is completed for the digital assets. |Library Technology Services Specialist|
-|9. Assets are uploaded to LibStaging in a folder, named for the order number and patron requesting the items (to match the title on Trello card), example:  \2341_Santino|Library Technology Services Specialist|
-|10. After ingest, the order card is moved to “Digital Production Completed” (Administrative Assistant is alerted)|Library Technology Services Specialist|
+|7. The Trello card is moved  to “Asset QC and LibStaging Ingest” (Library Technology Services Specialist is alerted). | Digital Production staff |
+|8. Quality control is completed for the digital assets. | Library Technology Services Specialist |
+|9. Assets are uploaded to LibStaging in a folder, named for the order number and patron requesting the items (to match the title on Trello card), example:  \2341_Santino | Library Technology Services Specialist |
+|10. After ingest, the order card is moved to “Digital Production Completed” (Administrative Assistant is alerted). | Library Technology Services Specialist |
 
  ### ASSET DELIVERY
 
 | Activity  | Who | 
 | ------------- | ------------- |
-|1. Trello card is moved to “Order Delivery”|Administrative Assistant|
-|2. Administrative Assistant confirms whether invoice has been paid. If so,|Administrative Assistant|
+|1. Trello card is moved to “Order Delivery.” | Administrative Assistant |
+|2. Administrative Assistant confirms whether invoice has been paid. If so,| Administrative Assistant |
 |3. A Use letter or permission contract is prepared|Administrative Assistant|
-|4. Digital asset(s) are uploaded to Google Drive or Dropbox for delivery, along with use letter or contract.|Administrative Assistant|
-|5. Trello card is moved to “Remove from Dropbox”|Administrative Assistant|
-|6. Assets are removed from Dropbox/Drive after 1 month (unless extension has been requested by patron).|Administrative Assistant|
-|7. Trello card is moved to “Ingest to LibPres” (Digital Preservation Archivist is alerted) |Administrative Assistant|
+|4. Digital asset(s) are uploaded to Google Drive or Dropbox for delivery, along with use letter or contract. | Administrative Assistant |
+|5. Trello card is moved to “Remove from Dropbox.” | Administrative Assistant |
+|6. Assets are removed from Dropbox/Drive after 1 month (unless extension has been requested by patron). | Administrative Assistant |
+|7. Trello card is moved to “Ingest to LibPres” (Digital Preservation Archivist is alerted). | Administrative Assistant |
 
 ### PRESERVATION
 | Activity  | Who | 
 | ------------- | ------------- |
-|1. Preservation files are backed up to LibPres.  Access files (for AV) are backed up to LibAccess.| Digital Preservation Archivist|
-|2. Database (ArchivesSpace) is updated with final location and preservation actions. If appropriate, technical metadata may be imported from scanning form.|Digital Preservation Archivist|
-|3. Files are deleted from LibStaging|Digital Preservation Archivist|
-|4. Trello card is moved to “Completed”|Digital Preservation Archivist|
+|1. Digital filesreside in LibStaging until they are backed up to LibPres.  Access files (for AV only) are backed up to LibAccess. | Digital Preservation Archivist |
+|2. Database records (ArchivesSpace or Inmagic) is updated with final location of digital files. | Digital Preservation Archivist |
+|3. Files are deleted from LibStaging | Digital Preservation Archivist|
+|4. Trello card is moved to “Completed” | Digital Preservation Archivist |
 
 
 ### Detailed instructions are provided in these documents:
