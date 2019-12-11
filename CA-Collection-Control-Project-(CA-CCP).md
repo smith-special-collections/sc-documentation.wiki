@@ -12,9 +12,9 @@
 * Georgia (student beginning in January)
 
 ## Numbers
-~5,800 boxes belonging to 230 different collections
-25 boxes that belong to multiple collections
-125 unpublished collections
+* ~5,800 boxes belonging to 230 different collections
+* 25 boxes that belong to multiple collections
+* 125 unpublished collections
 
 ## Workflows
 Any collection-specific changes to these workflows will be indicated in the Trello card.
