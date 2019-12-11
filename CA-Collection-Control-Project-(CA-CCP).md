@@ -1,30 +1,31 @@
-# Project Goals
+## Project Goals
 * Identify non-permanent records
 * Publish collection level description for all collections that are not completely closed
 * Add top containers (including container profiles, barcodes, and locations) to ArchivesSpace for all permanent records
 * Identify restricted materials in ArchivesSpace and on box
 
-# Staffing
+## Staffing
 * Dan (supervision)
 * Nanci (consultation, approval of retention recommendations)
 * Ellice
 * Scott
 * Georgia (student beginning in January)
 
-# Numbers
+## Numbers
 ~5,800 boxes belonging to 230 different collections
 25 boxes that belong to multiple collections
 125 unpublished collections
 
-# Workflow
-## Additions to published collections workflow
+## Workflows
+Any collection-specific changes to these workflows will be indicated in the Trello card.
+### Additions to published collections workflow
 * Identified with a blue label in Trello
 * Retention review (if applicable; identified with a red label in Trello)
-  * Use inventories or look in boxes to identify non-permanent material according to the retention schedule
+  * Use inventories or look in boxes to identify non-permanent material according to the [retention schedule](https://drive.google.com/a/smith.edu/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view?usp=sharing)
   * If one or more boxes consists entirely of such material add information to the [spreadsheet](https://docs.google.com/spreadsheets/d/1BveENNadNpDq5Ocb1uqBAq3zV7T-UXyppnLcagtidyk/edit#gid=0) for Nanci's review
   * At this point, we are identifying material for future disposal that will be sent to/kept at West St. rather than move to new Neilson.
   * No further work to be done with any boxes identified for future disposal
-* Identify restricted material.  Use inventories if they exist, otherwise look in boxes
+* [Identify restricted material](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit?usp=sharing).  Use inventories if they exist, otherwise look in boxes
   * Mark box as restricted with date of latest restriction included using new label template
   * Indicate restrictions in ArchivesSpace
 * Renumber as appropriate on box and (if applicable) in inventory to import
@@ -33,15 +34,21 @@
     * Collection contains boxes 1-4, next box is 5
     * Collection contains boxes 1-2 and 871-873, next box is 3
     * Collection contains boxes 901-913, next box is 1
-  * If box label does not include the collection title, write collection number on the label
+  * If box label does not include the collection **title**, write collection **number** on the label
 * Add description (including top containers) to ArchivesSpace
   * Import inventories or describe at accession or box level
 * Barcode, container profiles, and locations added
-  * No changes to location spreadsheet necessary
-* Update scope and contents note (if necessary), recalculate extents and dates
+  * **No changes to location spreadsheet necessary**
+* Update scope and contents note (if necessary), recalculate extent and dates
 * Add a revision statement
 
-## Unpublished collections workflow
+### Unpublished collections workflow
 * Identified with a pink label in Trello
-* Follow workflow 
-
+* Same as workflow for published collections, except that finding aid needs to be written and reviewed by Dan
+* Sources for writing biographical/historical notes
+  * Faculty
+    * [Individual faculty papers (CA-MS-01008)](https://findingaids.smith.edu/repositories/4/resources/1336) should have sufficient information
+    * If necessary, Nanci can check the Provost/Dean of Faculty files
+  * Departments/offices
+    * Reading room card catalog
+    * Black box in Nanci's cubicle
