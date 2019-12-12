@@ -28,6 +28,7 @@ Any collection-specific changes to these workflows will be indicated in the Trel
 * [Identify restricted material](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit?usp=sharing).  Use inventories if they exist, otherwise look in boxes
   * Mark box as restricted with date of latest restriction included using new label template
   * Indicate restrictions in ArchivesSpace
+  * Notify Dan if any oral histories are found, regardless of whether they are marked as restricted
 * Renumber as appropriate on box and (if applicable) in inventory to import
   * Renumber each box at the end of the collection, ignoring “binder numbers.”
   * Examples
