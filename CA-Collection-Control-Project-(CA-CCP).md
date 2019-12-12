@@ -38,6 +38,7 @@ Any collection-specific changes to these workflows will be indicated in the Trel
   * If box label does not include the collection **title**, write collection **number** on the label
 * Add description (including top containers) to ArchivesSpace
   * Import inventories or describe at accession or box level
+  * Except for very short inventories, Dan will import the inventory into ArchivesSpace, but leave it unpublished prior to adding the card to the sprint board.
 * Barcode, container profiles, and locations added
   * **No changes to location spreadsheet necessary**
 * Update scope and contents note (if necessary), recalculate extent and dates
