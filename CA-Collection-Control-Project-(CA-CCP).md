@@ -21,7 +21,7 @@ Any collection-specific changes to these workflows will be indicated in the Trel
 ### Additions to published collections workflow
 * Identified with a blue label in Trello
 * Retention review (if applicable; identified with a red label in Trello)
-  * Use inventories or look in boxes to identify non-permanent material according to the [retention schedule](https://drive.google.com/a/smith.edu/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view?usp=sharing)
+  * Use inventories or look in boxes to identify non-permanent material according to the [retention schedule](https://drive.google.com/open?id=1YkcspeUCw388VYrEQrJFFYrbilR8_oPH)
   * If one or more boxes consists entirely of such material add information to the [spreadsheet](https://docs.google.com/spreadsheets/d/1BveENNadNpDq5Ocb1uqBAq3zV7T-UXyppnLcagtidyk/edit#gid=0) for Nanci's review
   * At this point, we are identifying material for future disposal that will be sent to/kept at West St. rather than move to new Neilson.
   * No further work to be done with any boxes identified for future disposal
