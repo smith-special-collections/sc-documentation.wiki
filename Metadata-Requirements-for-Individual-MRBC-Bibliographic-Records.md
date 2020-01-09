@@ -28,6 +28,8 @@ This section is used to note the year of the item’s publication or creation.
 | Type | Select the appropriate type. For publications and codices, use “single”. For serial publications, use “inclusive dates”. |
 | Begin | Enter in the appropriate year of the creation or publication of the item.  |
 
+## Extents sub-record
+Add an extents sub-record for the number of volumes present in the work. Only describe physical volumes. Do not note multiple volumes if they are presented as a boundwith.
 
 ## Agents sub-record
 Add an agents sub-record for the main entry person or organization (usually the author) of the work. Remember to include the appropriate relator term. Create an agents sub-record for persons or organizations not present in ArchivesSpace. Do not publish agent records.
