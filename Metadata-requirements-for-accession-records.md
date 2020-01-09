@@ -6,10 +6,10 @@ Although the collection steward may choose to add any of the information prior t
 
 The term "Accessioning Staff" below is used to refer to the archivist or librarian who is responsible for accessioning the materials. For fully digital accessions, this will be the Digital Preservation Archivist, while for fully non-digital accessions, it will be the Accessioning Archivist, and for mixed collections it will be a combination of both.
 
-## Requirements for Accessions of Archival and Manuscript Materials
+## Requirements for Accessions
 | ArchivesSpace Field  | Who Initially Responsible  | Mandatory/Optional  | Notes  |
 |---|---|---|---|
-| Title  | Accessioning Staff  | Mandatory  |   |   
+| Title  | Accessioning Staff  | Mandatory  | Items transferred from general collections to MRBC should have "(transfer)" at end of title.  |   
 | **Identifier**  | **Collection Steward or Accessioning Staff**  | **Mandatory**  | [Instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers#accession-records) |   
 | Accession Date  | Accessioning Staff | Mandatory  | |  
 | Content Description | Accessioning Staff | Mandatory for archival materials, not applicable for published books in MRBC. | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
