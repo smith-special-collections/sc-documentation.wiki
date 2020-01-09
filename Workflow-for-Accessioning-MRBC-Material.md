@@ -6,7 +6,7 @@
 
 2. Curator places the new material on the accession shelf, along with either a copy of the invoice and any bookseller’s description present, or the deed of gift and any correspondence with the donor. 
 
-3. The staff member accessioning is responsible for the creation and completion of an accession lot level ArchivesSpace record for each purchase, gift, or transfer of materials. The record includes the [metadata requirements for accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records).
+3. The staff member accessioning is responsible for the creation and completion of an accession lot level ArchivesSpace record for each purchase, gift, or transfer of materials. The record includes the [metadata requirements for accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records). Once the accession lot level record is created, the staff member generates a new card in the MRBC Accessions board and moves it to the "With student for individual AS records" column. 
 
 4. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
