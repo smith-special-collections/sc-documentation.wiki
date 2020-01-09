@@ -10,13 +10,13 @@ Accession numbers for individual books or codices contain four components. The f
 
 | Field | Description | Example | 
 | ------------- | ------------- | ------------- | 
-| Title | Enter the bibliographic title as it appears on the title page. | The adventures of Huckleberry Finn |
-| Identifier component 1 | In component 1, enter the calendar year. | **2019**-M-0083 |
-| Identifier component 2 | In component 2, enter the character identifying the Special Collections unit of which the accession is a part. For MRBC, enter 'M'. | 2019-**M**-0083 |
-| Identifier component 3 | In component 3, enter the accession lot number that has been assigned. | The 83rd accession lot for 2019: 2019-M-**0083** |
+| Title | Enter the bibliographic title as it appears on the title page. Follow RDA rules; only capitalize the first letter of the first word and proper nouns. | The adventures of Huckleberry Finn |
+| Identifier component 1 | In component 1, enter the calendar year. | **2020**-M-0083 |
+| Identifier component 2 | In component 2, enter the character identifying the Special Collections unit of which the accession is a part. For MRBC, enter 'M'. | 2020-**M**-0083 |
+| Identifier component 3 | In component 3, enter the accession lot number that has been assigned. | The 83rd accession lot for 2019: 2020-M-**0083** |
 | Identifier component 4 | In component 4, enter the next sequential four-digit number for the book or codex to be accessioned. This four digit number will restart at 0001 with each new accession lot. | The third book in the 83rd lot accessioned: 2019-M-0083-**0003** |
 | Accession date | Note the date the item was formally added to the collection. This field is automatically filled with the current date. | 2019-09-03 |
-| Provenance | Provide source information about the accession, particularly information pertaining to the acquisition of the item. | Gift of the Virginia Woolf Society. |
+| Provenance | Provide source information about the accession, particularly information pertaining to the acquisition of the item. | Gift of the Virginia Woolf Society. For items transferred from general collections, use the phrase "Transferred from Smith College's General Collections." |
 
 
 ## Dates sub-record
@@ -31,6 +31,8 @@ This section is used to note the year of the item’s publication or creation.
 
 ## Agents sub-record
 Add an agents sub-record for the main entry person or organization (usually the author) of the work. Remember to include the appropriate relator term. Create an agents sub-record for persons or organizations not present in ArchivesSpace. Do not publish agent records.
+
+Add an agents sub-record for the source of the acquisition (i.e. donor or bookseller). Items transferred from General Collections are not assigned an agent for their provenance. Remember to include the appropriate relator term. Create an agents sub-record for persons or organizations not present in ArchivesSpace and add their contact information, if available. Do not publish agent records.
 
 
 ## Related accessions sub-record
