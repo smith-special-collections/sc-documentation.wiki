@@ -8,10 +8,10 @@
 
 ## Instructions:
 
-1) Upload the log file and/or filelist(s) to one of these locations:
- - Google Drive > Special Collections General > Systems > ArchivesSpace > Documents linked to ASpace [Lists_linked_to_ASpace](https://drive.google.com/drive/folders/1FV73tEF6B0b6Ka5dTwpJCqxrOEZ7ATsj) 
-NOTE: the share settings for this folder are set for all files to be viewable by the public.
- - For a large number of file lists, create a separate subfolder 
+1) Upload the log file and/or filelist(s) to:
+   - Google Drive > Special Collections General > Systems > ArchivesSpace > [Documents linked to ASpace](https://drive.google.com/drive/folders/1FV73tEF6B0b6Ka5dTwpJCqxrOEZ7ATsj).
+  NOTE: the share settings for this folder are set for all files to be viewable by the public.
+   - For a large number of file lists, create a separate subfolder 
 2) Assign a unique file or folder name using the identifier for the digital object, with "_filelist" or "_log" to the end  (example: smith_ssc_728_2018-S-0005_filelist)
 3) Once uploaded and shared for public viewing, copy the link to your clipboard 
 4) In ArchivesSpace create a new Digital Object record for the file list or log, at the same level as the digital object for the preservation files (see example above).
