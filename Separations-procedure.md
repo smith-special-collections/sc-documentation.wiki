@@ -1,7 +1,7 @@
 ## Overview
 The following document outlines the procedure for separating material when processing archival collections.  It applies regardless of the level at which a collection is processed.  Note that the terms of a deed of gift or purchase agreement may require some variation to this procedure.
 
-**It currently only applies to the Sophia Smith Collection.**
+**It currently only applies to the Sophia Smith Collection and College Archives.**
 
 ## Approval
 The following material **may** be disposed of at the discretion of the processing archivist without needing to request approval from the steward, unless an exception has been recorded in the processing plan.
