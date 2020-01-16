@@ -65,7 +65,7 @@ All other separations must be approved by the steward using the following proces
   * Materials that contain sensitive financial, medical, or student information should be shredded.  Paper may be placed into the InfoShred bin in the West St workroom.  AV and digital media (or items such as credit cards) must be handled differently. First, call Infoshred to inform them about this material. The service person will then bring a form to be signed during regular pick-up and the material will be removed.
   * All non-sensitive AV materials and digital media should be sent to Richard Korzeniowski, Health and Safety Coordinator in Facilities Management.  You can contact him at 413- 585-2458 or rkorzeni@smith.edu
 * If material is to be returned to the donor
-  * [ADD PROCESS]
+  * This process will be coordinated by the steward.
 * If material is to be transferred to another collection
   * Link the accession record to the new collection's resource record in ArchivesSpace and describe the transferred material as appropriate.  The series should have an Immediate Source of Acquisition note explaining the transfer.
   * In the original collection, create an Appraisal Note explaining the transfer and a deaccession record noting the date, extent, reasoning, and disposition of the material. 
