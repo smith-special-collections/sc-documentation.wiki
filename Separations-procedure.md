@@ -27,8 +27,7 @@ All other separations must be approved by the steward using the following proces
   * Context of material within the fonds
   * Reason for separation
   * Intended disposition (destruction, transfer, etc.)
-  * Deadline by which a decision is needed
-* If steward:
+* The steward should respond within 3 days.  If steward:
   * Approves separation
     * Processing archivist carries out separation
   * Rejects separation
@@ -36,7 +35,7 @@ All other separations must be approved by the steward using the following proces
   * Requests clarification
     * Processing archivist updates request
   * Does not respond
-    * Head of Technical Services follows up at regular check-in meeting
+    * Manager makes a decision about what to do with the materials
 
 ## Documentation
 * Separations of entire accessions are subject to more rigorous documentation than below, see separate page on [documenting deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions).
