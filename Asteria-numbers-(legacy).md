@@ -1,3 +1,5 @@
+# DISCONTINUED
+
 All finding aids published on Asteria have a unique number that is entered in the EAD ID field, as well as used in the EAD file name. Note that the finding aid's Asteria number is sometimes different from the collection number. 
 
 If you are updating a finding aid that has already been published on Asteria, you can find its Asteria number by looking at the URL while viewing the finding aid. The Asteria number is the alphanumeric combination immediately following the last slash (/) before .html in the URL.
