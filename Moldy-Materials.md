@@ -10,7 +10,7 @@ When processing or accessioning and moldy materials are found, the Accessioning 
 
 If the material is remaining in the collection, how and when they will be cleaned/preserved/duplicated will be determined by the Head of Technical Services.  If they will be separated, discard or return to the donor following the [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure).
 
-##Description of Moldy Materials
+## Description of Moldy Materials
 Any materials that will stay in the collection, but are awaiting mold remediation, should be noted as moldy in the finding aid.  "Moldy" should appear in the title of the affected items, series, etc.  A conditions governing access note should be added to the relevant level, stating:
 > Due to mold, access is restricted until the affected materials have been digitized or cleaned.
 
