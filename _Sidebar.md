@@ -21,7 +21,6 @@
   * [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status)
   * [Finding Aid Title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
   * [Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
-    * [Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
   * [Shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
   * Special Formats
