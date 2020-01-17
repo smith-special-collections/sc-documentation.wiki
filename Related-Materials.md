@@ -1,13 +1,8 @@
-When a collection is related to other collections in the Smith College Special Collections, provide the name of the collection, a link to the finding aid to the related collection, and a brief explanation of how the materials are related, if it is not readily apparent.
+When a collection is related to other collections in the Smith College Special Collections, provide the name of the collection, a link to the finding aid to the related collection, and a brief explanation of how the materials are related, if it is not readily apparent.  If a collection was split between multiple repositories, especially if some of the collection is not at the Smith College Special Collections, this should also be noted.
 
-While we are still publishing finding aids in Asteria, the best way to do this is through a "Related Materials Note" at the collection level, containing `<extref>` links to the related collections.
+Collections should be closely related in some way, for example by having the same source, creator, or subject.  The collection could also be about the same family, organization, or department. 
 
-If there are multiple related collections, it may be useful to present them as a list. In order to do this, use the `<list>` and `<item>` elements in the note.
+The note can either be in paragraph form or in a list using the sub-note field.  Here is an example Related Materials note for the Madeleine L'Engle papers:
 
-Here is an example of a bulleted list with links to other collections in Asteria:
-
-`Related materials may be found in the following collections at Smith College Special Collections: 
-<list> 
-  <item><extref href="https://asteria.fivecolleges.edu/findaids/sophiasmith/mnsss585.html">Nanette K. Gartrell papers</extref></item> 
-  <item><extref href="https://asteria.fivecolleges.edu/findaids/sophiasmith/mnsss511.html">Joan E. Biren papers</extref></item> 
-  </list>`
+'During her lifetime, L'Engle gave a significant amount of materials to Wheaton College's archive, which makes up their <ref href="https://archives.wheaton.edu/repositories/2/resources/30">Madeleine L’Engle papers</ref>. Additionally, the University of Minnesota and the University of Southern Missippi have book drafts, including drafts for <title render="italic">Wrinkle in Time</title>. The Cathedral of St John has some of L'Engle's sermons and other material related to her involvement in the church. 
+For correspondence from L’Engle, see <ref href="https://findingaids.smith.edu/repositories/2/resources/434">Mina Kirstein Curtiss papers</ref>. In the College Archives, for information on L’Engle’s time at Smith see <ref href="https://findingaids.smith.edu/repositories/4/resources/1275">Classes of 1941-1950 records</ref>, and for material related to L’Engle as an alumnae see <ref href="https://findingaids.smith.edu/repositories/4/resources/398">Smith College Medal Committee records</ref>.
