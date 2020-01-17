@@ -1,4 +1,4 @@
-Labels are created for boxes containing archival and rare book materials.
+Labels are created for boxes containing archival and rare book materials. They are also created for boxes containing restricted material (see bottom of page).
 
 For archival/manuscript boxes, labels should contain just enough information to uniquely identify the container in a human-readable way. Specifically, box labels in collections should contain:
 * Collection number, including the repository designator (CA, MRBC, or SSC)
@@ -28,4 +28,10 @@ To create labels:
 
 If you need to edit the label templates:
 1. First check the existing labels.  Data you entered into the Excel spreadsheet will be placed into any double bracket (<<Data>>) fields. Double check that all the fields needed are present and correctly placed. If you wish, click “Preview results” at the "Mailings" tab at the top to help you double check placement.
-2. If fields need to be added, select the "Mailings" tab and then click the drop-down button "Insert Merge Field." (To delete a field, simply highlight and click "Delete".)  
+2. If fields need to be added, select the "Mailings" tab and then click the drop-down button "Insert Merge Field." (To delete a field, simply highlight and click "Delete".) 
+
+Restricted Material Labels:
+Use these for boxes in which all material inside has a restriction or just one folder in the box is restricted. 
+1. Located on the Google Drive: https://drive.google.com/drive/folders/0ACi__xtYocz5Uk9PVA 
+2. These will need to be printed in color, so the designated label printer in West Street cannot be used. You can attempt to print them from the MFD in that room, or you can print them in Young on the 'You-2nd-M on ps2' printer.
+3. Once printed, cut out a label from the sheet, enter a 'Restricted Until:' date, and attach label next to or under the current box label.
