@@ -7,5 +7,7 @@ Collections containing AV materials that **have** been transferred to digital us
 
 > (at the item level, if only specific items have been transferred) This item has been digitized, but is not available online. As a preservation measure, researchers must use the digital copy of this item. Please consult with Special Collections staff to request access to a digital copy.
 
+Collections containing AV materials that **have** been transferred to digital use copies, and **are** available online should be described using the [Existence and Location of Copies note](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note).
+
 ## Born digital materials (all formats)
 See [born digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#field--physical-characteristics--tech-requirements).
