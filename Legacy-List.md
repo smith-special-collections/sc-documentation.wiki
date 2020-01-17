@@ -4,6 +4,8 @@
 
 [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records-(not-implemented))
 
+[Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers-(legacy))
+
 [Publishing a finding aid to Asteria](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid-(legacy))
 
 [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen-(legacy))
