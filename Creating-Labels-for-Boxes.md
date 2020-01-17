@@ -13,7 +13,7 @@ To create labels:
 3. Open the appropriate Publisher label template from the “Label Templates” folder you recently opened. 
 4. You will be asked if you want to access the data you entered into the Excel sheet. Select “Yes” and the mail merge function will be connected. Check that the label appears as you want it.  Any edits you make here will change all labels (not just the one that is displayed).
 5. Click the “Finish and merge” drop-down, then select “Merge to new publication”.
-      * Doing this will allow you to proofread the labels before they are printed. You can make edits to individual labels now, like adding "Restricted" to particular labels.
+      * Doing this will allow you to proofread the labels before they are printed. You can make edits to individual labels now.
 8. Prepare to print the labels. When you want to print, remember to select the following options:  
       * Print all pages  
       * Multiple pages per sheet  
@@ -31,7 +31,8 @@ If you need to edit the label templates:
 2. If fields need to be added, select the "Mailings" tab and then click the drop-down button "Insert Merge Field." (To delete a field, simply highlight and click "Delete".) 
 
 Restricted Material Labels:
-Use these for boxes in which all the material has a restriction or just one folder is restricted. 
+Apply these to boxes in which all the material is restricted or just one folder is restricted. 
 1. On the Google Drive, go to: https://drive.google.com/drive/folders/0ACi__xtYocz5Uk9PVA 
-2. These will need to be printed in color, so the designated label printer in West Street cannot be used. You can attempt to print them from the MFD in that room, or you can print them in Young on the 'You-2nd-M on ps2' printer.
+2. These will need to be printed in color, so the designated black-and-white label printer in West Street cannot be used. You can attempt to print them from the MFD in that room, or you can print them in Young on the 'You-2nd-M on ps2' printer.
+4. Follow steps 8 and 9 in the printing steps above.
 3. Once printed, cut out a label from the sheet, enter a 'Restricted Until:' date, and attach label next to or under the current box label.
