@@ -30,9 +30,9 @@
     * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
     * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
-    * ArchivesSpace Tips and Tricks
-      * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
-      * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
+  * ArchivesSpace Tips and Tricks
+    * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
+    * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
 * Workflows & Minimum Record requirements
   * Accessioning
     * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
