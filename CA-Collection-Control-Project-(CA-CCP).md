@@ -9,7 +9,7 @@
 * Nanci (consultation, approval of retention recommendations)
 * Ellice
 * Scott
-* Georgia (student beginning in January)
+* Student worker (during Spring semester)
 
 ## Numbers
 * ~5,800 boxes belonging to 230 different collections
