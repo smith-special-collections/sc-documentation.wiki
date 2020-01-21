@@ -105,14 +105,14 @@ All manuscript collections and record group will use their local manuscript and 
 
 [Description of Islandora collection here.]
 
-1. On either the Compass [PROD](https://compass.fivecolleges.edu) or [DEV](https://compass-dev.fivecolleges.edu/) environment, log into Compass using your Shibboleth account.
-  - _Note: DEV is most beneficial for testing ingest and ensuring, for example, that there are no errors in the objects’ affiliated metadata that would affect its accessibility on Compass. For those at MHC and Smith, to work in DEV, you must first log onto the Hampshire VPN._
+1. On either the Compass [PROD](https://compass.fivecolleges.edu) or [STAGE](https://compass-stage.fivecolleges.edu/) environment, log into Compass using your Shibboleth account.
+  - _Note: STAGE is most beneficial for testing ingest and ensuring, for example, that there are no errors in the objects’ affiliated metadata that would affect its accessibility on Compass. For those at MHC and Smith, to work in STAGE, you must first log onto the Hampshire VPN._
 
 ![homepage-log-in](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/homepage-log-in.png)
 
 ![shib-log-in](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/shib-log-in.png)
 
-2. Scroll to the footer menu, and select Islandora Repository. Once selected, you should be taken to the following URL: https://compass-dev.fivecolleges.edu/object/islandora:root (if on DEV) or https://compass.fivecolleges.edu/object/islandora:root (if on PROD).
+2. Scroll to the footer menu, and select Islandora Repository. Once selected, you should be taken to the following URL: https://compass-stage.fivecolleges.edu/object/islandora:root (if on STAGE) or https://compass.fivecolleges.edu/object/islandora:root (if on PROD).
 
 ![footer-menu](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/footer-menu.png)
 
