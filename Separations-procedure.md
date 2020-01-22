@@ -60,9 +60,12 @@ All other separations must be approved by the steward using the following proces
     * Reason for separation
   * Steward follows up with donor and notifies processing archivist of donor's decision
 * If material is to be discarded
-  * Put any paper materials into the recycling bin.  Books and periodicals should be pulled aside to be reviewed by a bookseller, and should be put in row 195 D in the West St basement.  Any other discards can be placed in the metal recycling or trash.
-  * Moldy materials should be sealed in a plastic bag and placed in the trash.
-  * Materials that contain sensitive financial, medical, or student information should be shredded.  Paper may be placed into the InfoShred bin in the West St workroom.  AV and digital media (or items such as credit cards) must be handled differently. First, call Infoshred to inform them about this material. The service person will then bring a form to be signed during regular pick-up and the material will be removed.
+  * If the material is at West St:
+    * Put any paper materials into the recycling bin.  Any other discards can be placed in the metal recycling or trash.
+    * Books and periodicals should be pulled aside to be reviewed by a bookseller, and should be put in row 195 D in the West St basement.
+    * Materials that contain sensitive financial, medical, or student information should be shredded.  Paper may be placed into the InfoShred bin in the West St workroom.  AV and digital media (or items such as credit cards) must be handled differently. First, call Infoshred to inform them about this material. The service person will then bring a form to be signed during regular pick-up and the material will be removed.
+    * Moldy materials should be sealed in a plastic bag and placed in the trash.
+  * If the material is at Young, after books and articles have been pulled aside for the bookseller, all remaining materials should be placed in the Infoshred bin in Nicole's office.  This includes both sensitive and non-sensitive materials.
   * All non-sensitive AV materials and digital media should be sent to Richard Korzeniowski, Health and Safety Coordinator in Facilities Management.  You can contact him at 413- 585-2458 or rkorzeni@smith.edu
 * If material is to be returned to the donor
   * This process will be coordinated by the steward.
