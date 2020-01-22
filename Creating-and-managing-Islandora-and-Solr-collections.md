@@ -196,6 +196,8 @@ The Solr view of a collection is the collection landing page that users see on t
 
 During the process to create an Islandora collection, the Auto-Create Solr Collection field was checked. By checking this box, a basic Solr collection was created. Staff will need to update the Solr collection with additional metadata and publish it to the public front end.
 
+(Note:  if a Solr page was not created you can do it now by clicking Content > Add content > Islandora Solr Content.  Enter the exact collection name and complete the remaining metadata as shown below.) 
+
 1. While logged into Compass, select Content on the Islandora admin panel.
 
 ![islandora-admin-panel](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-admin-panel.png)
