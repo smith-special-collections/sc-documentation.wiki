@@ -28,6 +28,7 @@
     * [Born Digital](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
     * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
     * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
+    * [Loose Items](https://github.com/smith-special-collections/sc-documentation/wiki/Loose-Items)
     * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
   * ArchivesSpace Tips and Tricks
