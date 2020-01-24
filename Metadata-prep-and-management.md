@@ -33,6 +33,8 @@ To use the IMI metadata spreadsheet:
 
 4. [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
 
+More information on preparing IMI sheets can be found [here](https://docs.google.com/document/d/19W7GyEvdLr16L5-Enoq0K9QH4Ny6YxKKD8l5wF70zTU/edit?usp=sharing) (draft)
+
 ## IMI fields and formatting
 
 The Compass Metadata Team have determined which fields are used by each of the three colleges (HC, MHC, and SC), and their decisions have coalesced in the fields implemented for the IMI spreadsheet. The fields listed below are all of the fields available for use in the IMI spreadsheet. However, some fields may only be in use for specific colleges. Where known, that has been indicated on the table. As always, staff should follow the rules of DACS and archival metadata practices outlined in the ArchivesSpace manual for [archival](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records), [component](https://github.com/smith-special-collections/sc-documentation/wiki/Multilevel-resource-record-creation-and-management), or [digital object](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) records. or local bibliographic practices to determine which metadata fields should be available in the Compass digital object record. 
