@@ -36,9 +36,11 @@ How to connect to the Hampshire VPN:
 * Login with your username and password
 * You will receive a message on your mobile device via the DUO app, which you must accept to continue. 
 
-4. Once connected to the FTP server, navigate to /mnt/ingest/smith (same pathway in DEV, STAGE, and PROD) *
+4. Once connected to the FTP server, navigate to Smith's staging folder: **/mnt/ingest/smith**  (same pathway in DEV, STAGE, and PROD)
 
-5. Drag the files from their local location to the smith folder. Smith's staging folder is **/mnt/ingest/smith** Files structure must be flat, with no subfolders. 
+5. If you haven’t already, create a subfolder for your project. File structure must be flat, with no subfolders. 
+
+6. Upload your files to the project folder on the remote server.   
 
 ## Complete batch ingest in Compass:
 
