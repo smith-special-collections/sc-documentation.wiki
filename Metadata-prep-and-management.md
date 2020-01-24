@@ -33,7 +33,7 @@ To use the IMI metadata spreadsheet:
 
 4. [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
 
-More information on preparing IMI sheets can be found [here](https://docs.google.com/document/d/19W7GyEvdLr16L5-Enoq0K9QH4Ny6YxKKD8l5wF70zTU/edit?usp=sharing) (draft)
+See also [tips for preparing IMI sheets with metadata pulled from the Libraries catalog (ALEPH)](https://docs.google.com/document/d/19W7GyEvdLr16L5-Enoq0K9QH4Ny6YxKKD8l5wF70zTU/edit?usp=sharing)(draft)
 
 ## IMI fields and formatting
 
