@@ -41,6 +41,12 @@ _Note that the mapping used by the MODS exporter is experimental for collections
 The local IDs link the LIBPRES files, the Compass objects, and the ASpace archival object records.
 ### Ingest objects into Compass
 With stub MODS record containing only Title and DO Local ID
+
+Local ID field should look like this in the MODS:
+```
+<identifier type="local">smith_ssc_324_r373_m007</identifier>
+```
+
 #### Tools
 - IMI or whatever
 ### Create the digital object records in ASpace
