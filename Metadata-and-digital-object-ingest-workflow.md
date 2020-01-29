@@ -33,3 +33,28 @@
 4. Metadata and digital objects are ingested into Compass.
 
 5. The Compass URIs are compiled and the archival component and bibliographic records are updated with the Compass URI. For archival components, the Compass URI is entered into the File URI field in the file version sub record of the component's digital object instance (_Component: Instance: Digital object: File version: File URI_). For bibliographic records, the Compass URI is entered in the Electronic location and access field (856 4 ǂu).
+
+# ASpace to Compass synced metadata object ingest workflow
+_Note that the mapping used by the MODS exporter is experimental for collections other than YWCA._
+## Steps
+### Mint DO local IDs
+The local IDs link the LIBPRES files, the Compass objects, and the ASpace archival object records.
+### Ingest objects into Compass
+With stub MODS record containing only Title and DO Local ID
+#### Tools
+- IMI or whatever
+### Create the digital object records in ASpace
+(adding the Compass URIs to the digital object records)
+#### Tools
+- digitalobjecturiadd.py
+### Export MODS records from ASpace
+#### Tools
+- exportASAOtoMODS.py
+### Ingest the MODS records into Compass
+Run mods diff checker to generate list of MODS files to ingest. Then ingest using Islandora CRUD.
+#### Tools
+- check_asis_mods_diff.py
+- Islandora datastream CRUD
+
+## Followup synchronizations
+Repeat last two steps: export of MODS, and ingest of MODS
