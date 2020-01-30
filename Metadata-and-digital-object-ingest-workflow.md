@@ -37,6 +37,8 @@
 # ASpace to Compass synced metadata object ingest workflow
 _Note that the mapping used by the MODS exporter is experimental for collections other than YWCA._
 ## Steps
+Establishing a linkage between ASpace digital objects and Compass digital objects can be accomplished in different ways. What's most important is that there are digital object records ASpace that have file versions that point to the Compass object via its URL. This can be accomplished in many ways. For example the digital Aspace object records could be created by hand and the file version be created by hand, pasting the Compass object URL into the URI field by hand. Or linkages can be established between the digital ASpace object records and the Compass objects via a local ID that is set when using batch creation scripts.
+
 ### Mint DO local IDs
 The local IDs link the LIBPRES files, the Compass objects, and the ASpace archival object records.
 ### Ingest objects into Compass
