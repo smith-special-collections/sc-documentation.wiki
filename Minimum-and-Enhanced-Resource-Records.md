@@ -29,7 +29,7 @@ At the time of publishing, top-level resource records (usually collection record
   * [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition)
   * Language of materials note if applicable
   * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note) (not required for College Archives)
-  * An [other finding aids note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) if only part of the collection has online container lists
+  * An other finding aids note if only part of the collection has online container lists
   * [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if AV materials or electronic records are present
   * [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
   * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
