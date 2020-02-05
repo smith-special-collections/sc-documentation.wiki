@@ -25,7 +25,7 @@ A non-exhaustive list of the collection level fields that are likely to require 
   * Information in General notes probably belongs in a different place
   * [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition) updated to reflect recent accessions
   * Language of Materials note can be deleted, and replaced with the "Language" dropdown in the Basic Information area if the materials are in a single language.
-  * Add an [Other Finding Aids](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids) note if there is an older container list that is not yet added to ArchivesSpace
+  * Add an Other Finding Aids note if there is an older container list that is not yet added to ArchivesSpace
   * [Preferred Citation](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
   * [Scope and Contents](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) should be updated to reflect new materials, but an existing note does not need to be entirely rewritten to meet current standards
 * Classifications (College Archives only)
