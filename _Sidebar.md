@@ -74,7 +74,7 @@
   * [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 * [MARC Cataloging Local Practices](https://github.com/smith-special-collections/sc-documentation/wiki/MARC-Cataloging-Local-Practices)
-* Additional MRBC Documentation
+* MRBC Cataloging and Conservation Documentation
   * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
   * [Creating new flags (inventory)](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
