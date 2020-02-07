@@ -2,13 +2,13 @@
 
 1. Extract the necessary call numbers, barcodes, and titles from the catalog into an Excel file. Open the file and label the columns. An additional column must be added for the repository. A column noting location (i.e. Oversize or Flat) can also be added, as appropriate. [Locations are based on the size and condition of material.](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines#determining-the-location-of-a-book-on-the-basis-of-its-size)
             
-      * Name the columns in this order: 
+      * Name the columns in the Excel spreadsheet in this order: 
          * Repository
          * Location
          * Call Number
          * Barcode
 2. Save the file once all data is entered. 
-3. Name the columns in this order: Open up the MRBC Book Flags (single).xlsx document (S:\LIB\Special Collections\Rarebook\Cataloguing and stacks\Cataloguing and shelf prep)
+3. Open up the MRBC Book Flags (single).xlsx document (S:\LIB\Special Collections\Rarebook\Cataloguing and stacks\Cataloguing and shelf prep)
 4. Merge the data in the Excel file into the Word document.
 
      _Before the document can be merged, Japanese needs to be added as an editing language. (You can add Japanese by going to the File tab, selecting “Options”, and then selecting “Language”. Click the “Add additional editing languages” drop down and select “Japanese”.)_
