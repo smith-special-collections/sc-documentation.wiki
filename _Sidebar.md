@@ -77,6 +77,7 @@
 * Additional MRBC Documentation
   * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
+  * [Creating new flags (inventory)](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
   * [Transferring books from circulating](https://github.com/smith-special-collections/sc-documentation/wiki/Transferring-books-from-circulating-to-Special-Collecitons)
 * [Reading Room Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Reading-Room-Manual)
 * A2C Project Processes
