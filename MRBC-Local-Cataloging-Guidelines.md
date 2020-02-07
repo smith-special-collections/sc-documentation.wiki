@@ -41,7 +41,7 @@ Occasionally, there will be books too fragile to stand upright that may be under
 
 ## Named Book Collections
 
-As of August 2019 there are 17 distinct named book collections in the MRBC. These include:
+As of January 2020 there are 18 distinct named book collections in the MRBC. These include:
 * Beatrice Oenslager Chace Collection of Ernest Hemingway
 * Beatrice Oenslager Chace Collection of Willa Cather
 * Beatrice Oenslager Chace Collection of William Faulkner
@@ -59,6 +59,7 @@ As of August 2019 there are 17 distinct named book collections in the MRBC. Thes
 * Professor Stone Class Selections
 * Susan Silliman Pearson Collection
 * Willard A. Baldwin Collection of George Bernard Shaw
+* Robert and Judith Raymo Chaucer Collection at Smith College
 
 For details on the Summer 2019 Named Book Collections Project see the [detailed documentation](https://docs.google.com/document/d/19KEp3W5naxVAIloC68W4bVtLMk_J8k0KzcNVplacWgc).
 
