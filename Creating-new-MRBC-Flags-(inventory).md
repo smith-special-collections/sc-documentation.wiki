@@ -38,3 +38,5 @@ Example:
 10. If needed, save the new document (usually called something like “Letters 1”), but **DO NOT SAVE THE ORIGINAL BOOK FLAGS DOCUMENT.** Leave it for the next user.
 11. When enough flags are created (a couple thousand or so), send them to the Administrative Assistant, so that she can send them to the printer with the following instructions:
      * Each page is 2.13” x 11” with a 0.25” margin on each side. Please print individual flags.
+
+For re-flagging books, follow the [re-flagging guidelines](https://docs.google.com/document/d/1-shvK0k-BheMeI8vqTyYkVJD3rZxVbo3DOadM8v3HYM/edit?usp=sharing) in the Google shared drive.
