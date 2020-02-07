@@ -35,7 +35,7 @@ These size and location names must be followed:
 * Books that are 29 cm or greater and less than 45 cm: **Oversize**
 * Books that 45 cm or greater: **Flat**
 
-* A book’s depth should be noted in the catalog record if it is larger in size than its' height, as this may affect the location. If a book’s height is only 18 cm, but its depth is 42 cm, then it should be placed in Flat in order to fully support the book. 
+* A book’s depth should be noted in the catalog record if it is larger in size than its height, as this may affect the location. If a book’s height is only 18 cm, but its depth is 42 cm, then it should be placed in Flat in order to fully support the book. 
 
 Occasionally, there will be books too fragile to stand upright that may be under 45 cm in height. If this is the case, mark them as “Flat” and shelve accordingly.
 
