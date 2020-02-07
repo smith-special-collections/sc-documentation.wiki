@@ -24,7 +24,13 @@
      * To insert the barcode at the bottom, select “Insert Barcode Field”, then “Select a Field and a Barcode Type”.
         * For the field, select “barcode” and for the barcode type select “Code 128”. 
         * Select the “Advanced” button on the bottom left. Make sure the “Show data” box is checked and the height is 0.7”. 
-     * All fields should be aligned to the left.
+        * All fields should be aligned to the left.
+
+![](https://github.com/smith-special-collections/a2c-tools/blob/master/photo%20examples/advanced%20barcode.JPG)
+
+Example:
+
+![](https://github.com/smith-special-collections/a2c-tools/blob/master/photo%20examples/flag%20setup%20review.PNG)
 
 7. Select “Preview Results” to check that the data will appear correctly on the flags.
 8. If the data appears to be formatted correctly, select “Finish & Merge”, then “Edit all documents”. Double check your work.
