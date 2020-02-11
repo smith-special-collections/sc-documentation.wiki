@@ -1,0 +1,5 @@
+When digital surrogates are created for existing archival objects, digital object records will need to be created, and some additional metadata may be needed at the archival object level or at a higher aggregate level. See the following pages for information specific to cases where material has been digitized:
+* [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
+* [Existence and Location of Copies](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note)
+* [Physical characteristics and technical requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements)
+* [Processing Note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
