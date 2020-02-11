@@ -12,10 +12,26 @@ The following are examples of a/v formats, which should be included in titles. N
 * [motion picture](http://vocab.getty.edu/page/aat/300136900)
 * [sound recording](http://vocab.getty.edu/page/aat/300028633)
 
-**Extent** should indicate the number of **items** being described, as well as a plain-English description of the carriers. It may be helpful to review the information on [container summaries](https://github.com/smith-special-collections/sc-documentation/wiki/Extents). Examples:
+**Extent** should indicate the number of **items** being described, as well as a plain-English description of the carriers at a minimum. It may be helpful to review the information on [container summaries](https://github.com/smith-special-collections/sc-documentation/wiki/Extents). Examples:
 > _Number:_ 2 _Type:_ Items _Container Summary:_ Two Beta-SP videocassettes
 
 > _Number:_ 60 _Type:_ Items _Container Summary:_ 30 VHS cassette tapes and 30 DVDs
+
+**Optional** information that may be included in a more detailed extent statement includes:
+* transcription of the item's label
+   * include in the Container Summary after the plain-English description of the carriers and preceded by a semicolon
+* information on color content ("color" or "black and white"), sound content ("sound" or "silent"), film type (e.g. acetate), or sound type (e.g. fullcoat mag)
+   * include in the Physical Details section of the extent statement, in the following order, with each piece of information separated by a space semicolon space: color content ; sound content ; film type ; sound type
+* dimensions of the film gauge
+   * include in the Dimensions section of the extent statement and spell out the dimension label (“inch” not “in.” or ‘). Note that "mm" is not considered an abbreviation.
+
+Examples:
+> 1 items (1 film reel; label reads "Introduction to the Enemy, 2B Head Cap") : color ; silent ; acetate ; 16mm
+
+![Extent example in ArchivesSpace backend](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/av_extent_example.png)
+
+Add an extent for the runtime if known. Example:
+> _Number:_ 00:32:46 _Type:_ HH:MM:SS_duration
 
 The following are examples of a/v carriers, which should be included in extent container summaries:
 * VHS videocassettes
