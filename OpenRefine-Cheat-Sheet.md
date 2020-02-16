@@ -6,8 +6,8 @@
 # OpenRefine Functions not included in JSON Scripts
 
 ## Dates
-### Transforming dates (1980-1999)
-`value.replace("/80","/1980").replace("/81","/1981").replace("/82","/1982").replace("/83","/1983").replace("/84","/1984").replace("/85","/1985").replace("/86","/1986").replace("/87","/1987").replace("/88","/1988").replace("/89","/1989").replace("/90","/1990").replace("/91","/1991").replace("/92","/1992").replace("/93","/1993").replace("/94","/1994").replace("/95","/1995").replace("/96","/1996").replace("/97","/1997").replace("/98","/1998").replace("/99","/1999")`
+### Transforming dates (1960-1999)
+`value.replace("/60","/1960").replace("/61","/1961").replace("/62","/1962").replace("/63","/1963").replace("/64","/1964").replace("/65","/1965").replace("/66","/1966").replace("/67","/1967").replace("/68","/1968").replace("/69","/1969").replace("/70","/1970").replace("/71","/1971").replace("/72","/1972").replace("/73","/1973").replace("/74","/1974").replace("/75","/1975").replace("/76","/1976").replace("/77","/1977").replace("/78","/1978").replace("/79","/1979").replace("/80","/1980").replace("/81","/1981").replace("/82","/1982").replace("/83","/1983").replace("/84","/1984").replace("/85","/1985").replace("/86","/1986").replace("/87","/1987").replace("/88","/1988").replace("/89","/1989").replace("/90","/1990").replace("/91","/1991").replace("/92","/1992").replace("/93","/1993").replace("/94","/1994").replace("/95","/1995").replace("/96","/1996").replace("/97","/1997").replace("/98","/1998").replace("/99","/1999")`
 
 ### Extract dates from mixed title/date field
 Separator (regular expression and only split into 2 columns):
