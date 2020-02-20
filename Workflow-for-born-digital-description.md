@@ -12,7 +12,7 @@
 
 * Update the collection (resource)-level description as appropriate, to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines). 
 
-* Locate the physical media in the container list and add the description of the digital content th the archival object(s). If the physical media is not listed, describe both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
+* Locate the physical media in the container list and add the description of the digital content to the archival object(s). If the physical media is not listed, describe both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
 
 * Add digital object record(s) to the archival object(s), as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). 
 
