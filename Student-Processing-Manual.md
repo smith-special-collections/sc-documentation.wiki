@@ -27,9 +27,4 @@
 * Expectations of students
 * Appendices
     * Processing Checklist
-    * Accession record
-    * Processing plan
-    * Finding Aid
-    * Harvard Import Spreadsheet
-    * Labels
-    * Post-Processing Report
+    * Sample Records
