@@ -20,8 +20,8 @@
     * What we typically discard
     * How we get rid of materials
 * Description
-    * Taking apart a finding aid (follow Github structure)
-    * Tips for using ASpace (rapid data entry, manage top containers, etc.)
+    * Finding Aid
+    * Tips for using ASpace
     * Describing AV and digital materials
 * Processing report and retrospective
 * Expectations of students
