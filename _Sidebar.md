@@ -58,6 +58,7 @@
   * [Moldy Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Moldy-Materials)
   * [Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Processing)
     * [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
+    * [Student Processing Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Student-Processing-Manual)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals)
   * [Resource Record Requirements (minimum and enhanced)](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records)
