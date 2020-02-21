@@ -5,7 +5,7 @@
     * Basic concepts
          * Types of collections and materials
          * Structure of collections
-         * Basic terms and concepts
+         * Glossary of Archives Terms
          * Traditional vs MPLP processing
     * Overview of the entire process
 * How to Read Processing Plans
