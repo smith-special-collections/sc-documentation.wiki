@@ -5,7 +5,7 @@
     * Basic concepts
          * Types of collections and materials
          * Structure of collections
-         * Glossary of Archives Terms
+         * [Glossary of Archival Terms](https://github.com/smith-special-collections/sc-documentation/wiki/Glossary-of-Archives-Terms)
          * Traditional vs MPLP processing
     * Overview of the entire process
 * How to Read Processing Plans
