@@ -1,4 +1,3 @@
-<small>
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
 * Description Guidelines
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
@@ -98,4 +97,3 @@
   * [College Archives Collection Control Project (CA CCP)](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Collection-Control-Project-(CA-CCP))
 * [Public User Interface](https://github.com/smith-special-collections/sc-documentation/wiki/Public-User-Interface-(PUI))
 * [Discontinued or never implemented (for reference only)](https://github.com/smith-special-collections/sc-documentation/wiki/Legacy-List)
-</small>
