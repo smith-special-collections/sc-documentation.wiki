@@ -5,7 +5,7 @@ This section includes basic information about the collection.
 * Level of Description- This should always be "collection"
 * Language- The primary language in the collection.
 * Publish?- If the collection is open or partially open, we choose publish, so that researchers can see it online.
-* Restrictions Apply?- If there is any restricted material in the collection, select publish.  If you aren't sure ask the processing archivist.
+* Restrictions Apply?- If there is any restricted material in the collection, select this box.  If you aren't sure, ask the processing archivist.
 * Resource type- This should match the title of the collection, so if the collection is called "Focus on Women, Inc. records", select records.
    * Records refer to business records, and are usually a business or organization's collection.  They officially record the business of the organization.
    * Papers refer to the materials of a person or family.  
