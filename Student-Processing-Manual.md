@@ -20,7 +20,7 @@
     * What we typically discard
     * How we get rid of materials
 * Description
-    * Finding Aid
+    * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
     * Tips for using ASpace
     * Describing AV and digital materials
 * Processing report and retrospective
