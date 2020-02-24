@@ -3,7 +3,6 @@
     * The records life cycle and how processing fits in
 * Processing Overview
     * Basic concepts
-         * Types of collections and materials
          * Structure of collections
          * [Glossary of Archival Terms](https://github.com/smith-special-collections/sc-documentation/wiki/Glossary-of-Archives-Terms)
          * Traditional vs MPLP processing
