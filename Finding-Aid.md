@@ -48,26 +48,20 @@ There are two main types of subject terms:
 REMEMBER, subjects can help point out hidden information and under-documented people in the collection.  For example, if you have the papers of a rancher, researchers interested in farming will see the collection, but if the rancher employed slaves, or had a gay son, or wrote a bunch of political letter, the only way a researcher would know this is if you note it in the finding aid.  People who rarely have collections of their own, like slaves, are often hidden in the margins of the collections of the powerful, so keep a sharp eye and note it when you see it.
 
 ### Notes
-* [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
-* [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)
-* [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
-* [Conditions governing access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
-* [Conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
-* [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition)
-* Language of materials note if applicable
-* A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note) (not required for College Archives)
-* An other finding aids note if only part of the collection has online container lists
-* [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if AV materials or electronic records are present
-* [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
-* [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
-* [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure) if known
-* Accruals note if applicable
-* [Arrangement note](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
-* Custodial history note
-* [Related materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
-* A customized [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
-* Multiple [biographical or historical notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes), for example, an organizational history and a biography of a founder
-* Newly-imported controlled access terms taken from LCSH
+This is where we keep most of the information about the collection, written in a way that researchers will understand.  Many notes are not your responsibility to write, but those that are link to an explanation of how to write them.  Notes include:
+* [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)- A brief summary of the collection.
+* [Arrangement note](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)- How is the collection organized?
+* [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes)- Who is the person/organization that this collection is about?  What is the historical context?
+* Conditions governing access note- What can (and can't) researchers have access to?
+* Conditions governing use note- Who owns copyright on the material?  Can researchers publish this?
+* [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition)- Who sent the material to us, and when?
+* Language of materials- What languages are in the collection?  If there is more than one language in the collection, list all of them here.  If there is only one, you have already listed it above in the Basic Information section.
+* [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) How do researchers view digital and AV materials?  We use boilerplate language.
+* [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)- How should researchers cite the collection?
+* [Processing Note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)  What changes did we make while processing the collection?  Explain everything we did so that researchers understand what was altered from how the collection originally came to us.
+* Related materials note- Are there any other collections researchers should also view if they are interested in this one?
+* [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)- What is in the collection and what does it document?
+* [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)- Did we remove any materials while processing the collection?
 
 ### Classification
 For College Archives only.
