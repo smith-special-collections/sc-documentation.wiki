@@ -37,8 +37,15 @@ Agents are the people or organizations involved in creating the collection.  If 
 * Subjects- This is who the collection is about.  For example, the Gloria Steinem papers are about Gloria Steinem, but also about Ms. Magazine and other organizations she founded.  For another example, if someone collects Sylvia Plath letters, they are the creator, but Plath is the subject.
 
 ### Subjects
-* Topical terms- these describe what the collection is about.  Only put a subject term if 
-* Genre/form terms
+Subjects help researchers find everything related to the topic, subject, or format they are looking for.  The terms we use follow strict rules, so that someone can search using the same terms in multiple archives and so that computer systems can create one large database made up of many archives' materials.  We follow Library of Congress Subject Headings and Name Authority File, so if there is a term you want to use, but you don't see it in your search, ask one of the archivists, to find the right term for you.
+
+Subjects should only be put on a collection if there is enough materials related that a research wouldn't be disappointed by the collection.  For example, if you are working on an activist's papers and she has one letter from a president and you put "United States- Presidents" as a subject, a researcher coming from Austria would be disappointed if they came all the way here to research presidents using the collection.  However, if the activist had a sister with autism and they wrote many very personal letters to one another, "Autism" might be a suitable subject to help researchers find materials.
+
+There are two main types of subject terms:
+* Topical terms- these describe what the collection is about.
+* Genre/form terms- These explain the kind of materials in the collection, like documentary films or correspondence. Ask "what is the material?", rather than "what is the material about?".
+
+REMEMBER, subjects can help point out hidden information and under-documented people in the collection.  For example, if you have the papers of a rancher, researchers interested in farming will see the collection, but if the rancher employed slaves, or had a gay son, or wrote a bunch of political letter, the only way a researcher would know this is if you note it in the finding aid.  People who rarely have collections of their own, like slaves, are often hidden in the margins of the collections of the powerful, so keep a sharp eye and note it when you see it.
 
 ### Notes
 * [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
