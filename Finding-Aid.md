@@ -7,33 +7,37 @@ This section includes basic information about the collection.
 * Publish?- If the collection is open or partially open, we choose publish, so that researchers can see it online.
 * Restrictions Apply?- If there is any restricted material in the collection, select this box.  If you aren't sure, ask the processing archivist.
 * Resource type- This should match the title of the collection, so if the collection is called "Focus on Women, Inc. records", select records.
-   * Records refer to business records, and are usually a business or organization's collection.  They officially record the business of the organization.
+   * Records refer to business or organizational records.
    * Papers refer to the materials of a person or family.  
-   * Collection refers to a group of gathered material, so if someone collects the drafts of children's books, it is not her papers but instead a collection of other peoples' materials.
-   * Publications apply to materials that are all published and widely available.  We rarely have publications archival collections.
+   * Collection refers to a group of gathered/collected material, so if someone collects drafts of children's books, it is not her papers, but instead a collection of other peoples' materials.
+   * Publications apply to materials that are all published and widely available.  We rarely have publications as archival resources at Smith.
+   * One resource can be multiple  types.
 
 ### Date of Material
+This section tells the researcher what dates the collection covers.  If they are interested in material from the 1920s, we want a collection from 1900-1987 to come up in their search, so the dates are written in a way that is understandable to humans and to our computer database that helps with searching.
 [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 
 ### Extent of Material
+An extent explains how big a collection is.  We measure collections in linear feet, i.e. how many feet of shelf space does the collection take up.  This means that if there are two collections with ten boxes each, but one is made up of tiny boxes and the other large, we can still tell that one is a larger collection and takes up more shelf space than the other.
 [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
 
 ### Finding Aid Data
 This section is data about the finding aid, not the collection.
-* [Finding aid title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
-* EADID
-* Date
-* Author
-* Language (should always be English)
-* Sponsor if applicable 
+* [Finding aid title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)- This is the title that will appear on our website.
+* EADID- this is a unique number that keeps track of the finding aid.  This number never gets seen by researchers, so the number can be anything, as long as it is unique.  However, so that we can create unique numbers, we generally use the resource number as a guide if there is no EADID already assigned.  For example, resource SSC-MS-00458 will have the EADID SSC00458.  
+* Date- this is the current year, i.e. the year you are writing the finding aid.
+* Author- Your name, i.e. who is writing/editing the finding aid.
+* Language- "Finding aid is written in English."
+* Sponsor- if the material is being processed because we got grant money or a sponsor, we write a note naming them.  Ask the processing archivist if you aren't sure.
 
 ### Agents
-* Creator
-* Source
-* Subjects
+Agents are the people or organizations involved in creating the collection.  If you want to add an agent that doesn't come up when you search, talk to the processing archivist so they can put the person/organization in the system for you.  Types of agents are:
+* Creator- This is the person who is responsible for the existence of the collection.  This usually means that they made/wrote the documents, but they could also have collected them together.
+* Source- This is the person who sent the materials to us.  For example, sometimes someone was the creator, but their heir sends the materials after they have died.  The heir would be the source.
+* Subjects- This is who the collection is about.  For example, the Gloria Steinem papers are about Gloria Steinem, but also about Ms. Magazine and other organizations she founded.  For another example, if someone collects Sylvia Plath letters, they are the creator, but Plath is the subject.
 
 ### Subjects
-* Topical terms
+* Topical terms- these describe what the collection is about.  Only put a subject term if 
 * Genre/form terms
 
 ### Notes
