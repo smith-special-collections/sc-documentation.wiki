@@ -63,13 +63,10 @@ This is where we keep most of the information about the collection, written in a
 * [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)- What is in the collection and what does it document?
 * [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)- Did we remove any materials while processing the collection?
 
-### Classification
-For College Archives only.
-
 ### Series
 At the series level, the **minimum** elements required are:
 * Title
-* [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
+* [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)- i.e. the series number.
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
 * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
