@@ -21,8 +21,7 @@
     * How we get rid of materials
 * Description
     * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
-    * Tips for using ASpace
-    * Describing AV and digital materials
+    * Tips for using ArchivesSpace
 * Processing report and retrospective
 * Expectations of students
 * Appendices
