@@ -1,11 +1,13 @@
 ###  Contents
 * [Basic Information](#basic-information)
-* [Flattening file levels in SSC accession inventories](#flattening-file-levels-in-ssc-accession-inventories)
-* [Extract dates from mixed title/date field](#extract-dates-from-mixed-titledate-field)
-* [Split Date Expression into Begin and End](#split-date-expression-into-begin-and-end)
-* [Change dates to standard format](#change-dates-to-standard-format)
-* [Add additional columns for Excel importer (box inventory)](#add-additional-columns-for-excel-importer-box-inventory)
-* [Add additional columns for Excel importer (box/folder inventory)](#add-additional-columns-for-excel-importer-boxfolder-inventory-probably-could-be-combined-with-above)
+* [Date of Materials](#date-of-materials)
+* [Extent of Materials](#extent-of-materials)
+* [Finding Aid Data](#finding-aid-data)
+* [Agents](#agents)
+* [Subjects](#subjects)
+* [Notes](#notes)
+* [Series](#series)
+* [Special Formats](#special-formats)
 
 ### Basic Information
 This section includes basic information about the collection.
