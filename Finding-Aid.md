@@ -6,7 +6,7 @@
 * [Agents](#agents)
 * [Subjects](#subjects)
 * [Notes](#notes)
-* [Series](#series)
+* [Series Description](#series-description)
 * [Describing Special Formats](#describing-special-formats)
 
 ### Basic Information
@@ -75,7 +75,7 @@ This is where we keep most of the information about the collection, written in a
 * [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)- What is in the collection and what does it document?
 * [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)- Did we remove any materials while processing the collection?
 
-### Series
+### Series Description
 At the series level, the **minimum** elements required are:
 * Title
 * [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)- i.e. the series number.
