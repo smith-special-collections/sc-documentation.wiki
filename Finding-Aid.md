@@ -73,4 +73,12 @@ At the series level, the **minimum** elements required are:
 * [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) (if needed to provide context particular to the series)
 * [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition) (if the series represents a different source than the rest of the collection)
 
+### Special Formats
+* [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
+* [Born Digital](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+* [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
+* [Loose Items](https://github.com/smith-special-collections/sc-documentation/wiki/Loose-Items)
+* [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
+* [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
+
 After the finding aid is published, change the [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status) as appropriate.
