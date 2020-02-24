@@ -7,7 +7,7 @@
 * [Subjects](#subjects)
 * [Notes](#notes)
 * [Series](#series)
-* [Special Formats](#special-formats)
+* [Describing Special Formats](#describing-special-formats)
 
 ### Basic Information
 This section includes basic information about the collection.
@@ -85,7 +85,7 @@ At the series level, the **minimum** elements required are:
 * [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) (if needed to provide context particular to the series)
 * [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition) (if the series represents a different source than the rest of the collection)
 
-### Special Formats
+### Describing Special Formats
 * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
 * [Born Digital](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
 * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
