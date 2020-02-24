@@ -1,1 +1,10 @@
+Archival material has a whole life cycle before it comes to us in processing.  This is a brief summary of how processing fits into the whole process:
+1. We discuss with a donor about what it would mean to give their materials to an archive.  We ask them how they came to have the materials, what kind of materials they have, their expectations for how we handle the materials, and what we are not willing to take.
+2. The donor signs a legal agreement, setting down in writing that they are giving the material to us and that we own it now.  They also specify what they want to happen to the copyright and access to the material.  They can restrict any part of the collection from researchers, but typically we do not take materials that will be closed forever.  One we have legal ownership, they send the materials to us.
+3. The materials go to the accessioning archivist, so that we can create a record of what we received and make sure that we catch any problems in the collection, especially mold or bugs.  The accessioning archivist creates a basic description of the collection so that researchers can start to access it.
+4. Materials that are not restricted are now available for researchers and classes to use them. 
+5. Occasionally, a collection comes to us in disorder, and this makes it hard for researchers to use it.  In this case, the collection is added to our list of collections to process.
+6. We process the collection in a way that allows for greater use and access for researchers.
+7. Materials can be used by researchers again.  If there are further issues, more materials are added to the collection, or we decide that the collection needs more work for some other reason, it can be reprocessed in future.
+
 ![The records life cycle](https://raw.githubusercontent.com/smith-special-collections/a2c-tools/master/photo%20examples/MPLP.png)
