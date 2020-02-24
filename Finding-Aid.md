@@ -1,7 +1,7 @@
 ### Basic Information
 This section includes basic information about the collection.
 * Title- ask the processing archivist if the title doesn't seem to reflect the materials.
-* Identifier- An identifier is made up of letters and numbers.  It is made up of the collecting unit (Sophia Smith Collection, Smith College Archives, Mortimer Rare Book Collection), MS (short for manuscript, meaning an archival collection), and a unique number.  For example, SSC-MS-00458.
+* Identifier- An identifier is made up of the collecting unit (Sophia Smith Collection, Smith College Archives, Mortimer Rare Book Collection), MS (short for manuscript, meaning an archival collection), and a unique number.  For example, SSC-MS-00458.  If the collection does not have a number, ask the processing archivist for help assigning one.
 * Level of Description- This should always be "collection"
 * Language- The primary language in the collection.
 * Publish?- If the collection is open or partially open, we choose publish, so that researchers can see it online.
