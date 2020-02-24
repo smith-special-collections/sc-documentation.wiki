@@ -40,6 +40,7 @@ This section is data about the finding aid, not the collection.
 * Author- Your name, i.e. who is writing/editing the finding aid.
 * Language- "Finding aid is written in English."
 * Sponsor- if the material is being processed because we got grant money or a sponsor, we write a note naming them.  Ask the processing archivist if you aren't sure.
+* [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status)
 
 ### Agents
 Agents are the people or organizations involved in creating the collection.  If you want to add an agent that doesn't come up when you search, talk to the processing archivist so they can put the person/organization in the system for you.  Types of agents are:
@@ -92,4 +93,3 @@ At the series level, the **minimum** elements required are:
 * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 
-After the finding aid is published, change the [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status) as appropriate.
