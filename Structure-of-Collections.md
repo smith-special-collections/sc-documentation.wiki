@@ -6,5 +6,5 @@ Within series there are files.  Traditionally, this would be a physical folder w
 
 Finally, within files there are objects or items.  These are the individual documents.  Archivists rarely describe items to researchers, but in digitized systems where you can search document scans, you often access materials at the item level.
 
-This diagram shows an example collection structure (notice here they use "fonds" instead of "collection"):
+This diagram shows an example collection structure (here they use "fonds," which is the same as the more commonly used "collection"):
 ![Collection structure chart](http://lgimages.s3.amazonaws.com/data/imagemanager/35953/picture1.png)
