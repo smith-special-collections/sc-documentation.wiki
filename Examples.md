@@ -8,5 +8,6 @@ Here are links to examples processing forms, finding aids, and reports:
    * 
 * Harvard Import Spreadsheet
    * 
-* Post Processing Report
-   * 
+* Post Processing Reports
+   * [Jill Ker Conway personal papers](https://docs.google.com/document/d/1p4EumXkVk2Ag0N1OOf39yptAw8LClFINdkzuVcj6a7Q/edit) from the College Archives
+   * [National Clearinghouse for the Defense of Battered Women records](https://docs.google.com/document/d/1beFRC86TH7AcmDzFo8yQzNDfsRfcKJ4NgDWjxIP9fak/edit) from the Sophia Smith Collection
