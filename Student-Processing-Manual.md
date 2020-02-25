@@ -24,4 +24,4 @@
 * Expectations of students
 * Appendices
     * Processing Checklist
-    * Sample Records
+    * Sample and Examples
