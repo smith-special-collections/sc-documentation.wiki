@@ -2,10 +2,9 @@
     * [Our Repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [The Records Life Cycle and How Processing Fits In](https://github.com/smith-special-collections/sc-documentation/wiki/The-Records-Life-Cycle-and-How-Processing-Fits-In)
 * Processing Overview
-    * Basic concepts
-         * Structure of collections
-         * [Glossary of Archival Terms](https://github.com/smith-special-collections/sc-documentation/wiki/Glossary-of-Archives-Terms)
-         * Traditional vs MPLP processing
+    * Structure of collections
+    * [Glossary of Archival Terms](https://github.com/smith-special-collections/sc-documentation/wiki/Glossary-of-Archives-Terms)
+    * Traditional vs MPLP processing
     * Overview of the entire process
 * How to Read Processing Plans
 * Arrangement
