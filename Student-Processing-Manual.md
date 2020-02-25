@@ -10,7 +10,7 @@
 * How to Read Processing Plans
 * Arrangement
     * Intellectual vs. physical arrangement
-    * Handling archival materials
+    * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
     * Rehousing
     * Restricting materials
     * Container control
