@@ -7,3 +7,5 @@
 * Use caution when unfolding items. Use two hands to unfold one crease at a time.
 * Turn book pages by lifting from undamaged areas, and this usually means avoiding the corners.
 * For AV and digital materials touch the data as little as possible, i.e. do not touch magnetic tape, film reels, or the insides of any broken disks or tape.
+* Do not place any materials on the floor, even if it is in boxes.
+* If you are handling oversize or heavy materials, ask for help carrying them.
