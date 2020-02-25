@@ -93,3 +93,4 @@ At the series level, the **minimum** elements required are:
 * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 
+IF YOU ARE NOT SURE WHAT FORMAT SOMETHING IS: most common AV materials can be found on this [website](https://campusguides.lib.utah.edu/c.php?g=160824&p=1049704) and rare formats can be found on the website of the [Museum of Obsolete Media](https://obsoletemedia.org/).
