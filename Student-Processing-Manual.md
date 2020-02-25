@@ -24,4 +24,4 @@
 * Expectations of students
 * Appendices
     * Processing Checklist
-    * Examples
+    * [Examples](https://github.com/smith-special-collections/sc-documentation/wiki/Examples)
