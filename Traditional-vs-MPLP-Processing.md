@@ -6,13 +6,13 @@ Traditional processing archives are structured like this:
 
 While many archives still do traditional processing, at Smith we do MPLP/extensible processing instead.  MPLP processing (More Product, Less Process processing) was created so that researchers get access to materials as early in the process as possible.  MPLP style processing's core tenant is that we only do enough work to make things accessible for researchers, which means that we approach every collection individually and ask what work that collection will need to be accessible. Usually, this means that when materials are accessioned, a brief overview of the collection is published in a short finding aid and a list of the contents of the boxes is made for researchers to use.  For many collections that come to the archive already organized or as very small collections, this amount of work is enough to provide access, and these materials are never processed.  Problem collections, however, are referred to the processing department for more work.
 
+Sometimes this kind of processing is called extensible processing, because we can always return to a collection and extend the work we have done on it.  For example, if we get more materials from a donor, or if there is more interest in a series we thought wasn't worth putting time into than expected, we may return to a collection and re-process it.  Processing is never assumed to be complete.
+
 The workflow looks like this: 
 
 ![MPLP processing workflow](https://raw.githubusercontent.com/smith-special-collections/a2c-tools/master/photo%20examples/MPLP.png)
 
 Just as some collections need more work than others, we decide if there are particular parts of the collection that require more work than others.  We assess the current state of the organization and what each section would ideally look like.  We do the minimum amount of work to get to that point.  Sometimes, this means that we just divide the collection into series and do a really solid series description explaining what is in that series.  Sometimes we do something close to traditional processing, especially if there is a lot of restricted material mixed in or if the collection is very well used by researchers.  The decision is up to the processing archivist what we do and do not process.
-
-Sometimes this kind of processing is called extensible processing, because we can always return to a collection and extend the work we have done on it.  For example, if we get more materials from a donor, or if there is more interest in a series we thought wasn't worth putting time into than expected, we may return to a collection and re-process it.  Processing is never assumed to be complete.
 
 Some of the ways this will influence your work include:
 * Only removing staples and paper clips if they are already rusty and damaging the paper
