@@ -1,0 +1,3 @@
+1. One of the archives staff recommends a collection for processing.  This is usually because it is difficult for researchers to use, it cannot be open for research because there are restricted materials mixed in, or we received grant/donor money to process it.
+2. The Processing archivist surveys the collection, reviews its custodial and legal documents, and decides what will be done during processing.  They write a processing plan that is then approved by their supervisor and the curator of the collection.
+3. Before processing begins, everyone who will be working on the 
