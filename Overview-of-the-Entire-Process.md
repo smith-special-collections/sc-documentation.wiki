@@ -1,3 +1,5 @@
+Here is the overall processing workflow.  Students are involved in steps 3-11.
+
 1. **CHOOSING A COLLECTION** One of the archives staff recommends a collection for processing.  This is usually because it is difficult for researchers to use, it cannot be open for research because there are restricted materials mixed in, or we received grant/donor money to process it.
 2. **PROCESSING PLAN** The Processing archivist surveys the collection, reviews its custodial and legal documents, and decides what will be done during processing.  They write a processing plan that is then approved by their supervisor and the curator of the collection.
 3. **MEETING ABOUT THE PLAN** Before processing begins, everyone who will be working on the project meets with the processing archivist to go over the plan and decide on how to divide the work and where to start.  We bring boxes into our work space to begin the project.
@@ -8,4 +10,4 @@
 8. **EDITING** A draft finding aid is edited by the processing archivist and then sent to their supervisor.  Any recommendations they make will be edited.
 9. **POST-PROCESSING REPORT** Everyone who worked on the project meets to discuss how the project went and whether we need to change any of our practices.  The processing archivist writes a report on processing, which discusses what differed from the plan, any last minute decisions that were made, who did what work, etc.  The aim of this report is to make it clear to future archivists what we did and did not do during the project and why.  We also recommend any future work that was not within the scope of this project.
 10. **PUBLISHING AND FURTHER EDITING** The report and the finished finding aid are sent to the collection curator.  They suggest further edits.
-9. **DISCARDING DEACCESSIONS** We discard/shred/return to the donor any material that was removed from the collection.
+11. **DISCARDING DEACCESSIONS** We discard/shred/return to the donor any material that was removed from the collection.
