@@ -5,7 +5,7 @@
     * [Glossary of Archival Terms](https://github.com/smith-special-collections/sc-documentation/wiki/Glossary-of-Archives-Terms)
     * [Structure of Collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-Collections)
     * [Traditional vs MPLP Processing](https://github.com/smith-special-collections/sc-documentation/wiki/Traditional-vs-MPLP-Processing)
-    * Overview of the entire process
+    * [Overview of the Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-Processing-Workflow)
 * How to Read Processing Plans
 * Arrangement
     * Intellectual vs. physical arrangement
