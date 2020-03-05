@@ -102,8 +102,6 @@ How to connect to the Hampshire VPN:
 
 **Islandora PDF Content Model**
 
- **Islandora Large Image Content Model**
-
 | Datastream | Drop-down selection | Notes
 | ------------- | ------------- | ---------------- |
 | DC | Select "default XSLT". | |
