@@ -1,4 +1,4 @@
-# Fall 2019 Student Barcoding Project
+# 2020 Student Barcoding Project
 
 _Note: This is a revision of the Summer 2019 instructions that eliminates the need for using the data spreadsheets._
 
@@ -13,7 +13,7 @@ Assign barcodes, container profiles, and locations to boxes in processed SSC col
 
 ## Steps
 ### Part 1: Finding the boxes in ArchivesSpace and the location spreadsheet
-1. Pick a collection from the [list](https://docs.google.com/spreadsheets/d/1d4IcZMWu1AZX199-Q7xOoIFMWTfP_eZ9soQ10GxLy_A/edit#gid=0)
+1. Pick a collection from the [list](https://docs.google.com/spreadsheets/d/1ncrHkuGyo8b1eEhlUrjGofUzDWA2P7hK2aTg45MsQSs/edit#gid=0)
 2. Enter "in-progress" in the Status column
 3. Open the [SSC Locations for paging spreadsheet](https://docs.google.com/spreadsheets/d/11g7FvRH7GK3Ri9eOFuAw66tRMbL6SBsF8OJTMBOZglU/edit#gid=1430461456)
 4. In ArchivesSpace, click the gear icon on the upper right of the screen and select "Manage Top Containers"
@@ -42,7 +42,7 @@ Assign barcodes, container profiles, and locations to boxes in processed SSC col
 8. Begin typing in the box type and select the appropriate container profile (see below for identifying box types)
 9. Click "Update"
 10. Repeat for each box type
-11. On the collection [list](https://docs.google.com/spreadsheets/d/1d4IcZMWu1AZX199-Q7xOoIFMWTfP_eZ9soQ10GxLy_A/edit#gid=0), enter "done" in the Status column
+11. On the collection [list](https://docs.google.com/spreadsheets/d/1ncrHkuGyo8b1eEhlUrjGofUzDWA2P7hK2aTg45MsQSs/edit#gid=0), enter "done" in the Status column
 
 ## Identifying Box Types
 ### Category 1: Standard Boxes
