@@ -36,6 +36,7 @@ Any collection-specific changes to these workflows will be indicated in the Trel
     * Collection contains boxes 1-2 and 871-873, next box is 3
     * Collection contains boxes 901-913, next box is 1
   * If box label does not include the collection **title**, write collection **number** on the label
+  * Note: Some large collections will not be renumbered.  Trello cards for these collections have a yellow label.
 * Add description (including top containers) to ArchivesSpace
   * Import inventories or describe at accession or box level
   * Except for very short inventories, Dan will import the inventory into ArchivesSpace, but leave it unpublished prior to adding the card to the sprint board.
@@ -46,7 +47,7 @@ Any collection-specific changes to these workflows will be indicated in the Trel
 
 ### Unpublished collections workflow
 * Identified with a pink label in Trello
-* Same as workflow for published collections, except that finding aid needs to be written and reviewed by Dan
+* Same as workflow for published collections, except that finding aid needs to be written and then reviewed by Dan
 * Sources for writing biographical/historical notes
   * Faculty
     * [Individual faculty papers (CA-MS-01008)](https://findingaids.smith.edu/repositories/4/resources/1336) should have sufficient information
@@ -54,3 +55,12 @@ Any collection-specific changes to these workflows will be indicated in the Trel
   * Departments/offices
     * Reading room card catalog
     * Black box in Nanci's cubicle
+
+### Collections not to be renumbered workflow
+* Identified with a yellow label in Trello
+* Same workflows as above, except:
+  * Each accession should be a series level archival object with the accession number in the component unique identifier as explained in the [standard instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers#series-identifiers)
+  * Accessions should be listed in order from earliest to latest in the inventory
+* Boxes are not to be renumbered except if:
+  * There are multiples of the same number in a single accession (this should be very rare)
+  * The boxes are not part of an identified accession.  Number all such boxes in the collection starting from 1 and include under a series level archival object at the end of the inventory with the text "Unprocessed" in the component unique identifier.
