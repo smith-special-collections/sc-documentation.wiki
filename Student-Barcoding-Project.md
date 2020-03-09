@@ -19,7 +19,7 @@ Assign barcodes, container profiles, and locations to boxes in processed SSC col
 4. In ArchivesSpace, click the gear icon on the upper right of the screen and select "Manage Top Containers"
 5. Begin typing in the collection name in the "Resource" field, then select the collection
 6. Click "Search"
-7. Scroll down and click on the heading of the "Indicator" column to sort by number
+7. Scroll down and (optionally) click on the heading of the "Indicator" column to sort by number
 8. In the location spreadsheet, find the appropriate collection and (if applicable) accession
 9. Compare the box numbers in ArchivesSpace and the location spreadsheet to make sure they match up. **Box numbers in some collections restart at 1 for each accession.**
 
