@@ -4,7 +4,7 @@ Use the following basic text for Existence and Location of Copies notes for case
 > [Select] [M]aterial in this [collection/series/sub-series] has been digitized and is available at `<extref href="[link to digital versions]">[Title of location]</extref>`.
 
 ## Material is not available online
-Be sure to include the "specialcollection@smith.edu" portion as a mailto link.
+Be sure to include the "specialcollections@smith.edu" portion as a mailto link.
 > [Select] [M]aterial in this [collection/series/sub-series/(other level as applicable)] has been digitized but is not available online. Please consult with Special Collections staff  or email `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to request access to digital copies.
 
 ## If you have a case where some is online and some is not
