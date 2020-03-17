@@ -93,7 +93,7 @@
     * [Adding digital file lists](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
   * [Student Barcoding Project](https://github.com/smith-special-collections/sc-documentation/wiki/Student-Barcoding-Project)
   * [SSC Accession Inventories Importing Project](https://github.com/smith-special-collections/sc-documentation/wiki/SSC-Accession-Inventories-Importing-Project)
-  * [Student Dyke TV Transcription Project](https://github.com/smith-special-collections/sc-documentation/wiki/Dyke-TV-Show-Logs-Transcription-Project)
+  * [Dyke TV Transcription Project](https://github.com/smith-special-collections/sc-documentation/wiki/Dyke-TV-Show-Logs-Transcription-Project)
   * [MRBC Catalog Record to Finding Aid Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Catalog-Record-to-Finding-Aid-Checklist)
   * [College Archives Collection Control Project (CA CCP)](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Collection-Control-Project-(CA-CCP))
 * [Public User Interface](https://github.com/smith-special-collections/sc-documentation/wiki/Public-User-Interface-(PUI))
