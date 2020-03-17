@@ -10,11 +10,12 @@ All of this content is currently described outside of ArchivesSpace and the find
 As with the the Access to Collections project in general, the goal of this project is to provide baseline description for all born-digital content in Special Collections.  Due to the large number of records to be updated, and amount of digital content, for the most part it will be described at the aggregate level as outlined in the guidelines for [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records#general-description-guidelines).  In a future phase of the Access to Collections project, some collections will receive more enhanced description.  
 
 ## Project Scope:
-The project will not address accessioning digital content or updating accession records.  
+The project will not address accessioning digital content or updating accession records, only updating resource records by adding description of pre-existing (backlog) born-digital content.  
 
 The following types of digital content are not included in this project as they are being addressed separately:
-* [archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
-* [oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
+* [Archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
+* [Oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
+* [Digitized content](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-surrogates)
 
 ## CONTENTS
 
