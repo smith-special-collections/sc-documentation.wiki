@@ -34,7 +34,7 @@ The AIP contains three sub-folders called:
 ## Where to find metadata for born digital content:
 
 **1) Project Spreadsheet**
-* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to this [master spreadsheet] and it has been updated as the media was copied and the digital files were processed.(https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing).  
+* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to this [master spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing) and it has been updated as media was copied and the digital files were processed.  
 * Each row in the spreadsheet represents a separate database record and an individual AIP on the server. 
 * The data is based on very high-level collection surveys, therefore the description is minimal. Most records describe content at the aggregate level, focusing on the media formats and numbers of items. 
 * There are separate records (rows) for each media type and each accession, so depending on the collection, one record/row may refer to 1 or more media items of the same format in multiple boxes.  These can be combined for purposes of description
@@ -57,7 +57,7 @@ Electronically produced file lists are created when the contents is copied from 
 **3) Documentation: Logs and photos of media**
 
 The following can be found in the “Documentation” subfolder of the AIP:
-* The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see project spreadsheet).  
+* The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing).  
 * Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
 
 **Interpreting file lists and logs:**
