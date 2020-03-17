@@ -18,3 +18,4 @@ These are intended as instructions for transcribing Dyke TV's pdf show logs into
    * Calendar; 1 minute
    * Business Segment; 1.5 minutes
    * Goodbye/Credits; 1.5 minutes
+* Note that the scanned logs were run through OCR (optical character recognition) and thus the text can sometimes be copied from the logs and pasted into ArchivesSpace.  If you do copy text, be sure to proofread it for errors.
