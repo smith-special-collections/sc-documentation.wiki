@@ -1,6 +1,6 @@
 * In the [A2C Project Trello board](https://trello.com/b/1z5RiQLK/a2c-project-backlog) under "Digital description" list, identify a collection to be described {details tbd, the list doesn't exist yet}
 
-* In the project [master spreadsheet](https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing) identify all of the entries for the collection; note the "Digital Location" given in the spreadsheet.
+* In the project [master spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing) identify all of the entries for the collection; note the "Digital Location" given in the spreadsheet.
 
 * Locate the digital objects on the storage server location shown in the spreadsheet (LibPres or LibNAS)
    (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information).  
