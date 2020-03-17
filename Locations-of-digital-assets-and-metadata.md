@@ -1,14 +1,12 @@
-**Born-digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) along with file lists and other documentation. These are the preservation copies. There are also access copies for some content stored in a separate location on the server (LibAccess).  
-
-The Digital Preservation Archivist can provide information on how to access these storage servers. 
+**Born-digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) which also includes digital file lists and other documentation. These assets are considered the preservation copies.  The Digital Preservation Archivist can provide staff with information on how to access these storage servers. 
 
 ## Interpreting the Archival Information Package (AIP)
 
 Born-digital content, whether received electronically, or copied from physical computer media, is processed using the same basic workflow: 
 
-1. Depending on the contents and media format, a disk image may be created to ensure we have an true copy of the original.  For other media a “logical copy” is made using digital preservation software that maintains the directory structure and integrity of the files, and captures technical metadata.
-2. A log file (spreadsheet) is created by the staff when there is more than 2-3 items of the same format.  The log  includes a list of the media item labels (if any), the unique object identifier, preservation events, and the results (if the item was copied successfully, or not). 
-3. In addition, the original media is photographed to capture label information and any inserts.
+1. Depending on the contents and media format, a disk image may be created to ensure we have an true copy of the original; or a “logical copy” is made using digital preservation software that copies the files while maintaining the original directory/file structure and integrity of the files, and captures technical metadata (such as date created and file types).
+2. When multiple media items are copied, a spreadsheet log is created by the staff which includes a list of the media item labels (if any), the unique object identifier, preservation activities, and the results (if the item was copied successfully, or not). If a collection or accession consists of only 1 item then there isn't a spreadsheet log but there may be a text file or copy of Trello card saved as a pdf file.
+3. In some cases the original media is photographed to capture label information and any inserts.
 4. A directory/file listing is created automatically during disk imaging or file transfer.
 5. Disk images or files are “packaged” together with the documentation to form the Archival Submission Package (AIP).  One AIP typically corresponds to a single accession, and therefore may represent multiple media items. 
 6. A unique identifier is assigned to the AIP, according to Special Collections file-naming protocols. 
@@ -30,21 +28,16 @@ The AIP contains three sub-folders called:
 
 [Examples of Archival Information Packages](https://drive.google.com/drive/folders/1ok8zS8c7YuLEIRXM0MMBNcye1DeOSX2R?usp=sharing)
 * 52.48 Clark Science Center Office:  "Harriman Expedition":  includes extracted files from one compact disc preserved in their original directory structure.
-* Dyke TV Records still images:  contains an unprocessed disc image (ISO file) of a compact disc; plus related metadata (file listings) and documentation for each disc
-* 32. Presidents Jill Ker Conway Papers: “A Woman’s Education”: includes disk images of 16 floppy disks (E01 files), documentation, and metadata (csv file lists)
+* Dyke TV Records still images:  contains an unprocessed disc image (ISO file) for each compact disc; plus the extracted files in a separate folder for each disc; file list for each disc; and a log file.
+* 32. Presidents Jill Ker Conway Papers: “A Woman’s Education”: includes disk images of 16 floppy disks (E01 files); the extracted files, file lists, and a log file.
 
-**Other things to note:**
-* File lists for disc images display system files and sometimes deleted content.  That content can be ignored for description purposes; the actual content is usually found in the “root” folder. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
-* Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter may mean the disk could not be copied completely.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) for sample text)).  
-* Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  
-
-## Existing metadata for born digital content:
+## Where to find metadata for born digital content:
 
 **1) Project Spreadsheet**
-* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to this [master spreadsheet](https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing).  
+* For this project, data from the SSC and CA AV Inmagic databases and the MRBC AV/Media Survey spreadsheet has been exported to this [master spreadsheet] and it has been updated as the media was copied and the digital files were processed.(https://docs.google.com/spreadsheets/d/1AgXlTF0Yi4n08ORe8DO1Wyq1EseWjNRKxDcvnMA6oNQ/edit?usp=sharing).  
 * Each row in the spreadsheet represents a separate database record and an individual AIP on the server. 
-* The data is based on very high-level collection surveys, therefore the description is minimal. Most records describe content at the aggregate level, focusing on format and numbers of media items. 
-* There are separate records (or row in the spreadsheet) for each media type and each accession, so depending on the collection, one record/row may refer to 1 or more media items of the same format in one or more boxes.
+* The data is based on very high-level collection surveys, therefore the description is minimal. Most records describe content at the aggregate level, focusing on the media formats and numbers of items. 
+* There are separate records (rows) for each media type and each accession, so depending on the collection, one record/row may refer to 1 or more media items of the same format in multiple boxes.  These can be combined for purposes of description
 
 * For example, there are 4 records/rows for the Joann Aalfs papers in two different accessions:
 
@@ -55,17 +48,26 @@ The AIP contains three sub-folders called:
 | Aalfs, Joann | 16S-79 | Zip disk | Box 12 | 8 |
 | Aalfs, Joann | 17S-12 | Compact disc | Box 1 | 2 |
 
+(Note: Some box numbers may have changed since this project was completed, if the collection was processed).  
+
 **2) Digital file lists**
 
 Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files in the Archival Information Package under the “Metadata” subfolder.  
 
-**3) Collection finding aid and container lists**
-
-Finding aids and container lists for the collection provide context and description, such as folder title, especially when media was interfiled with paper files.  It may sometimes be helpful to look in the actual box at the surrounding materials.
-
-**4) Documentation: Logs and photos of media**
+**3) Documentation: Logs and photos of media**
 
 The following can be found in the “Documentation” subfolder of the AIP:
 * The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the AV database (see project spreadsheet).  
 * Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
 
+**Interpreting file lists and logs:**
+
+* File lists for floppy disks may display system files, unallocated (empty) space, and sometimes deleted content.  That type of content can be ignored for description purposes; the actual content is usually found in the “root” folder in the file list. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
+
+* Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter means the disk could not be copied completely but there may still be readable files.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) for sample text)).  
+
+* Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  This information can be found in the log.
+
+**4) Collection finding aid and container lists**
+
+Last but not least, finding aids and container lists for the collection provide context and sometimes a useful folder title, especially when media was interfiled with paper files.  It may also be helpful to look in the physical papers for more information.
