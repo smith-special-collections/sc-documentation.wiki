@@ -54,17 +54,19 @@ The AIP contains three sub-folders called:
 
 Electronically produced file lists are created when the contents is copied from the media, and are saved as a spreadsheet or csv file.  They typically include directory/folder/filenames, creation and last modified  dates, and (sometimes) file formats.  File lists are stored with the digital files in the Archival Information Package under the “Metadata” subfolder.  
 
-**3) Documentation: Logs and photos of media**
+Interpreting file lists:
 
-The following can be found in the “Documentation” subfolder of the AIP:
-* The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing).  
-* Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
-
-**Interpreting file lists and logs:**
-
-* You may find various versions of the file lists in the Metadata folder.   The "original" file lists were created during disk imaging--one list per disk.  When files were extracted from disk images, sometimes a new file list was created which combines all of the disks, each listed as a separate directory.  
+* You may find various versions of file lists in the Metadata folder, as .csv or .xls files.   The "original" file lists were created during disk imaging--one list per disk.  When files were extracted from disk images, in some cases a new file list was created which combines all of the disks, each listed as a separate directory.  The latter will be easier to use especially with a large number of media items, and it should be the version attached to the finding aid
 
 Note:  File lists for floppy disks may display system files, unallocated (empty) space, and sometimes deleted content.  That type of content can be ignored for description purposes; the actual content is usually found in the “root” folder in the file list. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
+
+
+**3) Documentation:**
+  The following can be found in the “Documentation” subfolder of the AIP:
+
+* The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   Note: if only 1 or 2 items, then this  information may have been recorded directly in the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing).  
+
+* Photographs of computer media labels:  these may be useful in some cases, especially if label information in the log file is truncated, or when there is no log file.
 
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter means the disk could not be copied completely but there may still be readable files.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) for sample text)).  
 
