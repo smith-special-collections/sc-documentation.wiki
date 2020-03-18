@@ -62,12 +62,23 @@ The following can be found in the “Documentation” subfolder of the AIP:
 
 **Interpreting file lists and logs:**
 
-* File lists for floppy disks may display system files, unallocated (empty) space, and sometimes deleted content.  That type of content can be ignored for description purposes; the actual content is usually found in the “root” folder in the file list. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
+* You may find various versions of the file lists in the Metadata folder.   The "original" file lists were created during disk imaging--one list per disk.  When files were extracted from disk images, sometimes a new file list was created which combines all of the disks, each listed as a separate directory.  
+
+Note:  File lists for floppy disks may display system files, unallocated (empty) space, and sometimes deleted content.  That type of content can be ignored for description purposes; the actual content is usually found in the “root” folder in the file list. For example, in this [file list for a Jill Ker Conway floppy disk](https://docs.google.com/spreadsheets/d/1ERdmyAJFialqOlPZPze32_HZdS1sESBwItb0QHSieHk/edit?usp=sharing), there is only one valid file: AWEINT.doc
 
 * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter means the disk could not be copied completely but there may still be readable files.  These issues should be recorded in processing information note (see “Processing information” in the [Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) for sample text)).  
 
 * Do not include unrecovered media in the extent (number of media items); partially read items should be counted.  This information can be found in the log.
 
-**4) Collection finding aid and container lists**
+**4) Finding aid and container lists**
 
-Last but not least, finding aids and container lists for the collection provide context and sometimes a useful folder title, especially when media was interfiled with paper files.  It may also be helpful to look in the physical papers for more information.
+Last but not least, finding aids and container lists for the physical materials will provide context and sometimes a useful folder title, especially when media was interfiled with paper files.  It may also be helpful to look in the physical papers for more information.
+
+
+## CONTENTS
+
+ * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
+ * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
+ * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
+ * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+ * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
