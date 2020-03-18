@@ -26,15 +26,22 @@
 
 ![flowchart](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/Born-digital-description-flowchart.jpg)
 
-## When collections should be flagged 
+## When collections should be flagged for the Digital Preservation Archivist:
 
-Collections with born-digital content should be flagged for further assessment by the Digital Preservation Archivist (DPA) if they have fall under one or more of the following categories:
+Born-digital content should be flagged for further assessment by the Digital Preservation Archivist (DPA) if they have fall under one or more of the following categories:
 
 * there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
 * the collection carries access restrictions and you think the digital content falls within the area of restriction (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
 * there are many unknown or obscure file formats and more information is needed about how to access the content.
 
 
+## CONTENTS
+
+ * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
+ * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
+ * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
+ * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+ * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
 
 
 
