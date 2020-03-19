@@ -64,9 +64,11 @@ Example of an unclear oral history title (try not to do this):
 While generally, we would have only a collection-level conditions governing access note when an entire collection is open, because we have historically had so much confusion with oral histories, we are making an exception to this rule here. Every oral history that is open should have a conditions governing access note that states this affirmatively, in keeping with [current guidance](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access).
 
 ## Restricted interviews and pseudonyms
-For individuals with pseudonyms, the Archival object title should contain only the pseudonym.  An agent record should be created for management purposes, but should NOT be published.  For more information see [Pseudonyms page](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms).
- 
 For closed interviews, don’t publish the Agent records or the archival objects if the interview is potentially sensitive, without the narrator's permission.
+
+For individuals with pseudonyms, the Archival object title should contain only the pseudonym. The real name should not appear at all in ArchivesSpace, not even in internal notes or unpublished records.  Only one Agent record should be created, for the pseudonym. Add “(pseudonym)” after the name in the Agent record. Example, “Star (pseudonym).”  For more information see [Pseudonyms page](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms).
+ 
+
 
 
 
