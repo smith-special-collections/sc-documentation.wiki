@@ -18,7 +18,7 @@
 
 * If collection includes restrictions on access, or there are any questions about providing access to the digital content due to format of materials, add a note to the Master Spreadsheet describing the issue and "flag" the collection by adding a comment addressed to the Digital Preservation Archivist (Margy Jessup) to do further assessment (see [When collections should be flagged](#when-collections-should-be-flagged) below). If there are no restrictions or access issues proceed to step 9.
 
-* (optional) Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-file-lists-and-log-files-for-digital-content)).
+* (optional) Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)).
 
 * Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
 
