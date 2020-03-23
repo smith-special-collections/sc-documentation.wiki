@@ -1,3 +1,5 @@
+Born digital description guidelines
+
 ## Overview
 
 In general, the [Smith Special Collections Description Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/) pertain to all archival materials, regardless of format.  For some fields, however, the guidelines will differ for digital content; those differences are noted below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).  
@@ -10,9 +12,15 @@ For example, an accession includes a flash drive containing 10 GB of files. The 
 
 When processing a collection, more detailed description may be desired.  Oral histories also require detailed description for each interview.  See [description guidelines for oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories).
 
-For new accessions, and processed collections, the container list should be added to the resource record before the digital content is added. Add the description of digital content where the physical media is described in the container list. If media is listed in multiple places within a series or accession, and they are all associated with the same Archival Information Package (AIP) you may create one digital object(s) at the end of the series or accession, and associate it with the physical media by referring to the box locations in the Processing Information note. 
+For new accessions, and processed collections, the container list should be added to the resource record before the digital content is added. Add the description of digital content where the physical media is described in the container list. 
 
-If the physical media is not listed, or there is no container list for the accession, add a new archival object for each AIP and add both the physical media itms and the digital content to the appropriate series. 
+If media is listed in multiple places within a series or accession, and they are all associated with the same Archival Information Package (AIP) you may create one archival object at the end of the series or accession, and associate it with the physical media by referring to the box locations in the Processing Information note. 
+
+For unprocessed accessions, all media types within a single accession can be described in one in one archival object with multiple box locations and digital objects. For processed collections, more detailed arrangement and description may be appropriate.
+
+If the physical media is not listed, or there is no container list for the accession, add a new archival object for each AIP and add both the physical media itms and the digital content to the appropriate series. See instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media). 
+
+
 
 Examples
 
@@ -25,6 +33,7 @@ This collection includes several accessions: two accessions contain mixed physic
 ## Data-entry instructions
 
 For a new accessions, follow the [Metadata requirements for accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) with particular attention to the sections specific to digital content; and the guidelines for creating/updating a resource record](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records), making sure to include the following information that is specific to digital content.  
+
 ***
 
 ### ARCHIVAL OBJECT
@@ -33,11 +42,11 @@ Enter the following information at the archival object level:
 
 ### Title
 
-Instructions:  Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media.  The original format is noted in the Extent container summary (see below). If there are multiple media items the title can describe the contents in aggregate.
+Instructions:  Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media.  The original format is noted in the Extent container summary (see below). If there are multiple media items the title can describe the contents in aggregate. For a large amount of files, a broad title such as "digital files" or "computer backups" is fine.
 
 Examples:
-*  an accession in the Mary Mackey papers lists “1 flash drive” in box 1.  The title for this object should be changed to:  "Mary Mackey's digital files." 
-*  5 CDs containing digital images in the [Dyke TV Records](https://archivesspace.smith.edu/resources/894#tree::archival_object_167349) are described together as a group. 
+*  "Mary Mackey's digital files" for an accession of over 6,000 files received on a flash drive  
+*  "Dyke TV digital images" for files copied from 5 photo CDs in the Dyke TV records. 
 
 ## Field: Extents
 
@@ -51,16 +60,14 @@ Instructions:
 * Add a new extent for the digital content, as Portion: “Part”
 * Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
 * Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
-* (optional) In the container summary provide the number of individual digital files.  
+* (optional) In the container summary provide the number of individual digital files.
 
 Example:
   * Number: 15
   * Type: Gigabytes
-  * Container summary: 5,439 digital files copied from 1 flash drive
+  * Container summary: 5,439 digital files
 
-## Note fields
-
-### Field:  Physical Characteristics & Tech Requirements
+## Field:  Physical Characteristics & Tech Requirements note
 
 Instructions:  
 
@@ -73,7 +80,7 @@ Examples:
 
 * (if applicable):  Please note that Special Collections may not be able to provide access to some content due to lack of the required software to read the files.
 
-### Field: Processing information
+## Field: Processing information note
 
 Instructions:
 
@@ -84,9 +91,9 @@ Examples:
 
 * The contents of the flash drive has been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
-* (for media in multiple locations, add one DO): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
+* (for media in multiple locations, listed in one Archival Object): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
-### Field:  Scope and content
+## Field:  Scope and content note
 
 Instructions: 
 * Generally, in the Smith College Special Collections we use Scope and Contents notes only at the resource- and series- level to describe meaningful aggregations of information. Exceptions include for significant amounts of digital content which may need to be described at the archival object level.
@@ -96,7 +103,7 @@ Example:
 
  The Prison Birth Project administrative files from Lisa Andrew's computer include leadership and collective meetings; organizational planning documents; program planning; anti-shackling legislation materials; correspondence; financial and fundraising records; print and web promotional materials; and files related to PBP's closing and legacy project. Images of PBP events include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper.
 
-### Field: Conditions governing access
+## Field: Conditions governing access note
 
 Instructions: 
 * Add an access note at archival object level only if there are restrictions.
@@ -105,7 +112,7 @@ Instructions:
 
 Example:  This digital content is closed until it can be processed.
 
-### Field:  Other finding aids
+## Field:  Other finding aids note
 
 Instructions: Add a note referring to any additional file lists or logs that provide additional description of the contents.
 
@@ -117,8 +124,8 @@ Examples:
 
 ## Digital Object record
 
-* Add the digital object record to the archival object level--the file or item where the content and physical media (if any) is described in the container list.  If the physical media is not listed, add it first under the appropriate accession and box(es) in the container list (see [instructions for describing physical media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)) 
-* Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record. Or, if the content has been accessioned recently, a digital object record may already have been created (check Accession record).
+* Create the digital object record at the appropriate  archival object level-- series or file level -- preferably where the content and physical media (if any) is described in the container list. 
+* Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record. (note: the content has been accessioned, a digital object record may already have been created (check Accession record).
 * Digital objects records for preservation files should not be published, since those files are not accessible online. 
 * If there are access files available online, create a separate published DO record with a link.
 * Add file lists and log files as separate digital objects linked to the same archival object (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files))
@@ -128,7 +135,7 @@ Examples:
 * Preservation files
   * Title:  Dee Mosbacher personal files and photos
   * Identifier:  smith_ssc_740_15S-09_fd3
-  * File URI:  \\{_filepath for preservation server_}\mosbacher_740\smith_ssc_740_15S-09\smith_ssc_740_15S-09_fd3
+  * File URI:  \\{filepath for preservation server_}\mosbacher_740\smith_ssc_740_15S-09\smith_ssc_740_15S-09_fd3
   * Caption:  Preservation files
   * Leave Publish boxes unchecked
 
@@ -136,7 +143,7 @@ Examples:
   * Title:  File list for Dee Mosbacher personal files and photos
   * Identifier:  smith_ssc_740_15S-09_fd3_filelist
   * File version:
-  * URI:  [link to document in Team Drive]
+  * URI:  [link to document in Google Drive]
   * XLink Actuate Attribute: select "onRequest" from dropdown list (for online access files only)
   * XLink Show Attribute: select "new" from dropdown list (for online access files only)
   * Caption:  “Link to file list” (or log file)
@@ -169,9 +176,7 @@ Instructions:
 * Add the genre term “Electronic records” at Resource level.  
 * (optional) Add any additional subjects reflecting digital content, if different from paper files.
 
-## NOTES
-
-### Field:  Physical Characteristics & Tech Requirements
+## Field:  Physical Characteristics & Tech Requirements note
 
 Instructions:  
 
@@ -182,7 +187,7 @@ Example:
 
 * This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
 
-### Field: Processing information
+## Field: Processing information note
 
 Instructions:
 
@@ -193,7 +198,7 @@ Examples:
 * The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
 * (if applicable): Some floppy disks were unable to be copied. 
 
-### Field:  Scope and content
+## Field:  Scope and content note
 
 Instructions: 
 * Update the Scope and content at the Resource level if necessary, to reflect subject matter of digital materials if different from materials already described, or to call attention to significant digital content.  For small amounts of digital content this is not necessary.   More detail can be added at the series or archival object level.
@@ -203,7 +208,7 @@ Example  (description added to an existing S&C note):
 
 * There are also a large number of digital photos and video of Prison Birth Project events. Photos and videos include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper.
 
-### Field: Conditions governing access
+## Field: Conditions governing access note
 
 Instructions: 
 * Update the access note at the Resource only if access is different for the digital content.   
