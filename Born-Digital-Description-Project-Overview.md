@@ -1,3 +1,13 @@
+## CONTENTS
+
+ * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
+ * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
+ * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
+ * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
+ * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
+
+***
+
 These guidelines focus on the description of the backlog of born-digital content that was recovered from physical computer media in Special Collections during the Computer Media Preservation Project.  For information on describing new digital accessions see the general description [guidelines for born-digital content](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines).
 
 ## Background 
@@ -20,10 +30,3 @@ The following types of digital content are not included in this project. They ar
 * [Oral histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 * [Digitized content](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-surrogates)
 
-## CONTENTS
-
- * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
- * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
- * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
- * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
- * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
