@@ -6,12 +6,12 @@ The majority of the media copied came from the Sophia Smith Collection, and much
 
 The recovered digital files have been backed up to the Libraries' preservation storage server, and digital file lists and documentation were stored with the digital assets.  
 
-## Project Goal:
+## Project Goal
 The goal of this project is to increase discoverability and access of born-digital content in Special Collections by creating baseline description in ArchivesSpace resource records.  
 
 Due to the large number of records to be updated, and amount of digital content, for the most part it will be described at an aggregate level.  In a future phase of the Access to Collections project, fully processed collections will receive more detailed description.  
 
-## Project Scope:
+## Project Scope
 The project will not address accessioning digital content or updating accession records, only updating resource records by adding description of pre-existing (backlog) born-digital content.  
 
 The following types of digital content are not included in this project as they are being addressed separately:
@@ -24,5 +24,5 @@ The following types of digital content are not included in this project as they 
  * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
- * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+ * [Description guidelines](link to be added)
  * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
