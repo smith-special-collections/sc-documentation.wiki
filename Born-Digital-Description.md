@@ -1,5 +1,4 @@
-This documentation includes general [guidelines for describing born-digital content](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) in ArchivesSpace, as well as information about the [backlog description project](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview) for born-digital content recovered from computer media. 
-
+This documentation provides guidelines for describing for born-digital content recovered from computer media. For information on describing digital accessions and other digital content, see the general description [guidelines for born-digital content](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines).
 
 ## Table of contents
 
