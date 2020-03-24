@@ -1,7 +1,6 @@
 ## General: 
 
-* Lists and logs can be uploaded to Google drive then linked from the finding aid as digital objects. 
-* For large amounts of media, rather than uploading and linking to multiple file lists, it is better to upload and link to the log file, which lists the media items by title/label.   
+* Lists and digital processing logs can be uploaded to Google drive then linked from the finding aid as digital objects. 
 * If media items are already listed individually by title in the container you may want to attach the file list to each item. There is no need to include the log file.  Use your judgement- not all file lists are helpful, if they don't have meaningful file and folder names.
 * _Important_: some log files may contain preservation and appraisal notes intended for internal use only and should be omitted from the public copy. If unsure, consult with your supervisor.  
 * Alternatively, log files may be added for staff-only viewing as an “External Document.”  Upload the file to the subfolder “staff-only” (viewable only by team members) in Google Drive.
