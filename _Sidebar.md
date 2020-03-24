@@ -86,7 +86,7 @@
   * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
   * [Sophia Smith Collection Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Sophia-Smith-Collection-Legacy-Finding-Aid-Update-Checklist-(A2C-only))
   * [Oral History Description Update Project](https://github.com/smith-special-collections/sc-documentation/wiki/Oral-History-Description-Update-Project)
-  * [Born-Digital Backlog Description](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description)
+  * Born-Digital Backlog Description project
     * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
     * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
     * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
