@@ -6,7 +6,7 @@
 
 * Get a sense of the digital materials to be described:  
 
-     * Open the [google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) and open the digital file list(s) and log file(s) (if there is one) with the matching identifier(s). (if there is no file list for a digital object in the folder, let Margy know)
+     * Open the [google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) and open the digital file list(s) and digital processing log(s) (if there is one) with the matching identifier(s). (if there is no file list for a digital object in the folder, let Margy know)
 
      * (optional) Locate the digital objects on the storage server and poke around.  Open the "documentation" subfolder and look at photographs of the original media.  (see  [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)).  
 
