@@ -3,27 +3,27 @@
 * Open the Resource record in ArchivesSpace and review the general collection description in order to better understand the context of the digital files. 
 
 * In the project spreadsheet, identify all of the entries for the collection; note the identifiers for each digital object.
+
 * Get a sense of the digital materials to be described:  
-     * Open the [google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) and review the digital file list(s) and log file (if there is one) with the same identifier.
-       (if there is no file list for a digital object in the folder, let Margy know)
-     * (optional) Locate the digital objects on the storage server
-           (see  [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)).  
-         * Open the "documentation" subfolder and look at photographs of the original media 
 
-* Update or add archival objects:
+     * Open the [google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) and open the digital file list(s) and log file(s) (if there is one) with the matching identifier(s). (if there is no file list for a digital object in the folder, let Margy know)
 
-     * Locate the appropriate accession and find where the physical media is described in the container list.  Add the description of the digital content to the same archival object(s),  according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines) 
+     * (optional) Locate the digital objects on the storage server and poke around.  Open the "documentation" subfolder and look at photographs of the original media.  (see  [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)).  
 
-      * If no physical media is listed, add a description of both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
+* In ArchivesSpace, create or edit the archival objects for each digital object, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines) and [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions):
+
+     * Locate the appropriate accession and find where the physical media is described in the container list and add the description of the digital content to the same archival object(s).
+
+     * If no physical media is listed, add a description of both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
    
-      * If there is no container list for the accession, create a new archival object below the appropriate series header (accession) and add description of both the media and digital content.
+     * If there is no container list for the accession, create a new archival object below the appropriate series header (accession) and add description of both the media and digital content.
 
-     * Add digital object record(s) to the archival object(s), as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). 
+* Add the digital object record(s) to the archival object(s), as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). 
 
 * Add file lists or log files as additional digital objects, linking to file in Googlel drive folder
      *  (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)).
 
-* Add top-level description to the resource record to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines). 
+* Add description to the top-level of the resource record to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines). 
 
      * If collection includes restrictions on access, or there are any questions about access to the digital content due to format of materials, contact Margy.
 
