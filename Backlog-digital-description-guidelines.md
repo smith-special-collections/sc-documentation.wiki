@@ -42,8 +42,6 @@ In general, the [Smith Special Collections Description Guidelines](https://githu
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
  * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-backlog-description-data-entry-instructions)
- * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
- * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
 
 
 
