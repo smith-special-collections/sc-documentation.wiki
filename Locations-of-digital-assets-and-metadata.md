@@ -1,3 +1,5 @@
+## _Needs revision_
+
 **Born-digital assets** are stored on the libraries networked storage server (LibPres). Each group of assets is stored within an Archival Information Package (AIP) which also includes digital file lists and other documentation. These assets are considered the preservation copies.  The Digital Preservation Archivist can provide staff with information on how to access these storage servers. 
 
 ## Interpreting the Archival Information Package (AIP)
