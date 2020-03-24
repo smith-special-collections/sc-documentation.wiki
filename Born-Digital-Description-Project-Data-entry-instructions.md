@@ -1,6 +1,4 @@
-## ARCHIVAL OBJECT
-
-Enter the following information at the archival object level:
+## Enter the following information at the archival object level:
 
 ### Title
 
@@ -108,9 +106,7 @@ Examples:
   * Check all “Publish” boxes
 
 ***
-## RESOURCE RECORD
-
-The following information should be entered at the top level of the resource record.
+## Enter the following information at the top level of the resource record.
 
 ## Field: Extents
 
@@ -189,7 +185,7 @@ Example:  Digital content is closed until it can be processed.
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
- * [Data-entry instructions]https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
+ * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
 
 
 
