@@ -1,47 +1,47 @@
-* In the [A2C Project Trello board](https://trello.com/b/1z5RiQLK/a2c-project-backlog) under "Digital description" list, identify a collection to be described {details tbd, the list doesn't exist yet}
+* In the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing), identify the next collection to be described.
 
-* In the project [master spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing) identify all of the entries for the collection; note the "Digital Location" given in the spreadsheet.
+* Open the Resource record in ArchivesSpace and review the general collection description in order to better understand the context of the digital files. 
 
-* Locate the digital objects on the storage server location shown in the spreadsheet (LibPres or LibNAS)
-   (see [Interpreting the AIP](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata#interpreting-the-archival-information-package-aip) for more information).  
+* In the project spreadsheet, identify all of the entries for the collection; note the identifiers for each digital object.
 * Get a sense of the digital materials to be described:  
-   * Open the "documentation" subfolder and review the log file (if there is one), and photographs of the original media 
-   * Open the "metadata" subfolder and review the file list(s)
+     * Open the [google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) and review the digital file list(s) and log file (if there is one) with the same identifier.
+       (if there is no file list for a digital object in the folder, let Margy know)
+     * (optional) Locate the digital objects on the storage server
+           (see  [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)).  
+         * Open the "documentation" subfolder and look at photographs of the original media 
 
-* Open the Resource record in ArchivesSpace and review the general collection description. 
+* Update or add archival objects:
 
-* Update the collection (resource)-level description as appropriate, to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines). 
+     * Locate the appropriate accession and find where the physical media is described in the container list.  Add the description of the digital content to the same archival object(s),  according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines) 
 
-* Locate the physical media in the container list and add the description of the digital content to the archival object(s). If the physical media is not listed, add a description of both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
+      * If no physical media is listed, add a description of both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
+   
+      * If there is no container list for the accession, create a new archival object below the appropriate series header (accession) and add description of both the media and digital content.
 
-* Add digital object record(s) to the archival object(s), as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). 
+     * Add digital object record(s) to the archival object(s), as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). 
 
-* If collection includes restrictions on access, or there are any questions about providing access to the digital content due to format of materials, add a note to the Master Spreadsheet describing the issue and "flag" the collection by adding a comment addressed to the Digital Preservation Archivist (Margy Jessup) to do further assessment (see [When collections should be flagged](#when-collections-should-be-flagged) below). If there are no restrictions or access issues proceed to step 9.
+* Add file lists or log files as additional digital objects, linking to file in Googlel drive folder
+     *  (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)).
 
-* (optional) Add file lists or log files as additional digital objects (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)).
+* Add top-level description to the resource record to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines). 
 
-* Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
+     * If collection includes restrictions on access, or there are any questions about access to the digital content due to format of materials, contact Margy.
 
-* Publish the finding aid ([instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid)).
+    * Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
 
-![flowchart](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/Born-digital-description-flowchart.jpg)
+![Visual flowchart](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/Born-digital-description-flowchart.jpg)
 
-## When collections should be flagged for the Digital Preservation Archivist:
-
-Born-digital content should be flagged for further assessment by the Digital Preservation Archivist (DPA) if they have fall under one or more of the following categories:
-
-* there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or any note about sensitive, confidential, or restricted content.
-* the collection carries access restrictions and you think the digital content falls within the area of restriction (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
-* there are many unknown or obscure file formats and more information is needed about how to access the content.
-
-
+***
 ## CONTENTS
 
  * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
- * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+ * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
+ * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
  * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
+ * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
+
 
 
 
