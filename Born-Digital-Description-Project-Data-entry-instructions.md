@@ -189,9 +189,8 @@ Example:  Digital content is closed until it can be processed.
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
- * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-backlog-description-data-entry-instructions)
- * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
- * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
+ * [Data-entry instructions]https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
+
 
 
 
