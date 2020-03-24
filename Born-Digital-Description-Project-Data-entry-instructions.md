@@ -1,6 +1,6 @@
 ## Enter the following information at the archival object level:
 
-### Title
+## Title
 
 Instructions: Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media. The original format is noted in the Extent container summary (see below). If there are multiple media items the title can describe the contents in aggregate. For a large amount of files, a broad title such as "digital files" or "computer backups" is fine.
 Examples:
@@ -9,7 +9,7 @@ Examples:
 Examples:
 *  "Dyke TV digital images" for files copied from 5 photo CDs in the Dyke TV records.
 
-## Field: Extents
+## Extents
 
 Instructions:  
 * Add a new extent for the digital content, as Portion: “Part”, as a separate extent from the physical computer media.  Change the existing physical extent to Portion: "Part"
@@ -28,7 +28,7 @@ Example:
   * Type: Gigabytes
   * Container summary: 5,439 digital files
 
-## Field:  Physical Characteristics & Tech Requirements note
+## Physical Characteristics & Tech Requirements note
 
 Instructions:  
 
@@ -37,7 +37,7 @@ Instructions:
 
 (Note: staff are not expected to add Physical characteristics & Tech Requirements notes beyond this general note.  The Digital Preservation Archivist will add information regarding any special technical requirements.(
 
-## Field: Processing information note
+## Processing information note
 
 Instructions:
 
@@ -50,7 +50,7 @@ Examples:
 
 * (for media in multiple locations, listed in one Archival Object): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
-## Field:  Scope and content note
+## Scope and content note
 
 Instructions: 
 * Generally, in the Smith College Special Collections we use Scope and Contents notes only at the resource- and series- level to describe meaningful aggregations of information. Exceptions include for significant amounts of digital content which may need to be described at the archival object level.
@@ -60,7 +60,7 @@ Example:
 
  The Prison Birth Project administrative files from Lisa Andrew's computer include leadership and collective meetings; organizational planning documents; program planning; anti-shackling legislation materials; correspondence; financial and fundraising records; print and web promotional materials; and files related to PBP's closing and legacy project. Images of PBP events include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper.
 
-## Field: Conditions governing access note
+## Conditions governing access note
 
 Instructions: 
 * Add an access note at archival object level only if there are restrictions.
@@ -69,7 +69,7 @@ Instructions:
 
 Example:  This digital content is closed until it can be processed.
 
-## Field:  Other finding aids note
+## Other finding aids note
 
 Instructions: Add a note referring to any additional file lists or logs that provide additional description of the contents.
 
@@ -106,9 +106,9 @@ Examples:
   * Check all “Publish” boxes
 
 ***
-## Enter the following information at the top level of the resource record.
+## Enter the following information at the top level of the resource record:
 
-## Field: Extents
+## Extents
 
 Instructions:  
 * At the Resource level, the total amount of all digital content for the collection should be entered as one part of the extent. This is calculated by adding all extents for the digital objects you’ve added, as well as any existing digital objects.
@@ -123,13 +123,13 @@ Example:
   * Type: Gigabytes
   * Container summary: 439 digital files 
 
-## Field: Subjects
+## Subjects
 
 Instructions:  
 * Add the genre term “Electronic records” at Resource level.  
 * (optional) Add any additional subjects reflecting digital content, if different from paper files.
 
-## Field:  Physical Characteristics & Tech Requirements note
+## Physical Characteristics & Tech Requirements note
 
 Instructions:  
 
@@ -140,7 +140,7 @@ Example:
 
 * This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
 
-## Field: Processing information note
+## Processing information note
 
 Instructions:
 
@@ -151,7 +151,7 @@ Examples:
 * The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
 * (if applicable): Some floppy disks were unable to be copied. 
 
-## Field:  Scope and content note
+## Scope and content note
 
 Instructions: 
 * Update the Scope and content at the Resource level if necessary, to reflect subject matter of digital materials if different from materials already described, or to call attention to significant digital content.  For small amounts of digital content this is not necessary.   More detail can be added at the series or archival object level.
@@ -161,7 +161,7 @@ Example  (description added to an existing S&C note):
 
 * There are also a large number of digital photos and video of Prison Birth Project events. Photos and videos include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper.
 
-## Field: Conditions governing access note
+## Conditions governing access note
 
 Instructions: 
 * Update the access note at the Resource only if access is different for the digital content.   
@@ -172,7 +172,7 @@ Example:  Digital content is closed until it can be processed.
 
 ***
 
-# Additional resources
+## Additional resources
 
 * [ArchivesSpace User Manual](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/909934631/ArchivesSpace+User+Manual)
 
