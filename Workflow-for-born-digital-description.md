@@ -29,6 +29,8 @@
 
     * Add a [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) for finding aid.
 
+Visual flowchart (needs to be revised - mj)
+
 ![Visual flowchart](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/Born-digital-description-flowchart.jpg)
 
 ***
