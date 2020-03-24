@@ -1,6 +1,4 @@
-# Data-entry instructions
-
-### RESOURCE RECORD
+## RESOURCE RECORD
 
 The following information should be entered at the top level of the resource record.
 
@@ -68,7 +66,7 @@ Example:  Digital content is closed until it can be processed.
 
 ***
 
-### ARCHIVAL OBJECT
+## ARCHIVAL OBJECT
 
 Enter the following information at the archival object level:
 
