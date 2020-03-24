@@ -42,7 +42,6 @@ Visual flowchart (needs to be revised - mj)
  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
  * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
  * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
- * [Adding digital file lists and log files](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
 
 
 
