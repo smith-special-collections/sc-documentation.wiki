@@ -13,10 +13,13 @@ Examples:
 
 Instructions:  
 * Add a new extent for the digital content, as Portion: “Part”, as a separate extent from the physical computer media.  Change the existing physical extent to Portion: "Part"
-* If the extent for the media has not yet been added, see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
-* In most cases the total extent of the Archival Information Package (AIP) is recorded in the project spreadsheet, but sometimes you may need to look it up: 
+* If the extent for the media items has not yet been added, see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
+* In most cases the total extent of the Archival Information Package (AIP) is recorded in the project spreadsheet, or in the log file. In some case you may need to look it up: 
   * In Windows Explorer: right click on the _Objects/Data/extracted-files_ folder -Properties to see size of folder and number of files.
   * In Mac Finder: - Rt-click on Objects/Data folder- Get Info
+  
+     _(note: for large amounts of data, Margy can get the extent, as it can take a long time when connecting 
+ remotely!)_
 * Do not include disk images (.EO1 or .iso files)- they are just backups
 Do not include unrecovered media in the total number of media items; partially recovered items should be counted (see Processing Information note below).  If disks could not be copied, the information is recorded in the log file.
 * Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
