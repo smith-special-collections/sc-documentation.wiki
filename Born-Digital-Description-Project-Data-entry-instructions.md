@@ -42,7 +42,7 @@ Instructions:
 Instructions:
 
 * Add brief processing statement about the digital files being copied from computer media.
-* Unrecovered media should also be noted in Processing Info note. This information can be found in the log.  
+* Unrecovered media should also be noted in Processing Info note. This information can be found in the log and in the project spreadsheet ("Problem media notes").  
 
 Examples: 
 
