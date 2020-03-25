@@ -1,6 +1,6 @@
 ## Metadata
 
-* While physical computer media is often described in the container lists, the _contents_ of the media is not.  Currently, any description of this backlog digital content lives in the processing logs and file lists stored with the files on the server.  These files have been copied to this  [Google drive folder[(https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) so tht they can be linked from the finding aids.
+* While physical computer media is often described in the container lists, the _contents_ of the media is not.  Currently, description of this backlog digital content lives in processing logs and file lists stored with the files on the server.  These files have been copied to a [Google drive folder[(https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) for easier access.
 
 * Some descriptive information can also be found in the [project master spreadsheet](https://drive.google.com/open?id=1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg). 
 
