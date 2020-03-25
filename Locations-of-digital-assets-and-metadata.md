@@ -14,24 +14,23 @@
 
 The born-digital content being described in this project was all copied from backlog computer media found in the collections following the same basic workflow that’s used for new accessions: 
 
-    * Depending on the contents and media format, a forensic disk image may be created to ensure we have an true copy of the original; or a “logical copy” is made using digital preservation software that copies the files off the media while maintaining the original directory/file structure and integrity of the files, and captures technical metadata (such as date created and file types).
+* Depending on the contents and media format, a forensic disk image may be created to ensure we have an true copy of the original; or a “logical copy” is made using digital preservation software that copies the files off the media while maintaining the original directory/file structure and integrity of the files, and captures technical metadata (such as date created and file types).
 
-    * When multiple media items are copied in a collection, a processing log is created which includes a list of the item labels (if any), a unique object identifier, preservation activities, and the results (if the item was copied successfully, or not). 
+* When multiple media items are copied in a collection, a processing log is created which includes a list of the item labels (if any), a unique object identifier, preservation activities, and the results (if the item was copied successfully, or not). 
 
-    * If a collection or accession consists of only 1-2 items then there isn't a  processing log but there may be a text or saved Trello card (pdf) which serves as the log.
+* If a collection or accession consists of only 1-2 items then there isn't a  processing log but there may be a text or saved Trello card (pdf) which serves as the log.
 
-    * The original media is photographed to capture label information and any inserts.
+* The original media is photographed to capture label information and any inserts.
 
-    * A directory/file listing is created automatically during disk imaging or file transfer.
+* A directory/file listing is created automatically during disk imaging or file transfer.
 
-    * If a disk image is made, then the files are extracted from the disk image.  The disk image is saved as a backup.
+* If a disk image is made, then the files are extracted from the disk image.  The disk image is saved as a backup.
 
-    * The disk images and files are “packaged” together with file lists, logs, and other documentation to form the Archival Information Package (AIP).  Thus, one AIP may hold the files from one or more computer media items. 
+* The disk images and files are “packaged” together with file lists, logs, and other documentation to form the Archival Information Package (AIP).  Thus, one AIP may hold the files from one or more computer media items. 
 
-    * A unique identifier is assigned to the AIP, according to Special Collections file-naming protocols. 
+* A unique identifier is assigned to the AIP, according to Special Collections file-naming protocols. 
 
-    * The AIP is backed up to Special Collections’ secure networked storage server (“LibPres”).
-
+* The AIP is backed up to Special Collections’ secure networked storage server (“LibPres”).
 
 The AIP contains three sub-folders called: 
 
