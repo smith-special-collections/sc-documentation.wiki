@@ -84,7 +84,7 @@ Examples:
 * Create the digital object record at the appropriate  archival object level-- series or file level -- preferably where the content and physical media (if any) is described in the container list. 
 * Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record.
 * Digital objects records for preservation files should not be published, since those files are not accessible online. 
-* Add file lists and log files as separate digital objects linked to the same archival object (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files))
+* Add file lists and log files as separate digital objects linked to the same archival object. These should be located in a [Google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) (if you don't see then there, ask Margy)
 
 Examples:
 
