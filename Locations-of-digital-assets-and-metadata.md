@@ -106,7 +106,7 @@ Example, here are 4 entries from the spreadsheet for the Joann Aalfs papers, sho
 
 **4) Finding aid and container lists**
 
-* Review the frontmatter of the collection finding aid which will provide context, to help interpret the information found in the file lists and media labels in log files.
+* Review the frontmatter of the collection finding aid which will provide context, to help interpret the information found in the file lists and logs.
 
 ***
 ## CONTENTS
