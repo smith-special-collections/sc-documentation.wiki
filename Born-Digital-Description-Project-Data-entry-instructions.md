@@ -170,6 +170,9 @@ Instructions:
 
 Example:  Digital content is closed until it can be processed.
 
+## Revision statement
+* Add the following [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) under [finding aid information]:
+     * Description added for born-digital content.
 ***
 
 ## Additional resources
