@@ -30,7 +30,7 @@
 
 Visual flowchart (needs to be revised - mj)
 
-![Visual flowchart](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/Born-digital-description-flowchart.jpg)
+![Visual flowchart](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/born-digital-description-workflow.png)
 
 ***
 ## CONTENTS
