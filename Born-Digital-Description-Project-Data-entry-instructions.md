@@ -143,7 +143,6 @@ Example:
 ## Processing information note
 
 Instructions:
-
 * Add a brief processing statement about the digital files being copied from computer media.
 * Unrecovered media should also be noted in Processing Info note. This information can be found in log file. 
 Examples: 
@@ -171,8 +170,11 @@ Instructions:
 Example:  Digital content is closed until it can be processed.
 
 ## Revision statement
-* Add the following [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) under [finding aid information]:
-     * Description added for born-digital content.
+
+* Add the following [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) under [finding aid information]:   Description added for born-digital content.
+
+* Include the date of the revision in the form YYYY-MM-DD.
+
 ***
 
 ## Additional resources
