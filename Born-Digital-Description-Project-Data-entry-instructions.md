@@ -35,7 +35,7 @@ Instructions:
 * Enter this statement for all digital material: 
      * This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.  Please note that Special Collections may not be able to provide access to some content due to lack of the required software to read the files. 
 
-(Note: staff are not expected to add Physical characteristics & Tech Requirements notes beyond this general note.  The Digital Preservation Archivist will add information regarding any special technical requirements.(
+(Note: staff are not expected to add Physical characteristics & Tech Requirements notes beyond this general note.  The Digital Preservation Archivist will add information regarding any special technical requirements.)
 
 ## Processing information note
 
