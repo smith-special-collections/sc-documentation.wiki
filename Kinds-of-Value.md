@@ -1,4 +1,4 @@
-In the non-archival world "appraisal" and "value" usually refer to how much money something is worth.  To an archivist, though, there are many kinds of value that go into our decision about whether to keep or get rid of something.  
+In the non-archival world, "appraisal" and "value" usually refer to how much money something is worth.  To an archivist, though, there are many kinds of value that go into our decision about whether to keep or get rid of something.  
 
 When we assess whether to keep Smith College records, we are often interested in Primary Value, i.e. the value of records derived from the original use that caused them to be created.  This includes:
 * Administrative/Fiscal value- The records are needed so that an organization can continue to function.
