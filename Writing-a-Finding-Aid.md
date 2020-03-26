@@ -6,7 +6,7 @@
 * [Agents](#agents)
 * [Subjects](#subjects)
 * [Notes](#notes)
-* [Series Description](#series-description)
+* [Series and Sub-Series Description](#series-and-sub-series-description)
 * [Describing Special Formats](#describing-special-formats)
 
 ### Basic Information
@@ -74,7 +74,7 @@ This is where we keep most of the information about the collection, written in a
 * [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)- What is in the collection and what does it document?
 * [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)- Did we remove any materials while processing the collection?
 
-### Series Description
+### Series and Sub-Series Description
 Everything you have said about the collection as a whole is assumed to apply to everything under it, unless you specifically state otherwise.  I.e. you do not need to repeat any section you have already written for the collection.  This is commonly called the "law of inheritance," i.e. things inherit the traits of the sections they belong to. At the series level, the **minimum** elements required are:
 * Title
 * [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)- i.e. the series number.
