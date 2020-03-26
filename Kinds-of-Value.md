@@ -17,8 +17,8 @@ As a student, you will rarely need to make appraisal decisions.  However, in gen
 * Published books and audiovisual recordings not produced by the donor/creator or their employer
 * Recordings of media broadcasts that do not feature the donor/creator
 * Facsimiles of extant original materials, including book galleys
-* Third-party medical records (e.g., a doctor’s chart or a therapist’s notes about her patients)  These are protected by HIPPA, so we legally cannot show this material to the researchers.
-* Third-party educational records -- any evaluative material about a student within an official educational context (e.g., a teacher’s gradebook or graded, marked-up copies of her students’ work).  [FERPA](https://www.smith.edu/about-smith/registrar/privacy-ferpa) should be used as a guideline even when dealing with non-Smith College records.
+* Third-party medical records (e.g., a doctor’s chart or a therapist’s notes about her patients).  These are protected by HIPPA, so we legally cannot show this material to the researchers.
+* Third-party educational records -- any evaluative material about a student within an official educational context (e.g., a teacher’s gradebook, marked-up copies of their students’ work, or recommendation letters).  [FERPA](https://www.smith.edu/about-smith/registrar/privacy-ferpa) should be used as a guideline, even when dealing with non-Smith College records.
 * Third-party employment records (e.g., resumes or letters of recommendation not written by or about donor/creator)
 * Detailed personal financial records (e.g., receipts, bank statements, or tax returns)
 * Souvenirs and other memorabilia (this has low informational value)
