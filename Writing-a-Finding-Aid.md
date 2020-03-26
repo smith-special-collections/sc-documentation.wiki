@@ -8,6 +8,7 @@
 * [Notes](#notes)
 * [Series and Sub-Series Description](#series-and-sub-series-description)
 * [File Description](#file-description)
+* [Special Formats] (#special-formats)
 
 ### Basic Information
 This section includes basic information about the collection.
@@ -90,14 +91,11 @@ You might also want to use:
 Files only require:
 * Title
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
-* A container instance
+* Container instance
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents) Only if there is computer or audiovisual media.
 
-[Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
-* [Born Digital](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
-* [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
+### Special Formats
+* [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
 * [Loose Items](https://github.com/smith-special-collections/sc-documentation/wiki/Loose-Items)
-* [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
-* [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 
 IF YOU ARE NOT SURE WHAT FORMAT SOMETHING IS FOR AN EXTENT: most common AV materials can be found on this [website](https://campusguides.lib.utah.edu/c.php?g=160824&p=1049704) and rare formats can be found on the website of the [Museum of Obsolete Media](https://obsoletemedia.org/).
