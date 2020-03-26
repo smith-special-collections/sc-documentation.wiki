@@ -34,6 +34,10 @@ In general, the [Smith Special Collections Description Guidelines](https://githu
 * [Joanne Aalfs papers](https://archivesspace.smith.edu/resources/1106#tree::archival_object_376228)
     This unprocessed collection has no container lists, only series headers added for each accession.  New archival objects and digital objects were created for each AIP under the appropriate series.
 
+
+
+
+
 ***
 ## CONTENTS
 
