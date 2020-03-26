@@ -70,7 +70,7 @@ Example:
 Instructions: 
 * Add an access note at archival object level only if there are restrictions specific to the digital content.
 * Digital content should generally fall under the same access conditions as the physical materials in a collection, unless content needs to be examined further and possibly weeded or otherwise processed before access can be provided.  
-* Alert the Digital Preservation Archivist if restricted or sensitive content is discovered that is not already notes in the log or spreadsheet.
+* Alert the Digital Preservation Archivist if restricted or sensitive content is discovered that is not already noted in the log or spreadsheet.
 * For more information see [guidelines for restricted and sensitive content](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines#a-note-about-restricted-or-sensitive-content)
 
 Example:  This digital content is closed until it can be processed.
