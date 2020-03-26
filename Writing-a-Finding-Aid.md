@@ -8,7 +8,7 @@
 * [Notes](#notes)
 * [Series and Sub-Series Description](#series-and-sub-series-description)
 * [File Description](#file-description)
-* [Special Formats] (#special-formats)
+* [Special Formats](#special-formats)
 
 ### Basic Information
 This section includes basic information about the collection.
