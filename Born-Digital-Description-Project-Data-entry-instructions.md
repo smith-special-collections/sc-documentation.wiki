@@ -24,7 +24,7 @@ Instructions:
 Do not include unrecovered media in the total number of media items; partially recovered items should be counted (see Processing Information note below).  If disks could not be copied, the information is recorded in the log file.
 * Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
 * Round to two decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
-* (optional) In the container summary provide the number of individual digital files, if this information is available in the project spreadsheet, otherwise you do not need to look it up.
+* (optional) In the container summary provide the number of individual digital files, if this information is available in the project spreadsheet, otherwise you do not need to look it up, just enter "digital files".
 
 Example:
   * Number: 15
