@@ -1,12 +1,14 @@
 * In the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing), identify the next collection to be described.
 
-* Open the Resource record in ArchivesSpace and review the general collection description in order to better understand the context of the digital files. 
+* Open the Resource record in ArchivesSpace and review the general collection description in order to better understand the context of the digital files.  Note if there are any restrictions for the collection.
 
 * In the project spreadsheet, identify all of the entries for the collection; note the identifiers for each digital object.
 
 * Get a sense of the digital materials to be described:  
 
      * Open the [google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) and open the digital file list(s) and digital processing log(s) (if there is one) with the matching identifier(s). (if there is no file list for a digital object in the folder, let Margy know)
+
+     * Note any potentially sensitive digital content, especially if the collection carries partial restrictions (see [guidelines about restricted and sensitive content](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines#a-note-about-restricted-or-sensitive-content))
 
      * (optional) Locate the digital objects on the storage server and poke around.  Open the "documentation" subfolder and look at photographs of the original media.  (see  [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)).  
 
