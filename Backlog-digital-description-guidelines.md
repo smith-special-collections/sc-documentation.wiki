@@ -34,7 +34,14 @@ In general, the [Smith Special Collections Description Guidelines](https://githu
 * [Joanne Aalfs papers](https://archivesspace.smith.edu/resources/1106#tree::archival_object_376228)
     This unprocessed collection has no container lists, only series headers added for each accession.  New archival objects and digital objects were created for each AIP under the appropriate series.
 
+### A note about restricted or sensitive content
+While you are reviewing the collection, logs and file lists, you should be alert to potentially sensitive or restricted content and alert the Digital Preservation Archivist if you find anything suspicious, or have any questions or concerns. Content should be flagged for further appraisal and possible restriction when:
 
+* the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
+
+*  there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or there is any note about sensitive, confidential, or restricted content.
+
+* you review the file list and notice documents which may be potentially sensitive material, such as client records or health information.
 
 
 
