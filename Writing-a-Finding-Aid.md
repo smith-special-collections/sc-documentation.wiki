@@ -92,7 +92,7 @@ Files only require:
 * Title
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 * [Container Instance](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance) This is to record where the file is physically located and which box it is in.
-* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents) Only if there is computer or audiovisual media.
+* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials#extent) Only if there is computer or audiovisual media.
 
 ### Special Formats
 * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
