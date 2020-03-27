@@ -1,0 +1,1 @@
+Before we process anything, we need to have to have a plan of what work we will be doing and what we will not be doing.
