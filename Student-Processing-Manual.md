@@ -12,7 +12,6 @@
     * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
     * Rehousing
     * Restricting materials
-    * Container control
 * Appraisal
     * [Kinds of Value](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)
     * [Getting rid of material](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
@@ -20,6 +19,7 @@
 * Description
     * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
     * Tips for using ArchivesSpace
+    * Container control
 * Processing report and retrospective
 * Expectations of students
 * Appendices
