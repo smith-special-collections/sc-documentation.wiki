@@ -8,7 +8,7 @@
     * [Overview of the Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-Processing-Workflow)
 * How to Read Processing Plans
 * Arrangement
-    * Intellectual vs. physical arrangement
+    * [Intellectual vs. physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-ph)
     * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
     * Rehousing
     * Restricting materials
