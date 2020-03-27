@@ -10,7 +10,7 @@
 * Arrangement
     * [Intellectual vs. physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-physical-arrangement)
     * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
-    * Rehousing
+    * [Rehousing](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
     * Restricting materials
 * Appraisal
     * [Kinds of Value](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)
