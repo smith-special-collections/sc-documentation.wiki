@@ -2,6 +2,7 @@ It is particularly important to separate description of the content from descrip
 
 There are three key fields we use to track A/V materials, and to clearly describe them to users: Titles, Extents, and Subjects
 
+### Title
 **Title** should include a word or brief phrase that identifies the form of communication that the material takes (but not the carrier) as well as its content. For example: 
 > Video recordings of episodes 1-210
 
@@ -12,6 +13,7 @@ The following are examples of a/v formats, which should be included in titles. N
 * [motion picture](http://vocab.getty.edu/page/aat/300136900)
 * [sound recording](http://vocab.getty.edu/page/aat/300028633)
 
+### Extent
 **Extent** should indicate the number of **items** being described, as well as a plain-English description of the carriers at a minimum. It may be helpful to review the information on [container summaries](https://github.com/smith-special-collections/sc-documentation/wiki/Extents). Examples:
 > _Number:_ 2 _Type:_ Items _Container Summary:_ Two Beta-SP videocassettes
 
@@ -38,6 +40,7 @@ The following are examples of a/v carriers, which should be included in extent c
 * Audiocassettes
 * LPs
 
+### Subjects
 **Genre/Form terms** Use the "Subjects" functionality in ArchivesSpace to assign appropriate terms at the collection-, series- or accession-level
 
 
