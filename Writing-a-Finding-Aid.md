@@ -92,7 +92,9 @@ Files only require:
 * Title
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 * [Container Instance](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance) This is to record where the file is physically located and which box it is in.
-* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials#extent) Only if there is computer or audiovisual media. IF YOU ARE NOT SURE WHAT FORMAT SOMETHING IS FOR AN EXTENT: most common AV materials can be found on this [website](https://campusguides.lib.utah.edu/c.php?g=160824&p=1049704) and rare formats can be found on the website of the [Museum of Obsolete Media](https://obsoletemedia.org/).
+* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials#extent) Only if there is computer or audiovisual media. 
+
+IF YOU ARE NOT SURE WHAT FORMAT SOMETHING IS FOR AN EXTENT: most common AV materials can be found on this [website](https://campusguides.lib.utah.edu/c.php?g=160824&p=1049704) and rare formats can be found on the website of the [Museum of Obsolete Media](https://obsoletemedia.org/).
 
 ### Special Formats
 * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
