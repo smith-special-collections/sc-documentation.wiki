@@ -6,7 +6,6 @@ In processing, we want all the materials to be well preserved and stabilized.  S
 * Placing books upright or binding down in boxes.  This makes it harder to see what a book is in a box, but it puts less weight on the binding which can break easily. VHS and U-Matic tapes should also be placed upright.
 * Refoldering, in these circumstances:
    * Hanging file folders or pocket folders are present: remove and discard the hanging file folder. If the hanging file folder had a label, transcribe that label on a new folder.
-![Pocket folder](https://www.staples-3p.com/s7/is/image/Staples/sp40286409_sc7?wid=512&hei=512) ![Hanging file folder](https://images-na.ssl-images-amazon.com/images/I/712jHn4HO0L._AC_SL1500_.jpg)
    * Binders are present: if possible, remove the binder contents and place in a new folder, and transcribe the binder label onto the new folder. Alternatively, you may photocopy the binder cover if it contains too much information to quickly transcribe, place the photocopy in the front of the new folder, and write a shortened version of the label at the top of the folder.
    * Adhesive labels are falling off or handwritten labels are illegible: transcribe original labels onto new folders and move contents to new folder. 
    * Papers are loose in the box: place loose papers in one or more new folders, and either devise a brief but descriptive title for those papers.
