@@ -98,4 +98,5 @@ IF YOU ARE NOT SURE WHAT FORMAT SOMETHING IS FOR AN EXTENT: most common AV mater
 
 ### Special Formats
 * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
+* Digital Material- should be described in the same way as Audiovisual materials.
 * [Loose Items](https://github.com/smith-special-collections/sc-documentation/wiki/Loose-Items)
