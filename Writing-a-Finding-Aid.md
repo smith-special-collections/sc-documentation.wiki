@@ -91,7 +91,7 @@ You might also want to use:
 Files only require:
 * Title
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
-* Container instance
+* [Container Instance](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance) This is to record where the file is physically located and which box it is in.
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents) Only if there is computer or audiovisual media.
 
 ### Special Formats
