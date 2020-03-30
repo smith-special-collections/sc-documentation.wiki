@@ -1,1 +1,4 @@
-Before we process anything, we need to have to have a plan of what work we will be doing and what we will not be doing.
+Before we process anything, we need to have a plan of what work we will be doing and what we will not be doing.  This plan is created by the Processing Archivist, and in order to write a processing plan they do a survey of the collection, look over legal agreements and correspondence with the donor, and discuss with the steward about any political or donor-relations aspects of processing.  After doing these surveys, the Processing Archivist will write a processing plan. At some archives student workers are asked to write this plan as well, but at Smith you simply need to understand how to read and use a processing plan that the Processing Archivist wrote.
+
+The processing plan template can be found [here](https://docs.google.com/document/d/1ACuizXREstHMwMfm51BKbrqa281Y_Ie0E-OfHe5GDww/edit).
+
