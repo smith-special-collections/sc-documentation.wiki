@@ -10,6 +10,8 @@
 
      * Note any potentially sensitive digital content, especially if the collection carries partial restrictions (see [guidelines about restricted and sensitive content](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines#a-note-about-restricted-or-sensitive-content))
 
+     * Check the project spreadsheet notes - was there any media that could not be copied in part or full?
+
      * (optional) Locate the digital objects on the storage server and poke around.  Open the "documentation" subfolder and look at photographs of the original media.  (see  [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)).  
 
 * In ArchivesSpace, create or edit the archival objects for each digital object, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines) and [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions):
