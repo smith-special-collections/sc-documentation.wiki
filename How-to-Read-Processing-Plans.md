@@ -2,7 +2,7 @@ Before we process anything, we need to have a plan of what work we will be doing
 
 The processing plan template can be found [here](https://docs.google.com/document/d/1ACuizXREstHMwMfm51BKbrqa281Y_Ie0E-OfHe5GDww/edit).  The rest of this page will talk about the important information in each section of the processing plan.
 
-### Introduction Section
+### Introduction
 The first two entries are the collection title and number.  The title and number helps us identify which collection we are talking about.  The collection number especially is unique, so that when there are multiple collections with the same name (for example there are Sylvia Plath papers in both the College Archives and the Mortimer Rare Book Collection) or a collection name changes we can still identify the collection.
 
 ### Background Information
@@ -13,6 +13,6 @@ This section includes:
 4. Collection size (current)- 
 5. Other related collections- 
 6. Brief description of collection- 
-7. Brief summary of historical context- This section talks about 
+7. Brief summary of historical context- This section talks about who the collection is about.  This could be an individual, a family, an organization, or an event.  This will give context when processing and give us the necessary background to understand the material we will be working with.
 8. Language of materials- This entry tells us whether we will need extra help with a language expert.
 9. Locations of the collection- This section tells us where is the collection and what will it take to bring it to our work space.
