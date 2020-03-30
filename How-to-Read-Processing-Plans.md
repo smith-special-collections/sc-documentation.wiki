@@ -7,13 +7,12 @@ The first two entries are the collection title and number.  The title and number
 
 ### Background Information
 This section includes:
-1. Approximate dates of collection- this tells us what period of time the collection covers, and therefore the kinds of formats we might expect.  I.e. if there is a collection that covers the 1990s, we might expect to see floppy disks and CDs, but not vinyls.
-2. Source name and relation to collection- 
-3. Summarized custodial history- 
-4. Accession Number(s)-
-5. Collection size (current)- 
-6. Other related collections- 
-7. Brief description of collection- 
-8. Brief summary of historical context- This section talks about 
-9. Language of materials- This entry tells us whether we will need extra help with a language expert.
-10. Locations of the collection- This section tells us where is the collection and what will it take to bring it to our work space.
+1. Approximate dates of collection- This tells us what period of time the collection covers, and therefore the kinds of formats we might expect.  I.e. if there is a collection that covers the 1990s, we might expect to see floppy disks and CDs, but not vinyls.
+2. Source name, relation to collection, and summarized custodial history- This tells us the history of the collection, who gave it to us, and why.  Custodial history is especially important for telling us what changes have happened to the collection since it was created and if anything has already been done by the archives.
+3. Accession Number(s)-
+4. Collection size (current)- 
+5. Other related collections- 
+6. Brief description of collection- 
+7. Brief summary of historical context- This section talks about 
+8. Language of materials- This entry tells us whether we will need extra help with a language expert.
+9. Locations of the collection- This section tells us where is the collection and what will it take to bring it to our work space.
