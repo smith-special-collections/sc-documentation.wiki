@@ -24,15 +24,15 @@ In general, the [Smith Special Collections Description Guidelines](https://githu
 ### Examples
 
 * [Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
-     The container list previously had included an entry titled “Flash drive”.  The title of the archival object was changed to a more descriptive title: "Susan Wiseheart OLOC digital files." The original flash drive is still in the collection, so it is noted in the Extent. The contents of the flash drive are described at the resource and file level. 
-     ([PUI view of record](https://findingaids.smith.edu/repositories/2/archival_objects/161102))
+     The container list previously had included an entry titled “Flash drive”.  The title of the archival object was changed to a more descriptive title: "Susan Wiseheart OLOC digital files." The original flash drive is still in the collection, so it is noted in the Extent. The contents of the flash drive are described at the resource and file level.  
+[PUI view](https://findingaids.smith.edu/repositories/2/archival_objects/161102)
 
 * [The Prison Birth Project - Lisa Andrews computer backup](https://archivesspace.smith.edu/resources/988#tree::archival_object_169586)
      This collection includes several accessions: two accessions contain mixed physical and digital where the digital records are described at the file level. Some of this content was received electronically rather than on computer media).
-     [PUI view](https://findingaids.smith.edu/repositories/2/archival_objects/169586)
+ [PUI view](https://findingaids.smith.edu/repositories/2/archival_objects/169586)
 
 * [Joanne Aalfs papers](https://archivesspace.smith.edu/resources/1106#tree::archival_object_376228)
-    This unprocessed collection has no container lists, only series headers added for each accession.  New archival objects and digital objects were created for each AIP under the appropriate series.
+    This unprocessed collection has no container lists, only series headers added for each accession.  New archival objects and digital objects were created for each AIP under the appropriate series.  [PUI view](https://findingaids.smith.edu/repositories/2/resources/1106)
 
 ### A note about restricted or sensitive content
 While you are reviewing the collection, logs and file lists, you should be alert to potentially sensitive or restricted content and alert the Digital Preservation Archivist if you find anything suspicious, or have any questions or concerns. Content should be flagged for further appraisal and possible restriction when:
