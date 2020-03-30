@@ -22,8 +22,8 @@ Instructions:
  remotely!)_
 * Do not include disk images (.EO1 or .iso files)- they are just backups
 Do not include unrecovered media in the total number of media items; partially recovered items should be counted (see Processing Information note below).  If disks could not be copied, the information is recorded in the log file.
-* Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
-* If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/).  Round to the nearest .05 GB when content is less than 1 GB.  
+* Enter the extent in gigabytes (GB) as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
+* If necessary, use an online calculator like [this one](https://goodcalculators.com/data-storage-conversion-calculator/) to convert to gigabytes.  Round to the nearest .05 or .005 GB when extent is very small.  
 * (optional) In the container summary provide the number of individual digital files, if this information is available in the project spreadsheet, otherwise you do not need to look it up, just enter "digital files".
 
 Examples:
