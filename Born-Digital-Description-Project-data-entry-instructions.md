@@ -157,7 +157,7 @@ Example:
 
 Instructions:
 * Add a brief processing statement about the digital files being copied from computer media.
-* Unrecovered media should also be noted in Processing Info note. This information can be found in log file. 
+* Unrecovered media should be noted in Processing Info note. This information can be found in log file. 
 Examples: 
 
 * The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
