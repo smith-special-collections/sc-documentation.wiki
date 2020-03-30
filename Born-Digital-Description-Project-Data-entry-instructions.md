@@ -93,8 +93,9 @@ Examples:
 ## Digital Object record
 
 * Create the digital object record at the appropriate  archival object level-- series or file level -- preferably where the content and physical media (if any) is described in the container list. 
-* Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record.
-* Digital objects records for files in LibPres hould NOT be published, since those are the preservation copies, not accessible online. 
+* Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record.  
+* Look up the [file path for the digital object on storage server](https://drive.google.com/open?id=1t6PvRvgsBK-weV-CLOCtf9hRq9uu-sI4)
+* Digital objects records for files in LibPres should NOT be published, since those are the preservation copies, not accessible online. 
 * Add file lists and log files as separate digital objects linked to the same archival object. These should be located in a [Google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) (if you don't see then there, ask Margy)
 
 Examples:
@@ -105,6 +106,7 @@ Examples:
   * File URI:  \\{filepath for preservation server_}\mosbacher_740\smith_ssc_740_15S-09\smith_ssc_740_15S-09_fd3
   * Caption:  Preservation files
   * Leave Publish boxes unchecked
+
 
 * File list
   * Title:  File list for Dee Mosbacher personal files and photos
