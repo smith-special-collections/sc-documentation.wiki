@@ -26,11 +26,12 @@ Do not include unrecovered media in the total number of media items; partially r
 * If necessary, use an online calculator like [this one](https://goodcalculators.com/data-storage-conversion-calculator/) to convert to gigabytes.  Round to the nearest .05 or .005 GB when extent is very small.  
 * (optional) In the container summary provide the number of individual digital files, if this information is available in the project spreadsheet, otherwise you do not need to look it up, just enter "digital files".
 
-Examples:
+Example 1:
   * Number: 15
   * Type: Gigabytes
   * Container summary: 5,439 digital files
 
+Example 2:
   * Number: .065
   * Type: Gigabytes
   * Container summary: 12 digital files
