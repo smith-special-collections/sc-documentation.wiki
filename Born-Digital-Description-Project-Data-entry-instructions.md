@@ -89,7 +89,7 @@ For large amounts of media,  rather than uploading and linking to multiple file 
 Examples:
 * See attached file list for a detailed list of contents.
 * See the attached log file for a list of media copied. More detailed digital file lists are available upon request.
-
+  
 ## Digital Object record
 
 * Create the digital object record at the appropriate  archival object level-- series or file level -- preferably where the content and physical media (if any) is described in the container list. 
