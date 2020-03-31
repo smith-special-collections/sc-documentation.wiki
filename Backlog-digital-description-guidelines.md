@@ -42,7 +42,8 @@ While you are reviewing the collection, logs and file lists, you should be alert
 *  there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or there is any note about sensitive, confidential, or restricted content.
 
 * you review the file list and notice documents which may be potentially sensitive material, such as client records or health information.
-[List of collections that are completely closed](https://docs.google.com/spreadsheets/d/1-WuXRXZHNYOuChrMB_t_jdkeu71-LMzWyUXyztbJ7ak/edit?usp=sharing)
+
+See [list of collections that are closed](https://docs.google.com/spreadsheets/d/1-WuXRXZHNYOuChrMB_t_jdkeu71-LMzWyUXyztbJ7ak/edit?usp=sharing)
 
 ***
 ## CONTENTS
