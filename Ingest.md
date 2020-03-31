@@ -115,7 +115,7 @@ How to connect to the Hampshire VPN:
 
 7. Once you have designated how to build each datastream, select the "Object Properties Mapping" tab. For each field, select the following:
 
-| Field | Drop-down selection | Notes|
+| Field  | Drop-down selection | Notes|
 | ------------- | ------------- | ------------- |
 | Object PID | Select "parent"; and check the box to let Islandora build a PID for you. |     |
 | Parent object | Select "parent". |  |
