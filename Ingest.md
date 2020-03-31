@@ -115,13 +115,13 @@ How to connect to the Hampshire VPN:
 
 7. Once you have designated how to build each datastream, select the "Object Properties Mapping" tab. For each field, select the following:
 
-| Field | Description |Source field mapping |
+| Field | Drop-down selection | Notes|
 | ------------- | ------------- | ------------- |
-| Object PID | In this field, specify which field from the metadata CSV is to be used as the object PID. | Select "parent". And check the box to let Islandora build a PID for you. |
-| Parent object | In this field, specify which field from the metadata CSV is to be used as the parent object. | Select "parent". |
-| Object label | In this field, designate which field from the metadata CSV is used as a label for the object. | Select "title". |
-| Sequence and ordering | In this field, designate which field from the metadata CSV is used as an index of sequence order for multi-child objects. | Select "sequence". |
-| Remote DS sources | In this field, specify the location from which the objects are being made accessible for ingest. | For zip file upload select "zip"; for FTP ingests, select "local"|
+| Object PID | Select "parent"; and check the box to let Islandora build a PID for you. |     |
+| Parent object | Select "parent". |  |
+| Object label | Select "title". |   |
+| Sequence and ordering | Select "sequence". | Specifies which field is to be used as an index of sequence order for multi-child objects. | 
+| Remote DS sources | For zip file upload select "zip"; for FTP ingests, select "local"| Specifies the location from which the objects are being made accessible for ingest. |
 
 8.  Click "Ingest."
 
