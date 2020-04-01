@@ -39,9 +39,19 @@ Appraisal is an assessment of why the collection material is valuable (to see a 
 5. Whether there is anything in the collection that we will need to restrict or weed for legal or privacy reasons (to see more on what we restrict, go [here](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials))
 
 ### Recommendations for processing
-
+This is the proposal section of the document, where we discuss what the processing archivist thinks we should do to the collection and how.  It includes:
+1. **Arrangement**- Arrangement includes both what order material will be in and also how we will get it into that order.
+2. **Description**- Description proposes how much detail we are going to go into, whether we will be recycling any existing material, and anything unusual we may want to emphasize or include in the finding aid.
+3. **Rehousing**- This section describes what we will be doing to preserve the collection, especially through replacing boxes and folders.
+4. **Restrictions**- This section lays out what is already restricted in the collection, and anything we will need to assess once we get further into the material.
+5. **Separations**- This section proposes what we will be weeding from the collection, how much we will remove, and what we will do with it.
+6. **Other Preservation**- While we rarely do preservation measures outside of rehousing, occasionally we will preserve digital material or separate out especially problematic materials (especially mold), to protect the rest of the collection.
+7. **Proposed staffing and estimate of time**- This section allows the processing archivist plan ahead for future projects and decide whether something is a good student project.  Generally, students will not be asked to do everything in processing a collection, and you will often be processing in a larger group.
+8. **Special supply needs**- This lists any supplies we need to order before starting the project.
+9. **Other comments that don’t fit anywhere else**
 
 ### Additional possible future processing work
-
+Processing is never considered done forever,and there is always more detail or work that can be added.  This section lays out what the collection may ultimately need, but is outside the scope of the project.  This can include further preservation work, taking a closer look at a particular section, more material we expect to receive that should be integrated, etc.
 
 ### Reviewer comments
+This is a section where other archivists can make comments on the processing plan.  By the time you see a processing plan any issues or edits should have been resolved, but this section often has questions and things to look out for from the rest of the staff.
