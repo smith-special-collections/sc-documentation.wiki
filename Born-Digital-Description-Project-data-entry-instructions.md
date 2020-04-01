@@ -58,7 +58,7 @@ Examples:
 
 * (for media in multiple locations, listed in one Archival Object): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
-* The contents of 15 of 47 disks was copied to networked storage for preservation and access; and file lists were created. The remaining disks were unreadable due to damage, deterioration, or obsolete formats. Some disks were unlabeled and may be blank. See attached log file for more information.  
+* The contents of 15 of 47 disks was copied to networked storage for preservation and access; and file lists were created. The remaining disks were unreadable. Some disks were unlabeled and may be blank. See attached log file for more information.  
 
 ## Scope and content note
 
