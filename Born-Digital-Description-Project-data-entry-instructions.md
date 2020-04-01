@@ -84,11 +84,11 @@ Example:  This digital content is closed until it can be processed.
 
 Instructions: Add a note referring to any additional file lists or logs that provide additional description of the contents.
 
-For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log file, which lists the media by title/label, and add a note referring to the file lists.
+For large amounts of media,  rather than uploading and linking to multiple file lists,  it may be more appropriate to just add a link to the log, which lists the media by title/label, and add a note referring to the file lists.
 
 Examples:
 * See attached file list for a detailed list of contents.
-* See the attached log file for a list of media copied. More detailed digital file lists are available upon request.
+* See the attached log for a list of media copied. More detailed digital file lists are available upon request.
   
 ## Digital Object record
 
@@ -96,7 +96,7 @@ Examples:
 * Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record.  
 * Look up the file path for the digital object [instructions](https://docs.google.com/document/d/1_6TX8i9zWcm2Hp2YMkyevSLMX8nNZi63mJZSEaW-KRE/edit?usp=sharing)
 * Digital objects records for files in LibPres should NOT be published, since those are the preservation copies, not accessible to the public. 
-* Add file lists and log files as separate digital objects linked to the same archival object. These should be located in a [Google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) (if you don't see then there, ask Margy)
+* Add file lists and logs as separate digital objects linked to the same archival object. These should be located in a [Google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) (if you don't see then there, ask Margy)
 
 Examples:
 
@@ -115,7 +115,7 @@ Examples:
   * URI:  [link to document in Google Drive]
   * XLink Actuate Attribute: select "onRequest" from dropdown list (for online access files only)
   * XLink Show Attribute: select "new" from dropdown list (for online access files only)
-  * Caption:  “Link to file list” (or log file)
+  * Caption:  “Link to file list” (or log)
   * Check all “Publish” boxes
 
 ***
@@ -157,7 +157,7 @@ Example:
 
 Instructions:
 * Add a brief processing statement about the digital files being copied from computer media.
-* Unrecovered media should be noted in Processing Info note. This information can be found in log file. 
+* Unrecovered media should be noted in Processing Info note. This information can be found in log. 
 Examples: 
 
 * The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
