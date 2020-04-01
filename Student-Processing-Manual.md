@@ -6,7 +6,7 @@
     * [Structure of Collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-Collections)
     * [Traditional vs MPLP Processing](https://github.com/smith-special-collections/sc-documentation/wiki/Traditional-vs-MPLP-Processing)
     * [Overview of the Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-Processing-Workflow)
-* How to Read Processing Plans
+* [How to Read Processing Plans](https://github.com/smith-special-collections/sc-documentation/wiki/How-to-Read-Processing-Plans)
 * Arrangement
     * [Intellectual vs. physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-physical-arrangement)
     * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
