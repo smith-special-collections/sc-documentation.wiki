@@ -27,11 +27,16 @@ It will also include a survey of any description that already exists of the mate
 
 ### Preservation issues in the collection
 Preservation issues are broken into two categories:
-1. Immediate preservation threats- this includes anything that is actively damaging material, like poor housing, mold, insects, chemicals (usually we notice a strong smell), etc.  Processing should take care of most of these preservation threats.
-2. Long term degradation issues- this includes the slow, unstoppable decay of materials, especially audiovisual or digital media.  Everything has an "inherent vice," i.e. properties that make it break down and disintegrate over time.  Some materials, like VHS or pulp newspaper, have more inherent vice than others, and will need archivist care sooner.  Most of these issues will not be fixed by processing, though processing can give us a better idea of where problem material is, how much there is, and its current state.  Every once in a while, processing may include copying fragile material, or restricting it until we can remediate the issue.
+1. **Immediate preservation threats**- this includes anything that is actively damaging material, like poor housing, mold, insects, chemicals (usually we notice a strong smell), etc.  Processing should take care of most of these preservation threats.
+2. **Long term degradation issues**- this includes the slow, unstoppable decay of materials, especially audiovisual or digital media.  Everything has an "inherent vice," i.e. properties that make it break down and disintegrate over time.  Some materials, like VHS or pulp newspaper, have more inherent vice than others, and will need archivist care sooner.  Most of these issues will not be fixed by processing, though processing can give us a better idea of where problem material is, how much there is, and its current state.  Every once in a while, processing may include copying fragile material, or restricting it until we can remediate the issue.
 
 ### Appraisal of collection
-Appraisal is an assessment of why the collection material is valuable (to see a discussion of types of archival value, go [here](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)).
+Appraisal is an assessment of why the collection material is valuable (to see a discussion of types of archival value, go [here](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)).  This assessment includes:
+1. The value of the collection to the historical record 
+2. Whether there are certain sections of the collection that will be more valuable or informative for researchers, or sections that are less helpful that we can weed or put less work into
+3. Whether the collection is a duplicate of another collection,or whether the material was split into several collections (or even to several archive) 
+4. Whether there is a political or donor relations value, or a reason to process the collection in a certain way
+5. Whether there is anything in the collection that we will need to restrict or weed for legal or privacy reasons (to see more on what we restrict, go [here](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials))
 
 ### Recommendations for processing
 
