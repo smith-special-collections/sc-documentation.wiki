@@ -11,7 +11,7 @@
     * [Intellectual vs. physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-physical-arrangement)
     * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
     * [Rehousing](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
-    * Restricting materials
+    * [Restricting materials](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials)
 * Appraisal
     * [Kinds of Value](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)
     * [Getting rid of material](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
