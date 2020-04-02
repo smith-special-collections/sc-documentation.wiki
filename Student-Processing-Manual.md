@@ -15,7 +15,7 @@
 * Appraisal
     * [Kinds of Value](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)
     * [Getting rid of material](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
-    * Records Retention
+    * [Records Retention](https://github.com/smith-special-collections/sc-documentation/wiki/Records-Retention)
 * Description
     * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
     * Tips for using ArchivesSpace
