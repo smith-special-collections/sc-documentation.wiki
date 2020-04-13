@@ -19,7 +19,7 @@
 * Description
     * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
     * Tips for using ArchivesSpace
-    * Container control
+    * [Container control and labeling boxes](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Control-and-Labeling-Boxes)
 * Processing report and retrospective
 * Expectations of students
 * Appendices
