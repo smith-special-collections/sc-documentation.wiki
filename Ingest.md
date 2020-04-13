@@ -14,7 +14,7 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 2. Prepare your zip file by 1) placing all files into a single directory; 2) selecting them all; 3) and then creating a zip archive from them. (_Note: Do not make the zip archive by selecting and compressing the parent directory. The files must be at the top level of the archive._)
 
-3. Once metadata and zip file are prepared, follow steps under [Complete ingest of objects and metadata in Compass](##complete-ingest-in-compass)
+3. Once metadata and zip file are prepared, follow steps below under [Complete batch ingest in Compass](##https://github.com/smith-special-collections/sc-documentation/wiki/Ingest#complete-batch-ingest-in-compass)
 
 # Batch ingest with FTP
 This is the preferred method for ingest. It allows for a much larger set of digital objects to be ingested and is a much simpler method. However, it requires access to the Hampshire VPN with a Hampshire account. You should also have your workstation's IP address registered so that you can upload files to the FTP server without connecting to the Hampshire VPN  (see below). Contact Tristan Chambers to obtain an account and to have your IP address registered. 
