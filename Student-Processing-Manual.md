@@ -23,5 +23,5 @@
 * Processing report and retrospective
 * [Expectations of students](https://github.com/smith-special-collections/sc-documentation/wiki/Expectations-of-Students)
 * Appendices
-    * Processing Checklist
+    * [Processing checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Checklist)
     * [Examples](https://github.com/smith-special-collections/sc-documentation/wiki/Examples)
