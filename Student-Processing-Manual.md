@@ -20,7 +20,7 @@
     * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
     * [Tips for using ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace)
     * [Container control and labeling boxes](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Control-and-Labeling-Boxes)
-* Processing report and retrospective
+* [Post processing report and retrospective](https://github.com/smith-special-collections/sc-documentation/wiki/Post-processing-report-and-retrospective)
 * [Expectations of students](https://github.com/smith-special-collections/sc-documentation/wiki/Expectations-of-Students)
 * Appendices
     * [Processing checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Checklist)
