@@ -18,7 +18,7 @@
     * [Records Retention](https://github.com/smith-special-collections/sc-documentation/wiki/Records-Retention)
 * Description
     * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
-    * Tips for using ArchivesSpace
+    * [Tips for using ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace)
     * [Container control and labeling boxes](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Control-and-Labeling-Boxes)
 * Processing report and retrospective
 * Expectations of students
