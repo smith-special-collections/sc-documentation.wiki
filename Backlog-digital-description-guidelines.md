@@ -2,11 +2,11 @@
 
 In general, the [Smith Special Collections Description Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/) should be followed for all archival materials, regardless of format.  For some fields, however, the guidelines will differ for digital content.  For example, the Physical Characteristics & Technical note is optional for physical materials but required for digital.  The guidelines below refer specifically to describing born-digital content. 
 
-## Levels of description
+## Levels of description: general principles
 
 * Each digital object, or AIP, should be described in its entirety, in one archival object under the appropriate accession; digital objects should not be broken up.   
 
-* In the project spreadsheet there may be multiple entries pertaining to the same digital object, with the same identifier.  These should be described in one archival object and one digital object.
+* In the project spreadsheet there may be multiple entries (rows) pertaining to the same digital object, they have the same identifier. 
 
 * If there is a container list for the accession, add the description of digital content where the physical media is described in the container list. 
 
