@@ -47,13 +47,11 @@ Following this principle, in most cases (see exceptions below),  an AIP (digital
 
 While you are reviewing the collection, logs and file lists, be alert to potentially sensitive or restricted content and alert the Digital Preservation Archivist if you find anything suspicious, or have any questions or concerns. Content should be flagged for further appraisal and possible restriction when:
 
-* the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
+* the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).  Any collection-level access restrictions are listed in the final column of the project spreadsheet.
 
 *  there is a note in the log file or master spreadsheet specifically stating that content needs to be reviewed prior to access; or there is any note about sensitive, confidential, or restricted content.
 
 * you review the file list and notice documents which may be potentially sensitive material, such as client records or health information.
-
-See [list of collections that are closed](https://docs.google.com/spreadsheets/d/1-WuXRXZHNYOuChrMB_t_jdkeu71-LMzWyUXyztbJ7ak/edit?usp=sharing)
 
 ***
 ## CONTENTS
