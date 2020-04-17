@@ -30,15 +30,12 @@ Following this principle, in most cases (see exceptions below),  an AIP (digital
 
 **Examples**
 
-{add examples from meeting notes of
-- Aggregate description of digital files and media from sev boxes.
-- Exception to rule:  AIP divided up in several archival objects}
-
-Example of describing content, not media: 
-
-* [Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
-     The container list previously had an entry with the title: “Flash drive”.  The title of the archival object was changed to a more descriptive title: "Susan Wiseheart OLOC digital files." The original flash drive is still in the collection, so it is noted in the Extent, and in the Processing information note. The contents of the flash drive are described in the Scope and content at the resource and file level.  
+*  A container list previously had an entry with the title: “Flash drive”.  The title of the archival object was changed to a more descriptive title, and the original flash drive is noted in the Extent, and in the Processing information note. More detail about the contents of the digital files are described in the Scope and content at the resource and file level.   ["Susan Wiseheart OLOC digital files."](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
 [PUI view](https://findingaids.smith.edu/repositories/2/archival_objects/161102)
+
+* Multiple CDs from one box described in aggregate as [“Carolyn Gage digital files”](https://archivesspace.smith.edu/resources/1191#archival_object_instances):
+
+{add examples from meeting notes of - Aggregate description of digital files and media from sev boxes; and  Exception to rule:  AIP divided up in several archival objects}
 
 
 
