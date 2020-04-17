@@ -1,8 +1,11 @@
-* In the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing), identify the next collection to be described.
+* Open the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing) and identify the next collection to be described.  Enter your name under the "Person claiming work" column.
+* Identify all of the entries for the collection; note the identifiers for each digital object.
 
-* Open the Resource record in ArchivesSpace and review the general collection description in order to better understand the context of the digital files.  Note if there are any restrictions for the collection.
-
-* In the project spreadsheet, identify all of the entries for the collection; note the identifiers for each digital object.
+* Get a sense of the collection to which the digital materials belong:  
+     * Open the Resource record in ArchivesSpace and review the entire finding aid in order to better understand the context of the digital files. This includes the Biographical/Historical note, Scope and content, Series descriptions, and the container list.  
+     * Note where media is described in container list and whether the location gives any contextual information about the contents of the media (especially for media filed in the same folder with paper records). 
+     * Pay attention to specific names, events, dates, and acronyms in the finding aid which may provide clues as to the contents/subject matter of the digital files.  
+     * Note if there are any restrictions for the collection  (collection-level restrictions are also listed in the last column of the project spreadsheet).
 
 * Get a sense of the digital materials to be described:  
 
@@ -20,7 +23,7 @@
 
      * If no physical media is listed, add a description of both the media and digital content (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)).
    
-     * If there is no container list for the accession, create a new archival object below the appropriate series header (accession) and add description of both the media and digital content.
+     * If there is no container list for an accession, skip that collection and make sure that A2C team is aware that the list needs to be added. 
 
 * Add the digital object record(s) to the archival object(s), as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). 
 
