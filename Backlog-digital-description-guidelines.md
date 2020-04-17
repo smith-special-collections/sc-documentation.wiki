@@ -2,37 +2,45 @@
 
 In general, the [Smith Special Collections Description Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/) should be followed for all archival materials, regardless of format.  For some fields, however, the guidelines will differ for digital content.  For example, the Physical Characteristics & Technical note is optional for physical materials but required for digital.  The guidelines below refer specifically to describing born-digital content. 
 
-## Levels of description: general principles
+## Levels of description
 
-* Each digital object, or AIP, should be described in its entirety, in one archival object under the appropriate accession; digital objects should not be broken up.   
+**General principle:  One digital object : one AIP:  one archival object**
 
-* In the project spreadsheet there may be multiple entries (rows) pertaining to the same digital object, they have the same identifier. 
+In other words,
+* Each digital object represents only one AIP
+* One digital object should be described in its entirety in one archival object (an AIP should not be divided across multiple archival objects (see exceptions below).
+* Computer media and the corresponding digital object should be described together in the same archival object. There should not be media items listed in one place and digital files in another.
+* You are describing the contents, not the media, although the original media formats should be documented in the extent and processing information. 
 
-* If there is a container list for the accession, add the description of digital content where the physical media is described in the container list. 
+Following this principle, in most cases (see exceptions below),  an AIP (digital object) and the media will be described within one archival object:
 
-* If media is listed in multiple places within the list you may create one archival object at the end of the series called “Computer files” and associate it with the physical media by referring to the box locations in the Processing Information note. 
+* If the media is listed in one place, add the description of digital content where the physical media is described in the container list. 
 
-* If the physical media is not listed, add a new archival object at the end of the appropriate accession and describe both the physical media and the digital content to the appropriate series.  
-     * See instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media). 
+* If the media items are listed in different folders or boxes within an accession. Those archival objects should be deleted and a new aggregate description created for all the media items, with the digital object and each box instance attached to that single archival object. 
 
-* If there is no container list for the accession, add a new archival object under the appropriate series heading (accession) and describe both the physical media items and the digital content to the appropriate series. 
+* If the physical media is not listed, add a new archival object at the end of the appropriate accession and describe both the physical media and the digital content to the appropriate series  (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)). 
 
-* For unprocessed collections, multiple digital objects (AIPS) may be described in aggregate (one archival object), _if they are part of the same accession and the same format_.  
-    *  For example, if there are different rows in the spreadsheet for floppy disks, from two different boxes in the same accession, they can be described in aggregate in one archival object.  The extents would be totaled and both digital objects linked. The physical locations of the disks would be added as instances. 
-    * For processed collections, more detailed arrangement and description may be appropriate [processed collections will be dealt with in a separate phase of this project].
+**Exceptions to the above principle:**
 
-### Examples
+* multiple digital objects (AIPS) may be described in aggregate (in one archival object), _if they are part of the same accession, the same format, and same type of content_. The extents should be totaled and two digital object records attached. The physical locations of both disks would be added as instances. 
+        *  For example, there are two AIPs in the spreadsheet for CDs containing digital images, from two different boxes in the same accession; these can be described in aggregate in one archival object.  
+
+* If individual media items are listed and described in a container list and context would be lost if you aggregated them (for example: a CD is filed in a folder and described as part of the paper materials), then add the digital object at each archival object. 
+        *  In this case, you would add the same digital object record to each archival object, attach the file lists for each item (not the AIP-level file list), and calculate the extent of the files copied from the specific item. There is no need to attach the log file if the item titles are included in the description.
+
+**Examples**
+
+{add examples from meeting notes of
+- Aggregate description of digital files and media from sev boxes.
+- Exception to rule:  AIP divided up in several archival objects}
+
+Example of describing content, not media: 
 
 * [Old Lesbians Organizing for Change Records](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
-     The container list previously had included an entry titled “Flash drive”.  The title of the archival object was changed to a more descriptive title: "Susan Wiseheart OLOC digital files." The original flash drive is still in the collection, so it is noted in the Extent. The contents of the flash drive are described at the resource and file level.  
+     The container list previously had an entry with the title: “Flash drive”.  The title of the archival object was changed to a more descriptive title: "Susan Wiseheart OLOC digital files." The original flash drive is still in the collection, so it is noted in the Extent, and in the Processing information note. The contents of the flash drive are described in the Scope and content at the resource and file level.  
 [PUI view](https://findingaids.smith.edu/repositories/2/archival_objects/161102)
 
-* [The Prison Birth Project - Lisa Andrews computer backup](https://archivesspace.smith.edu/resources/988#tree::archival_object_169586)
-     This collection includes several accessions: two accessions contain mixed physical and digital where the digital records are described at the file level. Some of this content was received electronically rather than on computer media).
- [PUI view](https://findingaids.smith.edu/repositories/2/archival_objects/169586)
 
-* [Joanne Aalfs papers](https://archivesspace.smith.edu/resources/1106#tree::archival_object_376228)
-    This unprocessed collection has no container lists, only series headers added for each accession.  New archival objects and digital objects were created for each AIP under the appropriate series.  [PUI view](https://findingaids.smith.edu/repositories/2/resources/1106)
 
 ### A note about restricted or sensitive content
 While you are reviewing the collection, logs and file lists, you should be alert to potentially sensitive or restricted content and alert the Digital Preservation Archivist if you find anything suspicious, or have any questions or concerns. Content should be flagged for further appraisal and possible restriction when:
