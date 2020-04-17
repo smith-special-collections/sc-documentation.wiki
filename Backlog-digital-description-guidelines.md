@@ -30,17 +30,22 @@ Following this principle, in most cases (see exceptions below),  an AIP (digital
 
 **Examples**
 
-*  A container list previously had an entry with the title: “Flash drive”.  The title of the archival object was changed to a more descriptive title, and the original flash drive is noted in the Extent, and in the Processing information note. More detail about the contents of the digital files are described in the Scope and content at the resource and file level.   ["Susan Wiseheart OLOC digital files."](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102)
-[PUI view](https://findingaids.smith.edu/repositories/2/archival_objects/161102)
+*  Description of AIP from single media item: ["Susan Wiseheart OLOC digital files."](https://archivesspace.smith.edu/resources/952#tree::archival_object_161102).   
 
-* Multiple CDs from one box described in aggregate as [“Carolyn Gage digital files”](https://archivesspace.smith.edu/resources/1191#archival_object_instances):
+    Note: This container list previously had an entry with the title: “Flash drive”.  The title of the archival object was changed to a more descriptive title. The original flash drive is noted in the Extent, and in the Processing information note. The contents of the flash drive are described in the Scope and content at the resource and file level. 
 
-{add examples from meeting notes of - Aggregate description of digital files and media from sev boxes; and  Exception to rule:  AIP divided up in several archival objects}
+* Aggregate description of files from multiple CDs [“Carolyn Gage digital files”](https://archivesspace.smith.edu/resources/1191#archival_object_instances):
 
+* Aggregate description of  digital content from media in multiple boxes: [Global Campaign for Microbicides digital files](https://archivesspace.smith.edu/resources/1177#tree::archival_object_378136)
+
+* Aggregate description of  multiple AIPs of similar content combined in one archival object: [Theresa Carr computer backups](https://archivesspace.smith.edu/resources/1214#tree::archival_object_377720)
+
+* {need example of Exception to rule:  AIP divided up in several archival objects}
 
 
 ### A note about restricted or sensitive content
-While you are reviewing the collection, logs and file lists, you should be alert to potentially sensitive or restricted content and alert the Digital Preservation Archivist if you find anything suspicious, or have any questions or concerns. Content should be flagged for further appraisal and possible restriction when:
+
+While you are reviewing the collection, logs and file lists, be alert to potentially sensitive or restricted content and alert the Digital Preservation Archivist if you find anything suspicious, or have any questions or concerns. Content should be flagged for further appraisal and possible restriction when:
 
 * the collection carries partial access restrictions, and you think the digital content might fall within the area of restriction  (example: access note states that there is confidential third-party material that needs to be separated out before the collection can be open).
 
