@@ -2,12 +2,16 @@
 
 ## Title
 
-Instructions: Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media. The original format is noted in the Extent container summary (see below). If there are multiple media items the title can describe the contents in aggregate. For a large amount of files, a broad title such as "digital files" or "computer backups" is fine.
-Examples:
+Instructions: 
+* Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media. The original format is noted in the Extent and Processing information note (see below). 
+* when describing a broad range of content, the title be general, such as "digital files" or "computer backups."  If there are other archival objects within the resource record with a similar general title, it is recommended that you include some unique identifying information in the title such as date(s) or type of media. 
+
 Examples:
 *  "Mary Mackey's digital files" for an accession of over 6,000 files received on a flash drive
-Examples:
+
 *  "Dyke TV digital images" for files copied from 5 photo CDs in the Dyke TV records.
+
+*  “Theresa Carr computer backups copied from hard drive, 2001-2008” and “Theresa Carr computer backups copied from hard drive, 2008-2015.”
 
 ## Extents
 
