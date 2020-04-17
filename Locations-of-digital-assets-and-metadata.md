@@ -62,19 +62,11 @@ SEE [examples of Archival Information Packages](https://drive.google.com/drive/f
 
 * For the backlog media project, information was entered in this [ spreadsheet](https://drive.google.com/open?id=1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg).  
 
-* There are separate entries (rows) for each media format (CDs. floppy disks, etc) and for each accession.   
+* Each row in the spreadsheet corresponds to a digital object (AIP) on the server, identified by the unique identifier. And each row represents a single media type (CDs, Floppy disks, flash drives, hard drives, etc.) within a single accession.  
 
-* Each row in the spreadsheet corresponds to a digital object (AIP) on the server, identified by the unique identifier. 
+* However, when the media was copied, similar types of media were grouped together and the recovered digital files were combined in one AIP. For example, floppy disks with zip disks; and CDs with DVDs. Therefore, there may be two or more rows in the spreadsheet that correspond to the same AIP, with the same identifier.  These should be combined in the description.
 
-* In some cases there are two rows which correspond to one AIP, for instance:
-     * floppy disks and zip disks were listed separately but combined in one AIP 
-     * cds and dvds are also combined
-
-* For some collections, multiple entries may refer to media items of the same format files in separate boxes.  These can be combined for purposes of description
-
-* Most content is described very generally at the aggregate level, though sometimes a detailed title/description is given. 
-
-Example, here are 4 entries from the spreadsheet for the Joann Aalfs papers, showing items from two different accessions. Note that the floppy disks and zip disks have the same identifier and are therefore found in the same AIP.:
+For example, here are 4 entries from the spreadsheet for the Joann Aalfs papers, showing items from two different accessions. Note that the floppy disks and zip disks have the same identifier and are therefore found in the same AIP.:
 
 | Collection | Accession | Identifier | Original format | Box | No. of items |
 | ----------- | --------- | ------------- | -------------| ------ | --- |
@@ -83,7 +75,8 @@ Example, here are 4 entries from the spreadsheet for the Joann Aalfs papers, sho
 | Aalfs, Joann | 16S-79 | smith_ssc_479_16s-79_disks |  Zip disk | Box 12 | 8 |
 | Aalfs, Joann | 17S-12 | smith_ssc_479_2017s-012_hd01 | Hard drive | Box 1 | 2 |
 
-(Note: Some box numbers may have changed since this project was completed, if a collection was processed).  
+
+Note: Some box numbers may have changed since this project was completed, if a collection was processed).  
 
 **2) Digital file lists**
 
@@ -99,14 +92,16 @@ Example, here are 4 entries from the spreadsheet for the Joann Aalfs papers, sho
   The following can be found in the “Documentation” subfolder of the AIP:
 
 * The log file: a spreadsheet created by staff to record and track the media items being copied.  Includes label information (if any), the unique object identifier, and preservation results (if the item was copied successfully, or not).   
-     * if there are only 1 or 2 items, then this  information can be found in the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing).  
-     * Log files may refer to media that could not be read or copied, and disks with “bad sectors.”  The latter means the disk could not be copied completely but there may still be readable files.  These issues should be recorded in processing information note.
 
-* Photographs of computer media labels:  these may be useful if label information in the log file is truncated, or when there is no log file.
+* Although sometimes a detailed title/description is given in the project spreadsheet, most content is described very generally at the aggregate level, and you will need to refer to the Log and other documentation for item titles. 
+
+* Logs may also list to media that could not be read or copied, and disks with “bad sectors.”  The latter means the disk could not be copied completely but there may still be readable files.  These issues should be recorded in processing information note (see [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)).
+
+* Photographs of computer media:  these can be useful if label information in the log file is truncated, or when there is no log file.
 
 **4) Finding aid and container lists**
 
-* Review the frontmatter of the collection finding aid which will provide context, to help interpret the information found in the file lists and logs.
+* Review the front-matter of the collection finding aid which will provide context, to help interpret the information found in the file lists and logs.
 
 ***
 ## CONTENTS
