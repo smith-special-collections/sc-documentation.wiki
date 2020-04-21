@@ -1,6 +1,8 @@
-Contents
-## Archival object-level fields
-## Resource-level fields:
+## Page contents:
+
+[Archival object-level fields](#archival-object-level-fields-1)
+
+[Resource-level fields](#resource-level-fields)
 
 ***
 
@@ -8,7 +10,7 @@ Contents
 
 Enter the following information at the archival object level:
 
-## Title
+### Title
 
 Instructions: 
 * Devise a title that portrays the intellectual content and type of the materials being described. If the computer media is simply listed by format, the title should be changed to describe the contents, not the media. The original format is noted in the Extent and Processing information note (see below). 
@@ -21,7 +23,7 @@ Examples:
 
 *  “Theresa Carr computer backups copied from hard drive, 2001-2008” and “Theresa Carr computer backups copied from hard drive, 2008-2015.”
 
-## Extents
+### Extents
 
 Instructions:  
 * Add a new extent for the digital content, as a separate extent from the physical computer media. 
@@ -50,7 +52,7 @@ Example 2:
   * Container summary: 12 digital files
    (note: This object was 650 kilobyte (kB), or 0.0657 gigabyte (GB), which was rounded to 0.065 GB)
 
-## Physical Characteristics & Tech Requirements note
+### Physical Characteristics & Tech Requirements note
 
 Instructions:  
 
@@ -59,7 +61,7 @@ Instructions:
 
 (Note: staff are not expected to add Physical characteristics & Tech Requirements notes beyond this general note.  The Digital Preservation Archivist will add information regarding any special technical requirements.)
 
-## Processing information note
+### Processing information note
 
 Instructions:
 
@@ -74,9 +76,9 @@ Examples:
 
 * (for media in multiple locations, listed in one Archival Object): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
-* The contents of 15 of 47 disks was copied to networked storage for preservation and access; and file lists were created. 30 disks were unreadable, although some disks were unlabeled and may not have contained any files. 2 commercial software disks were intentionally not copied. See attached log file for more information.  
+* The contents of 15 of 47 disks was copied to networked storage for preservation and access; and file lists were created. 30 disks were unreadable, although some disks were unlabeled and may not have contained any files. 2 commercial software disks were intentionally not copied. See attached log file for more information.  
 
-## Scope and content note
+### Scope and content note
 
 Instructions: 
 * Generally, in the Smith College Special Collections we use Scope and Contents notes only at the resource- and series- level to describe meaningful aggregations of information. Exceptions include for significant amounts of digital content which may need to be described at the archival object level.
@@ -87,7 +89,7 @@ Example:
 
  The Prison Birth Project administrative files from Lisa Andrew's computer include leadership and collective meetings; organizational planning documents; program planning; anti-shackling legislation materials; correspondence; financial and fundraising records; print and web promotional materials; and files related to PBP's closing and legacy project. Images of PBP events include Doula training, Anti-Shackling training, the annual Mother's Day/Mama's Day, and Solidarity Supper.
 
-## Conditions governing access note
+### Conditions governing access note
 
 Instructions: 
 * Add an access note at archival object level only if there are restrictions specific to the digital content.
@@ -107,7 +109,7 @@ Examples:
 * See attached file list for a detailed list of contents.
 * See the attached log for a list of media copied. More detailed digital file lists are available upon request.
   
-## Digital Object record
+### Digital Object record
 
 * Create the digital object record at the appropriate  archival object level-- series or file level -- preferably where the content and physical media (if any) is described in the container list. 
 * Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record.  
@@ -136,10 +138,11 @@ Examples:
   * Check all “Publish” boxes
 
 ***
-## Resource-level fields:
+## Resource-level fields
+
 Enter the following information at the top level of the resource record
 
-## Extents
+### Extents
 
 Instructions:  
 * At the Resource level, the total amount of all digital content for the collection should be entered as one part of the extent. This is calculated by adding all extents for the digital objects you’ve added, as well as any existing digital objects.
@@ -154,13 +157,13 @@ Example:
   * Type: Gigabytes
   * Container summary: 439 digital files 
 
-## Subjects
+### Subjects
 
 Instructions:  
 * Add the genre term “Electronic records” at Resource level.  
 * (optional) Add any additional subjects reflecting digital content, if different from paper files.
 
-## Physical Characteristics & Tech Requirements note
+### Physical Characteristics & Tech Requirements note
 
 Instructions:  
 
@@ -182,7 +185,7 @@ Examples:
 * The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
 * (if applicable): Some floppy disks were unable to be copied. See the log files linked in the container list for more details.
 
-## Scope and content note
+### Scope and content note
 
 Instructions: 
 * Update the Scope and content at the Resource level if necessary, to reflect subject matter of digital materials if different from materials already described, or to call attention to significant digital content.  For small amounts of digital content this is not necessary.   More detail can be added at the series or archival object level.
@@ -201,7 +204,7 @@ Instructions:
 
 Example:  Digital content is closed until it can be processed.
 
-## Revision statement
+### Revision statement
 
 * Add the following [Revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) under [finding aid information]:
 
@@ -225,6 +228,7 @@ Example:  Digital content is closed until it can be processed.
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
  * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
+
 
 
 
