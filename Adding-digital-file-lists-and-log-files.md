@@ -10,14 +10,18 @@
 
 ## Instructions:
 
-1) Upload the log file and/or filelist(s) to this folder:
+1) If not done already, rename the file file using the same identifier for the digital object, with "_filelist" or "_log" appended at the end  (example: smith_ssc_728_2018-S-0005_filelist)
+
+2) Upload the log file and/or filelist(s) to this folder:
    - Google Drive > Special Collections General > Systems > ArchivesSpace > [Documents linked to ASpace](https://drive.google.com/drive/folders/1FV73tEF6B0b6Ka5dTwpJCqxrOEZ7ATsj)
    - Or, for the Born Digital description backlog project, upload files to this subfolder: [digital backlog file lists and logs](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) 
 
- NOTE: the share settings for this folder are set for all files to be viewable by the public.
-2) Assign a unique file or folder name using the identifier for the digital object, with "_filelist" or "_log" to the end  (example: smith_ssc_728_2018-S-0005_filelist)
-3) Once uploaded and shared for public viewing, copy the link to your clipboard 
+3) Once uploaded and shared for public viewing, copy the link to your clipboard (note: the share settings for this folder are already set for all files to be viewable by the public).
+
 4) In ArchivesSpace create a new Digital Object record for the file list or log, at the same level as the digital object for the preservation files (see example above).
-5) Add an ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids). Examples:
+
+5) Add an ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids). 
+
+Examples:
     * See log file attached for a complete list of disks in this series/accession.
     * "Digital file lists for these discs are available upon request.” [if file lists are not attached]
