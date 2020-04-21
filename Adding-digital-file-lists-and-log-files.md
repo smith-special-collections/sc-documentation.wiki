@@ -1,16 +1,20 @@
 ## General: 
 
 * Lists and digital processing logs can be uploaded to Google drive then linked from the finding aid as digital objects. 
-* If media items are already listed individually by title in the container you may want to attach the file list to each item. There is no need to include the log file.  Use your judgement- not all file lists are helpful, if they don't have meaningful file and folder names.
+* If the archival object represents only one media item, then attach the file list for that item. 
+* If the archival object links to a digital object (AIP) that represents multiple media items, then link to the top level file list for the entire AIP and the log.  
+* There is no need to include the log if you are describing files copied from one media item and the title is the same as the Archival object title.   
+* Use your judgement- not all file lists are helpful, if they don't have meaningful file and folder names.
 * _Important_: some log files may contain preservation and appraisal notes intended for internal use only and should be omitted from the public copy. If unsure, consult with your supervisor.  
 * Alternatively, log files may be added for staff-only viewing as an “External Document.”  Upload the file to the subfolder “staff-only” (viewable only by team members) in Google Drive.
 
 ## Instructions:
 
-1) Upload the log file and/or filelist(s) to:
-   - Google Drive > Special Collections General > Systems > ArchivesSpace > [Documents linked to ASpace](https://drive.google.com/drive/folders/1FV73tEF6B0b6Ka5dTwpJCqxrOEZ7ATsj).
-  NOTE: the share settings for this folder are set for all files to be viewable by the public.
-   - For a large number of file lists, create a separate subfolder 
+1) Upload the log file and/or filelist(s) to this folder:
+   - Google Drive > Special Collections General > Systems > ArchivesSpace > [Documents linked to ASpace](https://drive.google.com/drive/folders/1FV73tEF6B0b6Ka5dTwpJCqxrOEZ7ATsj)
+   - Or, for the Born Digital description backlog project, upload files to this subfolder: [digital backlog file lists and logs](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) 
+
+ NOTE: the share settings for this folder are set for all files to be viewable by the public.
 2) Assign a unique file or folder name using the identifier for the digital object, with "_filelist" or "_log" to the end  (example: smith_ssc_728_2018-S-0005_filelist)
 3) Once uploaded and shared for public viewing, copy the link to your clipboard 
 4) In ArchivesSpace create a new Digital Object record for the file list or log, at the same level as the digital object for the preservation files (see example above).
