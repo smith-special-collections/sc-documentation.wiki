@@ -27,7 +27,9 @@
 
 * Add the digital object record(s) to the archival object(s), as outlined in the [guidelines for creating Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records). 
 
-* Add file lists or log files as additional digital objects, linking to file in [Google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) (if you don't see it there, ask Margy)
+* Add file lists or log files as additional digital objects
+     * see [instructions for uploading files and linking from Google Drive folder](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files))
+     * If you have trouble finding a file list or log, ask Margy
 
 * Add description to the top-level of the resource record to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines). 
 
