@@ -1,4 +1,12 @@
-## Enter the following information at the archival object level:
+Contents
+## Archival object-level fields
+## Resource-level fields:
+
+***
+
+## Archival object-level fields
+
+Enter the following information at the archival object level:
 
 ## Title
 
@@ -55,8 +63,10 @@ Instructions:
 
 Instructions:
 
-* Add brief processing statement about the digital files being copied from computer media.
-* Unrecovered media should also be noted in Processing Info note. This information can be found in the log and in the project spreadsheet ("Problem media notes").  
+* Add brief processing statement about the digital files being copied from computer media and any issues.
+* Uncopied or unrecovered media should also be noted, with the reason given. 
+* This information can be found in the log and in the project spreadsheet ("Problem media notes"). 
+* You do not need to identify which items were not copied or had issues, you can refer to the log for details.
 
 Examples: 
 
@@ -64,12 +74,13 @@ Examples:
 
 * (for media in multiple locations, listed in one Archival Object): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
 
-* The contents of 15 of 47 disks was copied to networked storage for preservation and access; and file lists were created. The remaining disks were unreadable. Some disks were unlabeled and may be blank. See attached log file for more information.  
+* The contents of 15 of 47 disks was copied to networked storage for preservation and access; and file lists were created. 30 disks were unreadable, although some disks were unlabeled and may not have contained any files. 2 commercial software disks were intentionally not copied. See attached log file for more information.  
 
 ## Scope and content note
 
 Instructions: 
 * Generally, in the Smith College Special Collections we use Scope and Contents notes only at the resource- and series- level to describe meaningful aggregations of information. Exceptions include for significant amounts of digital content which may need to be described at the archival object level.
+* If they seem significant, include titles or descriptions from the log, or any information that you think should be discoverable by a keyword search (since the attached log files and file lists are not searchable in ArchivesSpace).  
 * For additional tips on writing a scope and content note, see general [Scope and content] guidelines (https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
 
 Example: 
@@ -125,7 +136,8 @@ Examples:
   * Check all “Publish” boxes
 
 ***
-## Enter the following information at the top level of the resource record:
+## Resource-level fields:
+Enter the following information at the top level of the resource record
 
 ## Extents
 
@@ -164,10 +176,11 @@ Example:
 Instructions:
 * Add a brief processing statement about the digital files being copied from computer media.
 * Unrecovered media should be noted in Processing Info note. This information can be found in log. 
+
 Examples: 
 
 * The contents of all computer media in this collection has been copied to networked storage for preservation and access; the original directory and file structure was retained and file lists were created.
-* (if applicable): Some floppy disks were unable to be copied. 
+* (if applicable): Some floppy disks were unable to be copied. See the log files linked in the container list for more details.
 
 ## Scope and content note
 
