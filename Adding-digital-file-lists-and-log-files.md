@@ -20,8 +20,8 @@
 
 4) In ArchivesSpace create a new Digital Object record for the file list or log, at the same level as the digital object for the preservation files (see example above).
 
-5) Add an ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids). 
+5) Add an ["Other finding aids” note](https://github.com/smith-special-collections/sc-documentation/wiki/Other-Finding-Aids). Examples:
 
-Examples:
     * See log file attached for a complete list of disks in this series/accession.
+
     * "Digital file lists for these discs are available upon request.” [if file lists are not attached]
