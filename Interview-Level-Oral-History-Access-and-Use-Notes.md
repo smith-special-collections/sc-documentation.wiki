@@ -22,7 +22,7 @@ In cases where this applies to just a part of the interview (like the transcript
 #### Interview needed to be redacted or anonymized, we are sure this was done, redacted versions are now open
 > At the direction of the [_interviewer and/or narrator_], this interview has been [_redacted or anonymized_] and is open for research use without restriction. The unedited version of the interview is not available for research.
 #### Interview needed to be redacted or anonymized, we are not sure this was done, contact us for access
-> At the direction of the [_interviewer and/or narrator_], this interview is not available for research use because it must be [_redacted or anonymized_] before being opened. Please consult with special collections staff at specialcollections@smith.edu to begin this process.
+> At the direction of the [_interviewer and/or narrator_], this interview is not available for research use because it must be [_redacted or anonymized_] before being opened. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to begin this process.
 >
 > The unedited version of the interview is not available for research.
 ### Time-limited restriction
@@ -31,32 +31,32 @@ In cases where this applies to just a part of the interview (like the transcript
 #### Interview closed for a period time, that time has not passed, interview remains closed
 > This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] until [_date_].
 ### Interview requires a completed access agreement, contact us for access
-> At the direction of the [_interviewer and/or narrator_], this interview is available for research use with the condition that researchers must sign an access agreement prior to using the interview. Please consult with special collections staff at specialcollections@smith.edu to begin this process.
+> At the direction of the [_interviewer and/or narrator_], this interview is available for research use with the condition that researchers must sign an access agreement prior to using the interview. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to begin this process.
 ### Permission is required from the narrator to access unedited transcripts and recordings; contact us.
 #### Interview needed to be redacted, we are sure this was done, redacted versions are now open
 > At the direction of the [_interviewer and/or narrator_], this interview has been redacted and is open for research use without restriction.
 > 
-> Permission is required from the narrator to access the unedited version of the interview. Please consult with special collections staff at specialcollections@smith.edu to inquire about access to the unedited version.
+> Permission is required from the narrator to access the unedited version of the interview. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about access to the unedited version.
 #### Interview needed to be redacted, we are not sure this was done, contact us for access
 > At the direction of the [_interviewer and/or narrator_], this interview is not available for research use because it must be redacted before being opened.
 > 
-> Permission is required from the narrator to access the unedited version of the interview. Please consult with special collections staff at specialcollections@smith.edu to inquire about redaction or access to the unedited version.
+> Permission is required from the narrator to access the unedited version of the interview. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about redaction or access to the unedited version.
 ### “Smith community only” [when the whole interview is restricted this way -- not just online access]
-> At the direction of the [_interviewer and/or narrator_], this interview may only be accessed by members of the Smith College community. Special Collections staff will seek a renegotiation of these terms. If you are not a member of the Smith College community, please consult with special collections staff at specialcollections@smith.edu to inquire about access.
+> At the direction of the [_interviewer and/or narrator_], this interview may only be accessed by members of the Smith College community. Special Collections staff will seek a renegotiation of these terms. If you are not a member of the Smith College community, please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about access.
 ### Interviewer or narrator does not want interview metadata online at all
 #### Keep archival object unpublished and add note for staff:
 > At the direction of the [_interviewer and/or narrator_], no information about this interview may be placed online.
 ### Closed permanently (all or part)
-> This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] permanently. Special Collections staff will seek a renegotiation of these terms. Please consult with special collections staff at specialcollections@smith.edu to inquire about whether this interview may be opened. 
+> This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] permanently. Special Collections staff will seek a renegotiation of these terms. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about whether this interview may be opened. 
 ### Interviewer or narrator requested in the release that we do not make it accessible off campus; contact us for access
-> At the direction of the [_interviewer and/or narrator_], this interview is available for research use with the condition that it may only be accessed in the Special Collections reading room. Special Collections staff will seek a renegotiation of these terms. Please consult with special collections staff at specialcollections@smith.edu to inquire about whether this interview may be opened more broadly. 
+> At the direction of the [_interviewer and/or narrator_], this interview is available for research use with the condition that it may only be accessed in the Special Collections reading room. Special Collections staff will seek a renegotiation of these terms. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about whether this interview may be opened more broadly. 
 ### Other conditions-based restriction [e.g., death of narrator, will likely be unique to each agreement]
 #### Interview was closed until [specific conditions], we know conditions have been met, interview open
 > This interview is open for research use without restriction. This interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_specific condition(s)_], which has since occurred.
 #### Interview closed until [specific conditions], we do not know if those conditions have been met, contact us
 > This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] until [_specific condition(s)_], which may or may not have occurred.
 > 
-> Please consult with special collections staff at specialcollections@smith.edu to inquire about whether this interview may be opened.
+> Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about whether this interview may be opened.
 ### Any other restrictions
 Begin with
 > At the direction of the [_interviewer and/or narrator_], this interview is not available for research use because
@@ -75,10 +75,10 @@ In cases where a condition applies to just a part of the interview (like the tra
 ### We do have an explicit web access agreement.
 > The interviewer and narrator for this interview have agreed that it may be placed on the web.
 ### Interview predates when we asked for explicit permission to put it online; contact us for access 
-> This interview may not be placed on the web because there was no formal web access agreement signed. Please consult with special collections staff at specialcollections@smith.edu to inquire about the existence of or access to digital copies.
+> This interview may not be placed on the web because there was no formal web access agreement signed. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 ### Interviewer or narrator requested that we restrict online access to the “Smith community only”. Others contact us for access.
-> At the direction of the [_interviewer and/or narrator_], this interview may only be placed on the web if access is restricted to the Smith College community. Please consult with special collections staff at specialcollections@smith.edu to inquire about the existence of or access to digital copies.
+> At the direction of the [_interviewer and/or narrator_], this interview may only be placed on the web if access is restricted to the Smith College community. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 ### Interviewer or narrator requested in the release that we do not place it online; contact us for access
-> At the direction of the [_interviewer and/or narrator_], this interview may not be placed on the web. Please consult with special collections staff at specialcollections@smith.edu to inquire about the existence of or access to digital copies.
+> At the direction of the [_interviewer and/or narrator_], this interview may not be placed on the web. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 
 # Conditions Governing Use Notes
