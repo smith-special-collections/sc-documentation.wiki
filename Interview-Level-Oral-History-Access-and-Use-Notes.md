@@ -106,14 +106,22 @@ In cases where a condition applies to just a part of the interview (like the tra
 > At the direction of the [_interviewer and/or narrator_], this interview may not be placed on the web. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 
 # Conditions Governing Use Notes
+## Contents
+* [Copyright retained by interviewer and or narrator](#copyright-retained-by-interviewer-and-or-narrator)
+* [Copyright retained by interviewer and or narrator until specific date or event](#copyright-retained-by-interviewer-and-or-narrator-until-specific-date-or-event)
+* [Copyright transferred to Smith by interviewer and narrator](#copyright-transferred-to-smith-by-interviewer-and-narrator)
+* [Interview placed in the public domain](#interview-placed-in-the-public-domain)
+* [Creative Commons license granted](#creative-commons-license-granted)
+* [Copyright unknown](#copyright-unknown)
+* [In release, narrator requires researchers to get their permission to quote](#in-release-narrator-requires-researchers-to-get-their-permission-to-quote-contact-us)
 ### Copyright retained by interviewer and/or narrator
-> The [_interviewer and/or narrator has/have_] retained copyright to this interview.
+> The [_interviewer and/or narrator has/have_] retained copyright of this interview.
 ### Copyright retained by interviewer and or narrator until specific date or event
-> The [_interviewer and/or narrator has/have_] retained copyright to this interview until [_date/event_], at which point [_quote from release_].
+> The [_interviewer and/or narrator has/have_] retained copyright of this interview until [_date/event_], at which point [_quote from release_].
 ### Copyright transferred to Smith by interviewer and narrator
-> The interviewer and narrator have transferred copyright to this interview to Smith College.
+> The interviewer and narrator have transferred copyright of this interview to Smith College.
 ### Interview placed in the public domain
-> The interviewer and narrator have dedicated copyright to this interview to the public domain. This agreement is governed by a CC0 (Creative Commons 1.0 Universal) public domain dedication.
+> The interviewer and narrator have dedicated copyright of this interview to the public domain. This agreement is governed by a CC0 (Creative Commons 1.0 Universal) public domain dedication.
 ### Creative Commons license granted
 > The interviewer and narrator have licensed this interview to be freely used, so long as the user attributes original authorship to them. This agreement is governed by a CC-BY (Creative Commons Attribution 4.0 International) license.
 ### Copyright unknown
