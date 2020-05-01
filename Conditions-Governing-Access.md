@@ -19,11 +19,6 @@ If the collection is flagged as having student records, potential patient names,
 
 If the collection is entirely closed, craft a note that explains why, for how long, and how to request access.
 
-For oral histories, if an interview is redacted, and/or not available online:
-> The narrator has approved a redacted version of their oral history. This is available for research on-site at Smith College Special Collections. Please contact us for more information about how to access this resource. This interview may not be placed online.
-
-> The narrator has requested that this interview not be made available online. Please consult with Special Collections staff to request access to this digital content.
-
 The following are the general restrictions for the College Archives ([details here](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit?usp=sharing)). Include one or more of these bullet points as applicable to a particular collection:
 > Materials in the Smith College Archives are open for use, with the following exceptions:
 "Office Files," files of records created for the use of the administrative unit that created them, are closed to research for a period of 10 years following their creation. 
