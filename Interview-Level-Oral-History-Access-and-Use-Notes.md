@@ -25,6 +25,7 @@
     * [Interview needs to be redacted, not sure if this was done, oral history closed](#interview-needed-to-be-redacted-we-are-not-sure-this-was-done-contact-us-for-access)
   * [Access restricted to Smith community only](#smith-community-only-when-the-whole-interview-is-restricted-this-way----not-just-online-access)
   * [No information about interview may be put online](#interviewer-or-narrator-does-not-want-interview-metadata-online-at-all)
+  * [Interview closed permanently](#closed-permanently-all-or-part)
   * [No off-campus access allowed](#interviewer-or-narrator-requested-in-the-release-that-we-do-not-make-it-accessible-off-campus-contact-us-for-access)
   * Other conditions-based restrictions
     * [Interview was closed until certain conditions, now open](#interview-was-closed-until-specific-conditions-we-know-conditions-have-been-met-interview-open)
