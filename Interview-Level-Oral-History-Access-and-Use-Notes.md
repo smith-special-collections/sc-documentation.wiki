@@ -53,5 +53,17 @@ OR
 Then quote directly from release.
 
 # Conditions Governing Web Access Notes
+This is a subtype of Conditions Governing Access note.  To create one, add a Conditions Governing Access note and add the text "Conditions Governing Web Access" to the _Label_ field.
+
+In cases where a condition applies to just a part of the interview (like the transcript), include a statement for the recording and a statement for the transcript and replace the word “interview” with either “recording of this interview” or “transcript of this interview” as appropriate.
+
+## We do have an explicit web access agreement.
+> The interviewer and narrator for this interview have agreed that it may be placed on the web.
+## Interview predates when we asked for explicit permission to put it online; contact us for access 
+> This interview may not be placed on the web because there was no formal web access agreement signed. Please consult with special collections staff at specialcollections@smith.edu to inquire about the existence of or access to digital copies.
+## Interviewer or narrator requested that we restrict online access to the “Smith community only”. Others contact us for access.
+> At the direction of the [_interviewer and/or narrator_], this interview may only be placed on the web if access is restricted to the Smith College community. Please consult with special collections staff at specialcollections@smith.edu to inquire about the existence of or access to digital copies.
+## Interviewer or narrator requested in the release that we do not place it online; contact us for access
+> At the direction of the [_interviewer and/or narrator_], this interview may not be placed on the web. Please consult with special collections staff at specialcollections@smith.edu to inquire about the existence of or access to digital copies.
 
 # Conditions Governing Use Notes
