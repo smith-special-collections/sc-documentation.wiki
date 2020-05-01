@@ -1,0 +1,57 @@
+# Overview
+[PLACEHOLDER]
+
+# Conditions Governing Access Notes
+## Have release, oral history is open
+> This interview is open for research use without restriction.
+## Do not have release, narrator and interviewer are both deceased, therefore oral history is open
+> This interview is open for research use without restriction. While no release was obtained from the [_interviewer and/or narrator_] for this interview, the [_interviewer and/or narrator is/are_] deceased, so this interview was opened on [_date_].
+## Do not have release, please contact us and we’ll try to get one
+> This interview is not available for research because a formal interview release was not obtained. Upon request, we will attempt to secure such a release. Please consult with special collections staff at specialcollections@smith.edu to begin this process.
+> 
+> If both the narrator and interviewer are deceased, this interview may be opened. 
+## Have release; access is subject to one or more of the following conditions
+In cases where this applies to just a part of the interview (like the transcript), include a statement for the recording and a statement for the transcript and replace the word “interview” with either “recording of this interview” or “transcript of this interview” as appropriate.
+### Redactions
+#### Interview needed to be redacted or anonymized, we are sure this was done, redacted versions are now open
+> At the direction of the [_interviewer and/or narrator_], this interview has been [_redacted or anonymized_] and is open for research use without restriction. The unedited version of the interview is not available for research.
+#### Interview needed to be redacted or anonymized, we are not sure this was done, contact us for access
+> At the direction of the [_interviewer and/or narrator_], this interview is not available for research use because it must be [_redacted or anonymized_] before being opened. Please consult with special collections staff at specialcollections@smith.edu to begin this process.
+>
+> The unedited version of the interview is not available for research.
+### Time-limited restriction
+#### Interview closed for a period of time, that time is now passed, interview is open
+> This interview is open for research use without restriction. This interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_date_].
+#### Interview closed for a period time, that time has not passed, interview remains closed
+> This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] until [_date_].
+### Interview requires a completed access agreement, contact us for access
+> At the direction of the [_interviewer and/or narrator_], this interview is available for research use with the condition that researchers must sign an access agreement prior to using the interview. Please consult with special collections staff at specialcollections@smith.edu to begin this process.
+### Permission is required from the narrator to access unedited transcripts and recordings; contact us.
+#### Interview needed to be redacted, we are sure this was done, redacted versions are now open
+> At the direction of the [_interviewer and/or narrator_], this interview has been redacted and is open for research use without restriction.
+> 
+> Permission is required from the narrator to access the unedited version of the interview. Please consult with special collections staff at specialcollections@smith.edu to inquire about access to the unedited version.
+#### Interview needed to be redacted, we are not sure this was done, contact us for access
+> At the direction of the [_interviewer and/or narrator_], this interview is not available for research use because it must be redacted before being opened.
+> 
+> Permission is required from the narrator to access the unedited version of the interview. Please consult with special collections staff at specialcollections@smith.edu to inquire about redaction or access to the unedited version.
+### Other conditions-based restriction [e.g., death of narrator, will likely be unique to each agreement]
+#### Interview was closed until [specific conditions], we know conditions have been met, interview open
+> This interview is open for research use without restriction. This interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_specific condition(s)_], which has since occurred.
+#### Interview closed until [specific conditions], we do not know if those conditions have been met, contact us
+> This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] until [_specific condition(s)_], which may or may not have occurred.
+> 
+> Please consult with special collections staff at specialcollections@smith.edu to inquire about whether this interview may be opened.
+### Any other restrictions
+Begin with
+> At the direction of the [_interviewer and/or narrator_], this interview is not available for research use because
+
+OR
+
+> At the direction of the [_interviewer and/or narrator_], this interview is available for research use with the condition
+
+Then quote directly from release.
+
+# Conditions Governing Web Access Notes
+
+# Conditions Governing Use Notes
