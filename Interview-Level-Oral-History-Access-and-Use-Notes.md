@@ -41,6 +41,15 @@ In cases where this applies to just a part of the interview (like the transcript
 > At the direction of the [_interviewer and/or narrator_], this interview is not available for research use because it must be redacted before being opened.
 > 
 > Permission is required from the narrator to access the unedited version of the interview. Please consult with special collections staff at specialcollections@smith.edu to inquire about redaction or access to the unedited version.
+### “Smith community only” [when the whole interview is restricted this way -- not just online access]
+> At the direction of the [_interviewer and/or narrator_], this interview may only be accessed by members of the Smith College community. Special Collections staff will seek a renegotiation of these terms. If you are not a member of the Smith College community, please consult with special collections staff at specialcollections@smith.edu to inquire about access.
+### Interviewer or narrator does not want interview metadata online at all
+#### Keep archival object unpublished and add note for staff:
+> At the direction of the [_interviewer and/or narrator_], no information about this interview may be placed online.
+### Closed permanently (all or part)
+> This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] permanently. Special Collections staff will seek a renegotiation of these terms. Please consult with special collections staff at specialcollections@smith.edu to inquire about whether this interview may be opened. 
+### Interviewer or narrator requested in the release that we do not make it accessible off campus; contact us for access
+> At the direction of the [_interviewer and/or narrator_], this interview is available for research use with the condition that it may only be accessed in the Special Collections reading room. Special Collections staff will seek a renegotiation of these terms. Please consult with special collections staff at specialcollections@smith.edu to inquire about whether this interview may be opened more broadly. 
 ### Other conditions-based restriction [e.g., death of narrator, will likely be unique to each agreement]
 #### Interview was closed until [specific conditions], we know conditions have been met, interview open
 > This interview is open for research use without restriction. This interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_specific condition(s)_], which has since occurred.
