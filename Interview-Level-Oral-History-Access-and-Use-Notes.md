@@ -106,3 +106,17 @@ In cases where a condition applies to just a part of the interview (like the tra
 > At the direction of the [_interviewer and/or narrator_], this interview may not be placed on the web. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 
 # Conditions Governing Use Notes
+### Copyright retained by interviewer and/or narrator
+> The [_interviewer and/or narrator has/have_] retained copyright to this interview.
+### Copyright retained by interviewer and or narrator until specific date or event
+> The [_interviewer and/or narrator has/have_] retained copyright to this interview until [_date/event_], at which point [_quote from release_].
+### Copyright transferred to Smith by interviewer and narrator
+> The interviewer and narrator have transferred copyright to this interview to Smith College.
+### Interview placed in the public domain
+> The interviewer and narrator have dedicated copyright to this interview to the public domain. This agreement is governed by a CC0 (Creative Commons 1.0 Universal) public domain dedication.
+### Creative Commons license granted
+> The interviewer and narrator have licensed this interview to be freely used, so long as the user attributes original authorship to them. This agreement is governed by a CC-BY (Creative Commons Attribution 4.0 International) license.
+### Copyright unknown
+> The copyright status of this interview is unknown.
+### In release, narrator requires researchers to get their permission to quote; contact us
+> At the direction of the narrator, this interview may not be quoted without their permission. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` for more information.
