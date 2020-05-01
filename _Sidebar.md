@@ -30,6 +30,7 @@
     * [Digital surrogates](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-surrogates)
     * [Loose Items](https://github.com/smith-special-collections/sc-documentation/wiki/Loose-Items)
     * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
+      * [Interview level oral history access and use notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
   * ArchivesSpace Tips and Tricks
     * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
