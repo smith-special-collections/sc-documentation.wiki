@@ -5,6 +5,8 @@ Restrictions on material due to technical requirements (playback equipment, etc.
 
 Copyright and other reproduction restrictions should be documented in the [Conditions Governing Use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use).
 
+For interview-level oral history notes, see [Interview Level Oral History Access and Use Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
+
 ## Language
 If there are no restriction on access to the collection, use the following text for the note:
 > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
