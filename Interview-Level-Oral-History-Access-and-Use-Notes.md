@@ -8,6 +8,29 @@
 [PLACEHOLDER]
 
 # Conditions Governing Access Notes
+## Contents
+* [Have release, oral history is open](#have-release-oral-history-is-open)
+* [Do not have release, but person is deceased](#do-not-have-release-narrator-and-interviewer-are-both-deceased-therefore-oral-history-is-open)
+* [Do not have release, oral history is closed](#do-not-have-release-please-contact-us-and-well-try-to-get-one)
+* [Have release, subject to restrictions](#have-release-access-is-subject-to-one-or-more-of-the-following-conditions)
+  * Redactions
+    * [Interview was redacted or anonymized and is open for research](#interview-needed-to-be-redacted-or-anonymized-we-are-sure-this-was-done-redacted-versions-are-now-open)
+    * [Interview needs to be redacted or anonymized, not sure if this was done, oral history closed](#interview-needed-to-be-redacted-or-anonymized-we-are-not-sure-this-was-done-contact-us-for-access)
+  * Time limited restrictions
+    * [Interview was closed until a certain time, is now open](#interview-closed-for-a-period-of-time-that-time-is-now-passed-interview-is-open)
+    * [Interview is closed until a certain time in the future](#interview-closed-for-a-period-time-that-time-has-not-passed-interview-remains-closed)
+  * [Access agreement required](#interview-requires-a-completed-access-agreement-contact-us-for-access)
+  * Permission required from narrator for access to unedited interview
+    * [Interview was redacted and is open, unedited version requires permission](#interview-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open)
+    * [Interview needs to be redacted, not sure if this was done, oral history closed](#interview-needed-to-be-redacted-we-are-not-sure-this-was-done-contact-us-for-access)
+  * [Access restricted to Smith community only](#smith-community-only-when-the-whole-interview-is-restricted-this-way----not-just-online-access)
+  * [No information about interview may be put online](#interviewer-or-narrator-does-not-want-interview-metadata-online-at-all)
+  * [No off-campus access allowed](#interviewer-or-narrator-requested-in-the-release-that-we-do-not-make-it-accessible-off-campus-contact-us-for-access)
+  * Other conditions-based restrictions
+    * [Interview was closed until certain conditions, now open](#interview-was-closed-until-specific-conditions-we-know-conditions-have-been-met-interview-open)
+    * [Interview is closed until certain conditions](#interview-closed-until-specific-conditions-we-do-not-know-if-those-conditions-have-been-met-contact-us)
+  * [Any other restrictions](#any-other-restrictions)
+
 ### Have release, oral history is open
 > This interview is open for research use without restriction.
 ### Do not have release, narrator and interviewer are both deceased, therefore oral history is open
