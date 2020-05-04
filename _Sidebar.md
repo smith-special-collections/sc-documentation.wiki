@@ -71,6 +71,7 @@
   * [Content models](https://github.com/smith-special-collections/sc-documentation/wiki/Content-models)
   * [Creating and managing Islandora and Solr collections](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections)
   * [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest)
+  * [Quality control](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control)
   * [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
   * [Mapping archival and bibliographic metadata schemas to Compass MODS](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-archival-and-bibliographic-metadata-schemas-to-Compass-MODS)
   * [Metadata and digital object ingest workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-and-digital-object-ingest-workflow)
