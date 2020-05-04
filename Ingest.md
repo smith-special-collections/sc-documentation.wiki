@@ -3,7 +3,6 @@
 - [Batch ingest with zip file](#batch-ingest-with-zip-file)
 - [Batch ingest with FTP](#batch-ingest-with-ftp)
 - [One-off ingest](#one-off-ingest)
-- [Quality Control](#https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control)
 
 ***
 
