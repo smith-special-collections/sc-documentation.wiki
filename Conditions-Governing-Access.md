@@ -8,13 +8,13 @@ Copyright and other reproduction restrictions should be documented in the [Condi
 For interview-level oral history notes, see [Interview Level Oral History Access and Use Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
 
 ## Language
-If there are no restriction on access to the collection, use the following text for the note:
+### If there are no restriction on access to the collection, use the following text for the note:
 > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
 
-If the collection is open but there are access restrictions, use the following introductory text for the note:
+### If the collection is open but there are access restrictions, use the following introductory text for the note:
 > This collection is open for use with following restrictions on access: 
 
-Add one or more of the following possible restrictions, each as a new paragraph, as applicable:
+### Add one or more of the following possible restrictions, each as a new paragraph, as applicable:
 
 If the collection is flagged as having student records, potential patient names, or other sensitive materials but it's not easily identifiable as to which boxes contain them, make the collection a "process on demand" collection and use the following language: 
 > This collection must be screened by an archivist for student records before being used by researchers. Please contact the archives a minimum of two weeks in advance of your visit for access.
@@ -29,3 +29,8 @@ The following are the general restrictions for the College Archives ([details he
 > * Minutes of the Faculty Council are closed to all except current Smith College Faculty for a period of 75 years following their creation.
 > * Student academic records, student disciplinary records, and all records containing FERPA-covered student information are closed during the lifetime of the student. Student records created 100 years or more ago are assumed to be about deceased students.
 > * In all cases, the College Archives will continue to provide public access to materials that were intended to be public at the time of their creation (press releases, publications, etc.)
+
+#### Oral histories (collection level)
+If some oral histories are closed:
+> Some of the oral histories in this collection have restrictions on access. Please see the notes attached to an individual interview for information about restrictions that apply to it.
+
