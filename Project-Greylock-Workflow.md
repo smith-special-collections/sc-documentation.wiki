@@ -51,7 +51,8 @@
 * Add or update [conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#conditions-governing-use-notes) for each interview based on audit spreadsheet
 * As you complete each row in the audit spreadsheet, check the box in the first column to indicate that the data has been migrated (this will strikethrough the text)
   * **Do not make any other edits to the audit spreadsheet**
-* Update collection level conditions governing access note if necessary
-  * Remove any reference to specific interviews
-  * If any interviews in the collection are restricted include [standard language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access#oral-histories-collection-level)
-* Add the date collection is completed in the project spreadsheet (column N)
+* Repeat process until all archival objects have been added or updated, then:
+  * Update collection level conditions governing access note if necessary
+    * Remove any reference to specific interviews
+    * If any interviews in the collection are restricted include [standard language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access#oral-histories-collection-level)
+  * Add the date collection is completed in the project spreadsheet (column N)
