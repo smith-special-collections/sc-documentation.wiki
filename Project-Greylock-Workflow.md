@@ -58,7 +58,7 @@
   * Add the date the collection is completed to the project spreadsheet (column N)
 
 ## Additional Guidance
-* Setting your preferences to have new notes default to publish status will save time and avoid errors.
+* Setting your ArchivesSpace preferences to have new notes default to publish status will save time and avoid errors.
   * Click on the down arrow to the right of your username on the upper right
   * Select "User Preferences"
   * Check the box labeled "Publish?"
