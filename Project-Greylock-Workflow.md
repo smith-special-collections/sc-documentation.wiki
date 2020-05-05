@@ -56,3 +56,11 @@
     * Remove any reference to specific interviews
     * If any interviews in the collection are restricted include [standard language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access#oral-histories-collection-level)
   * Add the date collection is completed in the project spreadsheet (column N)
+
+## Tips
+* Setting your preferences to have new archival objects and notes default to publish status will save time and avoid errors.
+  * Click on the down arrow to the right of your username on the upper right
+  * Select "User Preferences"
+  * Check the box labeled "Publish?"
+  * Click "Save"
+  * **This setting only applies to the current repository.**
