@@ -11,7 +11,7 @@
     * Whether archival objects already exist (column D).  If you do not have experience creating container inventories in ArchivesSpace, choose collections that already have archival objects.
 * Do archival objects already exist according to project spreadsheet?
   * If yes, continue
-  * If no, do so following [guidelines in wiki](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
+  * If no, create them following [guidelines in wiki](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 * Have narrators and interviewers already been linked as agents according to project spreadsheet?
   * If yes, continue
   * If no, add links for the narrator and interviewer ([creating new agents](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/894501109/Creating+New+Agent+Records) if necessary)
