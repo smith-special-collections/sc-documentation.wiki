@@ -1,14 +1,14 @@
-* Choose collection from project spreadsheet, add your name to column M, and open link to audit spreadsheet (column H)
+* [Choose collection from project spreadsheet](https://docs.google.com/spreadsheets/d/1Sil64zGnA1DqCm26FrWuPtoc-YhMjuTdfTAnJzj4h8o/edit#gid=0), add your name to column M, and open link to audit spreadsheet (column H)
   * When choosing a collection, keep in mind the following:
     * Collections may be worked on in any order
     * Number of interviews (column C).  If you are spending most of your time on other projects, avoid collections with a large number of interviews.
     * Whether archival objects already exist (column D).  If you do not have experience creating container inventories in ArchivesSpace, choose collections that already have archival objects.
 * Do archival objects already exist according to project spreadsheet?
   * If yes, continue
-  * If no, do so following guidelines in wiki
+  * If no, do so following [guidelines in wiki](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
 * Have narrators and interviewers already been linked as agents according to project spreadsheet?
   * If yes, continue
-  * If no, add links for the narrator and interviewer (creating new agents if necessary)
+  * If no, add links for the narrator and interviewer ([creating new agents](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/894501109/Creating+New+Agent+Records) if necessary)
     * Form of links
       * The narrator should have the role “Creator” and the relator “Interviewee”
       * The interviewer should have the role “Creator” and the relator “Interviewer”
@@ -18,31 +18,31 @@
       * Therefore:
         * Each archival object needs to have the narrator and interviewer linked as agents
         * Example
-          * Voices of Feminism Oral History Project oral histories (SSC-MS-00535)
+          * [Voices of Feminism Oral History Project oral histories (SSC-MS-00535)](https://archivesspace.smith.edu/resources/657#tree::resource_657)
       * Two lists of interviews
       * All interviews have the same interviewer
       * Therefore:
         * Each archival object needs to have the narrator linked as an agent
         * The interviewer only needs to be linked at the collection level
         * Example
-          * New York City Women Community Activists Oral History Project oral histories (SSC-MS-00524)
+          * [New York City Women Community Activists Oral History Project oral histories (SSC-MS-00524)](https://archivesspace.smith.edu/resources/1044#tree::resource_1044)
 * Add conditions governing web access note for each interview based on audit spreadsheet
   * Instructions
      * This is a subtype of Conditions Governing Access note. To create one, add a Conditions Governing Access note and add the text "Conditions Governing Web Access" to the Label field.
   * Is there a web access agreement?
-    * If no, use this note
+    * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#interview-predates-when-we-asked-for-explicit-permission-to-put-it-online-contact-us-for-access)
     * If yes, are there any restrictions on web access?
-      * If no, use this note
-      * If yes, use Smith Community only note or no web access note
+      * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#we-do-have-an-explicit-web-access-agreement)
+      * If yes, use [Smith Community only note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#interviewer-or-narrator-requested-that-we-restrict-online-access-to-the-smith-community-only-others-contact-us-for-access) or [no web access note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#interviewer-or-narrator-requested-in-the-release-that-we-do-not-place-it-online-contact-us-for-access)
 * Add or update conditions governing access note for each interview based on audit spreadsheet
   * Is there a release or deed of gift from the interviewer and the narrator?
     * If no, does the spreadsheet indicate that the missing release(s) are from deceased individuals?
-      * If no, use this note
-      * If yes, use this note
+      * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#do-not-have-release-please-contact-us-and-well-try-to-get-one)
+      * If yes, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#do-not-have-release-narrator-and-interviewer-are-both-deceased-therefore-oral-history-is-open)
     * If yes, are there any access restrictions?
-      * If no, use this note
-      * If yes, find appropriate note and edit as necessary
-* Add or update conditions governing use note for each interview based on audit spreadsheet
+      * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#have-release-oral-history-is-open)
+      * If yes, [find appropriate note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#contents-1) and edit as necessary
+* Add or update [conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#conditions-governing-use-notes) for each interview based on audit spreadsheet
 * Update collection level conditions governing access note if necessary
 * As you complete each row in the audit spreadsheet, check the box in the first column to indicate that the data has been migrated (this will strikethrough the text)
   * Do not make any other edits to the audit spreadsheet
