@@ -4,15 +4,15 @@
 * [Audit Spreadsheet](https://docs.google.com/spreadsheets/d/1xhaASZ7xRWyyoOG91ZMYZQrFSgrz0HkSAnA3C-Wu2PQ/edit#gid=70277288)
 
 ## Workflow
-* [Choose collection from project spreadsheet](https://docs.google.com/spreadsheets/d/1Sil64zGnA1DqCm26FrWuPtoc-YhMjuTdfTAnJzj4h8o/edit#gid=0), add your name to column M, and open link to audit spreadsheet (column H)
+* [Choose a collection from the project spreadsheet](https://docs.google.com/spreadsheets/d/1Sil64zGnA1DqCm26FrWuPtoc-YhMjuTdfTAnJzj4h8o/edit#gid=0), add your name to column M, and open link to audit spreadsheet (column H)
   * When choosing a collection, keep in mind the following:
     * Collections may be worked on in any order
     * Number of interviews (column C).  If you are spending most of your time on other projects, avoid collections with a large number of interviews.
     * Whether archival objects already exist (column D).  If you do not have experience creating container inventories in ArchivesSpace, choose collections that already have archival objects.
-* Do archival objects already exist according to project spreadsheet?
+* Do archival objects already exist according to the project spreadsheet?
   * If yes, continue
   * If no, create them following [guidelines in wiki](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
-* Have narrators and interviewers already been linked as agents according to project spreadsheet?
+* Have narrators and interviewers already been linked as agents according to the project spreadsheet?
   * If yes, continue
   * If no, add links for the narrator and interviewer ([creating new agents](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/894501109/Creating+New+Agent+Records) if necessary)
     * Form of links
