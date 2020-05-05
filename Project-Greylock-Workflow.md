@@ -55,7 +55,7 @@
   * Update collection level conditions governing access note if necessary
     * Remove any reference to specific interviews
     * If any interviews in the collection are restricted include [standard language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access#oral-histories-collection-level)
-  * Add the date collection is completed in the project spreadsheet (column N)
+  * Add the date the collection is completed to the project spreadsheet (column N)
 
 ## Additional Guidance
 * Setting your preferences to have new notes default to publish status will save time and avoid errors.
