@@ -58,7 +58,7 @@
   * Add the date collection is completed in the project spreadsheet (column N)
 
 ## Tips
-* Setting your preferences to have new archival objects and notes default to publish status will save time and avoid errors.
+* Setting your preferences to have new notes default to publish status will save time and avoid errors.
   * Click on the down arrow to the right of your username on the upper right
   * Select "User Preferences"
   * Check the box labeled "Publish?"
