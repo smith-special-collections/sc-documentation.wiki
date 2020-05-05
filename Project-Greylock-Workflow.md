@@ -1,3 +1,9 @@
+## Background and Working Documents
+[Project Charter](https://docs.google.com/document/d/1BIKAafcf1Srs_udOOXTHuxw9NpC01_pnKpvD_KR3k6M/edit)
+[Project Status Spreadsheet](https://docs.google.com/spreadsheets/d/1Sil64zGnA1DqCm26FrWuPtoc-YhMjuTdfTAnJzj4h8o/edit#gid=0)
+[Audit Spreadsheet](https://docs.google.com/spreadsheets/d/1xhaASZ7xRWyyoOG91ZMYZQrFSgrz0HkSAnA3C-Wu2PQ/edit#gid=70277288)
+
+## Workflow
 * [Choose collection from project spreadsheet](https://docs.google.com/spreadsheets/d/1Sil64zGnA1DqCm26FrWuPtoc-YhMjuTdfTAnJzj4h8o/edit#gid=0), add your name to column M, and open link to audit spreadsheet (column H)
   * When choosing a collection, keep in mind the following:
     * Collections may be worked on in any order
