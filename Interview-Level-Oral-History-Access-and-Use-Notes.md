@@ -98,7 +98,7 @@ In cases where a condition applies to just a part of the interview (like the tra
 
 ### We do have an explicit web access agreement.
 > The interviewer and narrator for this interview have agreed that it may be placed on the web.
-### Interview predates when we asked for explicit permission to put it online; contact us for access 
+### We do not have an explicit web access agreement. 
 > This interview may not be placed on the web because there was no formal web access agreement signed. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 ### Interviewer or narrator requested that we restrict online access to the “Smith community only”. Others contact us for access.
 > At the direction of the [_interviewer and/or narrator_], this interview may only be placed on the web if access is restricted to the Smith College community. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
