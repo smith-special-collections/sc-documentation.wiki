@@ -7,7 +7,7 @@
 * [Choose a collection from the project spreadsheet](https://docs.google.com/spreadsheets/d/1Sil64zGnA1DqCm26FrWuPtoc-YhMjuTdfTAnJzj4h8o/edit#gid=0), add your name to column M, and open link to audit spreadsheet (column H)
   * When choosing a collection, keep in mind the following:
     * Collections may be worked on in any order
-    * Number of interviews (column C).  If you are spending most of your time on other projects, avoid collections with a large number of interviews.
+    * Number of interviews (column C).  Since only one person will work on each collection, if you are spending most of your time on other projects avoid collections with a large number of interviews.
     * Whether archival objects already exist (column D).  If you do not have experience creating container inventories in ArchivesSpace, choose collections that already have archival objects.
 * Do archival objects already exist according to the project spreadsheet?
   * If yes, continue
@@ -36,7 +36,7 @@
   * Instructions
      * This is a subtype of Conditions Governing Access note. To create one, add a Conditions Governing Access note and add the text "Conditions Governing Web Access" to the Label field.
   * Is there a web access agreement?
-    * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#interview-predates-when-we-asked-for-explicit-permission-to-put-it-online-contact-us-for-access)
+    * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#we-do-not-have-an-explicit-web-access-agreement)
     * If yes, are there any restrictions on web access?
       * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#we-do-have-an-explicit-web-access-agreement)
       * If yes, use [Smith Community only note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#interviewer-or-narrator-requested-that-we-restrict-online-access-to-the-smith-community-only-others-contact-us-for-access) or [no web access note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#interviewer-or-narrator-requested-in-the-release-that-we-do-not-place-it-online-contact-us-for-access)
@@ -49,13 +49,17 @@
       * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#have-release-oral-history-is-open)
       * If yes, [find appropriate note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#contents-1) and edit as necessary
 * Add or update [conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#conditions-governing-use-notes) for each interview based on audit spreadsheet
-* As you complete each row in the audit spreadsheet, check the box in the first column to indicate that the data has been migrated (this will strikethrough the text)
+* For each row in the audit spreadsheet:
+  * If there are problems that require review, **briefly** identify the issue in column B.
+    * **ADD EXAMPLE**
+  * As you complete the row, check the box in column A to indicate that the data has been migrated (this will strikethrough the text)
   * **Do not make any other edits to the audit spreadsheet**
 * Repeat process until all archival objects have been added or updated, then:
   * Update collection level conditions governing access note if necessary
     * Remove any reference to specific interviews
     * If any interviews in the collection are restricted include [standard language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access#oral-histories-collection-level)
   * Add the date the collection is completed to the project spreadsheet (column N)
+  * If there are any issues that you were not able to address, check the box in column O.
 
 ## Additional Guidance
 * Setting your ArchivesSpace preferences to have new notes default to publish status will save time and avoid errors.
