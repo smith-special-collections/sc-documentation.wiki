@@ -7,7 +7,7 @@ In general, the [Smith Special Collections Description Guidelines](https://githu
 **General principle:  One digital object : one AIP:  one archival object**
 
 In other words,
-* Each digital object represents only one AIP
+* Each digital object record corresponds to only one AIP
 * One digital object should be described in its entirety in one archival object (an AIP should not be divided across multiple archival objects (see exceptions below).
 * Computer media and the corresponding digital object should be described together in the same archival object. There should not be media items listed in one place and digital files in another.
 * You are describing the contents, not the media, although the original media formats should be documented in the extent and processing information. 
