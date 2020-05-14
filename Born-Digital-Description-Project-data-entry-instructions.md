@@ -214,7 +214,7 @@ Example:  Digital content is closed until it can be processed.
 
 ***
 
-## Additional resources
+### Additional resources
 
 * [ArchivesSpace User Manual](https://archivesspace.atlassian.net/wiki/spaces/ArchivesSpaceUserManual/pages/909934631/ArchivesSpace+User+Manual)
 
