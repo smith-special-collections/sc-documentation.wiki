@@ -4,7 +4,7 @@
 * [Audit Spreadsheet](https://docs.google.com/spreadsheets/d/1xhaASZ7xRWyyoOG91ZMYZQrFSgrz0HkSAnA3C-Wu2PQ/edit#gid=70277288)
 
 ## Workflow
-* [Choose a collection from the project spreadsheet](https://docs.google.com/spreadsheets/d/1Sil64zGnA1DqCm26FrWuPtoc-YhMjuTdfTAnJzj4h8o/edit#gid=0), add your name to column M, and open links ArchivesSpace (column A) and audit spreadsheet (column H)
+* [Choose a collection from the project spreadsheet](https://docs.google.com/spreadsheets/d/1Sil64zGnA1DqCm26FrWuPtoc-YhMjuTdfTAnJzj4h8o/edit#gid=0), add your name to column M, and open links to ArchivesSpace (column A) and audit spreadsheet (column H)
   * When choosing a collection, keep in mind the following:
     * Collections may be worked on in any order
     * Number of interviews (column C).  Since only one person will work on each collection, if you are spending most of your time on other projects avoid collections with a large number of interviews.
