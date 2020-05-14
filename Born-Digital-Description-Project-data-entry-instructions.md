@@ -57,7 +57,7 @@ Example 2:
 Instructions:  
 
 * Enter this statement for all digital material: 
-     * This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.  Please note that Special Collections may not be able to provide the required software to read these files.
+     * This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.  Please note that Special Collections may not be able to provide the required software to read all files.
 
 (Note: staff are not expected to add Physical characteristics & Tech Requirements notes beyond this general note.  The Digital Preservation Archivist will add information regarding any special technical requirements.)
 
