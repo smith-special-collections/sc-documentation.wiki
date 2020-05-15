@@ -98,6 +98,7 @@ All manuscript collections and record group will use their local manuscript and 
 | Helle collection of Plath family photographs | MS 273 | smith:mrbc--ms0273 |
 | Record Group 80.02 Classes| RG 80.02 | smith:sca--rg80-02 |
 | Nkenge Toure papers | MS 563 | smith:ssc--ms0563 |
+| MRBC book: assign brief title no more than 10 characters | teatro | smith:mrbc--teatro |
 
 
 
