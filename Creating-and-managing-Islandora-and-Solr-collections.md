@@ -52,9 +52,9 @@ Examples of Smith PIDs may be found below, under the collection identifiers sect
 **Smith College Special Collections**
 
         |___College Archives
-                |___Record Group 1
+                |___Collection 1
                         |___Object listing
-                |___Record Group 2
+                |___Collection 2
                         |___Object listing
 
         |___Mortimer Rare Book Room
@@ -91,12 +91,12 @@ Examples of Smith PIDs may be found below, under the collection identifiers sect
 (For Smith College and Smith College Libraries' collections, PIDs are to be determined.)
 
 ### Third level
-All manuscript collections and record group will use their local manuscript and record group numbers as identifiers. Examples are given in the table below.
+All manuscript collections and records will use their local manuscript numbers as identifiers. Examples are given in the table below.
 
 | Collection name | Identifier | PID example |
 | ------------- | ------------- | ------------- |
 | Helle collection of Plath family photographs | MS 273 | smith:mrbc--ms0273 |
-| Record Group 80.02 Classes| RG 80.02 | smith:sca--rg80-02 |
+| William Allan Neilson Personal Papers | MS 0082 | smith:sca--ms0082 |
 | Nkenge Toure papers | MS 563 | smith:ssc--ms0563 |
 | MRBC book: assign brief title no more than 10 characters | teatro | smith:mrbc--teatro |
 
