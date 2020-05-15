@@ -159,13 +159,12 @@ Once completed, select Next.
 ![islandora-collection-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-ingest-complete.png)
 
 # Manage an Islandora collection
-Staff may need to manage an Islandora collection to update the collection policy, in order to assign additional allowable content models a collection might have; delete objects in a collection; share or migrate members from one collection to another; etc.
+
+After creating a collection, staff will  have to update the collection policy, in order to assign allowable content models for a collection.  
 
 1. Scroll to the footer menu, and select Islandora Repository. Drill down to find and select the Islandora collection that you wish to manage.
 
-2. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
-
-3. Perform management activities, as is necessary. 
+2. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.  Perform management activities, as is necessary. 
 
 To add Content Models:  
 * Select Collection
@@ -173,23 +172,7 @@ To add Content Models:
 * Click Update Collection policy
 [See Content Models section](https://github.com/smith-special-collections/sc-documentation/wiki/Content-models) for more information.
 
-
-# Delete an Islandora collection
-Before deleting a collection you will want to be sure that all objects are purged and all batch sets are deleted. If this process has not been completed orphaned child objects will remain on the server.
-
-1. Scroll to the footer menu, and select Islandora Repository. Drill down to find and select the Islandora collection that you wish to delete.
-
-2. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
-
-3. Select the Properties tab on the management dashboard.
-
-![islandora-collection-properties-tab](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-properties-tab.png)
-
-4. Select Delete Collection.
-
-5. You will be asked to confirm whether or not to delete the collection. If certain, select Delete.
-
-![islandora-collection-confirm-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-confirm-delete.png)
+Staff may also use this Manage sections to delete objects in a collection (see below); share or migrate members from one collection to another; etc.
 
 # Update a Solr collection view
 The Solr view of a collection is the collection landing page that users see on the public side of Compass. It provides information about a collection, as well as provides a means to browse digital collection materials.
@@ -224,3 +207,21 @@ During the process to create an Islandora collection, the Auto-Create Solr Colle
 | Publishing options | Check the Published box. |  |
 
 4. Select Save.
+
+# Delete an Islandora collection
+
+Before deleting a collection you will want to be sure that all objects are purged and all batch sets are deleted. If this process has not been completed orphaned child objects will remain on the server.
+
+1. Scroll to the footer menu, and select Islandora Repository. Drill down to find and select the Islandora collection that you wish to delete.
+
+2. Once in the folder, select the Manage tab, underneath the navigation breadcrumbs. This will take you to the backend management dashboard.
+
+3. Select the Properties tab on the management dashboard.
+
+![islandora-collection-properties-tab](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-properties-tab.png)
+
+4. Select Delete Collection.
+
+5. You will be asked to confirm whether or not to delete the collection. If certain, select Delete.
+
+![islandora-collection-confirm-delete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-confirm-delete.png)
