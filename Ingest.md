@@ -183,15 +183,19 @@ This method is not recommended for archival collections, as metadata for archiva
 
 ![one-off-select-content-model](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-select-content-model.png)
 
-7. Then enter metadata in the form. (Title is required.) Click Next.
+7. If you are ingesting the PDF content model, the next page will ask you to Select a Form. Select "PDF MODS form" and click Next.
+
+8. On the next page, unless you are importing MARCxml, skip this step, click Next: 
+
+9. In the metadata form, enter the Title only (Title is required.) Click Next.
 
 ![one-off-metadata-form](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-metadata-form.png)
 
-8. Choose the file, associated with the metadata, that you wish to upload. Once chosen, select Upload. When the file has been uploaded, select Ingest.
+10. Choose the file, associated with the metadata, that you wish to upload. Once chosen, select Upload. When the file has been uploaded, select Ingest.
 
 ![one-off-object-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-object-upload.png)
 
-9. When ingest is complete, you will be taken to the object's record.
+11. When ingest is complete, you will be taken to the object's record.
 
 ![one-off-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-ingest-complete.png)
 
