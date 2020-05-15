@@ -137,17 +137,18 @@ All manuscript collections and records will use their local manuscript numbers a
 
 ![islandora-add-collection-object](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-add-collection-object.png)
 
-7. From the drop-down list select "Islandora Collection Content Model"
-
-8. On the first page of the object creation process, use the following guidelines. Once completed, select Next.
+7. On the first page of the object creation process, use the following guidelines: 
    * Auto-Create Solr Collection: Check the box.
    * Collection PID: Enter the unique collection persistent identifier for the collection, as defined in the Collection Identifiers section above.
    * Inherit collection policy?: Check the box.
    * Inherit XACML policy from: Select the top-level collection from which this new collection will inherit a XACML policy. 
+Once completed, select Next.
 
 ![islandora-collection-create-page1](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-create-page1.png)
 
-9. On the following page, enter the collection's title. (Note: Use [DACS 2.3](https://www2.archivists.org/standards/DACS/part_I/chapter_2/3_title) to devise a title for archival collections.)
+8. Unless you are importing MARCxml, skip this page, just click Next:   
+
+9. On the following page, enter the collection's title. Enter the title as it appears in the finding aid (ArchivesSpae) or catalog record.
 
 ![islandora-collection-create-page2](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora-collection-create-page2.png)
 
