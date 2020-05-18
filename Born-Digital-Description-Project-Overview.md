@@ -17,7 +17,7 @@ The Special Collections Computer Media Preservation Project began in 2016.  Comp
 Recovered digital files have been backed up to the Libraries' preservation storage server, and digital file lists and documentation were stored with the digital assets.  
 
 ## Project Goal
-The goal of this project is to increase discoverability and access of born-digital content in Special Collections by creating baseline description in ArchivesSpace resource records.  Due to the number of records to be updated, and large amount of digital content, it will be described at an aggregate level.  In a future phase of the project, fully processed collections will receive more detailed description.  
+The goal of this project is to increase discoverability and access of born-digital content in Special Collections by creating baseline description in ArchivesSpace resource records.  Due to the number of records to be updated, and large amount of digital content, for the most part, it will be described at an aggregate level.  
 
 ## Project Scope
 The project does _not _address updating accession records, only resource records. 
