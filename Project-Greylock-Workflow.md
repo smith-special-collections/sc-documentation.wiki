@@ -53,7 +53,7 @@
 * For each row in the audit spreadsheet:
   * If there are problems that require review, **briefly** identify the issue in column B.
     * **ADD EXAMPLE**
-  * As you complete the row, check the box in column A to indicate that the data has been migrated (this will strikethrough the text)
+  * As you complete the row, check the box in column A to indicate that the data has been migrated (this will strikethrough the text). Do not check the box if the row has problems that need to be reviewed in column B.
   * **Do not make any other edits to the audit spreadsheet**
 * Repeat process until all archival objects have been added or updated, then:
   * Update collection level conditions governing access note if necessary
