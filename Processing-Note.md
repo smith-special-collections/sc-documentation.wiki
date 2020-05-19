@@ -1,5 +1,3 @@
-# Processing Note
-
 Processing notes should describe any change to the collection carried out by archives staff.  The note should include:
 * the state of the collection when it came to the archive
 * The year processing took place
