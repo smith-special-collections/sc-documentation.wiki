@@ -1,5 +1,16 @@
+# Workflow
 * Open the project spreadsheet and identify the next collection to be described. Enter your name under the "Person claiming work" column. Enter the date you are starting work in "Date work started" column.
+* Copyedit entire finding aid (check for typos, grammatical errors, proper punctuation, clear syntax)
+  * If necessary, edit the biographical note or org history to remove opinionated language/ an obvious editorial voice/ unnecessary use of adjectives and adverbs/ judgement calls
+  * If applicable, removed verbatim use of slurs
+  * Hints for copyediting:
+    * It will probably be easiest read the finding aid in the PUI, using the "Staff Only" button in the PUI to toggle to the staff interface as necessary to make edits 
+    * Make sure to hit the "Expand all" button in the PUI when you are viewing the collection level description; the "hidden" sections should be edited as well
+* Bring the finding aid up to standard, following checklist below
+* If you think the finding aid requires more extensive rewriting or restructuring, choose the appropriate dropdown option in the "Follow-up work needed" column in the tracking spreadsheet.
+* When all steps are completed, mark the date you have completed work in the "Date work ended" column of the tracking spreadsheet.
 
+## Steps for bringing a finding aid up to standard
 * Basic Information
   * Make sure the "Publish?" box is checked
   * Make sure the "Restrictions Apply?" box is checked if there are special restrictions on the collection
