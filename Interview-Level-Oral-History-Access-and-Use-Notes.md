@@ -19,7 +19,7 @@
   * Time limited restrictions
     * [Interview was closed until a certain time, is now open](#interview-closed-for-a-period-of-time-that-time-is-now-passed-interview-is-open)
     * [Interview is closed until a certain time in the future](#interview-closed-for-a-period-time-that-time-has-not-passed-interview-remains-closed)
-  * Time limited redactions
+  * Time or condition limited redactions
     * [Interview was redacted, unedited interview was closed until a certain time, is now open](#interview-needed-to-be-redacted-unedited-versions-were-closed-for-a-period-of-time-that-time-is-now-passed-unedited-interview-is-now-open)
     * [Interview was redacted, unedited interview is closed until a certain time in the future](#interview-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open-unedited-interview-closed-for-a-period-of-time-that-time-has-not-passed-unedited-interview-remains-closed)
     * [Interview was redacted, unedited interview was closed until certain conditions, now open](#interview-needed-to-be-redacted-unedited-interview-was-closed-until-specific-conditions-we-know-conditions-have-been-met-unedited-interview-open)
