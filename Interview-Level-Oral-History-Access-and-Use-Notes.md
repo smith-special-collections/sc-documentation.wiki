@@ -19,6 +19,11 @@
   * Time limited restrictions
     * [Interview was closed until a certain time, is now open](#interview-closed-for-a-period-of-time-that-time-is-now-passed-interview-is-open)
     * [Interview is closed until a certain time in the future](#interview-closed-for-a-period-time-that-time-has-not-passed-interview-remains-closed)
+  * Time limited redactions
+    * [Interview was redacted, unedited interview was closed until a certain time, is now open](#interview-needed-to-be-redacted-unedited-versions-were-closed-for-a-period-of-time-that-time-is-now-passed-unedited-interview-is-now-open)
+    * [Interview was redacted, unedited interview is closed until a certain time in the future](#interview-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open-unedited-interview-closed-for-a-period-of-time-that-time-has-not-passed-unedited-interview-remains-closed)
+    * [Interview was redacted, unedited interview was closed until certain conditions, now open](#interview-needed-to-be-redacted-unedited-interview-was-closed-until-specific-conditions-we-know-conditions-have-been-met-unedited-interview-open)
+    * [Interview was redacted, unedited interview is closed until certain conditions](#interview-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open-unedited-interview-closed-until-specific-conditions-we-do-not-know-if-those-conditions-have-been-met-contact-us)
   * [Access agreement required](#interview-requires-a-completed-access-agreement-contact-us-for-access)
   * Permission required from narrator for access to unedited interview
     * [Interview was redacted and is open, unedited version requires permission](#interview-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open)
@@ -54,6 +59,20 @@ In cases where this applies to just a part of the interview (like the transcript
 > This interview is open for research use without restriction. This interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_date_].
 #### Interview closed for a period time, that time has not passed, interview remains closed
 > This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] until [_date_].
+@@@@@
+### Time or condition limited redactions
+#### Interview needed to be redacted, unedited versions were closed for a period of time, that time is now passed, unedited interview is now open
+> This interview is open for research use without restriction. [_Specify redactions_] of the unedited version of this interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_date_].
+#### Interview needed to be redacted, we are sure this was done, redacted versions are now open. Unedited interview closed for a period of time, that time has not passed, unedited interview remains closed
+> At the direction of the [_interviewer and/or narrator_], this interview has been redacted and is open for research use without restriction. [_Specify redactions_] of the unedited version of the interview is not available for research until [_date_].
+#### Interview needed to be redacted. Unedited interview was closed until [specific conditions], we know conditions have been met, unedited interview open
+> This interview is open for research use without restriction. [_Specify redactions_] of the unedited version of this interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_specific condition(s)_], which has since occurred.
+#### Interview needed to be redacted, we are sure this was done, redacted versions are now open. Unedited interview closed until [specific conditions], we do not know if those conditions have been met, contact us
+> At the direction of the [_interviewer and/or narrator_], this interview has been redacted and is open for research use without restriction. 
+>
+> [_Specify redactions_] of the unedited version of this interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] until [_specific condition(s)_], which may or may not have occurred.
+> 
+> Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about whether this interview may be opened.
 ### Interview requires a completed access agreement, contact us for access
 > At the direction of the [_interviewer and/or narrator_], this interview is available for research use with the condition that researchers must sign an access agreement prior to using the interview. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to begin this process.
 ### Permission is required from the narrator to access unedited transcripts and recordings; contact us.
