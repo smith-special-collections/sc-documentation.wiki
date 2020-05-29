@@ -48,7 +48,7 @@
     * If yes, are there any access restrictions?
       * If no, use this [note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#have-release-oral-history-is-open)
       * If yes, [find appropriate note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#contents-1) and edit as necessary
-* If the interview is restricted in any way, check the "Restrictions Apply?" box in the Basic Information section
+* If access to the interview is restricted in any way, check the "Restrictions Apply?" box in the Basic Information section
 * Add or update [conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#conditions-governing-use-notes) for each interview based on audit spreadsheet
 * For each row in the audit spreadsheet:
   * If there are problems that require review, **briefly** identify the issue in column B.
