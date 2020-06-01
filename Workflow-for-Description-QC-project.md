@@ -1,8 +1,8 @@
 # Workflow
-* Open the [project spreadsheet](https://docs.google.com/spreadsheets/d/1o2U5YyAk5Y502xCZakvUTIpo4K3S3yD12kVG60RCKqs/edit#gid=1090163713) and identify the next collection to be described. Enter your name under the "Person claiming work" column. Enter the date in the "Date work started" column
-* Copyedit entire finding aid (check for typos, grammatical errors, proper punctuation, clear syntax)
+* Open the [project spreadsheet](https://docs.google.com/spreadsheets/d/1o2U5YyAk5Y502xCZakvUTIpo4K3S3yD12kVG60RCKqs/edit#gid=1090163713) and choose any unclaimed collection to edit. Enter your name under the "Person claiming work" column. Enter the date in the "Date work started" column
+* Copyedit the entire finding aid, including the container inventory. Check for typos, grammatical errors, proper punctuation, clear syntax
   * If necessary, edit the biographical note or organization history to remove opinionated language/ an obvious editorial voice/ unnecessary use of adjectives and adverbs/ judgement calls
-  * If applicable, removed verbatim use of slurs
+  * If applicable, remove verbatim use of slurs
   * Hints for copyediting:
     * It will probably be easiest read the finding aid in the PUI, using the "Staff Only" button in the PUI to toggle to the staff interface as necessary to make edits 
     * Make sure to hit the "Expand all" button in the PUI when you are viewing the collection level description; the "hidden" sections should be edited as well
@@ -12,8 +12,7 @@
 
 ## Steps for bringing a finding aid up to standard
 * Basic Information
-  * Make sure the "Publish?" box is checked
-  * Make sure the "Restrictions Apply?" box is checked if there are special restrictions on the collection
+  * Make sure the "Restrictions Apply?" box is checked if there are access restrictions on the collection
 * Languages
   * Make sure all languages are listed in the drop down controlled value fields
   * If there is a Language of Materials note, transfer the language(s) to the controlled value fields if not already represented there. Leave the Language of Materials note if it contains additional information that cannot be represented by the controlled values (ex. "mainly English"), otherwise delete it
