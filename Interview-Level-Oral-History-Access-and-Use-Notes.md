@@ -59,7 +59,6 @@ In cases where this applies to just a part of the interview (like the transcript
 > This interview is open for research use without restriction. This interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_date_].
 #### Interview closed for a period time, that time has not passed, interview remains closed
 > This interview is not available for research use because it is closed at the direction of the [_interviewer and/or narrator_] until [_date_].
-@@@@@
 ### Time or condition limited redactions
 #### Interview needed to be redacted, unedited versions were closed for a period of time, that time is now passed, unedited interview is now open
 > This interview is open for research use without restriction. [_Specify redactions_] of the unedited version of this interview was formerly closed at the direction of the [_interviewer and/or narrator_] until [_date_].
