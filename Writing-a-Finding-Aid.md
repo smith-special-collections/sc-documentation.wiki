@@ -63,7 +63,7 @@ There are two main types of subject terms:
 * Topical terms- these describe what the collection is about.
 * Genre/form terms- These explain the kind of materials in the collection, like documentary films or correspondence. Ask "what is the material?", rather than "what is the material about?".
 
-REMEMBER, subjects can help point out hidden information and under-documented people in the collection.  For example, if you have the papers of a rancher, researchers interested in farming will see the collection, but if the rancher employed slaves, or had a gay son, or wrote a bunch of political letter, the only way a researcher would know this is if you note it in the finding aid.  People who rarely have collections of their own, like slaves, are often hidden in the margins of the collections of the powerful, so keep a sharp eye and note it when you see it.
+REMEMBER- subjects can help point out hidden information and under-documented people in the collection.  For example, if you have the papers of a rancher, researchers interested in farming will see the collection, but if the rancher employed slaves, or had a gay son, or wrote a bunch of political letters, the only way a researcher would know this is if you note it in the finding aid.  People who rarely have collections of their own, like slaves, are often hidden in the margins of the collections of the powerful, so keep a sharp eye and note it when you see it.
 
 ### Notes
 This is where we keep most of the information about the collection, written in a way that researchers will understand.  Many notes are not your responsibility to write, but those that are link to an explanation of how to write them.  Notes include:
