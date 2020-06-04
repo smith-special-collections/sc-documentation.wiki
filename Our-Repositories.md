@@ -1,4 +1,4 @@
-The Smith College Special Collections is made up of three repositories: College Archives, Sophia Smith Collection, and the Mortimer Rare Book Room.  These three sections were originally founded and administered separately, but more recently they have combined into one centralized collection.
+The Smith College Special Collections is made up of three repositories: College Archives, Sophia Smith Collection, and the Mortimer Rare Book Room.
 
 ## College Archives
 The College Archives collects materials that document the life of the College, its faculty, students, alumnae, and staff. Materials range from official office files, publications, photographs, and other works for hire, produced by employees of the College in the course of College business; materials documenting the support of academic enterprises of faculty and students; unpublished material produced by undergraduate and graduate students during the course of their academic careers at Smith. This includes material that was produced during off-campus academic programs, such as Smith’s Junior Year Abroad programs.
