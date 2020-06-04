@@ -27,7 +27,10 @@ This section includes basic information about the collection.
 
 ### Date of Material
 This section tells the researcher what dates the collection covers.  If they are interested in material from the 1920s, we want a collection from 1900-1987 to come up in their search, so the dates are written in a way that is understandable to humans and to our computer database that helps with searching.
-How to format [date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates).
+
+To make the dates understandable to the computer, we write the date in a very specific way: YYYY-MM-DD.  Most computer programmers and many archives use this date format so that dates written in the US (MM-DD-YYYY) and in the rest of the world (DD-MM-YYYY) don't conflict when we share data with one another.
+
+How to input [date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates).
 
 ### Extent of Material
 An extent explains how big a collection is.  We measure collections in linear feet, i.e. how many feet of shelf space does the collection take up.  This means that if there are two collections with ten boxes each, but one is made up of tiny boxes and the other large, we can still tell that one is a larger collection and takes up more shelf space than the other.
