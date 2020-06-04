@@ -1,14 +1,14 @@
 In processing, we want all the materials to be well preserved and stabilized.  Sometimes collections come to us in good shape and don't need rehousing.  If folders and boxes are clean, not beat up, and the title/labels are legible, they can generally be kept.  However, most collections do have at least some issues, and here are some of the rehousing things we do at Smith:
 
 * Unfolding materials.  If oversize materials have been shoved into small boxes they should be moved into larger boxes.
-* Removing materials from frames.  Frames are bulky in storage, and often the materials used for matting is acidic and can damage the materials.
+* Removing materials from frames.  Frames are bulky in storage, and often the materials used for matting are acidic and can damage the materials.
 * Bubble wrapping or padding objects.
 * Placing books upright or binding down in boxes.  This makes it harder to see what a book is in a box, but it puts less weight on the binding which can break easily. VHS and U-Matic tapes should also be placed upright.
 * Refoldering, in the following circumstances.  New folders should include a legible title, the name of the collection, and the dates of the material inside.
    * Hanging file folders or pocket folders are present: remove and discard the hanging file folder. If the hanging file folder had a label, transcribe that label on a new folder.
    * Binders are present: if possible, remove the binder contents and place in a new folder, and transcribe the binder label onto the new folder. Alternatively, you may photocopy the binder cover if it contains too much information to quickly transcribe, place the photocopy in the front of the new folder, and write a shortened version of the label at the top of the folder.
    * Adhesive labels are falling off or handwritten labels are illegible: transcribe original labels onto new folders and move contents to new folder. 
-   * Papers are loose in the box: place loose papers in one or more new folders, and either devise a brief but descriptive title for those papers.
+   * Papers are loose in the box: place loose papers in one or more new folders and devise a brief but descriptive title for those papers.
    * Folders are over-stuffed: split papers into two or more folders if the depth exceeds the space created by folding the folder along the widest fold-line.
 * Adding a spacer to any boxes where folders are slumping.
 ![Box with a spacer](https://66.media.tumblr.com/27ca102c7ac887c844d50530affcb684/tumblr_inline_ot3lmbCMSM1r4zr0j_500.jpg)
