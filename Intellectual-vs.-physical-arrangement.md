@@ -1,4 +1,4 @@
-There are two kinds of rearranging of materials that we do: intellectual and physical.  
+There are two kinds of arranging of materials that we do: intellectual and physical.  
 
 Physical arrangement is traditionally what all processing was, where we physically move materials to new boxes and place them in a new order.  Typically, this would be moving materials around, and then after that we would write a description listing the new arrangement.  The description would list everything in box 1 first, 2 second, and so on.
 
