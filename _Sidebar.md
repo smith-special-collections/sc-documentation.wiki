@@ -3,6 +3,7 @@
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
   * [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
+  * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subjects)
   * Finding aid notes
     * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
     * [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)
