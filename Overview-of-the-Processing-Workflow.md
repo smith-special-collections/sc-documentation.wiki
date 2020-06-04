@@ -10,7 +10,7 @@ Here is the overall processing workflow.  Students are involved in steps 3-11.
 8. **EDITING** A draft finding aid is edited by the processing archivist and then sent to their supervisor.  Any recommendations they make will be edited.
 9. **POST-PROCESSING REPORT** Everyone who worked on the project meets to discuss how the project went and whether we need to change any of our practices.  The processing archivist writes a report on processing, which discusses what differed from the plan, any last minute decisions that were made, who did what work, etc.  The aim of this report is to make it clear to future archivists what we did and did not do during the project and why.
 10. **PUBLISHING AND FURTHER EDITING** The report and the finished finding aid are sent to the collection curator.  They suggest further edits.
-11. **DISCARDING DEACCESSIONS** We discard/shred/return to the donor any material that was removed from the collection.
+11. **DISCARDING DEACCESSIONS** We record any material that was removed from the collection, including how much was removed, why, and what was done with the material.  We then discard/return to the donor/shred this material.
 
 ***
 ## CONTENTS
