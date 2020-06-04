@@ -18,7 +18,7 @@ This section includes:
 9. **Locations of the collection**- This section tells us where is the collection and what will it take to bring it to our work space.
 
 ### Rights Information
-Rights information includes any legal agreements we have made with the donor.  This legal agreement should specify who owns copyright, as well as any restrictions to researching, viewing, copying and viewing the collection.  If there are parts of the collection that are closed to research, we will usually move them to their own separate boxes to prevent them from accidentally being shown to researchers.  The deed also specifies what the donor wants us to do with materials we weed from the collection.  They have the option to have the material returned to them, sent to another person or archive, or discarded at our discretion.
+Rights information includes any legal agreements we have made with the donor.  This legal agreement, usually called a deed of gift, should specify who owns copyright, as well as any restrictions to researching, viewing, copying and viewing the collection.  If there are parts of the collection that are closed to research, we will usually move them to their own separate boxes to prevent them from accidentally being shown to researchers.  The deed also specifies what the donor wants us to do with materials we weed from the collection.  They have the option to have the material returned to them, sent to another person or archive, or discarded at our discretion.
 
 ### Current status of collection description and arrangement
 This section tells us about the current state of the collection.  It will include how the collection is organized, why, and whether this organization should be kept as is. 
@@ -34,7 +34,7 @@ Preservation issues are broken into two categories:
 Appraisal is an assessment of why the collection material is valuable (to see a discussion of types of archival value, go [here](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)).  This assessment includes:
 1. The value of the collection to the historical record 
 2. Whether there are certain sections of the collection that will be more valuable or informative for researchers, or sections that are less helpful that we can weed or put less work into
-3. Whether the collection is a duplicate of another collection,or whether the material was split into several collections (or even to several archive) 
+3. Whether the collection is a duplicate of another collection, or whether the material was split into several collections (or even to several archive) 
 4. Whether there is a political or donor relations value, or a reason to process the collection in a certain way
 5. Whether there is anything in the collection that we will need to restrict or weed for legal or privacy reasons (to see more on what we restrict, go [here](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials))
 
@@ -51,7 +51,7 @@ This is the proposal section of the document, where we discuss what the processi
 9. **Other comments that don’t fit anywhere else**
 
 ### Additional possible future processing work
-Processing is never considered done forever,and there is always more detail or work that can be added.  This section lays out what the collection may ultimately need, but is outside the scope of the project.  This can include further preservation work, taking a closer look at a particular section, more material we expect to receive that should be integrated, etc.
+Processing is never considered done forever, and there is always more detail or work that can be added.  This section lays out what the collection may ultimately need, but is outside the scope of the project.  This can include further preservation work, taking a closer look at a particular section, more material we expect to receive that should be integrated, etc.
 
 ### Reviewer comments
 This is a section where other archivists can make comments on the processing plan.  By the time you see a processing plan any issues or edits should have been resolved, but this section often has questions and things to look out for from the rest of the staff.
