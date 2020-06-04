@@ -13,7 +13,7 @@ In processing, we want all the materials to be well preserved and stabilized.  S
 * Adding a spacer to any boxes where folders are slumping.
 ![Box with a spacer](https://66.media.tumblr.com/27ca102c7ac887c844d50530affcb684/tumblr_inline_ot3lmbCMSM1r4zr0j_500.jpg)
 
-IF YOU SEE MOLD tell one of the archivists.  DO NOT handle or move the material, even if it is inactive mold.
+Mold can be difficult to identify, but IF YOU SUSPECT YOU SEE MOLD tell one of the archivists.  DO NOT handle or move the material, even if it is inactive mold.
 
 ***
 ## CONTENTS
