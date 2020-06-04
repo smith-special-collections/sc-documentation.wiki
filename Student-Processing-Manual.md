@@ -1,4 +1,4 @@
-*  The Smith College Special Collections
+*  Smith College Special Collections
     * [Our Repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [The Records Life Cycle and How Processing Fits In](https://github.com/smith-special-collections/sc-documentation/wiki/The-Records-Life-Cycle-and-How-Processing-Fits-In)
 * Processing Overview
