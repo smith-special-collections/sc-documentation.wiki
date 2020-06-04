@@ -51,6 +51,7 @@ Agents are the people or organizations involved in creating the collection.  Typ
 * Creator- This is the person who is responsible for the existence of the collection.  This usually means that they made/wrote the documents, but they could also have collected them together.
 * Source- This is the person who sent the materials to us.  For example, sometimes someone was the creator, but their heir sends the materials after they have died.  The heir would be the source.
 * Subjects- This is who the collection is about.  For example, the Gloria Steinem papers are about Gloria Steinem, but also about Ms. Magazine and other organizations she founded.  For another example, if someone collects Sylvia Plath letters, they are the creator, but Plath is the subject.
+
 Generally, when you start typing an agent name, it should automatically appear as an option to click on and link.  If you want to add an agent that doesn't come up when you search, talk to the processing archivist so they can put the person/organization in the system for you.  
 
 ### Subjects
