@@ -1,7 +1,7 @@
 ###  Contents
 * [Basic Information](#basic-information)
 * [Date of Material](#date-of-material)
-* [Extent of Materials](#extent-of-materials)
+* [Extent of Material](#extent-of-material)
 * [Finding Aid Data](#finding-aid-data)
 * [Agents](#agents)
 * [Subjects](#subjects)
