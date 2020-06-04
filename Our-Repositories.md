@@ -13,7 +13,8 @@ The Mortimer Rare Book Collection includes the College’s rare printed books, m
 
 While the focus of the collection has been printed books, there is also an array of other formats in the Mortimer Rare Book Collection. We hold 370 cuneiform tablets dating to 2700 B.C.E., as well as literary and historical manuscripts, including the literary papers of Virginia Woolf and Sylvia Plath.
 
-Table of Contents 
+***
+## CONTENTS
 *  Smith College Special Collections
     * [Our Repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [The Records Life Cycle and How Processing Fits In](https://github.com/smith-special-collections/sc-documentation/wiki/The-Records-Life-Cycle-and-How-Processing-Fits-In)
