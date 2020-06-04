@@ -34,7 +34,7 @@ Preservation issues are broken into two categories:
 Appraisal is an assessment of why the collection material is valuable (to see a discussion of types of archival value, go [here](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)).  This assessment includes:
 1. The value of the collection to the historical record 
 2. Whether there are certain sections of the collection that will be more valuable or informative for researchers, or sections that are less helpful that we can weed or put less work into
-3. Whether the collection is a duplicate of another collection, or whether the material was split into several collections (or even to several archive) 
+3. Whether the collection is a duplicate of another collection, or whether the material was split into several collections (or even to several archives) 
 4. Whether there is a political or donor relations value, or a reason to process the collection in a certain way
 5. Whether there is anything in the collection that we will need to restrict or weed for legal or privacy reasons (to see more on what we restrict, go [here](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials))
 
@@ -46,15 +46,15 @@ This is the proposal section of the document, where we discuss what the processi
 4. **Restrictions**- This section lays out what is already restricted in the collection, and anything we will need to assess once we get further into the material.
 5. **Separations**- This section proposes what we will be weeding from the collection, how much we will remove, and what we will do with it.
 6. **Other Preservation**- While we rarely do preservation measures outside of rehousing, occasionally we will preserve digital material or separate out especially problematic materials (especially mold), to protect the rest of the collection.
-7. **Proposed staffing and estimate of time**- This section allows the processing archivist plan ahead for future projects and decide whether something is a good student project.  Generally, students will not be asked to do everything in processing a collection, and you will often be processing in a larger group.
+7. **Proposed staffing and estimate of time**- This section allows the processing archivist to plan ahead for future projects and decide whether something is a good student project.  Generally, students will not be asked to do everything in processing a collection, and you will often be processing in a larger group.
 8. **Special supply needs**- This lists any supplies we need to order before starting the project.
 9. **Other comments that don’t fit anywhere else**
 
 ### Additional possible future processing work
-Processing is never considered done forever, and there is always more detail or work that can be added.  This section lays out what the collection may ultimately need, but is outside the scope of the project.  This can include further preservation work, taking a closer look at a particular section, more material we expect to receive that should be integrated, etc.
+Processing is never considered done forever and there is always more detail or work that can be added.  This section lays out what the collection may ultimately need, but is outside the scope of the project.  This can include further preservation work, taking a closer look at a particular section, more material we expect to receive that should be integrated, etc.
 
 ### Reviewer comments
-This is a section where other archivists can make comments on the processing plan.  By the time you see a processing plan any issues or edits should have been resolved, but this section often has questions and things to look out for from the rest of the staff.
+This is a section where other archivists can make comments on the processing plan.  By the time you see a processing plan, any issues or edits should have been resolved, but this section often has questions and things to look out for from the rest of the staff.
 
 ***
 ## CONTENTS
