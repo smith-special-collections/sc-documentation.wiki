@@ -4,7 +4,7 @@ Physical arrangement is traditionally what all processing was, where we physical
 
 Intellectual arrangement, as the name suggests, means that we are not moving the actual materials.  Instead, we describe the material in the order we want it in, but leave the actual material in its place.  We would typically describe the materials first and then rearrange it on the computer.  The list would end up being much the same, but in the finding aid materials in box 1 might appear next to materials in box 14.
 
-At Smith, we do a mix of both types.  Some collections need to be physically arranged to remove or restrict some materials.  Some collections don't come to us in folders and are just piles of papers, and these need physically arrangement before they can be described at all.  Some collections we do a mix of both styles.  It really depends on the collections and its needs.
+At Smith, we do a mix of both types.  Some collections need to be physically arranged to remove or restrict some materials.  Some collections don't come to us in folders and are just piles of papers, and these need physical arrangement before they can be described at all.  Some collections we do a mix of both styles.  It really depends on the collection and its needs.
 
 ***
 ## CONTENTS
