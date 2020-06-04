@@ -20,3 +20,33 @@ However, not everyone has clearly structured files, and many people have filling
 
 ### Provenance and Respect des Fonds
 Respect des Fonds is an old French archival term, and it explains the main difference between archives and libraries.  Libraries organize things by subject, so if you want to learn about the theater you go to the theater section and it will all be there (this is called co-location).  In archives we are more interested in where things came from and who produced them (this is the provenance of the papers).  Respect des Fonds translates roughly to respect for the origin and archival creator.  It means that if someone gives us all their records, we keep them all together in one collection.  If you wanted to learn about the theater in an archive, you would look at the papers of a playwright, a director, a science professor who happened to be an actor in his spare time, etc.  We want to respect that everything that is in one collection was created in one origin, by one family, individual, or organization.  In this way, we don't lose the original context in which a record was created and you can see a creator's life in its entirety, rather than divided by subject.
+
+***
+## CONTENTS
+*  Smith College Special Collections
+    * [Our Repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
+    * [The Records Life Cycle and How Processing Fits In](https://github.com/smith-special-collections/sc-documentation/wiki/The-Records-Life-Cycle-and-How-Processing-Fits-In)
+* Processing Overview
+    * [Glossary of Archival Terms](https://github.com/smith-special-collections/sc-documentation/wiki/Glossary-of-Archives-Terms)
+    * [Structure of Collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-Collections)
+    * [Traditional vs MPLP Processing](https://github.com/smith-special-collections/sc-documentation/wiki/Traditional-vs-MPLP-Processing)
+    * [Overview of the Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-Processing-Workflow)
+* [How to Read Processing Plans](https://github.com/smith-special-collections/sc-documentation/wiki/How-to-Read-Processing-Plans)
+* Arrangement
+    * [Intellectual vs. physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-physical-arrangement)
+    * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
+    * [Rehousing](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
+    * [Restricting materials](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials)
+* Appraisal
+    * [Kinds of Value](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)
+    * [Getting rid of material](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
+    * [Records Retention](https://github.com/smith-special-collections/sc-documentation/wiki/Records-Retention)
+* Description
+    * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
+    * [Tips for using ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace)
+    * [Container control and labeling boxes](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Control-and-Labeling-Boxes)
+* [Post processing report and retrospective](https://github.com/smith-special-collections/sc-documentation/wiki/Post-processing-report-and-retrospective)
+* [Expectations of students](https://github.com/smith-special-collections/sc-documentation/wiki/Expectations-of-Students)
+* Appendices
+    * [Processing checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Checklist)
+    * [Examples](https://github.com/smith-special-collections/sc-documentation/wiki/Examples)
