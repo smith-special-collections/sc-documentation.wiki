@@ -9,6 +9,8 @@
 * Do not place any materials on the floor, even if it is in boxes.  This is especially important at Smith, since we are in a flood plain and we have had water on our floors in the past.  However, every archive wants to avoid material getting kicked, stepped on, or placed in wet or dirty places.
 * If you are handling oversize or heavy materials, ask for help carrying them to avoid dropping or damaging materials.
 
+Always follow these rules, but also be aware that with fragile historical materials it is unavoidable that at some point you will tear or break something.  Be cautious, but also understand that it is not a huge issue if something gets damaged in the course of processing.  Archivists are always balancing the preservation risks of damaging materials and the rewards of providing access to it.
+
 ***
 ## CONTENTS
 *  Smith College Special Collections
