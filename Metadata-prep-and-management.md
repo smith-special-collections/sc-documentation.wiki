@@ -10,7 +10,11 @@
 
 * [Updating metadata datastreams for individual objects](#updating-metadata-datastreams-for-individual-objects)
 
-  *[]
+   * [Updating metadata without a modsxml file](#adding-or-updating-metadata-without-a-modsxml-file)
+
+   * [Editing descriptive metadata for one item](#editing-descriptive-metadata-for-one-item)
+
+   * [Editing a Title/Label for a Book or page](#editing-a-titlelabel-for-a-book-or-page)
 
 * [Revert back to a previous datastream version](#revert-back-to-a-previous-datastream-version)
 
@@ -149,7 +153,7 @@ If your metadata is in an IMI spreadsheet [see workaround below](### Adding or u
 
 9. Replace the MODS datastream following the steps above
 
-## To edit descriptive metadata for one item
+## Editing descriptive metadata for one item
 
 1. In Manage screen, click Datasteams
 
@@ -159,7 +163,8 @@ If your metadata is in an IMI spreadsheet [see workaround below](### Adding or u
 
 4. Click Update at bottom of screen
 
-## To edit just the Item Title/Label (large display title) - for a Book or page
+## Editing a Title/Label for a Book or page
+ (note: this does not affect the Title in metadata only the large display title at the top of the image)
 
 1. In Manage screen, click Properties
 
@@ -167,7 +172,7 @@ If your metadata is in an IMI spreadsheet [see workaround below](### Adding or u
 
 3. Click Update
 
-(note: this does not affect the Title in metadata)
+
 
 ## Revert back to a previous datastream version
 
