@@ -73,7 +73,7 @@
   * [Creating and managing Islandora and Solr collections](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections)
   * [Ingest instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest)
   * [Ingest workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-and-digital-object-ingest-workflow)
-  * [Quality control and troubleshooting](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control)
+  * [Quality control and troubleshooting](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control-and-troubleshooting)
   * [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
   * [Metadata mapping schemas](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-archival-and-bibliographic-metadata-schemas-to-Compass-MODS)
   * [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
