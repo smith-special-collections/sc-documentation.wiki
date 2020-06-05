@@ -7,7 +7,7 @@ In processing, we want all the materials to be well preserved and stabilized.  S
 * Refoldering, in the following circumstances.  New folders should include a legible title, the name of the collection, and the dates of the material inside.
    * Hanging file folders or pocket folders are present: remove and discard the hanging file folder. If the hanging file folder had a label, transcribe that label on a new folder.
    * Binders are present: if possible, remove the binder contents and place in a new folder, and transcribe the binder label onto the new folder. Alternatively, you may photocopy the binder cover if it contains too much information to quickly transcribe, place the photocopy in the front of the new folder, and write a shortened version of the label at the top of the folder.
-   * Adhesive labels are falling off or handwritten labels are illegible: transcribe original labels onto new folders and move contents to new folder. 
+   * Adhesive labels are falling off or handwritten labels are illegible: transcribe original labels onto new folders and move contents to new folder.  Folder titles should be descriptive so that they let people know what is inside, so avoid descriptions like "miscellaneous".  Be as specific as you can be.
    * Papers are loose in the box: place loose papers in one or more new folders and devise a brief but descriptive title for those papers.
    * Folders are over-stuffed: split papers into two or more folders if the depth exceeds the space created by folding the folder along the widest fold-line.
 * Adding a spacer to any boxes where folders are slumping.
