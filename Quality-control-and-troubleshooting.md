@@ -31,5 +31,5 @@ If all the objects are ingested but some, or no, images appear:
 
 For more information on fixing issues with objects in Compass, see [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
 
-To replace or edit metadata, see [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
+To add, replace, or edit metadata, see [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
 
