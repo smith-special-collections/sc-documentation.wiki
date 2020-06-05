@@ -95,10 +95,9 @@ IMI uses pipes **|** to delimit element and attribute values. If an attribute is
 
 # Preparing XML metadata
 
-For archival metadata, work with DSS to get metadata out of ArchivesSpace. DSS has a script that will transform the metadata into a form that Compass accepts. ([See this workflow here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-and-digital-object-Compass-ingest-workflow).)
+Work with Special Collections Technical Services to get metadata out of ArchivesSpace or Aleph in an XML format that Compass accepts (MODSXML or MARCXML). See (https://github.com/smith-special-collections/sc-documentation/wiki/Ingest-workflow) for more information.
 
-For bibliographic metadata, work with D&A to get MARC XML out of  Aleph.
-
+If your metadata is in an IMI spreadsheet [see workaround below](### Adding or updating metadata without a MODSXML file) to convert it to XML.
 
 # Update metadata datastreams for individual objects
 
@@ -146,7 +145,7 @@ For bibliographic metadata, work with D&A to get MARC XML out of  Aleph.
 
 6. Double check the digital object record to ensure you've reverted to the correct version.
 
-# Adding or updating metadata without a MODSXML file (workaround)
+### Adding or updating metadata without a MODSXML file
 
 1. Create an IMI sheet for the object
 
