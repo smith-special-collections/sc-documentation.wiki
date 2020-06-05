@@ -73,9 +73,9 @@ This is where we keep most of the information about the collection, written in a
 * Conditions governing access note- What can (and can't) researchers have access to?
 * Conditions governing use note- Who owns copyright on the material?  Can researchers publish this?
 * [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition)- Who sent the material to us, and when?
-* [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) How do researchers view digital and AV materials?  We use boilerplate language.
+* [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements)- How do researchers view digital and AV materials?  We use boilerplate language.
 * [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)- How should researchers cite the collection?  Unlike books, archival material needs very specific information to find, and how to find it at Smith Special Collections may not be the same as Amherst College Special Collections.  Because of this, there is no set way or format for citing archival material, so archives will usually tell you how to cite, i.e. all the information staff would need to be able to re-find the material.
-* [Processing Note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)  What changes did we make while processing the collection?  Explain everything we did so that researchers understand what was altered from how the collection originally came to us.
+* [Processing Note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)- What changes did we make while processing the collection?  Explain everything we did so that researchers understand what was altered from how the collection originally came to us.
 * Related materials note- Are there any other collections researchers should also view if they are interested in this one?
 * [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)- What is in the collection and what does it document?
 * [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)- Did we remove any materials while processing the collection?
@@ -99,7 +99,7 @@ Files only require:
 * [Container instance](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance) This is to record where the file is physically located and which box it is in.
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials#extent) Only if there is computer or audiovisual media. 
 
-IF YOU ARE NOT SURE WHAT FORMAT SOMETHING IS FOR AN EXTENT: most common AV materials can be found on this [website](https://campusguides.lib.utah.edu/c.php?g=160824&p=1049704) and rare formats can be found on the website of the [Museum of Obsolete Media](https://obsoletemedia.org/).
+IF YOU ARE NOT SURE WHAT FORMAT SOMETHING IS FOR AN EXTENT: you can ask an archivist or search online for it. Most common AV materials can be found on this [website](https://campusguides.lib.utah.edu/c.php?g=160824&p=1049704) and rare formats can be found on the website of the [Museum of Obsolete Media](https://obsoletemedia.org/).
 
 ### Special Formats
 * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
