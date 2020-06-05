@@ -1,26 +1,28 @@
+## Objective
+
+To ensure that all files for each object have been ingested completely, that all derivative images have been generated, and that metadata displays correctly.
+
 ## Quality Control steps
 
-Once ingest is completed:
+1. Open Compass (you do not need to login, unless you are reviewing restricted content)
+2. Enter the Identifier of the object in the Compass search box (example:  SMT-14820328_270) and click the search button
+3. Review the object and metadata:
+  * Verify that the thumbnail image displays in the Search results list 
+  * Click on the title of the object to view the full record
+  * Scroll down the page to view the metadata -- check for typos, formatting errors, or missing data.
+  * Verify that the title displayed at the top of the screen and in the metadata matches the title of the digitized object.
+  * Verify that the large image(s) displays. For multi-page items, click through each page to ensure all images display
+4. Record any issues found as instructed (usually in a project spreadsheet)
 
-* Login to Compass
-* Scroll to bottom of page and select “Islandora Batch Sets”
-* To the right of the set you want to review, click “view items in list” 
-* In the Batch Queue window ensure all objects say State: “Ingested”
-* Click on the ID links to view each object
-* Verify that there is a thumbnail and large image for each object.
-* Scroll down to view the metadata and check for typos or missing metadata.
-* For multi-page items, click through each page to ensure all images display
-* Return to the Batch queue window and select the next object to review
-
-If you have a large batch, you can spot check objects throughout the set (beginning, middle, end of batch).  But be sure to check the _last object_ on the list, and each of it's pages/components to ensure each derivative image has been generated as this is a known issue. 
-
-ADD  [Additional QC instructions](https://docs.google.com/document/d/1rGi5m_0zOkHDc0RS5_PAaXnwkGw3VFKDhLG0YKri7Io/edit?usp=sharing) (draft)
+QC note examples: 
+  * The last several pages in this book are not displaying
+  * Title of object does not match item in image 
 
 ## Troubleshooting
 
-* If the ingest is incomplete, first review the IMI.  See [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing)
+* If an ingest is incomplete, first review the IMI spreadsheet: see [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing)
 
-If the IMI appears to be error-free, contact the Compass manager to do further troubleshooting.  You may need to rerun the ingest.
+If the IMI data appears to be error-free, contact the Compass manager to do further troubleshooting.  You may need to rerun the ingest.
 
 If all the objects are ingested but some, or no, images appear:
 * Is derivative generation enabled for the content model (book/newspaper)?
