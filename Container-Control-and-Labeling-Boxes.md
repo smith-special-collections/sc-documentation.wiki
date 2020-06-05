@@ -2,7 +2,7 @@ Container control refers to the archive knowing where their boxes are, how much 
 
 As we have covered in previous sections, for information on describing boxes see this [page](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance).  For information on mass editing box information, see this [page](https://sites.google.com/a/umich.edu/bhl-archival-curation/utilities/archivesspace-container-management#manage).
 
-For information about how to create and print labels,see this [page](https://sites.google.com/a/umich.edu/bhl-archival-curation/utilities/archivesspace-container-management#manage).
+For information about how to create and print box labels, see this [page](https://sites.google.com/a/umich.edu/bhl-archival-curation/utilities/archivesspace-container-management#manage).
 
 ***
 ## CONTENTS
