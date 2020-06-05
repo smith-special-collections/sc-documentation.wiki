@@ -1,3 +1,5 @@
+## Quality Control steps
+
 Once ingest is completed:
 
 * Login to Compass
@@ -12,15 +14,22 @@ Once ingest is completed:
 
 If you have a large batch, you can spot check objects throughout the set (beginning, middle, end of batch).  But be sure to check the _last object_ on the list, and each of it's pages/components to ensure each derivative image has been generated as this is a known issue. 
 
-[Additional QC instructions](https://docs.google.com/document/d/1rGi5m_0zOkHDc0RS5_PAaXnwkGw3VFKDhLG0YKri7Io/edit?usp=sharing) (draft)
+ADD  [Additional QC instructions](https://docs.google.com/document/d/1rGi5m_0zOkHDc0RS5_PAaXnwkGw3VFKDhLG0YKri7Io/edit?usp=sharing) (draft)
 
-Troubleshooting
+## Troubleshooting
 
-If the ingest is incomplete, here are some things you can check
+* If the ingest is incomplete, first review the IMI.  See [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing)
 
-See [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing)
+If the IMI appears to be error-free, contact the Compass manager to do further troubleshooting.  You may need to rerun the ingest.
 
-(draft) for information on how to generate missing derivatives.
+If all the objects are ingested but some, or no, images appear:
+* Is derivative generation enabled for the content model (book/newspaper)?
+* Is the desired content model enabled in the target collection?
+* Are files saved to the correct location on the Compass server?
+* Does the OBJ column in the IMI spreadsheet contain the file location prefix?
+* If ZIP ingest, does the zip archive contain a root folder?
 
+For more information on fixing issues with objects in Compass, see [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
 
+To replace or edit metadata, see [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
 
