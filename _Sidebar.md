@@ -75,7 +75,7 @@
   * [Ingest workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-and-digital-object-ingest-workflow)
   * [Quality control and troubleshooting](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control)
   * [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
-  * [Mapping archival and bibliographic metadata schemas to Compass MODS](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-archival-and-bibliographic-metadata-schemas-to-Compass-MODS)
+  * [Metadata mapping schemas](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-archival-and-bibliographic-metadata-schemas-to-Compass-MODS)
   * [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 * [MARC Cataloging Local Practices](https://github.com/smith-special-collections/sc-documentation/wiki/MARC-Cataloging-Local-Practices)
