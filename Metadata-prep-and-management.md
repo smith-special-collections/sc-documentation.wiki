@@ -12,11 +12,11 @@
 
    * [Updating metadata without a modsxml file](#adding-or-updating-metadata-without-a-modsxml-file)
 
-   * [Editing descriptive metadata for one item](#editing-descriptive-metadata-for-one-item)
+   * [Revert back to a previous datastream version](#revert-back-to-a-previous-datastream-version)
 
-   * [Editing a Title/Label for a Book or page](#editing-a-titlelabel-for-a-book-or-page)
+* [Editing descriptive metadata for one item](#editing-descriptive-metadata-for-one-item)
 
-* [Revert back to a previous datastream version](#revert-back-to-a-previous-datastream-version)
+* [Editing a Title/Label for a Book or page](#editing-a-titlelabel-for-a-book-or-page)
 
 ***
 # Metadata display and configuration
@@ -153,25 +153,6 @@ If your metadata is in an IMI spreadsheet [see workaround below](### Adding or u
 
 9. Replace the MODS datastream following the steps above
 
-## Editing descriptive metadata for one item
-
-1. In Manage screen, click Datasteams
-
-2. Next to MODS Record click Edit
-
-3. Edit field(s)
-
-4. Click Update at bottom of screen
-
-## Editing a Title/Label for a Book or page
- (note: this does not affect the Title in metadata only the large display title at the top of the image)
-
-1. In Manage screen, click Properties
-
-2. Edit Item label
-
-3. Click Update
-
 
 
 ## Revert back to a previous datastream version
@@ -191,5 +172,26 @@ If your metadata is in an IMI spreadsheet [see workaround below](### Adding or u
 ![datastream-previous-versions](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-previous-versions.png)
 
 6. Double check the digital object record to ensure you've reverted to the correct version.
+
+
+# Editing descriptive metadata for one item
+
+1. In Manage screen, click Datasteams
+
+2. Next to MODS Record click Edit
+
+3. Edit field(s)
+
+4. Click Update at bottom of screen
+
+# Editing a Title/Label for a Book or page
+ (note: this does not affect the Title in metadata only the large display title at the top of the image)
+
+1. In Manage screen, click Properties
+
+2. Edit Item label
+
+3. Click Update
+
 
 
