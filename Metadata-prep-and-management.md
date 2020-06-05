@@ -8,7 +8,9 @@
 
 * [Preparing XML metadata](#preparing-xml-metadata)
 
-* [Update metadata datastreams for individual objects](#update-metadata-datastreams-for-individual-objects)
+* [Updating metadata datastreams for individual objects](#updating-metadata-datastreams-for-individual-objects)
+
+  *[]
 
 * [Revert back to a previous datastream version](#revert-back-to-a-previous-datastream-version)
 
@@ -99,7 +101,7 @@ Work with Special Collections Technical Services to get metadata out of Archives
 
 If your metadata is in an IMI spreadsheet [see workaround below](### Adding or updating metadata without a MODSXML file) to convert it to XML.
 
-# Update metadata datastreams for individual objects
+# Updating metadata datastreams for individual objects
 
 1. Go to the Compass digital object record for which the metadata will be updated.
 
@@ -127,25 +129,7 @@ If your metadata is in an IMI spreadsheet [see workaround below](### Adding or u
 
 ![datastream-replace-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-replace-upload.png)
 
-# Revert back to a previous datastream version
-
-1. Go to the Compass digital object record for which the metadata will be updated.
-
-2. Select the manage tab above the navigation breadcrumbs. This will take you to the backend management dashboard.
-
-3. Select Datastreams underneath the Manage tab.
-
-4. Under the Version column, select the version number for the metadata datastream that you'd like to revert to a previous version.
-
-![datastream-version-number](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-version-number.png)
-
-5. Determine which version you'd like to revert back to. Under the Operations column, select Revert.
-
-![datastream-previous-versions](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-previous-versions.png)
-
-6. Double check the digital object record to ensure you've reverted to the correct version.
-
-### Adding or updating metadata without a MODSXML file
+## Adding or updating metadata without a MODSXML file
 
 1. Create an IMI sheet for the object
 
@@ -164,5 +148,43 @@ If your metadata is in an IMI spreadsheet [see workaround below](### Adding or u
 8. Save as an xml file
 
 9. Replace the MODS datastream following the steps above
+
+## To edit descriptive metadata for one item
+
+1. In Manage screen, click Datasteams
+
+2. Next to MODS Record click Edit
+
+3. Edit field(s)
+
+4. Click Update at bottom of screen
+
+## To edit just the Item Title/Label (large display title) - for a Book or page
+
+1. In Manage screen, click Properties
+
+2. Edit Item label
+
+3. Click Update
+
+(note: this does not affect the Title in metadata)
+
+## Revert back to a previous datastream version
+
+1. Go to the Compass digital object record for which the metadata will be updated.
+
+2. Select the manage tab above the navigation breadcrumbs. This will take you to the backend management dashboard.
+
+3. Select Datastreams underneath the Manage tab.
+
+4. Under the Version column, select the version number for the metadata datastream that you'd like to revert to a previous version.
+
+![datastream-version-number](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-version-number.png)
+
+5. Determine which version you'd like to revert back to. Under the Operations column, select Revert.
+
+![datastream-previous-versions](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-previous-versions.png)
+
+6. Double check the digital object record to ensure you've reverted to the correct version.
 
 
