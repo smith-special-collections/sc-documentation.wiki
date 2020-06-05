@@ -146,5 +146,24 @@ For bibliographic metadata, work with D&A to get MARC XML out of  Aleph.
 
 6. Double check the digital object record to ensure you've reverted to the correct version.
 
+# Adding or updating metadata without a MODSXML file (workaround)
+
+1. Create an IMI sheet for the object
+
+2. Even if there are multi-pages it should have only one row of metadata for the parent object
+
+3. As if you’re ingesting a new IMI batch, upload the IMI spreadsheet 
+
+4. In the Template tab, select TWIG template: Twig_Temp_2018_01_19
+
+5. Click Preview
+
+6. Click on  “Template Parsed Output” tab above
+
+7. Copy and paste the contents to any text editor
+
+8. Save as an xml file
+
+9. Replace the MODS datastream following the steps above
 
 
