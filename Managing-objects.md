@@ -52,32 +52,36 @@ To generate derivatives for single images in a collection:
 4. Choose file, Upload file  (ignore error message)
 5. Under Language, select “Do not perform OCR”
 6. Click INGEST (wait...it takes awhile for the derivatives to be created)
+
 The page will display when finished
 
 Edit the title:
+
 7. Click Manage (while viewing the single page you want to edit)
 8. Click Properties
 9. In Item label field, where the filename is displayed, change it to the correct title (e.g. “Page 05”)
-10 Click UPDATE PROPERTIES
+10. Click Update properties
 
 Reorder pages:
+
 11. Under Manage - Book
 12. Click Reorder pages
 13. At top right, under Display, change number of pages so  you can see all the pages you need to reorder in one screen (if there are more than 10 pages)
 The newly added page should appear at the bottom of the list
 14. Click and drag the new page to correct position
-15. Click SAVE CHANGES at bottom
+15. Click Save changes at bottom
 
 If necessary, delete old page that was not displaying:
+
 16. Click Delete pages
 17. Select page(s) to delete
   (note:  be sure to delete the old page and not the new page! If unsure, check the PIDs in the Book view)
-18. Click SAVE CHANGES at bottom
+18. Click Save changes at bottom
 19. Return to the Book view to verify pages display in correct order and all images display
 
 # Add a PDF for a book object
   Before uploading pdf file, change the filename to this format: smith:{PID}.pdf using the PID for book object
-  (example: smith:1339801.pdf) PDF files must be less that 4GB
+  (example: smith:1339801.pdf) PDF files must be less that 4 GB.
 
 1. In Book view, click Manage
 2. Go to Datastreams
