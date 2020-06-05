@@ -14,8 +14,8 @@ This section includes:
 5. **Other related collections**- This includes collections that may have duplicate materials (meaning we would want to weed or spend less time on those papers) or may include collections that augment the materials (meaning we would want to spend more energy on processing to provide a fuller picture and access to both collections.  Related collections include materials by the same creator, by an employee/employer, or by a colleague or family member.
 6. **Brief description of collection**- This section describes what kind of material is in the collection and what topics it covers.  It helps give a full picture of what the collection actually includes.
 7. **Brief summary of historical context**- This section talks about who the collection is about.  This could be an individual, a family, an organization, or an event.  This will give context when processing and give us the necessary background to understand the material we will be working with.
-8. **Language of materials**- This entry tells us whether we will need extra help with a language expert.
-9. **Locations of the collection**- This section tells us where is the collection and what will it take to bring it to our work space.
+8. **Language of materials**- This entry tells us whether we will need extra help from a language expert.
+9. **Locations of the collection**- This section tells us where the collection is and what it will take to bring it to our work space.
 
 ### Rights Information
 Rights information includes any legal agreements we have made with the donor.  This legal agreement, usually called a deed of gift, should specify who owns copyright, as well as any restrictions to researching, viewing, copying and viewing the collection.  If there are parts of the collection that are closed to research, we will usually move them to their own separate boxes to prevent them from accidentally being shown to researchers.  The deed also specifies what the donor wants us to do with materials we weed from the collection.  They have the option to have the material returned to them, sent to another person or archive, or discarded at our discretion.
