@@ -1,5 +1,11 @@
 # Page Table of Contents
 
+* [Regenerate derivative images](#regenerate-derivative-images)
+
+* [Add missing pages to a Book or Compound object](#add-missing-pages-to-a-book-or-compound-object)
+
+* [Add a PDF for a book object](#add-a-pdf-for-a-book-object)
+
 * [Delete an individual object](#delete-an-individual-object)
 
 * [Delete a batch of objects from a collection](#delete-a-batch-of-objects-from-a-collection)
@@ -8,8 +14,78 @@
 
 * [Share objects with multiple collections](#share-objects-with-multiple-collections)
 
-
 ***
+
+# Regenerate derivative images
+
+For one item or individual pages within a compound object/Book:
+
+1. Go to Manage screen for the item (page or single image)
+2. Click Datastream. Check  if there is a “OBJ datastream” 
+3. If so,  click Manage - Properties *
+4. Click “Regenerate all derivatives”
+
+If there is no OBJ datastream the file will need to be re-ingested:
+* Delete existing record and reingest
+
+To regenerate all pages/files in a compound obj or book:
+
+1. At the Object level, go to Manage
+2. Click on Collection 
+3. Click on Regenerate child derivatives
+4. Select Content Model(s) to create (TN, JPG, JPG2) 
+5. Select Objects (if app)
+
+To generate derivatives for single images in a collection:
+
+1. At the Collection level, go to Manage
+2. Click on Collection 
+3. Click on Regenerate child derivatives
+4. Select Content Model(s) to create (TN, JPG, JPG2) 
+5. Select Objects (if app)
+
+# Add missing pages to a Book or Compound object
+
+1. In Book view, click Manage 
+2. Click Book
+3. Click Add page button
+4. Choose file, Upload file  (ignore error message)
+5. Under Language, select “Do not perform OCR”
+6. Click INGEST (wait...it takes awhile for the derivatives to be created)
+The page will display when finished
+
+Edit the title:
+7. Click Manage (while viewing the single page you want to edit)
+8. Click Properties
+9. In Item label field, where the filename is displayed, change it to the correct title (e.g. “Page 05”)
+10 Click UPDATE PROPERTIES
+
+Reorder pages:
+11. Under Manage - Book
+12. Click Reorder pages
+13. At top right, under Display, change number of pages so  you can see all the pages you need to reorder in one screen (if there are more than 10 pages)
+The newly added page should appear at the bottom of the list
+14. Click and drag the new page to correct position
+15. Click SAVE CHANGES at bottom
+
+If necessary, delete old page that was not displaying:
+16. Click Delete pages
+17. Select page(s) to delete
+  (note:  be sure to delete the old page and not the new page! If unsure, check the PIDs in the Book view)
+18. Click SAVE CHANGES at bottom
+19. Return to the Book view to verify pages display in correct order and all images display
+
+# Add a PDF for a book object
+  Before uploading pdf file, change the filename to this format: smith:{PID}.pdf using the PID for book object
+  (example: smith:1339801.pdf) PDF files must be less that 4GB
+
+1. In Book view, click Manage
+2. Go to Datastreams
+3. Click Add datastream
+4. Enter ID: PDF
+5. Enter label: PDF
+6. Click Upload file
+7. Click Add contents
 
 # Delete an individual object
 
