@@ -112,20 +112,21 @@ For bibliographic metadata, work with D&A to get MARC XML out of  Aleph.
 
 ![datastream-manage-datastreams](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-manage-datastreams.png)
 
-4. Download the metadata datastream that you want to update.
+4. Download the MODS datastream by clicking download in the Operations column.
 
 ![datastream-download](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-download.png)
 
 5. Update the metadata in an editor, such as oXygen XML Editor.
 
-6. Return to the object's datastream management page. Under the Operations column, select Replace for the metadata datastream that has been updated.
+6. Return to the object's datastream management page. Under the Operations column, select Replace in the Operations column next to MODS datastream
 
 ![datastream-replace](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-replace.png)
 
-7. Upload the file. Then select Add Contents. Once it is replaced, the number in the Version column should now be updated.
+7. Upload the revised xml file. 
+
+8. Click Add Contents. Once replaced, the number in the Versions column should now be updated.
 
 ![datastream-replace-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-replace-upload.png)
-
 
 # Revert back to a previous datastream version
 
@@ -144,3 +145,6 @@ For bibliographic metadata, work with D&A to get MARC XML out of  Aleph.
 ![datastream-previous-versions](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/datastream-previous-versions.png)
 
 6. Double check the digital object record to ensure you've reverted to the correct version.
+
+
+
