@@ -30,7 +30,9 @@
     > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
     * Text relating to technical access restrictions on audiovisual or digital materials should be moved to the [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) and have text updated to current boilerplate
   * Update/add [Conditions Governing Use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
-  * If there is no [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition), create one with the text "Source unknown."
+  * Update/add [Immediate Source of Acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition)
+    * If no note exists, check Related Accessions for acquisition information
+    * If no acquisition information exists, create an Immediate Source of Acquisition note with the text "Source unknown."
   * Update/add Preferred Citation note using the following format:
     > [name of the resource], [name of the collecting unit], [MS number], Smith College Special Collections, Northampton, Massachusetts.
 
