@@ -23,7 +23,7 @@
 * Create a [revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
 * Agent Links
   * Make sure at least one creator and (if known) one source is present
-  * The creator should usually be clear from the title. The only relatively common exceptions are artificial subject collections (Sports collection, Women's Liberation collection, etc.). In those cases, the repository (SSC, CA, or MRBC) is the creator.
+  * The creator should usually be clear from the title. The only relatively common exceptions are artificial subject collections (Sports collection, Women's Liberation collection, etc.). In those cases, the repository (SSC, CA, or MRBC) is the creator
   * If you link to agents that were not previously linked to the record, make sure that the agents are set to publish
   *If the agent record needed does not exist in ArchivesSpace, follow the instruction below to create a new agent
 * Notes
