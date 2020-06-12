@@ -23,7 +23,9 @@
 * Create a [revision statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
 * Agent Links
   * Make sure at least one creator and (if known) one source is present
+  * The creator should usually be clear from the title. The only relatively common exceptions are artificial subject collections (Sports collection, Women's Liberation collection, etc.). In those cases, the repository (SSC, CA, or MRBC) is the creator.
   * If you link to agents that were not previously linked to the record, make sure that the agents are set to publish
+  *If the agent record needed does not exist in ArchivesSpace, follow the instruction below to create a new agent
 * Notes
   * Update/add [Conditions Governing Access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
     * Use the following text for collections without restrictions:
@@ -43,3 +45,20 @@
   * Check the box labeled "Publish?"
   * Click "Save"
   * **This setting only applies to the current repository.**
+* How to create a new agent record
+  * Click add agent link
+  * Click on the small down arrow on the right of the agents field and select create, then choose person, family, or corporate entity
+  * Make sure **Publish** checkbox is checked
+  * For **Source** select "Local sources"
+  * For a person
+    * Enter surname in **Primary Part of Name**
+    * Enter given name in **Rest of Name**
+    * If known, enter birth and/or death dates in **Dates** using the following style
+      * 1920-1980
+      * 1920-
+      * -1980
+    * For a family
+      * Enter family surname in **Family Name** (include the word "Family" at the end)
+    * For a corporate entity
+      * Enter the name of the overall organization in **Primary Part of Name**
+      * If applicable, enter the name of the subordinate unit (e.g. Department of Chemistry) in **Subordinate Name 1**
