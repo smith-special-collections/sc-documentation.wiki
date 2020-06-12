@@ -47,6 +47,7 @@
   * [Collecting Climate Data](https://github.com/smith-special-collections/sc-documentation/wiki/Climate-data-collection)
   * [Computer Media Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
   * [Deaccession Documentation](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
+  * [Description QC workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Description-QC-project)
   * [Digital production and born-digital access](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-and-born-digital-access)
     * [Digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart)
     * [Digital reproductions workflow](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow)
