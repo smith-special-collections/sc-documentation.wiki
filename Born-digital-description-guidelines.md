@@ -2,7 +2,7 @@ Born digital description guidelines
 
 ## Overview
 
-In general, the [Smith Special Collections Description Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/) pertain to all archival materials, regardless of format.  For some fields, however, the guidelines will differ for digital content; those differences are noted below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).  
+For the most part archival description guidelines pertain to all archival materials, regardless of format.  For some fields, however, they differ for digital content; those differences are noted below (for example, the Physical Characteristics & Technical note is optional for physical materials but required for digital).  
 
 ## Levels of description
 
