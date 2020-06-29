@@ -200,7 +200,7 @@ During the process to create an Islandora collection, the Auto-Create Solr Colle
 | Teaser image  | Upload a teaser image. This image is displayed where solr collections are listed in teaser view mode. It should have a roughly 4 wide by 3 tall aspect ratio, with minimum dimensions of 470x350. |  |
 | Counts |   Do not edit this field. | |
 | Facets to display on page | Select the facets to display on the collection's Solr view page. Choose the following: genre, subject (topical), creator, date created, date issued. |  |
-| Publishing options | Check the Published box. |  |
+| Publishing options | Check the Published box, or leave unpublished for now if you prefer to wait until objects have been ingested and QC is completed (don't forget to go back and publish collection!)|  |
 
 4. Select Save.
 
