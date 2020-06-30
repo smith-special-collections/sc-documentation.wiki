@@ -155,9 +155,9 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 14. Wait.... depending on the size of your ingest, processing may take some time. 
 
-15. See [Quality Control](#quality-control) steps below.
+15. See [Quality Control and troubleshooting](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control-and-troubleshooting).
 
-16. After ingest is completed and QC is done, delete your batch set.  Also remove the files from the FTP server, if applicable.
+16. After ingest and QC are completed, delete your batch set and remove files from the FTP server (if applicable).
 
 # One-off ingest
 This approach should be used when ingesting one or a small number of objects into Compass. This approach utilizes the metadata forms that are available in Compass. The forms available are out-of-the-box and have not yet been customized to Compass and the partner institutions. Guidelines for creating and working with XML forms may be found here: https://github.com/Islandora/islandora/wiki/Creating-and-Working-With-XML-Forms. Creation of new forms and updates to existing forms must be done in conversation with the Compass Metadata Committee.
