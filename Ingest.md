@@ -157,7 +157,7 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 15. See [Quality Control](#quality-control) steps below.
 
-16. After ingest is complete and QC is done, delete the files from the FTP server location on STAGE or PROD.
+16. After ingest is completed and QC is done, delete your batch set.  Also remove the files from the FTP server, if applicable.
 
 # One-off ingest
 This approach should be used when ingesting one or a small number of objects into Compass. This approach utilizes the metadata forms that are available in Compass. The forms available are out-of-the-box and have not yet been customized to Compass and the partner institutions. Guidelines for creating and working with XML forms may be found here: https://github.com/Islandora/islandora/wiki/Creating-and-Working-With-XML-Forms. Creation of new forms and updates to existing forms must be done in conversation with the Compass Metadata Committee.
