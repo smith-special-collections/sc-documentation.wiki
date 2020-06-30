@@ -21,16 +21,16 @@ QC note examples:
 
 ## Troubleshooting
 
-* If an ingest is incomplete, first review the IMI spreadsheet: see [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing)
+If an ingest is incomplete incorrect, first review the IMI spreadsheet: see [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing)
 
-If the IMI data appears to be error-free, contact the Compass manager to do further troubleshooting.  You may need to rerun the ingest.
+If the IMI data appears to be error-free, you may contact the Compass manager to help you do further troubleshooting.  You may need to rerun the ingest.
 
 If all the objects are ingested but some, or no, images appear, check:
       * Is derivative generation enabled for the content model (book/newspaper)?
       * Is the desired content model enabled in the target collection?
-      * Are files saved to the correct location on the Compass server?
+      * Are files saved to the correct location on the FTP server?
       * Does the OBJ column in the IMI spreadsheet contain the file location prefix?
-      * If ZIP ingest, does the zip archive contain a root folder?
+      * If ZIP ingest, does the zip archive contain a root folder? (it shouldn't)
 
 For more information on fixing issues with objects in Compass, see [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
 
