@@ -28,3 +28,6 @@ For series-level archival objects that represent an accession, add a component u
 
 ### File or Item Identifiers
 Except in very rare cases (such as the Smith College Archives artifact collection), do not use component unique identifiers for file or item level archival objects. If appropriate, an immediate source of acquisition note can be used.
+
+# 
+See separate [Guidelines for Digital Object Identifiers](https://docs.google.com/document/d/13kN7vNVLbhnb2rER28bUpRv1Ko_UVYJ-UIeAlaBfR7A/edit?usp=sharing)
