@@ -56,10 +56,13 @@ Example 2:
 
 Instructions:  
 
-* Enter this statement for all digital material: 
-     * This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff to request access.  Please note that Special Collections may not be able to provide the required software to read all files.
+* Enter a statement about the existence of digital material and how it can be accessed.
+* Staff are not expected to add Physical characteristics & Tech Requirements notes beyond the general notes shown here.  The Digital Preservation Archivist  will add information regarding any special technical requirements.   
+* Online content should also have the appropriate [Existence and Location of Copies note](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note).
 
-(Note: staff are not expected to add Physical characteristics & Tech Requirements notes beyond this general note.  The Digital Preservation Archivist will add information regarding any special technical requirements.)
+Examples:
+* This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff or email <extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref> to request access to this digital content.  Note that Special Collections may not be able to provide the required software to read all files.
+* This content was received from the donor in digital form only and is [or portions are] available online. 
 
 ### Processing information note
 
@@ -167,12 +170,14 @@ Instructions:
 
 Instructions:  
 
-* Enter a general statement about the existence of digital material
-* Staff are not expected to add Physical characteristics & Tech Requirements notes beyond the general notes shown here.  The Digital Preservation Archivist  will add information regarding any special technical requirements.   
+* Enter a general statement about the existence of digital material and how it can be accessed.
+* Staff are not expected to add Physical characteristics & Tech Requirements notes beyond the general notes shown here.  The Digital Preservation Archivist will add information regarding any special technical requirements.
+* Online content should also have the appropriate [Existence and Location of Copies note](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note).
 
-Example:
+Examples:
 
-* This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff to request access to this digital content.
+  * This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff or email <extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref> to request access to this digital content.
+  * This collection contains materials received from the donor in digital form [some of] which is available online. See links to online content in the contents listing. 
 
 ## Processing information note
 
