@@ -11,6 +11,9 @@ Be sure to include the "specialcollections@smith.edu" portion as a mailto link.
 Be sure to include the "specialcollections@smith.edu" portion as a mailto link.
 > [Select] [M]aterial in this [collection/series/sub-series] has been digitized and is available at `<extref href="[link to digital versions]">`[Title of location]`<extref>`. Additional material has been digitized but is not available online. Please consult with Special Collections staff or email `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to request access to digital copies.
 
+## Born-digital material
+For born-digital material that is available online, use the same notes shown above at the resource or aggregate level, substituting the words "have/has been digitized" with "were received in digital form."
+
 ## Examples
 All material in a series available online, note at series level
 ![Existence and Location of copies note at Series level](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/existence-and-location-of-copies-backend-series.png)
