@@ -1,6 +1,7 @@
 This page is intended as a brief outline of the processing team's workflow.  
 1. The processing archivist creates a [plan](https://docs.google.com/document/d/1MFfEei0oENO83LvnJFU-qjqkwBP1TNsHo6NjH5570I8/edit) for how the collection will be arranged and described. To complete this plan, the processing archivist must meet with the steward, and if this is not possible the process pauses here.
 2. The manager and then the steward review, suggest edits, and approve the processing plan.  The collection is added to the backlog to wait for processing.
+3. Processing Archivist checks the location of the material and plans how to bring the boxes to the workspace. 
 3. Once the collection is selected for processing, the processing team meets to discuss the collection and go over the plan together.  The processing plan lays out the roles of processing team members, but in this meeting we work out specifics, divide work, and decide how we want to start.
 4. The processing archivist will send out an email informing staff that the boxes are not available to researchers and puts a note on the collection to inform researchers.  The text should appear in bold and read:
 > This collection is currently being processed.  All contents of the finding aid are subject to change and researcher access may be limited.  Contact Special Collections for details.
