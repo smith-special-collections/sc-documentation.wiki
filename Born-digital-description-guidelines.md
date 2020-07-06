@@ -53,7 +53,7 @@ While you are reviewing the collection, logs and file lists, be alert to potenti
 
 * you review the file list and notice documents which may be potentially sensitive material, such as client records or health information.
 
-For more information, see [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions) for born-digital material.
+For more information, see [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions) for born-digital material.
 
 ***
 ## CONTENTS
@@ -62,7 +62,7 @@ For more information, see [Data-entry instructions](https://github.com/smith-spe
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
- * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
+ * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
 
 
 
