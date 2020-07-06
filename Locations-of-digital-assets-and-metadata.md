@@ -95,7 +95,7 @@ Note: Some box numbers may have changed since this project was completed, if a c
 
 * Although sometimes a detailed title/description is given in the project spreadsheet, most content is described very generally at the aggregate level, and you will need to refer to the Log and other documentation for item titles. 
 
-* Logs may also list to media that could not be read or copied, and disks with “bad sectors.”  The latter means the disk could not be copied completely but there may still be readable files.  These issues should be recorded in processing information note (see [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)).
+* Logs may also list to media that could not be read or copied, and disks with “bad sectors.”  The latter means the disk could not be copied completely but there may still be readable files.  These issues should be recorded in processing information note (see [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)).
 
 * Photographs of computer media:  these can be useful if label information in the log file is truncated, or when there is no log file.
 
@@ -110,6 +110,6 @@ Note: Some box numbers may have changed since this project was completed, if a c
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
- * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
+ * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
 
 
