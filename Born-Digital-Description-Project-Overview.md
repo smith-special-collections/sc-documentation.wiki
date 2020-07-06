@@ -3,7 +3,7 @@
  * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
- * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
+ * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
  * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
 
 ***
