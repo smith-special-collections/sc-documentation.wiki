@@ -11,13 +11,13 @@
 
      * Open the [google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) and open the digital file list(s) and digital processing log(s) (if there is one) with the matching identifier(s). (if there is no file list for a digital object in the folder, let Margy know)
 
-     * Note any potentially sensitive digital content, especially if the collection carries partial restrictions (see [guidelines about restricted and sensitive content](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines#a-note-about-restricted-or-sensitive-content))
+     * Note any potentially sensitive digital content, especially if the collection carries partial restrictions (see [guidelines about restricted and sensitive content](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#a-note-about-restricted-or-sensitive-content))
 
      * Check the project spreadsheet notes - was there any media that could not be copied in part or full?
 
      * (optional) Locate the digital objects on the storage server and poke around.  Open the "documentation" subfolder and look at photographs of the original media.  (see  [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)).  
 
-* In ArchivesSpace, create or edit the archival objects for each digital object, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines) and [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions):
+* In ArchivesSpace, create or edit the archival objects for each digital object, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines) and [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions):
 
      * Locate the appropriate accession and find where the physical media is described in the container list and add the description of the digital content to the same archival object(s).
 
@@ -31,7 +31,7 @@
      * See [instructions for uploading files and linking from Google Drive folder](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
      * If you have trouble finding a file list or log, ask Margy
 
-* Add description to the top-level of the resource record to reflect the digital materials, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines). 
+* Add description to the top-level of the resource record to reflect the digital materials, according to the [data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions#resource-level-fields). 
 
      * If collection includes restrictions on access, or there are any questions about access to the digital content due to format of materials, contact Margy.
 
@@ -46,7 +46,7 @@
  * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
- * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
+ * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
  * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
 
 
