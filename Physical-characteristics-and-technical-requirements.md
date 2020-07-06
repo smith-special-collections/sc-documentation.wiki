@@ -11,4 +11,4 @@ Collections containing AV materials that **have** been transferred to digital us
 > As a preservation measure, researchers must use digital copies of audiovisual materials in this collection. Please consult with Special Collections staff or email `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to request the creation of and access to digital copies.
 
 ## Born digital materials (all formats)
-See [born digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines#field--physical-characteristics--tech-requirements).
+See [born digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions).
