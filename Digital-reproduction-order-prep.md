@@ -13,6 +13,7 @@ Order is reviewed by Research Services Archivist:
  * Reference staff or Research Services Archivist determines whether any items requested are already digital. If not, a new metadata record is created in the appropriate Inmagic database.
  * If the item has been digitized and there is an existing record, review, and edit if needed, then skip to [Delivering Assets below](link).
  * Assign filename(s) for each item, according to the [Special Collections Filenaming Convention](https://docs.google.com/document/d/1whrpl4Sn7xt2YK2hl3nJ16jppbk8I2urtUt1X2hykNY/edit?usp=sharing), and enter it in the  filename field.
+     (Note: if you are adding metadata to ArchivesSpace, use these revised [Guidelines for digital object identifiers](https://docs.google.com/document/d/13kN7vNVLbhnb2rER28bUpRv1Ko_UVYJ-UIeAlaBfR7A/edit?usp=sharing) 
  * For items being rescanned:
    * Assign a new filename according to current protocols, keep the old filename in the record (unless the old file is deleted from the server, then old filename should be deleted).
    * Add a General note that it is being rescanned.
