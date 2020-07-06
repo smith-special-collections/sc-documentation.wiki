@@ -58,11 +58,10 @@ Instructions:
 
 * Enter a statement about the existence of digital material and how it can be accessed.
 * Staff are not expected to add Physical characteristics & Tech Requirements notes beyond the general notes shown here.  The Digital Preservation Archivist  will add information regarding any special technical requirements.   
-* Online content should also have the appropriate [Existence and Location of Copies note](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note).
 
 Examples:
 * This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff or email <extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref> to request access to this digital content.  Note that Special Collections may not be able to provide the required software to read all files.
-* This content was received from the donor in digital form only and is [or portions are] available online. 
+* This content was received from the donor in digital form and is available online. Note that Special Collections may not be able to provide the required software to read all files.
 
 ### Processing information note
 
@@ -172,12 +171,21 @@ Instructions:
 
 * Enter a general statement about the existence of digital material and how it can be accessed.
 * Staff are not expected to add Physical characteristics & Tech Requirements notes beyond the general notes shown here.  The Digital Preservation Archivist will add information regarding any special technical requirements.
-* Online content should also have the appropriate [Existence and Location of Copies note](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note).
+* Online content should also have the appropriate Existence and Location of Copies note (below).
 
 Examples:
 
   * This collection contains materials received from the donor in digital form that are not currently available online. Please consult with Special Collections staff or email <extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref> to request access to this digital content.
-  * This collection contains materials received from the donor in digital form [some of] which is available online. See links to online content in the contents listing. 
+  * This collection contains materials received from the donor in digital form and is available online. See links to online content in the contents listing. Note that Special Collections may not be able to provide the required software to read all files.
+  * This collection contains materials received from the donor in digital form, some of which is available online. See links to online content in the contents listing. Please consult with Special Collections staff or email <extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref> to request access to digital content that is not online.  Note that Special Collections may not be able to provide the required software to read all files.
+
+### Existence and location of copies note
+If some or all of the content is available online enter the appropriate note. Links to online content are added as a file version in the digital object record. If there is a website or online collection to link to add it here.  
+
+Example:
+*  [Selections of] [T]he digital content in this [collection/series/sub-series] was received from the donor in digital form and is available at <extref href="[link to digital versions]">[Title of location]</extref>.
+* [if applicable, add] Please consult with Special Collections staff or email `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to request access to any digital content not online.
+
 
 ## Processing information note
 
