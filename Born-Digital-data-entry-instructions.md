@@ -183,8 +183,8 @@ Examples:
 If some or all of the content is available online enter the appropriate note. Links to online content are added as a file version in the digital object record. If there is a website or online collection to link to add it here.  
 
 Example:
-*  [Selections of] [T]he digital content in this [collection/series/sub-series] was received from the donor in digital form and is available at <extref href="[link to digital versions]">[Title of location]</extref>.
-* [if applicable, add] Please consult with Special Collections staff or email `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to request access to any digital content not online.
+*  [Selections of] [T]he digital content in this [collection/series/sub-series] was received from the donor in digital form and is available at <extref href="[link to digital versions]">[Title of location]</extref>. See links in contents listing. 
+* [if applicable, add] Please consult with Special Collections staff or email `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to request access to digital content that is not online.
 
 
 ## Processing information note
