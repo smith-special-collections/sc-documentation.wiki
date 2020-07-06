@@ -12,7 +12,7 @@ Be sure to include the "specialcollections@smith.edu" portion as a mailto link.
 > [Select] [M]aterial in this [collection/series/sub-series] has been digitized and is available at `<extref href="[link to digital versions]">`[Title of location]`<extref>`. Additional material has been digitized but is not available online. Please consult with Special Collections staff or email `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to request access to digital copies.
 
 ## Born-digital material
-For born-digital material that is available online, see [Born-Digital-Description-Project-data-entry-instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-data-entry-instructions)
+For born-digital material that is available online, see [Born-Digital-Description-Project-data-entry-instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
 
 ## Examples
 All material in a series available online, note at series level
