@@ -17,7 +17,7 @@
 
      * (optional) Locate the digital objects on the storage server and poke around.  Open the "documentation" subfolder and look at photographs of the original media.  (see  [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)).  
 
-* In ArchivesSpace, create or edit the archival objects for each digital object, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines) and [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions):
+* In ArchivesSpace, create or edit the archival objects for each digital object, according to the [description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines) and [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions):
 
      * Locate the appropriate accession and find where the physical media is described in the container list and add the description of the digital content to the same archival object(s).
 
@@ -47,7 +47,7 @@
  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines)
- * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Data-entry-instructions)
+ * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
 
 
 
