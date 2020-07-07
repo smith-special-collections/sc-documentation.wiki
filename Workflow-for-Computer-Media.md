@@ -1,7 +1,5 @@
 ## Overview
-The following workflow applies to physical computer media (hard drives, flash drives, floppy disks, CDs, DVDs, etc.) found during accessioning or processing collections. The Digital Preservation Archivist will appraise media and either copy the contents to preservation storage, or make recommendations to the collections steward regarding digital content to discard.
-
-This workflow does not address audiovisual content for which there is a separate workflow.  For optical media (CDs and DVDs) with unknown contents, you may send it to the Digital Preservation Archivist (DPA) who to identify. 
+The following workflow applies to physical computer media (hard drives, flash drives, floppy disks, CDs, DVDs, etc.) found during accessioning or processing collections. This workflow does not address audiovisual content for which there is a separate workflow.  For optical media (CDs and DVDs) with unknown contents, you may send it to the Digital Preservation Archivist (DPA) who to identify. 
 
 For digital content received from donors via electronic transfer, [see separate guidelines](link) {draft in progress}
 
@@ -22,7 +20,8 @@ For digital content received from donors via electronic transfer, [see separate 
 
 **The Digital Preservation Archivist will:**
 * Retrieve the boxes from the shelf
-* Migrate the digital content off the media according to [Digital Accession guidelines](link) {in progress} 
+* Appraise media and either copy the contents to preservation storage, or make recommendations to the collections steward regarding digital content to discard.
+* Migrate the digital content off the media
 * Provide more detailed description of the digital content in ArchivesSpace. 
 * Print a report form indicating media has been copied.
 * Refile the media with paper report 
