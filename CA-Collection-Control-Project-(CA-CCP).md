@@ -7,9 +7,10 @@
 ## Staffing
 * Dan (supervision)
 * Nanci (consultation, approval of retention recommendations)
-* Ellice
+* Ellice (through Spring 2020)
 * Scott
-* Student worker (during Spring semester)
+* Sylvia (starting Summer 2020)
+* Student worker (as available)
 
 ## Numbers
 * ~5,800 boxes belonging to 230 different collections
@@ -48,13 +49,7 @@ Any collection-specific changes to these workflows will be indicated in the Trel
 ### Unpublished collections workflow
 * Identified with a pink label in Trello
 * Same as workflow for published collections, except that finding aid needs to be written and then reviewed by Dan
-* Sources for writing biographical/historical notes
-  * Faculty
-    * [Individual faculty papers (CA-MS-01008)](https://findingaids.smith.edu/repositories/4/resources/1336) should have sufficient information
-    * If necessary, Nanci can check the Provost/Dean of Faculty files
-  * Departments/offices
-    * Reading room card catalog
-    * Black box in Nanci's cubicle
+* **While social distancing rules in effect, biographical/historical notes will not be added**
 
 ### Collections not to be renumbered workflow
 * Identified with a yellow label in Trello
@@ -64,3 +59,12 @@ Any collection-specific changes to these workflows will be indicated in the Trel
 * Boxes are not to be renumbered except if:
   * There are multiples of the same number in a single accession (this should be very rare)
   * The boxes are not part of an identified accession.  Number all such boxes in the collection starting from 1 and include under a series level archival object at the end of the inventory with the text "Unprocessed" in the component unique identifier.
+
+## Portion of workflow suspended while social distancing rules in effect
+* Sources for writing biographical/historical notes
+  * Faculty
+    * [Individual faculty papers (CA-MS-01008)](https://findingaids.smith.edu/repositories/4/resources/1336) should have sufficient information
+    * If necessary, Nanci can check the Provost/Dean of Faculty files
+  * Departments/offices
+    * Reading room card catalog
+    * Black box in Nanci's cubicle
