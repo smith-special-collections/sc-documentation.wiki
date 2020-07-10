@@ -5,7 +5,7 @@
 * Identify restricted materials in ArchivesSpace and on box
 
 ## Staffing
-* Dan (supervision)
+* Dan (supervision, inventory importing)
 * Nanci (consultation, approval of retention recommendations)
 * Ellice (through Spring 2020)
 * Scott
