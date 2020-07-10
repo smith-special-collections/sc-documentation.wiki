@@ -1,4 +1,4 @@
-### Links to discontinued or never implemented workflows or instructions
+## Links to discontinued or never implemented workflows or instructions
 
 **FOR REFERENCE ONLY, DO NOT USE**
 
@@ -10,9 +10,12 @@
 
 [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen-(legacy))
 
-A2C Workflows
+### A2C Workflows
 * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
 * [Description Survey (SSC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(SSC))
   * [Addressing SSC Description Survey Results](https://github.com/smith-special-collections/sc-documentation/wiki/Addressing-Results-of-SSC-Description-Survey)
 * [Description Survey (CA)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(CA))
 * [Description Survey (MRBC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(MRBC))
+* [SSC Accession Inventories Importing Project](https://github.com/smith-special-collections/sc-documentation/wiki/SSC-Accession-Inventories-Importing-Project)
+* [Dyke TV Transcription Project](https://github.com/smith-special-collections/sc-documentation/wiki/Dyke-TV-Show-Logs-Transcription-Project)
+* [MRBC Catalog Record to Finding Aid Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Catalog-Record-to-Finding-Aid-Checklist)
