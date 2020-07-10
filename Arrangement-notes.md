@@ -4,14 +4,14 @@ Describe the current organization of the unit being described. At the collection
 
 An arrangement note does not entail information about rearrangement of materials or maintenance of original order, which would be described in the Processing Information note.
 
-A collection that has had new accessions added to the end after processing might have a note similar to the following:
+#### A collection that has had new accessions added to the end after processing might have a note similar to the following:
 
 > Materials in this collection received before 2005 are arranged into series by type of material. Materials received since 2005 have been added to the end of the collection as one new series for each accession.
 
-A collection that has not been arranged by an archivist should have a note similar to the following:
+#### A collection that has not been arranged by an archivist should have a note similar to the following:
 
 > Materials in this collection remain arranged in the original order in which they were received from the donor.
 
-All collections that contain any material arranged by accession should have the following note at the resource level:
+#### All collections that contain any material arranged by accession should have the following note at the resource level:
 
 > This collection has been added to over time in multiple "accessions." An accession is a group of materials received from the same source at approximately the same time. Note that in most cases, container numbers start over at 1 with each new accession. 
