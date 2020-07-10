@@ -5,6 +5,7 @@ At Smith, the following content models have been affiliated with specific record
 1. Bibliographic materials and archival records -- Islandora Internet Archive Book Content Model and Islandora Page Content Model
 2. Photographic materials -- Islandora Compound Object Content Model (for compound objects) and Islandora Large Image Content Model
 3. Newspapers and serials -- Islandora Newspaper Content Model, Islandora Newspaper Issue Content Model, and Islandora Newspaper Page Content Model
+4. Multi-page born-digital textual content, such as oral history transcripts and publications -- PDF Content Model
 
 The implementation of the audio and video content models is still in process for audiovisual materials.
 
