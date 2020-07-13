@@ -53,9 +53,7 @@ How to connect to the Hampshire VPN:
 
 ![batch-zip-import-mapping-tabs](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-mapping-tabs.png)
 
-5. From the tabbed menu, select the "Templating" tab. Under "Load Existing Template," select **Twig_Temp_2018_08_22**.
-
-![batch-zip-import-templating](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-templating.png)
+5. From the tabbed menu, select the "Templating" tab. At the bottom of the page, under "Load Existing Template," select **Twig_Temp_2018_08_22**.
 
 6. Then, from the tabbed menu, select "CMODEL Mapping." Via this tab, you will be configuring the content models for the objects, as defined in the metadata CSV. 
 
