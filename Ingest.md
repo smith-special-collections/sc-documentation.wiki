@@ -138,7 +138,7 @@ If you are performing the ingest from the front end, proceed to next step below:
 
 ![batch-zip-import-reports-batch-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_footer_batch_sets.png)
 
-12. On the Islandora Batch Ingest Sets page, find the set that you just created. On the right, select "View Items." 
+12. On the Islandora Batch Ingest Sets page, find the set that you just created. On the right, select "View Items in set." 
 
 ![batch-zip-import-batch-ingest-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_batch_view_files.png)
 
