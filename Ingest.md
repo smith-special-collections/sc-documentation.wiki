@@ -101,13 +101,13 @@ How to connect to the Hampshire VPN:
 
 | Datastream | Drop-down selection | Notes
 | ------------- | ------------- | ---------------- |
-| DC | Select "default XSLT". | |
-| MODS | Select "Twig_Temp_2018_08_22". | |
-| OBJ | Select "obj_file". | |
-| PDFA | Select "obj_file" (??) | {not sure - verify this} |
-| FULL_TEXT | Select "build using derivative from OBJ". | |
-| TN | Select "build using derivative from OBJ". | |
-| PREVIEW | Select "build using derivative from OBJ"(??)| |
+| DC | Select "default XSLT" | |
+| MODS | Select "Twig_Temp_2018_08_22"| |
+| OBJ | Select "obj_file"| |
+| PDFA | Select "obj_file" | |
+| FULL_TEXT | Select "build using derivative from OBJ" | |
+| TN | Select "build using derivative from OBJ" | |
+| PREVIEW | Select "build using derivative from OBJ"| |
 
 
 7. Once you have designated how to build each datastream, select the "Object Properties Mapping" tab. For each field, select the following:
