@@ -39,7 +39,7 @@
 
 ### Have release, oral history is open
 > This interview is open for research use without restriction.
-### Do not have release, narrator and interviewer are both deceased, therefore oral history is open
+### Do not have release, but person is deceased, therefore oral history is open
 > This interview is open for research use without restriction. While no release was obtained from the [_interviewer and/or narrator_] for this interview, the [_interviewer and/or narrator is/are_] deceased, so this interview was opened on [_date_].
 ### Do not have release, please contact us and we’ll try to get one
 > This interview is not available for research because a formal interview release was not obtained. Upon request, we will attempt to secure such a release. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to begin this process.
