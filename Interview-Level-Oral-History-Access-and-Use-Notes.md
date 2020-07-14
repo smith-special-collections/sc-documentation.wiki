@@ -10,7 +10,7 @@
 # Conditions Governing Access Notes
 ## Contents
 * [Have release, oral history is open](#have-release-oral-history-is-open)
-* [Do not have release, but person is deceased](#do-not-have-release-narrator-and-interviewer-are-both-deceased-therefore-oral-history-is-open)
+* [Do not have release, but person is deceased](#do-not-have-release-but-person-is-deceased-therefore-oral-history-is-open)
 * [Do not have release, oral history is closed](#do-not-have-release-please-contact-us-and-well-try-to-get-one)
 * [Have release, subject to restrictions](#have-release-access-is-subject-to-one-or-more-of-the-following-conditions)
   * Redactions
