@@ -1,6 +1,7 @@
 ## Workflow overview
 
 * Add a new seed
+* Edit seed settings and add basic metadata
 * Run a test crawl
 * Review the test crawl
 * Save the test crawl, or delete 
@@ -9,7 +10,7 @@
 * Schedule future crawls
 * Describe archived website in finding aid
 
-The workflow is tracked in the [Web Archiving Trello Board](https://trello.com/b/yK0KE4Lm/web-archiving) and a List of all seeds with the crawling schedule is recorded in the [Archive-It seeds spreadsheet](https://docs.google.com/spreadsheets/d/1dXgG3sk8umpunPsO7U7isE5veCN2giVYqRggGphIeyE/edit?usp=sharing).
+The workflow is tracked in the [Web Archiving Trello Board](https://trello.com/b/yK0KE4Lm/web-archiving) and a list of all seeds is recorded in the [Archive-It seeds spreadsheet](https://docs.google.com/spreadsheets/d/1dXgG3sk8umpunPsO7U7isE5veCN2giVYqRggGphIeyE/edit?usp=sharing).
  
 ***
 
@@ -24,17 +25,16 @@ The workflow is tracked in the [Web Archiving Trello Board](https://trello.com/b
     * To capture the whole site domain, include a slash at the end of the URL (usually)
     * Do NOT use an end slash if you want to limit the crawl to specific page
 * Select values for 
-    * Visibility (see [Access protocols](link) below for restricted content and embargo periods)
-    * Frequency (see [protocols](link) below)
+    * Visibility (see [Access protocols](#access) below for restricted content and embargo periods)
+    * Frequency (see [Protocols for crawl frequency](https://github.com/smith-special-collections/sc-documentation/wiki/Web-archiving-workflow/_edit#protocols-for-crawl-frequency) below)
     * Seed Type (usually “Standard”)
-Click Add Seeds* 
+* Click Add Seeds
 
- [ADD screen shot]
+By default, new seeds will appear at the top of the seed list in Collection--Seeds view.
 
-New seeds will appear at the bottom of the seed list in Collection-Seeds view (in default sort)
-* Click on seed url to add or edit settings, metadata, notes, scope
+### Edit seed settings and add basic metadata
+* Click on the seed url to add or edit settings, metadata, notes, scope
 * Click Metadata -- Edit 
-   (Note: for bulk editing metadata [See these instructions](https://support.archive-it.org/hc/en-us/articles/208012996-Upload-and-download-metadata#Howtouploadanddownloadmetadata-Seedlevelmetadata))
 * Enter required fields, clicking _Add_ after entering each:
     * Title:  official title of website as it appears at the top of the page. Qualify if more than one site. Use “Grab Title and edit if necessary
        Example: “Arise for Social Justice (blog)”
@@ -48,10 +48,7 @@ New seeds will appear at the bottom of the seed list in Collection-Seeds view (i
     * Notes for public may be added as Custom Field. Fields name: “Note:”  Private notes should be entered under Notes tab. For example:  “Captured by request of donor”; “Live site is inactive, last updated 2008”
 * Click Done when finished entering metadata
 
-### Bulk Edit: 
-This feature allows you to edit in bulk any attributes of a seed (such as activating/deactivating a seed, changing the frequency, editing metadata, etc.)  To use this, select the check-box next to each seed you would like to edit, then click the 'Bulk Edit' button in the upper right corner.
-
-### Adding seeds to Groups
+Adding seeds to Groups
 * Use Groups to relate websites from a single donor/collection (by provenance), record group, or topic.  For example, 
     * In the Collection “SSC Websites”, these seeds are part of the Group: “Arise for Social Justice”:
         * http://ariseforsocialjustice.blogspot.com
@@ -62,16 +59,10 @@ This feature allows you to edit in bulk any attributes of a seed (such as activa
         * http://www.smith.edu/news/
         * http://www.smith.edu/newssmith/
 
-### Access
-By default, all archived content is publicly available on your Archive-It.org homepage to be browsed and searched by patrons.  Archived content is available to view within 24 hours after a crawl has completed. Full-text search processing of archived content can take up to 7 days to finish processing.
+Bulk edit: 
+This feature allows you to edit in bulk any attributes of a seed (such as activating/deactivating a seed, changing the frequency, editing metadata, assigning groups, etc.)  To use this, select the check-box next to each seed you would like to edit, then click the 'Bulk Edit' button in the upper right corner.  You can also add seed metadata in bulk, see [instructions](https://support.archive-it.org/hc/en-us/articles/208012996-Upload-and-download-metadata#Howtouploadanddownloadmetadata-Seedlevelmetadata).
 
-Ways to restrict content:
-
-* Private vs. Public:  in seed settings, uncheck the “Publicly Visible box. The site will no longer appear in your Archive-It.org homepage.  (note: you can also change Public/private settings for a whole collection)
-* Restrict access in Wayback based on IP range (i.e., to users in reading room only): Patrons who try to access content outside of the IP range (for example, a home computer) will see an Access Denied message, which can be customized for your organization. Notify the Archive-It team to implement [more info]  [does this work at Collection level only? Or can it be applied at seed level?)
-* Remove access to content in Wayback and full-text search
-
-### Active vs. Inactive seeds
+Active vs. Inactive seeds
 A seed or collection is considered "active" when it is scheduled for crawling.  If you no longer want a seed or collection to be scheduled for crawling you can make it inactive.  Inactive collections can still be accessed by the public.
 
 A collection is considered inactive if it is not currently scheduled for crawling but may be in the future.  Seeds or collections can be changed from active to inactive at any time.
@@ -107,8 +98,17 @@ Scheduling automatic crawls
 ### Describe archived website in finding aid: see [Describing archived websites](link to sep wiki page)
 
 ***
+### Access protocols
+By default, all archived content is publicly available on your Archive-It.org homepage to be browsed and searched by patrons.  Archived content is available to view within 24 hours after a crawl has completed. Full-text search processing of archived content can take up to 7 days to finish processing.
 
-### Protocols for setting crawl frequency
+Ways to restrict content:
+
+* Private vs. Public:  in seed settings, uncheck the “Publicly Visible box. The site will no longer appear in your Archive-It.org homepage.  (note: you can also change Public/private settings for a whole collection)
+* Restrict access in Wayback based on IP range (i.e., to users in reading room only): Patrons who try to access content outside of the IP range (for example, a home computer) will see an Access Denied message, which can be customized for your organization. Notify the Archive-It team to implement this feature.
+* Remove access to content and full-text search in Wayback.
+
+
+### Protocols for crawl frequency
 
 Smith College sites
 
