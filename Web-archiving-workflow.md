@@ -26,7 +26,7 @@ The workflow is tracked in the [Web Archiving Trello Board](https://trello.com/b
     * Do NOT use an end slash if you want to limit the crawl to specific page
 * Select values for 
     * Visibility (see [Access protocols](#access) below for restricted content and embargo periods)
-    * Frequency (see [Protocols for crawl frequency](https://github.com/smith-special-collections/sc-documentation/wiki/Web-archiving-workflow/_edit#protocols-for-crawl-frequency) below)
+    * Frequency (see [Protocols for crawl frequency](#protocols-for-crawl-frequency) below)
     * Seed Type (usually “Standard”)
 * Click Add Seeds
 
@@ -74,7 +74,7 @@ s* elect the seed in the seed list and click Run Crawl
 * For new test crawls, do not apply a data limit and set for maximum time (1 week)
 
 ### Review the test crawl
-* Follow the [Quality assurance workflow](link)
+* Follow the [Quality assurance workflow](https://docs.google.com/document/d/1gqRx-yb-mdTCMTu06MKUemVLHCR2FxVh_i1sGLxGme0/edit?usp=sharing)
 * If there is a lot of queued content, and it looks legitimate (i.e., not a crawler trap), save the test and run another test crawl to capture the queued content. 
 * If it appears there are missing elements in a page (stylesheet, embedded images, etc), or if you notice blocked content in the host report, then save the test and you can then go back and run a patch crawl later.
 * If there it looks like you hit a crawler trap and have captured unwanted content, delete the test crawl, adjust scoping of seed and run a new test crawl.
@@ -88,14 +88,15 @@ s* elect the seed in the seed list and click Run Crawl
 * Continue to conduct periodic quality assurance on recurring crawls.
 
 Scheduling automatic crawls
-* For one seed, you can set the  frequency of crawls in the seed settings (see [protocols](link) below)
+* For one seed, you can set the  frequency of crawls in the seed settings (see [Protocols for crawl frequency](#protocols-for-crawl-frequency) below))
 * At the collection level: 
     * Under collection, click on Crawls - Crawl Schedule
     * Edit limits (7 days max)
     * Schedule crawl - schedule a date and time in future
      (note if you click “Crawl now, you still have to schedule future crawls)
 
-### Describe archived website in finding aid: see [Describing archived websites](link to sep wiki page)
+### Describe archived website in finding aid
+See guidelines for [Describing archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 
 ***
 ### Access protocols
@@ -141,8 +142,8 @@ Or, if a donor tells us that content is periodically removed, then we may schedu
 ***
 
 ## Additional resources: 
-* [Archive-It User Guide]()
-* [WebRecorder (aka Conifer) instructions]()
+* [Archive-It User Guide](https://support.archive-it.org/hc/en-us/categories/201179946-Archive-It-User-Guide)
+* [WebRecorder (aka Conifer) instructions](https://docs.google.com/document/d/1d1wbVGmhtW9M3XRvY1_UFSAjbbEsgo5E-lmOmXopvA8/edit?usp=sharing)
 
 
 
