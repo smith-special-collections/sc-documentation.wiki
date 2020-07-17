@@ -4,7 +4,10 @@
 * Run a test crawl
 * Review the test crawl
 * Schedule future crawls
+* Describe archived website in finding aid
 
+The workflow is tracked in the [Web Archiving Trello Board] and a List of all seeds with the crawling schedule is recorded in the [Archive-It seeds spreadsheet]
+ 
 ***
 
 ## Detailed steps
@@ -98,7 +101,7 @@ Scheduling automatic crawls
     * Schedule crawl - schedule a date and time in future
      (note if you click “Crawl now, you still have to schedule future crawls)
 
-### Describe archived website in finding aid See [Describing archived websites](link to sep wiki page)
+### Describe archived website in finding aid: see [Describing archived websites](link to sep wiki page)
 
 ***
 
@@ -131,6 +134,14 @@ Or, if a donor tells us that content is periodically removed, then we may schedu
     * New seeds and troublesome websites that require attention each time they are crawled
     * Inactive sites
     * Temporary sites (example: conference site)
+
+***
+
+## Additional resources: 
+* [Archive-It User Guide]()
+* [WebRecorder (aka Conifer) instructions]()
+
+
 
 
 
