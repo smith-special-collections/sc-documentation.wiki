@@ -1,5 +1,9 @@
-## Add a new seed (website) to crawl 
-* Log in to Archive-It administrative mode 
+## Workflow overview
+
+## Detailed steps
+
+### Add a new seed (website) to crawl 
+* Log into the [Archive-It administrative mode](https://partner.archive-it.org/1008) 
 * Click on Collection - Seeds
 * Click Add Seeds (upper right)
 * Enter one or more seeds (URLs), e.g. http://ariseforsocialjustice.blogspot.com/
@@ -7,7 +11,7 @@
     * To capture the whole site domain, include a slash at the end of the URL (usually)
     * Do NOT use an end slash if you want to limit the crawl to specific page
 * Select values for 
-    * Visibility (see protocol for restricted content and embargo periods)
+    * Visibility (see [Access protocols](link) below for restricted content and embargo periods)
     * Frequency (see [protocols](link) below)
     * Seed Type (usually “Standard”)
 Click Add Seeds* 
@@ -31,9 +35,10 @@ New seeds will appear at the bottom of the seed list in Collection-Seeds view (i
     * Notes for public may be added as Custom Field. Fields name: “Note:”  Private notes should be entered under Notes tab. For example:  “Captured by request of donor”; “Live site is inactive, last updated 2008”
 * Click Done when finished entering metadata
 
-**Bulk Edit: ** This feature allows you to edit in bulk any attributes of a seed (such as activating/deactivating a seed, changing the frequency, editing metadata, etc.)  To use this, select the check-box next to each seed you would like to edit, then click the 'Bulk Edit' button in the upper right corner.
+### Bulk Edit: 
+This feature allows you to edit in bulk any attributes of a seed (such as activating/deactivating a seed, changing the frequency, editing metadata, etc.)  To use this, select the check-box next to each seed you would like to edit, then click the 'Bulk Edit' button in the upper right corner.
 
-**Adding seeds to Groups**
+### Adding seeds to Groups
 * Use Groups to relate websites from a single donor/collection (by provenance), record group, or topic.  For example, 
     * In the Collection “SSC Websites”, these seeds are part of the Group: “Arise for Social Justice”:
         * http://ariseforsocialjustice.blogspot.com
@@ -43,4 +48,49 @@ New seeds will appear at the bottom of the seed list in Collection-Seeds view (i
         * http://www.smith.edu/insight/
         * http://www.smith.edu/news/
         * http://www.smith.edu/newssmith/
+
+## Scheduling automatic crawls
+New seeds should always be set to "One-time capture" and a test crawl should be run and checked in order to assure there are no surprises (such as unwanted content) before scheduling automatic crawls.
+
+* For one seed, you can set the  frequency of auto crawls in the seed settings (see [protocols](link) below)
+* At the collection level: 
+    * Under collection, click on Crawls - Crawl Schedule
+    * Edit limits (7 days max)
+    * Schedule crawl - schedule a date and time in future
+     (note if you click “Crawl now, you still have to schedule future crawls)
+
+### Access
+By default, all archived content is publicly available on your Archive-It.org homepage to be browsed and searched by patrons.  Archived content is available to view within 24 hours after a crawl has completed. Full-text search processing of archived content can take up to 7 days to finish processing.
+
+Ways to restrict content:
+
+* Private vs. Public:  in seed settings, uncheck the “Publicly Visible box. The site will no longer appear in your Archive-It.org homepage.  (note: you can also change Public/private settings for a whole collection)
+* Restrict access in Wayback based on IP range (i.e., to users in reading room only): Patrons who try to access content outside of the IP range (for example, a home computer) will see an Access Denied message, which can be customized for your organization. Notify the Archive-It team to implement [more info]  [does this work at Collection level only? Or can it be applied at seed level?)
+* Remove access to content in Wayback and full-text search
+
+### Active vs. Inactive seeds
+A seed or collection is considered "active" when it is scheduled for crawling.  If you no longer want a seed or collection to be scheduled for crawling you can make it inactive.  Inactive collections can still be accessed by the public.
+
+A collection is considered inactive if it is not currently scheduled for crawling but may be in the future.  Seeds or collections can be changed from active to inactive at any time.
+
+### Run a test crawl
+s* elect the seed in the seed list and click Run Crawl
+* Crawl type: Test Crawl
+* Adjust time limit, depending on size of site
+* For new test crawls, do not apply a data limit and set for maximum time (1 week)
+
+### Review test crawl
+* Follow the [Quality assurance workflow](link)
+* If there is a lot of queued content, and it looks legitimate (i.e., not a crawler trap), save the test and run another test crawl to capture the queued content. 
+* If it appears there are missing elements in a page (stylesheet, embedded images, etc), or if you notice blocked content in the host report, then save the test and you can then go back and run a patch crawl later.
+* If there it looks like you hit a crawler trap and have captured unwanted content, delete the test crawl, adjust scoping of seed and run a new test crawl.
+
+### Schedule periodic future crawls for active websites
+* Future crawls can be manual (test) or automatic, depending on how successful the first capture was.  For problematic sites, and large and complex websites, it is recommended to always do a manual (test) crawl and review before saving.
+* The type of crawl (manual or automatic) is recorded in the spreadsheet
+* Follow the protocols below to schedule recurring captures
+* Record schedule in the spreadsheet
+* Continue to conduct periodic quality assurance on recurring crawls.
+
+
 
