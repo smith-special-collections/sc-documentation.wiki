@@ -52,23 +52,27 @@ More QA help and tips:
 * Read [“What should I check first…?”](https://support.archive-it.org/hc/en-us/articles/208286336-What-should-I-check-first-in-my-post-crawl-reports-)
 * View [Archive-It video on QA](https://support.archive-it.org/hc/en-us/articles/216489103-Archive-It-Video-Curriculum-#postcrawlQA) 
 
+***
 
+### Troubleshooting tips
 
-TROUBLESHOOTING TIPS
+Wayback QA and patch crawling should be used:
+* If it appears most of the content of the website is captured but there are missing elements in a page (stylesheet, embedded images, etc), or  or if you notice blocked content in the host report, then you can try running a patch crawl.
+* Note: the test crawl must first be saved -- you cannot run a patch crawl on a test.  Once saved, it takes up to 24 hours for the saved test to appear as a permanent archived seed in Wayback.
+* Do not save test crawls if there are other issues such as posible crawler traps and other unwanted content.  Check with your supervisor if you are uncertain whether a test crawl should be saved.
 
-Wayback QA and patch crawling - use when:
-If it appears most of the content of the website is captured but there are missing elements in a page (stylesheet, embedded images, etc), or  or if you notice blocked content in the host report, then you can try running a patch crawl.
-Note: the test crawl must first be saved -- you cannot run a patch crawl on a test.  Once saved, it takes up to 24 hours for the saved test to appear as a permanent archived seed in Wayback.
-Do not save test crawls if there are other issues such as posible crawler traps and other unwanted content.  Check with your supervisor if you are uncertain whether a test crawl should be saved.
-Recrawling to capture queued content
-If a test crawl looks good and if there are no obvious crawler traps, but there are queued documents, it means the site was too large to be captured in one session. 
-In this case the archivist will save the test crawl and run another to capture queued content.  For first-time captures of very large websites, sometimes this requires multiple test crawls.
-If there are suspected crawler traps (such as calendar pages) then the test crawl is  deleted, the crawl is scoped to omit specific types of content, and a new test crawl is run.
-Note: for regular (non-test) crawls, you can resume the crawl if you hit the time (or data?) limit.
+Recrawl to capture queued content
+* If a test crawl looks good and if there are no obvious crawler traps, but there are queued documents, it means the site was too large to be captured in one session. 
+* In this case the archivist will save the test crawl and run another to capture queued content.  For first-time captures of very large websites, sometimes this requires multiple test crawls.
+* If there are suspected crawler traps (such as calendar pages) then the test crawl is  deleted, the crawl is scoped to omit specific types of content, and a new test crawl is run.
 
-Brozzler (experimental crawling technology): 
-use Brozzler only when you’ve tried standard crawls and a lot of content is missing. Specifically recommended for:
-sites with dynamic content
-Specific types of sites: Wix sites; Instagram
+Note: for regular (non-test) crawls, you can resume the crawl if you hit the time (or data) limit.
 
-Use WebRecorder (instructions) to capture dynamic sites that can’t be captured by Archive-It
+Brozzler (experimental crawling technology)
+
+Use Brozzler only when you’ve tried standard crawls and a lot of content is missing. Specifically recommended for:
+* sites with dynamic content
+* specific types of sites: Wix sites; Instagram
+
+You can also try using [WebRecorder](https://docs.google.com/document/d/1d1wbVGmhtW9M3XRvY1_UFSAjbbEsgo5E-lmOmXopvA8/edit) (aka Conifer) to capture dynamic sites that can’t be captured by Archive-It.
+
