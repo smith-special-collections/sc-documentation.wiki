@@ -68,6 +68,7 @@
   * [Updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid)
   * [Uploading files to be linked from ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-digital-file-lists-and-log-files)
   * [Web archiving workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Web-archiving-workflow)
+     * [Web archive quality assurance](https://github.com/smith-special-collections/sc-documentation/wiki/Web-archive-quality-assurance-workflow)
   * [West Street-Young transfers](https://docs.google.com/document/d/1q6s6uhmBi6X6UGLukmDWcpHRBqTxDzyznXAd7UNjInk/edit?usp=sharing)
 * [Compass Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Compass-Manual)
   * [3CDL Resources](https://docs.google.com/document/d/1Ebmyby8zuLYqE3kfUmIkN-4K0_bwVcFXeTESibmIjSU/edit?usp=sharing)
