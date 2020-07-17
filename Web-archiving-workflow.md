@@ -1,5 +1,12 @@
 ## Workflow overview
 
+* Add a new seed
+* Run a test crawl
+* Review the test crawl
+* Schedule future crawls
+
+***
+
 ## Detailed steps
 
 ### Add a new seed (website) to crawl 
@@ -49,16 +56,6 @@ This feature allows you to edit in bulk any attributes of a seed (such as activa
         * http://www.smith.edu/news/
         * http://www.smith.edu/newssmith/
 
-## Scheduling automatic crawls
-New seeds should always be set to "One-time capture" and a test crawl should be run and checked in order to assure there are no surprises (such as unwanted content) before scheduling automatic crawls.
-
-* For one seed, you can set the  frequency of auto crawls in the seed settings (see [protocols](link) below)
-* At the collection level: 
-    * Under collection, click on Crawls - Crawl Schedule
-    * Edit limits (7 days max)
-    * Schedule crawl - schedule a date and time in future
-     (note if you click “Crawl now, you still have to schedule future crawls)
-
 ### Access
 By default, all archived content is publicly available on your Archive-It.org homepage to be browsed and searched by patrons.  Archived content is available to view within 24 hours after a crawl has completed. Full-text search processing of archived content can take up to 7 days to finish processing.
 
@@ -79,18 +76,61 @@ s* elect the seed in the seed list and click Run Crawl
 * Adjust time limit, depending on size of site
 * For new test crawls, do not apply a data limit and set for maximum time (1 week)
 
-### Review test crawl
+### Review the test crawl
 * Follow the [Quality assurance workflow](link)
 * If there is a lot of queued content, and it looks legitimate (i.e., not a crawler trap), save the test and run another test crawl to capture the queued content. 
 * If it appears there are missing elements in a page (stylesheet, embedded images, etc), or if you notice blocked content in the host report, then save the test and you can then go back and run a patch crawl later.
 * If there it looks like you hit a crawler trap and have captured unwanted content, delete the test crawl, adjust scoping of seed and run a new test crawl.
 
-### Schedule periodic future crawls for active websites
+### Schedule future crawls for active websites
+* New seeds should always be set to "One-time capture" and a test crawl should be run and checked in order to assure there are no surprises (such as unwanted content) before scheduling automatic crawls.
 * Future crawls can be manual (test) or automatic, depending on how successful the first capture was.  For problematic sites, and large and complex websites, it is recommended to always do a manual (test) crawl and review before saving.
 * The type of crawl (manual or automatic) is recorded in the spreadsheet
 * Follow the protocols below to schedule recurring captures
 * Record schedule in the spreadsheet
 * Continue to conduct periodic quality assurance on recurring crawls.
+
+Scheduling automatic crawls
+* For one seed, you can set the  frequency of crawls in the seed settings (see [protocols](link) below)
+* At the collection level: 
+    * Under collection, click on Crawls - Crawl Schedule
+    * Edit limits (7 days max)
+    * Schedule crawl - schedule a date and time in future
+     (note if you click “Crawl now, you still have to schedule future crawls)
+
+### Describe archived website in finding aid See [Describing archived websites](link to sep wiki page)
+
+***
+
+### Protocols for setting crawl frequency
+
+Smith College sites
+
+* Weekly: sites or pages that are updated regularly and content is high priority to preserve
+    * example: official campus news sites and smith.edu home page
+* Quarterly:  Sites where content changes each semester and summer, and previous content is likely to be deleted
+    * example: LibGuides
+* Semi-annual: content changes significantly each semester and previous content may be deleted
+    * example: Sophian; active social media sites  
+* Annual: sites that tend to remain stable and content is not likely to be deleted
+* One-time capture:
+    * New seeds or troublesome websites that require attention each time they are crawled
+    * sites where content changes _very_ infrequently and capture can be done manually, as needed (example: SC Omeka site). You can add a reminder to your calendar to check once a year for new content
+    * Inactive sites  (not being updated at all)
+    * Temporary sites (example: a one-time conference blog site)
+
+SSC donor sites
+
+* Annual: Most active sites are crawled annually, except for
+* Semi-annual:
+    * very large and active sites, examples: PPFA, YWCA, AAUW
+    * lots of video added regularly
+    * active social media sites
+Or, if a donor tells us that content is periodically removed, then we may schedule more frequent captures.
+* One-time capture:
+    * New seeds and troublesome websites that require attention each time they are crawled
+    * Inactive sites
+    * Temporary sites (example: conference site)
 
 
 
