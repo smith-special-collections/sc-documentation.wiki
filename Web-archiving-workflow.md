@@ -74,7 +74,7 @@ s* elect the seed in the seed list and click Run Crawl
 * For new test crawls, do not apply a data limit and set for maximum time (1 week)
 
 ### Review the test crawl
-* Follow the [Quality assurance workflow](https://docs.google.com/document/d/1gqRx-yb-mdTCMTu06MKUemVLHCR2FxVh_i1sGLxGme0/edit?usp=sharing)
+* Follow the [Quality assurance workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Web-archive-quality-assurance-workflow)
 * If there is a lot of queued content, and it looks legitimate (i.e., not a crawler trap), save the test and run another test crawl to capture the queued content. 
 * If it appears there are missing elements in a page (stylesheet, embedded images, etc), or if you notice blocked content in the host report, then save the test and you can then go back and run a patch crawl later.
 * If there it looks like you hit a crawler trap and have captured unwanted content, delete the test crawl, adjust scoping of seed and run a new test crawl.
