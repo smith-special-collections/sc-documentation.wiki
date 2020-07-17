@@ -3,10 +3,13 @@
 * Add a new seed
 * Run a test crawl
 * Review the test crawl
+* Save the test crawl, or delete 
+* Scope for future crawls, if necessary
+* Run a new test crawl, if necessary
 * Schedule future crawls
 * Describe archived website in finding aid
 
-The workflow is tracked in the [Web Archiving Trello Board] and a List of all seeds with the crawling schedule is recorded in the [Archive-It seeds spreadsheet]
+The workflow is tracked in the [Web Archiving Trello Board](https://trello.com/b/yK0KE4Lm/web-archiving) and a List of all seeds with the crawling schedule is recorded in the [Archive-It seeds spreadsheet](https://docs.google.com/spreadsheets/d/1dXgG3sk8umpunPsO7U7isE5veCN2giVYqRggGphIeyE/edit?usp=sharing).
  
 ***
 
