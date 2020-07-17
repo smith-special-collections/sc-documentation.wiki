@@ -144,6 +144,7 @@ Or, if a donor tells us that content is periodically removed, then we may schedu
 ## Additional resources: 
 * [Archive-It User Guide](https://support.archive-it.org/hc/en-us/categories/201179946-Archive-It-User-Guide)
 * [WebRecorder (aka Conifer) instructions](https://docs.google.com/document/d/1d1wbVGmhtW9M3XRvY1_UFSAjbbEsgo5E-lmOmXopvA8/edit?usp=sharing)
+* [The Smith College Web Archive public interface](https://archive-it.org/organizations/1008)
 
 
 
