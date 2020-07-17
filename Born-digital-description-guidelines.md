@@ -16,7 +16,7 @@ Following this principle, in most cases (see exceptions below),  an AIP (digital
 
 * If the media is listed in one place, add the description of digital content where the physical media is described in the container list. 
 
-* If the media items are listed in different folders or boxes within an accession. Those archival objects should be deleted and a new aggregate description created for all the media items, with the digital object and each box instance attached to that single archival object. 
+* If the media items are listed in different folders or boxes within an accession, those archival objects should be deleted and a new aggregate description created for all the media items, with the digital object and each box instance attached to that single archival object. 
 
 * If the physical media is not listed, add a new archival object at the end of the appropriate accession and describe both the physical media and the digital content to the appropriate series  (see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)). 
 
@@ -25,8 +25,7 @@ Following this principle, in most cases (see exceptions below),  an AIP (digital
 * multiple digital objects (AIPS) may be described in aggregate (in one archival object), _if they are part of the same accession, the same format, and same type of content_. The extents should be totaled and two digital object records attached. The physical locations of both disks would be added as instances. 
         *  For example, there are two AIPs in the spreadsheet for CDs containing digital images, from two different boxes in the same accession; these can be described in aggregate in one archival object.  
 
-* If individual media items are listed and described in a container list and context would be lost if you aggregated them (for example: a CD is filed in a folder and described as part of the paper materials), then add the digital object at each archival object. 
-        *  In this case, you would add the same digital object record to each archival object, attach the file lists for each item (not the AIP-level file list), and calculate the extent of the files copied from the specific item. There is no need to attach the log file if the item titles are included in the description.
+* If individual media items are listed and described in a container list and context would be lost if you aggregated them (for example: a CD is filed in a folder and described as part of the paper materials), then add the digital object at each archival object.  In this case, you would add the same digital object record to each archival object, attach the file lists for each item (not the AIP-level file list), and calculate the extent of the files copied from the specific item. There is no need to attach the log file if the item titles are included in the description.
 
 **Examples**
 
