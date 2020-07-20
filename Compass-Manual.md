@@ -29,8 +29,8 @@ This section is outlines Smith-specific guidelines for working with objects in C
   * [Metadata display and configuration](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#metadata-display-and-configuration)
   * [Preparing the IMI metadata spreadsheet](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#preparing-the-imi-metadata-spreadsheet)
   * [Preparing XML metadata](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#preparing-xml-metadata)
-  * [Update metadata datastreams for individual objects](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#update-metadata-datastreams-for-individual-objects)
-  * [Revert back to a previous datastream version](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#revert-back-to-a-previous-datastream-version)
+  * [Updating metadata datastreams for individual objects](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#update-metadata-datastreams-for-individual-objects)
+  * [Manually editing metadata for one item](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#editing-descriptive-metadata-for-one-item)
 * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 
 
