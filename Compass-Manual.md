@@ -5,8 +5,8 @@ This section is outlines Smith-specific guidelines for working with objects in C
   * [Smith College collections hierarchy and PIDS](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections#smith-college-collections-hierarchy-and-pids)
   * [Create an Islandora collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections#create-an-islandora-collection)
   * [Manage an Islandora collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections#manage-an-islandora-collection)
-  * [Delete and Islandora collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections#delete-an-islandora-collection)
   * [Update a Solr collection view](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections#update-a-solr-collection-view)
+  * [Delete and Islandora collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-and-managing-Islandora-and-Solr-collections#delete-an-islandora-collection)
 * [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest)
   * [One-off ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest#one-off-ingest)
   * [Bulk ingest: CSV and zip file](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest#bulk-ingest-csv-and-zip-file)
@@ -27,3 +27,7 @@ This section is outlines Smith-specific guidelines for working with objects in C
   * [Update metadata datastreams for individual objects](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#update-metadata-datastreams-for-individual-objects)
   * [Revert back to a previous datastream version](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#revert-back-to-a-previous-datastream-version)
 * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
+
+
+Resources:
+* [official Islandora User documentation](https://wiki.lyrasis.org/display/ISLANDORA/Start)
