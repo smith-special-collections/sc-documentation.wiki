@@ -1,8 +1,8 @@
 ## Page Table of Contents
 
-* [Ingesting with IMI spreadsheet](##ingesting-with-imi-spreadsheet)
-* [Ingesting via API](##ingesting-via-api)
-* [ArchivesSpace to Compass synced metadata object ingest workflow](##archivesspace-to-compass-synced-metadata-object-ingest-workflow)
+* [Ingesting with IMI spreadsheet](#ingesting-with-imi-spreadsheet)
+* [Ingesting via API](#ingesting-via-api)
+* [ArchivesSpace to Compass synced metadata object ingest workflow](#archivesspace-to-compass-synced-metadata-object-ingest-workflow)
 
 
 ***
