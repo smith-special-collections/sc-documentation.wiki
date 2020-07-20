@@ -26,6 +26,7 @@ This section is outlines Smith-specific guidelines for working with objects in C
   * [Share objects with multiple collections](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects#share-objects-with-multiple-collections)
 * [Metadata mapping schemas](https://github.com/smith-special-collections/sc-documentation/wiki/Mapping-archival-and-bibliographic-metadata-schemas-to-Compass-MODS)
 * [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
+  * [Metadata display and configuration](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#metadata-display-and-configuration)
   * [Preparing the IMI metadata spreadsheet](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#preparing-the-imi-metadata-spreadsheet)
   * [Preparing XML metadata](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#preparing-xml-metadata)
   * [Update metadata datastreams for individual objects](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#update-metadata-datastreams-for-individual-objects)
