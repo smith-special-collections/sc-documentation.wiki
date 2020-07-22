@@ -45,7 +45,7 @@ If the digital object is publicly accessible online, add a thumbnail file versio
 
 | Field | Description |
 | ------------- | ------------- |
-| File URI | Enter the url of the thumbnail that is accessible on the web. Example: https://compass.fivecolleges.edu/islandora/object/smith:387586/datastream/TN.|
+| File URI | Enter the url of the thumbnail that is accessible on the web. Example: https://compass.fivecolleges.edu/islandora/object/smith:387586/datastream/TN/view.|
 | Publish? | Check so that it will show up to the public in ArchivesSpace |
 | Caption | Leave blank |
 | Use Statement | Select "Image-Thumbnail" |
