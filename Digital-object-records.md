@@ -41,5 +41,16 @@ Add a file version for each separate storage location and online versions.
 | XLink Actuate Attribute | Select "onRequest" from dropdown list (for online public access file only) |  | Y/N |
 | XLink Show Attribute | Select "new" from dropdown list (for online public access file only) |  | Y/N |
 
+If the digital object is publicly accessible online, add a thumbnail file version if a thumbnail is available.
+
+| Field | Description |
+| ------------- | ------------- |
+| File URI | Enter the url of the thumbnail that is accessible on the web. Example: https://compass.fivecolleges.edu/islandora/object/smith:387586/datastream/TN.|
+| Publish? | Check so that it will show up to the public in ArchivesSpace |
+| Caption | Leave blank |
+| Use Statement | Select "Image-Thumbnail" |
+| XLink Actuate Attribute | Select "onLoad" from dropdown list |
+| XLink Show Attribute | Select "embed" from dropdown list |
+
 
 *PUI = public user interface
