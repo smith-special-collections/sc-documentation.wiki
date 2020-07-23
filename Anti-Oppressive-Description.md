@@ -10,7 +10,7 @@ A similar effort will be made for rare books, reporting via CCL search in Aleph,
 ## Examining existing series and folder titles for specific terms
 Similar to the analysis of terms in notes, Michelle will use SQL queries to generate reports identifying archival object titles in ArchivesSpace that contain specific words, which Renee will again analyze. Unlike the text in notes, these titles are often direct transcriptions from folders or other containers from the donor or seller. As SCSC is committed to preservation of the historical record, we will not be making changes to description that is a result of direct transcription. However, we may identify cases where a note at the resource or series level is both necessary and appropriate to clarify why certain terms remain in titles.
 
-##Transparency
+## Transparency
 This documentation page is meant as an effort to be transparent about what Smith College is doing to rectify past descriptive practices and improve descriptive practices going forward. We recognize that this work is largely being done by two white women, and so understand that we may get this wrong or miss things. If you have comments or suggestions about our work, please email [Michelle Paquette](https://libraries.smith.edu/about/staff-directory/michelle-paquette) or [Renee Pelletier](https://libraries.smith.edu/about/staff-directory/renee-pelletier) with feedback.
 
 This page will continue to be updated as new tasks are undertaken and/or completed.
