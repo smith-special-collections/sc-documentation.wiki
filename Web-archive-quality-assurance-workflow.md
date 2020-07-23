@@ -18,11 +18,12 @@ Analyze the crawl report
     * If there is more than one seed (URL) listed, identify the correct one to review
         * Click on individual Seeds to view the host report
         * Note the amount of “New” data captured for just that seed
-* In the Hosts report, check to see if any documents were blocked or “Out of scope” from the original seed URL (note: you may see content out of scope from different hosts, such as youtube, which is OK- you can ignore that)
+* In the Hosts report, check to see if any documents were queued, blocked, or “Out of scope” from the original seed URL
+   (note: you may see content out of scope from different hosts, such as youtube, which is OK- you can ignore them)
 * In the Trello card comment section, note:
     * if the capture finished or hit time/data limit
     * the total amount of “New” data captured
-    * if there are documents queued or blocked for the main host URL
+    * approx how many documents are queued or blocked for the main host URL
 
 View the captured site in Wayback
 * In the Seeds list click on “View in Wayback”  (note: pages can take a long time to load in the Wayback machine, be patient!)
