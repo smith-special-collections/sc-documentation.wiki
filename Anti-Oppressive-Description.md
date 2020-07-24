@@ -1,6 +1,6 @@
 # Anti-oppressive description efforts
 
-Smith College Special Collections is actively working to assess existing description of its materials (collections, rare books, digital content, etc.) and consider where gaps exist our in past description work that have hidden the experiences of marginalized and underrepresented groups. As of July 2020, Renee Pelletier is working 2 days per week specifically on efforts related to anti-oppressive description in the archives and special collections. Thus far, this work includes the following:
+Smith College Special Collections is actively working to assess existing description of its materials (collections, rare books, digital content, etc.) and consider where gaps exist our in past description work that have hidden the experiences of marginalized and underrepresented groups. As of July 2020, Renee Pelletier is working 2 days per week specifically on efforts related to anti-oppressive description in the archives and special collections. This covers bibliographic description as well as archival description. Thus far, this work includes the following:
 
 ## Examining existing notes for specific terms
 For collections in ArchivesSpace, Michelle Paquette is using SQL queries to generate reports identifying notes on resources and archival objects in ArchivesSpace that contain [specific words](https://docs.google.com/spreadsheets/d/1m2xOC6Ne2zWziHmGSTq1ZTcF5rQJJ8MIXkhRHVFf1MU/edit?usp=sharing). These words may be offensive, outdated, or dehumanizing, or may simply be words we'd like to confirm SCSC is using consistently and appropriately. Renee is then analyzing these reports to determine whether the word is appropriate in context as-is, needs added contextualization, or needs to be changed completely. In cases where changes are made, a Revision Statement will be added to the finding aid noting what sort of change was made. The exact language of the revision statement is TBD.
@@ -15,6 +15,7 @@ This documentation page is meant as an effort to be transparent about what Smith
 ***
 
 ## Other potential projects 
+* Establishing standards for description going forward that encompass anti-oppressive practices
 * Attempting to surface records related to the experience of underrepresented groups at Smith that may be hidden in collections, including in the "Class of" records.
 * Enhance biographical/historical notes for individuals and organizations related to underrepresented groups.
 * Change biographical/historical notes for individuals and organizations that do not follow the "[inverted pyramid](https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism))".
