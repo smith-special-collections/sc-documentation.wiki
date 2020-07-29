@@ -95,7 +95,7 @@ Scheduling automatic crawls
     * Schedule crawl - schedule a date and time in future
      (note if you click “Crawl now, you still have to schedule future crawls)
 
-Making changes to seeds
+### Making changes to seeds
 
 * If the URL changes for a website: 
    * If the URL change were just from HTTP to HTTPS, just edit the existing seed,
