@@ -95,6 +95,12 @@ Scheduling automatic crawls
     * Schedule crawl - schedule a date and time in future
      (note if you click “Crawl now, you still have to schedule future crawls)
 
+Making changes to seeds
+
+* If the URL changes for a website: 
+   * If the URL change were just from HTTP to HTTPS, just edit the existing seed,
+   * If the domain has changed a new seed should be added to the collection, do not edit the existing seed URL.  Use seed-level metadata in both seeds to clarify the relationship between the old and current URL for end users.  You can also create a Group to link them. The old seed should be made Inactive and future crawls should point to the new URL.
+ 
 ### Describe archived website in finding aid
 See guidelines for [Describing archived websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
 
