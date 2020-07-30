@@ -33,7 +33,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions |Create a digital object record for the whole digital accession--preservation and access files in storage |
 | Event | Digital Preservation Archivist |Mandatory if applicable |Record transfers, media reformatting and web captures |
 | **Classification** | **Collection Steward** | **Mandatory for CA, not used otherwise** | |
-| Payment | Accessioning Archivist | Mandatory if applicable |
+| Payment | Accessioning Archivist |  |Mandatory if applicable for MRBC only| |
 
 ## Accession Event sub-record
 
