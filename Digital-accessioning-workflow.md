@@ -39,7 +39,40 @@
       * Adds label: “Digital content” to Trello card
       * Notifies Digital Preservation Archivist, via Trello by adding her as a member and add a comment with description of computer media. Include amount, format(s), box numbers and location
       * see also [Computer media workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
-    * Digital Preservation Archivist copies media on Digital Preservation Station  according to [Protocols for computer media](https://docs.google.com/document/d/1tsLq5agUdAuhO1qCdSo_Lu4czeE6Z3DjRU7EGIxXkFM/edit?usp=sharing) (Draft), and [Instructions for Copying computer media](https://docs.google.com/document/d/1o7E6DcVWH2YU2fvpQOEgODKseCSnBmSBvuj6TWAUcRI/edit?usp=sharing).
+    * Digital Preservation Archivist
+      * Copies media on Digital Preservation Station according to [Protocols for computer media](https://docs.google.com/document/d/1tsLq5agUdAuhO1qCdSo_Lu4czeE6Z3DjRU7EGIxXkFM/edit?usp=sharing) (Draft) and [Instructions for Copying computer media](https://docs.google.com/document/d/1o7E6DcVWH2YU2fvpQOEgODKseCSnBmSBvuj6TWAUcRI/edit?usp=sharing).
+
+### 4. Digital content is assessed
+* Digital Preservation Archivist performs an initial assessment of content, visually inspecting contents and file list(s) without opening files.
+* Compares contents to documentation and descriptions provided by donor; notes any discrepancies and if necessary, notifies collection steward to contact the donor.
+ * Makes recommendations to collection steward regarding disposition of unwanted material (commercial files, software and system files, deleted files, duplicate content, etc.), as well as potentially sensitive materials; and notes if any physical media could not be copied due to technical challenges.
+
+### 5. Submission Information Package (SIP) is prepared and backed up
+* Files, documentation, and metadata are organized in 3 subfolders:
+  * **Objects/Data**: original files; disk image(s) (if applicable); normalized objects
+  * **Metadata**: file manifest
+  * **Documentation**: (may include) log file, photos of media, checksum file, emails, release forms,  other docs received from donor
+* Using a secure transfer process (sucha as Bag-It, Teracopy, or Data Accessioner), files are transferred to temporary networked storage
+* File list and checksums are generated upon transfer
+* If further appraisal, weeding, or processing is required, copies are saved on local workstation (if no further processing is required, proceed to step 7).
+* Preservation actions are documented in log, if applicable
+
+6. Further processing is conducted, if required
+  _IMPORTANT: all processing should be performed on copies on your workstation, do not attempt to open the original files in the SIP._
+* Processing may include:
+  * identifying and removing duplicate files
+  * weeding unwanted content (commercial files, software, system files, deleted content)
+  * normalization of file formats for preservation and access
+  * creation of access copies
+  * additional forensic activities (e.g., identification of potentially sensitive content or PII)
+* After processing, a final file manifest is created and save in the Metadata folder. The original filelist is saved in the Documentation folder and renamed "filelist-original"
+* If access copied were recieved with the accession they are moved to a separate directory and a a separate file list is created (for online access, these can be moved to the staging server)
+* Once processing is completed, the original SIP should be replaced
+* Preservation actions are documented in a log file 
+* For more information see [Digital processing guidelines](https://docs.google.com/document/d/1nSV-Pj7PFTfl_NUxsdXWfL00M9Ul5r55B9oLLD96KVY/edit?usp=sharing) (draft)
+
+
+
 
 
 
