@@ -87,15 +87,14 @@ Examples of Smith PIDs may be found below, under the collection identifiers sect
 (For Smith College and Smith College Libraries' collections, PIDs are to be determined.)
 
 ### Third level
-All manuscript collections and records will use their local manuscript numbers as identifiers. Examples are given in the table below.
+All manuscript collections and records will use their local manuscript numbers as identifiers. For MRBC books assign brief and unique identifier, no more than 10 characters.  Examples are given in the table below.
 
 | Collection name | Identifier | PID example |
 | ------------- | ------------- | ------------- |
 | Helle collection of Plath family photographs | MS 273 | smith:mrbc--ms0273 |
 | William Allan Neilson Personal Papers | MS 0082 | smith:sca--ms0082 |
 | Nkenge Toure papers | MS 563 | smith:ssc--ms0563 |
-| MRBC book: assign brief title no more than 10 characters | teatro | smith:mrbc--teatro |
-
+| Teatro Antiguo espanol | teatro | smith:mrbc--teatro |
 
 
 # Create an Islandora collection
