@@ -7,15 +7,14 @@ At Smith, the following content models have been affiliated with specific record
 3. Newspapers and serials -- Islandora Newspaper Content Model, Islandora Newspaper Issue Content Model, and Islandora Newspaper Page Content Model
 4. Multi-page born-digital textual content, such as oral history transcripts and publications -- PDF Content Model
 
-**Examples: **
-
-     One folder of non-photographic material: [Book content model](https://compass.fivecolleges.edu/object/smith:1333476#page/1/mode/2up)
-     Multi-page manuscript item: [Book/page content model](https://compass.fivecolleges.edu/object/smith:10045#page/1/mode/2up)
-     Bound scrapbook: [Book/page content model](https://compass.fivecolleges.edu/object/smith:12650#page/1/mode/2up)
-     Single photograph: [Large Image content model](https://compass.fivecolleges.edu/object/smith:667)
-     A portfolio of artwork: [Compound object content model](https://compass.fivecolleges.edu/object/smith:1342018)
-     A single text document, born-digital: [PDF content model](https://compass.fivecolleges.edu/object/smith:1339838)
-     Periodical: [Newspaper content model](https://compass.fivecolleges.edu/object/smith:358069#page/1/mode/2up)
+Examples:
+* One folder of non-photographic material: [Book content model](https://compass.fivecolleges.edu/object/smith:1333476#page/1/mode/2up)
+* Multi-page manuscript item: [Book/page content model](https://compass.fivecolleges.edu/object/smith:10045#page/1/mode/2up)
+* Bound scrapbook: [Book/page content model](https://compass.fivecolleges.edu/object/smith:12650#page/1/mode/2up)
+* Single photograph: [Large Image content model](https://compass.fivecolleges.edu/object/smith:667)
+* Portfolio of artwork: [Compound object content model](https://compass.fivecolleges.edu/object/smith:1342018)
+* Single text document, born-digital: [PDF content model](https://compass.fivecolleges.edu/object/smith:1339838)
+* Periodical: [Newspaper content model](https://compass.fivecolleges.edu/object/smith:358069#page/1/mode/2up)
 
 The implementation of the audio and video content models is still in process for audiovisual materials.
 
