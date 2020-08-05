@@ -9,13 +9,13 @@ At Smith, the following content models have been affiliated with specific record
 
 **Examples: **
 
-    * One folder of non-photographic material: [Book/page content model](https://compass.fivecolleges.edu/object/smith:1333476#page/1/mode/2up)
-    * Multi-page manuscript item: [Book/page content model](https://compass.fivecolleges.edu/object/smith:10045#page/1/mode/2up)
-    * Bound scrapbook: [Book/page content model](https://compass.fivecolleges.edu/object/smith:12650#page/1/mode/2up)
-    * Single photograph: [Large Image content model](https://compass.fivecolleges.edu/object/smith:667)
-    * A portfolio of artwork: [Compound object content model](https://compass.fivecolleges.edu/object/smith:1342018)
-    * A single text document, born-digital: [PDF content model](https://compass.fivecolleges.edu/object/smith:1339838)
-    * Periodical: [Newspaper content model](https://compass.fivecolleges.edu/object/smith:358069#page/1/mode/2up)
+     One folder of non-photographic material: [Book/page content model](https://compass.fivecolleges.edu/object/smith:1333476#page/1/mode/2up)
+     Multi-page manuscript item: [Book/page content model](https://compass.fivecolleges.edu/object/smith:10045#page/1/mode/2up)
+     Bound scrapbook: [Book/page content model](https://compass.fivecolleges.edu/object/smith:12650#page/1/mode/2up)
+     Single photograph: [Large Image content model](https://compass.fivecolleges.edu/object/smith:667)
+     A portfolio of artwork: [Compound object content model](https://compass.fivecolleges.edu/object/smith:1342018)
+     A single text document, born-digital: [PDF content model](https://compass.fivecolleges.edu/object/smith:1339838)
+     Periodical: [Newspaper content model](https://compass.fivecolleges.edu/object/smith:358069#page/1/mode/2up)
 
 The implementation of the audio and video content models is still in process for audiovisual materials.
 
