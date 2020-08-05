@@ -9,7 +9,7 @@ At Smith, the following content models have been affiliated with specific record
 
 **Examples: **
 
-     One folder of non-photographic material: [Book/page content model](https://compass.fivecolleges.edu/object/smith:1333476#page/1/mode/2up)
+     One folder of non-photographic material: [Book content model](https://compass.fivecolleges.edu/object/smith:1333476#page/1/mode/2up)
      Multi-page manuscript item: [Book/page content model](https://compass.fivecolleges.edu/object/smith:10045#page/1/mode/2up)
      Bound scrapbook: [Book/page content model](https://compass.fivecolleges.edu/object/smith:12650#page/1/mode/2up)
      Single photograph: [Large Image content model](https://compass.fivecolleges.edu/object/smith:667)
