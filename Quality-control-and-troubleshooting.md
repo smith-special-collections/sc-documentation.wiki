@@ -12,9 +12,11 @@ To ensure that all files for each object have been ingested completely, that all
       * Scroll down the page to view the metadata -- check for typos, formatting errors, or missing data.
       * Verify that the title displayed at the top of the screen and in the metadata matches the title of the digitized object.
       * Verify that the large image(s) displays. For multi-page items, click through each page to ensure all images display
+
 4. Record any issues found as instructed (usually in a project spreadsheet)
 
 QC note examples: 
+
       * No images are displaying
       * The last several pages of book are not displaying
       * The title and description in metadata do not match the image 
@@ -23,17 +25,18 @@ QC note examples:
 
 If an ingest is incomplete incorrect, first review the IMI spreadsheet: see [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing).  If the IMI data appears to be error-free, you may contact the Compass manager to help you do further troubleshooting.  You may need to rerun the ingest.
 
-If all the objects are ingested but no  images appear, check:
+If it looks like the objects are ingested but no images appear, check:
 
-      * Is derivative generation enabled for the content model (book/newspaper)?
-      * Is the desired content model enabled in the target collection?
-      * Are files saved to the correct location on the FTP server?
-      * Does the OBJ column in the IMI spreadsheet contain the correct filenames and the correct file location prefix (for FTP ingest)?
-      * If it was a ZIP ingest, does the zip archive contain a root folder? (it shouldn't)
+* Is derivative generation enabled for the content model (book/newspaper)?
+* Is the desired content model enabled in the target collection?
+* Are files saved to the correct location on the FTP server?
+* Does the OBJ column in the IMI spreadsheet contain the correct filenames and the correct file location prefix (for FTP ingest)?
+* If it was a ZIP ingest, does the zip archive contain a root folder? (it shouldn't)
  
-If some images or derivatives are missing:
+If some images or derivatives are missing, click on Manage - Datastreams and check if the OBJ is listed as a datastream? 
 
-      * Click on Manage - Datastreams and check if the OBJ is listed as a datastream? If yes, see [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
+* If yes, see [Managing objects- Regenerate derivatives](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects#regenerate-derivative-images)
+* If no, you will have to re-ingest that object
 
 To add, replace, or edit metadata, see [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
 
