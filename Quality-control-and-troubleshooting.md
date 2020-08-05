@@ -21,18 +21,19 @@ QC note examples:
 
 ## Troubleshooting
 
-If an ingest is incomplete incorrect, first review the IMI spreadsheet: see [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing)
+If an ingest is incomplete incorrect, first review the IMI spreadsheet: see [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing).  If the IMI data appears to be error-free, you may contact the Compass manager to help you do further troubleshooting.  You may need to rerun the ingest.
 
-If the IMI data appears to be error-free, you may contact the Compass manager to help you do further troubleshooting.  You may need to rerun the ingest.
+If all the objects are ingested but no  images appear, check:
 
-If all the objects are ingested but some, or no, images appear, check:
       * Is derivative generation enabled for the content model (book/newspaper)?
       * Is the desired content model enabled in the target collection?
       * Are files saved to the correct location on the FTP server?
-      * Does the OBJ column in the IMI spreadsheet contain the file location prefix?
-      * If ZIP ingest, does the zip archive contain a root folder? (it shouldn't)
+      * Does the OBJ column in the IMI spreadsheet contain the correct filenames and the correct file location prefix (for FTP ingest)?
+      * If it was a ZIP ingest, does the zip archive contain a root folder? (it shouldn't)
+ 
+If some images or derivatives are missing:
 
-For more information on fixing issues with objects in Compass, see [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
+      * Click on Manage - Datastreams and check if the OBJ is listed as a datastream? If yes, see [Managing objects](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
 
 To add, replace, or edit metadata, see [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
 
