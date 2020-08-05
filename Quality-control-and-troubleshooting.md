@@ -7,19 +7,20 @@ To ensure that all files for each object have been ingested completely, that all
 1. Open Compass (you do not need to login, unless you are reviewing restricted content)
 2. Enter the Identifier of the object in the Compass search box (example:  SMT-14820328_270) and click the search button
 3. Review the object and metadata:
-      * Verify that the thumbnail image displays in the Search results list 
-      * Click on the title of the object to view the full record
-      * Scroll down the page to view the metadata -- check for typos, formatting errors, or missing data.
-      * Verify that the title displayed at the top of the screen and in the metadata matches the title of the digitized object.
-      * Verify that the large image(s) displays. For multi-page items, click through each page to ensure all images display
+
+* Verify that the thumbnail image displays in the Search results list 
+* Click on the title of the object to view the full record
+* Scroll down the page to view the metadata -- check for typos, formatting errors, or missing data.
+* Verify that the title displayed at the top of the screen and in the metadata matches the title of the digitized object.
+* Verify that the large image(s) displays. For multi-page items, click through each page to ensure all images display
 
 4. Record any issues found as instructed (usually in a project spreadsheet)
 
 QC note examples: 
 
-      * No images are displaying
-      * The last several pages of book are not displaying
-      * The title and description in metadata do not match the image 
+* No images are displaying
+* The last several pages of book are not displaying
+* Title and description in metadata do not match the image 
 
 ## Troubleshooting
 
