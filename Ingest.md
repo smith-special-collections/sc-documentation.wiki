@@ -121,6 +121,8 @@ How to connect to the Hampshire VPN:
 | Sequence and ordering | Select "sequence". | Specifies which field is to be used as an index of sequence order for multi-child objects. | 
 | Remote DS sources | For zip file upload select "zip"; for FTP ingests, select "local"| Specifies the location from which the objects are being made accessible for ingest. |
 
+![obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/obj-properties-mapping.png)
+
 8.  Click "Ingest."
 
 9. (for zip file uploads only) On the next page, browse to your zip file on your computer, click "Upload," then, once uploaded, click "Ingest."
