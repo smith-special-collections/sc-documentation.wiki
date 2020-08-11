@@ -42,7 +42,10 @@ To generate derivatives for multiple single images in a collection:
 2. Click on Collection 
 3. Click on Regenerate child derivatives
 4. Select Content Model(s) to create (TN, JPG, JPG2) 
-5. Select Objects (if app)
+5. Select the objects that need derivatives generated
+6. Click "Regenerate selected derivatives for selected objects"
+  OR  Click "Regenerate selected derivatives for all collection objects" 
+Repeat for each page of objects needing derivatives
 
 # Add missing pages to a Book or Compound object
 
