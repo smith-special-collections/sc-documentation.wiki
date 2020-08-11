@@ -109,7 +109,6 @@ How to connect to the Hampshire VPN:
 | TN | Select "build using derivative from OBJ" | |
 | PREVIEW | Select "build using derivative from OBJ"| |
 
-
 7. Once you have designated how to build each datastream, select the "Object Properties Mapping" tab. For each field, select the following:
 
 **Object Properties Mapping**
@@ -121,7 +120,7 @@ How to connect to the Hampshire VPN:
 | Sequence and ordering | Select "sequence". | Specifies which field is to be used as an index of sequence order for multi-child objects. | 
 | Remote DS sources | For zip file upload select "zip"; for FTP ingests, select "local"| Specifies the location from which the objects are being made accessible for ingest. |
 
-![obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/obj-properties-mapping.png)
+![obj-properties-mapping](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/Obj-properties-mapping.png)
 
 8.  Click "Ingest."
 
