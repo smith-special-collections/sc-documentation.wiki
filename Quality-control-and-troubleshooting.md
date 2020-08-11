@@ -5,7 +5,10 @@ To ensure that all files for each object have been ingested completely, that all
 ## Quality Control steps
 
 1. Open Compass (you do not need to login, unless you are reviewing restricted content)
-2. Enter the Identifier of the object in the Compass search box (example:  SMT-14820328_270) and click the search button
+2. Search for the collection or object in the Compass search box, and click the search button. You can search by: 
+    * Identifier of the object (example:  SMT-14820328_270) 
+    * Compass PID (example: smith:1342095)
+
 3. Review the object and metadata:
 
    * Verify that the thumbnail image displays in the Search results list 
@@ -14,13 +17,15 @@ To ensure that all files for each object have been ingested completely, that all
    * Verify that the title displayed at the top of the screen and in the metadata matches the title of the digitized object.
    * Verify that the large image(s) displays. For multi-page items, click through each page to ensure all images display
 
-4. Record any issues found as instructed (usually in a project spreadsheet)
+4. Record any issues found as instructed (usually in a project spreadsheet).
+  QC note examples: 
 
-QC note examples: 
+   * No images are displaying
+   * The last several pages of book are not displaying
+   * Title and description in metadata do not match the image 
 
-* No images are displaying
-* The last several pages of book are not displaying
-* Title and description in metadata do not match the image 
+Note:  when reviewing content that is restricted to logged-in (Smith) users, check objects while logged in and while NOT logged in, to be sure every image is restricted to the general public.
+
 
 ## Troubleshooting
 
