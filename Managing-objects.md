@@ -36,7 +36,7 @@ To regenerate all pages/files in a compound obj or book:
 4. Select Content Model(s) to create (TN, JPG, JPG2) 
 5. Select Objects (if app)
 
-To generate derivatives for single images in a collection:
+To generate derivatives for multiple single images in a collection:
 
 1. At the Collection level, go to Manage
 2. Click on Collection 
