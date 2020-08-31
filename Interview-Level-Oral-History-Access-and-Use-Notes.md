@@ -1,11 +1,7 @@
 # Contents
-* [Overview](#overview)
 * [Conditions Governing Access Notes](#conditions-governing-access-notes)
 * [Conditions Governing Web Access Notes](#conditions-governing-web-access-notes)
 * [Conditions Governing Use Notes](#conditions-governing-use-notes)
-
-# Overview
-[PLACEHOLDER]
 
 # Conditions Governing Access Notes
 ## Contents
