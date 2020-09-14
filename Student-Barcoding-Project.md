@@ -13,9 +13,9 @@ Assign barcodes, container profiles, and locations to boxes in processed SSC col
 
 ## Steps
 ### Part 1: Finding the boxes in ArchivesSpace and the location spreadsheet
-1. Pick a collection from the [list](https://docs.google.com/spreadsheets/d/1ncrHkuGyo8b1eEhlUrjGofUzDWA2P7hK2aTg45MsQSs/edit#gid=0)
+1. Pick a collection from the list
 2. Enter "in-progress" in the Status column
-3. Open the [SSC Locations for paging spreadsheet](https://docs.google.com/spreadsheets/d/1gcu0SKnIUwdZBGkozRtiI3e6UiFbDm-POQNlrkrRF4A/edit#gid=1720514506)
+3. Open the SSC Locations for paging spreadsheet
 4. In ArchivesSpace, click the gear icon on the upper right of the screen and select "Manage Top Containers"
 5. Begin typing in the collection name in the "Resource" field, then select the collection
 6. Click "Search"
@@ -42,7 +42,7 @@ Assign barcodes, container profiles, and locations to boxes in processed SSC col
 8. Begin typing in the box type and select the appropriate container profile (see below for identifying box types)
 9. Click "Update"
 10. Repeat for each box type
-11. On the collection [list](https://docs.google.com/spreadsheets/d/1ncrHkuGyo8b1eEhlUrjGofUzDWA2P7hK2aTg45MsQSs/edit#gid=0), enter "done" in the Status column
+11. On the collection list, enter "done" in the Status column
 
 ## Identifying Box Types
 ### Category 1: Standard Boxes
