@@ -13,6 +13,16 @@ Examples:
   * Date Begin: 1945
   * Date End: 1982
 
+## Recording Approximate Dates
+In addition to a Date Begin and a Date End, approximate dates require a Date Expression that includes the word "approximate," as well as a **Certainty** value of "Approximate.
+
+Example:
+* Approximately 1970-1999
+  * Date Expression: Approximately 1970-1999
+  * Date Begin: 1970
+  * Date End: 1999
+  * Certainty: Approximate
+
 ## Undated Material
 When describing undated materials, always endeavor to assign an approximate date using contextual clues and educated guessing. An approximate date that turns out to be wrong is more useful than no date, both to us and to researchers.
 
