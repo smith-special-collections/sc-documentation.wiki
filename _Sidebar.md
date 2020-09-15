@@ -3,7 +3,6 @@
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
   * [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
-  * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subjects)
   * Finding aid notes
     * [Abstract](https://github.com/smith-special-collections/sc-documentation/wiki/Abstract)
     * [Appraisal](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal)
@@ -33,6 +32,7 @@
     * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
       * [Interview level access and use notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
+  * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subjects)
   * ArchivesSpace Tips and Tricks
     * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
     * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
