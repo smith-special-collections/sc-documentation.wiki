@@ -14,6 +14,8 @@
 
 * [Share objects with multiple collections](#share-objects-with-multiple-collections)
 
+* [Managing Object Restrictions](#managing-object-restrictions)
+
 ***
 
 # Regenerate derivative images
@@ -192,3 +194,7 @@ Sharing objects with multiple collections ensures the objects are related to, fi
 ![share-members-buttons](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/share-members-buttons.png)
 
 9. Once processed, ensure that the sharing was effective.
+
+# Managing Object Restrictions 
+
+   [instructions-draft](https://docs.google.com/document/d/1DMPUH94b4Q_XBisPzgpGaw8daE3WhrV23sRVOZY5cX0/edit?usp=sharing)
