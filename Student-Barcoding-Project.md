@@ -1,5 +1,3 @@
-# Student Barcoding Project
-
 ## Goal
 Assign barcodes, container profiles, and locations to boxes.
 
