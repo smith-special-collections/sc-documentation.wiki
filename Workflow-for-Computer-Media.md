@@ -27,5 +27,7 @@ For digital content received from donors via electronic transfer, [see separate 
 * Refile the media with paper report 
 * Re-shelve the box(es).
 
+See also [Digital accessioning workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-accessioning-workflow)
+
 
 
