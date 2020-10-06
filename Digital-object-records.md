@@ -31,6 +31,8 @@ Only minimal metadata is added to the Digital Object Record.  Descriptive and ad
 
 ## File versions sub-record
 
+### Access and preservation file versions
+
 Add a file version for each separate storage location and online versions. 
 
 | Field | Description | Example | PUI* |
@@ -41,11 +43,13 @@ Add a file version for each separate storage location and online versions.
 | XLink Actuate Attribute | Select "onRequest" from dropdown list (for online public access file only) |  | Y/N |
 | XLink Show Attribute | Select "new" from dropdown list (for online public access file only) |  | Y/N |
 
-If the digital object is publicly accessible online, add a thumbnail file version if a thumbnail is available.
+### Thumbnail file versions
+
+If the digital object is publicly accessible online, add a thumbnail file version if a thumbnail is available. You can add thumbnails in batch using the [add_thumbs_file_versions.py](https://github.com/smith-special-collections/sc-workflow-scripts/blob/master/add_thumbs_file_versions.py) script or add them manually as described below.
 
 | Field | Description |
 | ------------- | ------------- |
-| File URI | Enter the url of the thumbnail that is accessible on the web. Example: https://compass.fivecolleges.edu/islandora/object/smith:387586/datastream/TN/view.|
+| File URI | Enter the url of the thumbnail that is accessible on the web. Example: https://compass.fivecolleges.edu/islandora/object/smith:387586/datastream/TN/view|
 | Publish? | Check so that it will show up to the public in ArchivesSpace |
 | Caption | Leave blank |
 | Use Statement | Select "Image-Thumbnail" |
