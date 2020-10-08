@@ -191,7 +191,12 @@ This method is not recommended for archival collections, as metadata for archiva
 
 ![one-off-metadata-form](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-metadata-form.png)
 
-10. Choose the file, associated with the metadata, that you wish to upload. Once chosen, select Upload. When the file has been uploaded, select Ingest.
+10. Choose the file, associated with the metadata, that you wish to upload. Once chosen, select Upload. 
+
+11. Select default Image settings (24-bit and 300 DPI).  For PDFs with OCR, select "Extract text from PDF"
+ (it is not recommended to run OCR during ingest as it will slow down processing considerably;  It's best to OCR PDFs before ingesting)
+
+12. Click Ingest.
 
 ![one-off-object-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-object-upload.png)
 
