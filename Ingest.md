@@ -202,13 +202,14 @@ This method is not recommended for archival collections, as metadata for archiva
 ![compass-pdf-ingest-settings](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-pdf-ingest-settings.png)
 
 ![compass-pdf-ingest-settings2](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-pdf-ingest-settings2.png)
-  There are no settings to select for image (TIFF) files ingests.
 
-12. Click Ingest.
+  There are no settings to select for image (TIFF) files ingests.
 
 ![one-off-object-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-object-upload.png)
 
-11. When ingest is complete, you will be taken to the object's record.
+12. Click Ingest.
+
+13. When ingest is complete, you will be taken to the object's record.
 
 ![one-off-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-ingest-complete.png)
 
