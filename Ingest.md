@@ -197,6 +197,7 @@ This method is not recommended for archival collections, as metadata for archiva
   * Select default Image settings (24-bit and 300 DPI).  
   * For PDFs with OCR, select "Extract text from PDF"
    (it is not recommended to "Perform OCR during ingest" as it will slow down processing considerably; it is better to run OCR on the PDFs prior to ingesting)
+  * Select language (default: English)
 
 ![compass-pdf-ingest-settings](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-pdf-ingest-settings.png)
 
