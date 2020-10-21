@@ -4,11 +4,12 @@
 * Accession recorded
 * For physical media, items are flagged
 * Digital content copied to workstation
-* Submission Information Package (SIP) is  backed up to temporary storage server; copies saved for further processing, if necessary
+* Submission Information Package (SIP) is backed up to temporary storage server for further processing, if necessary, or if pending documentation
+* Further processing/appraisal is done, if required
 * Digital content assessed; recommendations are shared with collection steward
 * Archival Information Package (AIP) is transferred to preservation storage
 * Metadata and documentation is completed
-* Further processing/appraisal is done, if required
+
 
 ***
 ### 1. Acquisition: Digital content is received 
@@ -52,15 +53,17 @@
   * **Objects/Data**: original files; disk image(s) (if applicable); normalized objects
   * **Metadata**: file manifest
   * **Documentation**: (may include) log file, photos of media, checksum file, emails, release forms,  other docs received from donor
-* Using a secure transfer process (sucha as Bag-It, Teracopy, or Data Accessioner), files are transferred to  preservation storage
+* Using a secure transfer process (such as Bag-It, Teracopy, or Data Accessioner), files are transferred to  preservation storage
 * File list and checksums are generated upon transfer
-* If further appraisal, weeding, or processing is required, copies are saved on local workstation (see below).
+* If further appraisal, weeding, or processing is required, copies can be saved on workstation (see below).
 * Preservation actions are documented in log, if applicable
 
 ### 6. Archival Information Package (AIP) is prepared and moved to preservation storage
 * The final Aip is packaged with processed content, metadata and documentation
 * AIP is transferred to preservation storage server using a secure file transfer tool such as Data Accessioner, Bag-It, or Teracopy  
 * Checksums are validated upon transfer
+
+OR SIP may be backed up to temporary storage until for further appraisal/processing is completed, or if there is pending donor documentation
 
 ### 7. Metadata and documentation is completed
 
