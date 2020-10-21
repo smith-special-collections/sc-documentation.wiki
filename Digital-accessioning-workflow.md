@@ -43,6 +43,7 @@
 
 ### 4. Digital content is assessed
 * Accessioning Archivist performs an initial assessment of content, visually inspecting contents and file list(s) without opening files.
+* If necessary, run software to identify file formats
 * Compares contents to documentation and descriptions provided by donor; notes any discrepancies and if necessary, notifies collection steward to contact the donor.
  * Makes recommendations to collection steward regarding disposition of unwanted material (commercial files, software and system files, deleted files, duplicate content, etc.), as well as potentially sensitive materials; and notes if any physical media could not be copied due to technical challenges.
 
