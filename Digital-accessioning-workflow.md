@@ -6,9 +6,9 @@
 * Digital content copied to workstation
 * Submission Information Package (SIP) is  backed up to temporary storage server; copies saved for further processing, if necessary
 * Digital content assessed; recommendations are shared with collection steward
-* Further processing done, if required
 * Archival Information Package (AIP) is transferred to preservation storage
 * Metadata and documentation is completed
+* Further processing done, if required
 
 ***
 ### 1. Acquisition: Digital content is received 
