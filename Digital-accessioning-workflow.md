@@ -8,7 +8,7 @@
 * Digital content assessed; recommendations are shared with collection steward
 * Archival Information Package (AIP) is transferred to preservation storage
 * Metadata and documentation is completed
-* Further processing done, if required
+* Further processing/appraisal is done, if required
 
 ***
 ### 1. Acquisition: Digital content is received 
