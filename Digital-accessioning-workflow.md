@@ -19,19 +19,19 @@
   * Collecting steward creates skeletal accession record and creates card in Accessioning workflow Trello board
   * Accessioning Archivist:
      * Enters accession in Digital Accessions Trello board  
-     * Assigns unique identifier (filename for AIP): See Guidelines for Digital Object Identifiers
+     * Assigns unique identifier (filename for AIP): See [Guidelines for Digital Object Identifiers](https://docs.google.com/document/d/13kN7vNVLbhnb2rER28bUpRv1Ko_UVYJ-UIeAlaBfR7A/edit?usp=sharing)
+      **[note: new guidelines require the archival object identifier, which will therefore need to be created in the Resource record before digital accession is completed]**
      * Starts digital accession log (if appropriate)
 
 ### 3. Digital content is copied or transferred to workstation
-   Note: transfer workflow depends on type of material and transfer method:
+  Follow transfer workflow for type of material and transfer method:
 
   * **Electronic transfers** (received via FTP or file-sharing service)
      * Email with attachment or link is forwarded to Accessioning Archivist
      * Content is downloaded to workstation
      * Content is scanned for viruses (auto upon download; or manually after download)
         * If infected, quarantine content for 30 days and scan again
-
-  Note: e-transfers are always considered high-priority, since they may only be available for download for a limited time.
+    Note: e-transfers are considered high-priority since they may be online for a limited time.
 
   * **Physical media**:
     * Accessioning Archivist:
