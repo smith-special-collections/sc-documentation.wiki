@@ -28,6 +28,7 @@ Only minimal metadata is added to the Digital Object Record.  Descriptive and ad
 | ------------- | ------------- | ------------- | ------------- |
 | Title | The title of the digital object record should carry over the title of the archival object record to which it is attached. | Kate Pearson interview with Jodi Schmidt (title for archival object and digital object records) | Y |
 | Identifier | Enter an identifier that uniquely identifies the digital object as a whole. | smith_ca_80-07_b3036_f019_002 | Y |
+| Publish? | Check if the digital object should be included in EAD exports or the PUI |Do not publish digital object records if they only have unpublished file versions. | Y/N |
 
 ## File versions sub-record
 
