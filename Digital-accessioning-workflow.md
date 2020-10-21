@@ -52,32 +52,17 @@
   * **Objects/Data**: original files; disk image(s) (if applicable); normalized objects
   * **Metadata**: file manifest
   * **Documentation**: (may include) log file, photos of media, checksum file, emails, release forms,  other docs received from donor
-* Using a secure transfer process (sucha as Bag-It, Teracopy, or Data Accessioner), files are transferred to temporary networked storage
+* Using a secure transfer process (sucha as Bag-It, Teracopy, or Data Accessioner), files are transferred to  preservation storage
 * File list and checksums are generated upon transfer
-* If further appraisal, weeding, or processing is required, copies are saved on local workstation (if no further processing is required, proceed to step 7).
+* If further appraisal, weeding, or processing is required, copies are saved on local workstation (see below).
 * Preservation actions are documented in log, if applicable
 
-### 6. Further processing is conducted, if required
-
-  _IMPORTANT: all processing should be performed on copies on your workstation, do not attempt to open the original files in the SIP._
-* Processing may include:
-  * identifying and removing duplicate files
-  * weeding unwanted content (commercial files, software, system files, deleted content)
-  * normalization of file formats for preservation and access
-  * creation of access copies
-  * additional forensic activities (e.g., identification of potentially sensitive content or PII)
-* After processing, a final file manifest is created and save in the Metadata folder. The original filelist is saved in the Documentation folder and renamed "filelist-original"
-* If access copied were recieved with the accession they are moved to a separate directory and a a separate file list is created (for online access, these can be moved to the staging server)
-* Once processing is completed, the original SIP should be replaced
-* Preservation actions are documented in a log file 
-* For more information see [Digital processing guidelines](https://docs.google.com/document/d/1nSV-Pj7PFTfl_NUxsdXWfL00M9Ul5r55B9oLLD96KVY/edit?usp=sharing) (draft)
-
-### 7. Archival Information Package (AIP) is prepared and moved to preservation storage
+### 6. Archival Information Package (AIP) is prepared and moved to preservation storage
 * The final Aip is packaged with processed content, metadata and documentation
-* AIP is transferred to preservation storage server using a secure file transfer tool such as Bag-It, Teracopy, or Data Accessioner 
+* AIP is transferred to preservation storage server using a secure file transfer tool such as Data Accessioner, Bag-It, or Teracopy  
 * Checksums are validated upon transfer
 
-### 8. Metadata and documentation is completed
+### 7. Metadata and documentation is completed
 
 * All documentation associated with the accession is preserved in some form, and intellectually linked to the digital object, including donor agreements, release forms and  donor correspondence.
   * In the log, record unique identifiers (filename for AIP);  preservation steps taken; additional descriptive or technical metadata acquired; results (pass or fail).
@@ -89,6 +74,25 @@
 * The accession record is completed according to the [Accession record requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
 * The resource record is updated according to the [Born-digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
 * Copies of the file list and log (if appropriate) are uploaded to Google Drive and link from the resource record.  
+
+
+
+### 8. Further processing is conducted, if required
+
+  _IMPORTANT: all processing should be performed on copies on your workstation, do not attempt to open the original files in the SIP._
+* Processing may include:
+  * identifying and removing duplicate files
+  * weeding unwanted content (commercial files, software, system files, deleted content)
+  * normalization of file formats for preservation and access
+  * creation of access copies
+  * additional forensic activities (e.g., identification of potentially sensitive content or PII)
+* After processing, a final file manifest is created and save in the Metadata folder. The original filelist is saved in the Documentation folder and renamed "filelist-original"
+* If access copied were received with the accession they are moved to a separate directory and a a separate file list is created (for online access, these can be moved to the staging server)
+* Once processing is completed, the original AIP can be replaced
+* Preservation actions are documented in a log file 
+* Resource record is updated
+
+For more information see [Digital processing guidelines](https://docs.google.com/document/d/1nSV-Pj7PFTfl_NUxsdXWfL00M9Ul5r55B9oLLD96KVY/edit?usp=sharing) (draft)
 
 
 
