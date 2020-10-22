@@ -1,8 +1,6 @@
 ## Overview
 The following workflow applies to physical computer media (hard drives, flash drives, floppy disks, CDs, DVDs, etc.) found during accessioning or processing collections. This workflow does not address audiovisual content for which there is a separate workflow.  For optical media (CDs and DVDs) with unknown contents, you may send it to the Digital Preservation Archivist (DPA) who to identify. 
 
-For digital content received from donors via electronic transfer, [see separate guidelines](link) {draft in progress}
-
 ## Workflow
 **When computer media, is found in a collection, the accessioning or processing Archivist will:**
 * Accession/process the physical materials according to the general [Accessioning Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
