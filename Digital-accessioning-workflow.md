@@ -41,17 +41,15 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
      * Content is scanned for viruses automatically upon download
          * If file is too large, scan manually after download
      * Create digital file list (or this can be done later upon transfer to storage)
-     * Start log file, if appropriate
+     * Start log file, if appropriate, and attach to Trello card in Digital Accessions board
 
      Note: e-transfers should be considered high-priority since they may be available online for a limited time.
  
   * **Physical media**:
      * See [Protocols for computer media](https://docs.google.com/document/d/1tsLq5agUdAuhO1qCdSo_Lu4czeE6Z3DjRU7EGIxXkFM/edit?usp=sharing) (Draft)
-     * Start digital accession log, if appropriate
+     * Start digital accession log, if appropriate, and attach to Trello card in Digital Accessions board
      * Copy media according to [Instructions](https://docs.google.com/document/d/1o7E6DcVWH2YU2fvpQOEgODKseCSnBmSBvuj6TWAUcRI/edit?usp=sharing).
-     * A file list is created during transfer process 
-         * If necessary, convert xml files to csv/xls
-         * Save a copy in the metadata subfolder of the AIP
+     * A file list is created during transfer process
 
 ### 5. Assess digital content
 * Perform general assessment of content, visually inspecting contents and file list(s) without opening files.
@@ -65,26 +63,28 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
  
 ### 6. Prepare Archival Information Package (AIP)
 * Organize files, documentation, and metadata in 3 subfolders:
-   * **Objects/Data**: original files; disk image(s) (if applicable); normalized objects
-   * **Metadata**: file manifest
-   * **Documentation**: (may include) log file, photos of media, checksum file, emails, release forms,  other docs received from donor
+    * Objects/Data: original files; disk image(s) (if applicable); normalized objects
+    * Metadata: file manifest
+    * Documentation (may include): log file (downloaded from Google Drive), photos of media, checksum file, emails, release forms, other docs received from donor
+    
 * Assign unique identifier (filename for AIP): See [Guidelines for Digital Object Identifiers](https://docs.google.com/document/d/13kN7vNVLbhnb2rER28bUpRv1Ko_UVYJ-UIeAlaBfR7A/edit?usp=sharing)
-      **[note: new guidelines require the archival object identifier, which will therefore need to be created in the Resource record before digital accession is completed]**
 
 ### 7. Transfer AIP to storage server: LibPres or LibTemp
-* save to temporary storage if further appraisal is needed, or if there is pending donor documentation.
-* Using a file transfer tool such as Data Accessioner, files are transferred to preservation storage
+  Save to temporary storage (LibTemp) if further appraisal is needed, or if there is pending donor documentation, otherwise save to LibPres.
+
+* Using a file transfer tool such as Data Accessioner, transfer files to preservation storage
 * Checksums are created and verified upon transfer
-* File list is generated
-* Save copies on workstation if access files are needed 
+* A new file list is generated (AIP-level)
+     * Covert xml file to csv/xls to attach to Resource record
+     * Save a copy in the metadata subfolder of the AIP and a copy on workstation
+* Save copies of files on workstation if access files are needed.  Otherwise they can be moved to trash.
 
 ### 8. Create access files, if needed and transfer to LibAccess
 
-### 9. Complete metadata
-
-* The accession record is completed according to the [Accession record requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
-* The resource record is updated according to the [Born-digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
-* Copies of the file list and log (if appropriate) are uploaded to Google Drive and link from the resource record.  
+### 9. Complete metadata and documentation
+* Complete accession according to the [Accession record requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
+* Update resource record according to the [Born-digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+* Upload copies of the file list and log (if appropriate) are uploaded to Google Drive and link from the resource record.  
 * Update Trello boards
 
 ### Further appraisal and processing may happen immediately, or at a later date.  
