@@ -47,10 +47,11 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
  
   * **Physical media**:
       * Digital accession log started (if appropriate)
-      * Computer media is copied according to [Protocols for computer media](https://docs.google.com/document/d/1tsLq5agUdAuhO1qCdSo_Lu4czeE6Z3DjRU7EGIxXkFM/edit?usp=sharing) (Draft) and [Instructions for Copying computer media](https://docs.google.com/document/d/1o7E6DcVWH2YU2fvpQOEgODKseCSnBmSBvuj6TWAUcRI/edit?usp=sharing).
-            * A human-readable file list is created
-    * If necessary, convert xml files to csv/xls
-    * Save a copy in the metadata subfolder of the AIP
+      * Computer media is copied according to [Protocols for computer media](https://docs.google.com/document/d/1tsLq5agUdAuhO1qCdSo_Lu4czeE6Z3DjRU7EGIxXkFM/edit?usp=sharing) (Draft) and 
+        [Instructions for Copying computer media](https://docs.google.com/document/d/1o7E6DcVWH2YU2fvpQOEgODKseCSnBmSBvuj6TWAUcRI/edit?usp=sharing).
+    * A file list is created during transfer process 
+        * If necessary, convert xml files to csv/xls
+        * Save a copy in the metadata subfolder of the AIP
 
 ### 5. Assess digital content
 * Initial assessment of content, visually inspecting contents and file list(s) without opening files.
