@@ -37,14 +37,13 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
  Follow transfer workflow for type of material and transfer method:
 
   * **Electronic transfers**: 
-     * Downloaded to workstation
-     * Content is scanned for viruses (automatically upon download; or manually after download)
-        * If infected, quarantine content for 30 days and scan again
-     * File list created (after transfer)
-Log file started, if necessary (e.g., oral histories, hard drive with large amount of material)
+     * Download files to workstation 
+     * Content is scanned for viruses automatically upon download
+         * If file is too large, scan manually after download
+     * Create digital file list (or this can be done later upon transfer to storage)
+     * Start log file, if appropriate
 
-     *
-    Note: e-transfers are considered high-priority since they may be online for a limited time.
+     Note: e-transfers should be considered high-priority since they may be available online for a limited time.
  
   * **Physical media**:
       * Digital accession log started (if appropriate)
