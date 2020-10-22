@@ -1,30 +1,29 @@
 ### Workflow Overview
 
-* Content received from donor via electronic transfer or on physical media			
-* Accession recorded
-* For physical media, items are flagged
-* Digital content copied to workstation
-* Submission Information Package (SIP) is backed up to temporary storage server for further processing, if necessary, or if pending documentation
-* Further processing/appraisal is done, if required
-* Digital content assessed; recommendations are shared with collection steward
-* Archival Information Package (AIP) is transferred to preservation storage
-* Metadata and documentation is completed
+* Content is received from donor via electronic transfer or on physical media			
+* Accession is recorded
+* Physical materials (if any) are accessioned, computer media is flagged and described
+* Digital content is copied or downloaded to workstation
+* Content is assessed; recommendations are shared with collection steward
+* Files are packaged with metadata and documentation to create Archival Information Package (AIP)
+* AIP is transferred to storage server
+* Access files are created if needed, and transferred to LibAccess
+* Metadata and documentation are completed
 
+See also general [Workflow for Accessioning Manuscripts & Archive](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
 
 ***
 ### 1. Acquisition: Digital content is received 
-  * See general [Workflow for Accessioning Manuscripts & Archive](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
 
-### 2. Digital Accession is recorded
-
+### 2. Accession is recorded
   * Collecting steward creates skeletal accession record and creates card in Accessioning workflow Trello board
   * Accessioning Archivist:
      * Enters accession in Digital Accessions Trello board  
-     * Assigns unique identifier (filename for AIP): See [Guidelines for Digital Object Identifiers](https://docs.google.com/document/d/13kN7vNVLbhnb2rER28bUpRv1Ko_UVYJ-UIeAlaBfR7A/edit?usp=sharing)
-      **[note: new guidelines require the archival object identifier, which will therefore need to be created in the Resource record before digital accession is completed]**
-     * Starts digital accession log (if appropriate)
 
-### 3. Digital content is copied or transferred to workstation
+### 3. Physical materials (if any) are accessioned,  computer media is flagged and described
+
+
+Digital content is copied or transferred to workstation
   Follow transfer workflow for type of material and transfer method:
 
   * **Electronic transfers** (received via FTP or file-sharing service)
@@ -39,31 +38,32 @@
       * Flags and describes physical computer media (at aggregate level.  See [Describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media))
       * Adds label: “Digital content” to Trello card and description of computer media, including format(s), number of items, and box location
           * see also [Computer media workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
-
+      * Digital accession log started(if appropriate)
       * Computer media is copied according to [Protocols for computer media](https://docs.google.com/document/d/1tsLq5agUdAuhO1qCdSo_Lu4czeE6Z3DjRU7EGIxXkFM/edit?usp=sharing) (Draft) and [Instructions for Copying computer media](https://docs.google.com/document/d/1o7E6DcVWH2YU2fvpQOEgODKseCSnBmSBvuj6TWAUcRI/edit?usp=sharing).
 
 ### 4. Digital content is assessed
-* Accessioning Archivist performs an initial assessment of content, visually inspecting contents and file list(s) without opening files.
+* Initial assessment of content, visually inspecting contents and file list(s) without opening files.
 * If necessary, run software to identify file formats
-* Compares contents to documentation and descriptions provided by donor; notes any discrepancies and if necessary, notifies collection steward to contact the donor.
- * Makes recommendations to collection steward regarding disposition of unwanted material (commercial files, software and system files, deleted files, duplicate content, etc.), as well as potentially sensitive materials; and notes if any physical media could not be copied due to technical challenges.
+* Compare contents to documentation and descriptions provided by donor; notes any discrepancies and if necessary, notifies collection steward to contact the donor.
+ * Make recommendations to collection steward regarding disposition of unwanted material (commercial files, software and system files, deleted files, duplicate content, etc.), as well as potentially sensitive materials; and notes if any physical media could not be copied due to technical challenges.
+* Document preservation actions and processing recommendation in log, if applicable
 
-### 5. Submission Information Package (SIP) is prepared and backed up
+### 5. Archival Information Package (AIP) is prepared
+
 * Files, documentation, and metadata are organized in 3 subfolders:
   * **Objects/Data**: original files; disk image(s) (if applicable); normalized objects
   * **Metadata**: file manifest
   * **Documentation**: (may include) log file, photos of media, checksum file, emails, release forms,  other docs received from donor
-* Using a secure transfer process (such as Bag-It, Teracopy, or Data Accessioner), files are transferred to  preservation storage
-* File list and checksums are generated upon transfer
-* If further appraisal, weeding, or processing is required, copies can be saved on workstation (see below).
-* Preservation actions are documented in log, if applicable
+* Assign unique identifier (filename for AIP): See [Guidelines for Digital Object Identifiers](https://docs.google.com/document/d/13kN7vNVLbhnb2rER28bUpRv1Ko_UVYJ-UIeAlaBfR7A/edit?usp=sharing)
+      **[note: new guidelines require the archival object identifier, which will therefore need to be created in the Resource record before digital accession is completed]**
 
-### 6. Archival Information Package (AIP) is prepared and moved to preservation storage
-* The final Aip is packaged with processed content, metadata and documentation
-* AIP is transferred to preservation storage server using a secure file transfer tool such as Data Accessioner, Bag-It, or Teracopy  
-* Checksums are validated upon transfer
+### 6. AIP is transferred to preservation storage server (LibPres) or to temporary storage until for further appraisal/processing is completed, or if there is pending donor documentation.
 
-OR SIP may be backed up to temporary storage until for further appraisal/processing is completed, or if there is pending donor documentation
+* Using a file transfer tool such as Data Accessioner, files are transferred to preservation storage
+* Checksums are created and verified upon transfer
+* File list is generated
+* If further appraisal, weeding, or processing is required (see below), or access copies needed, save copies on workstation 
+
 
 ### 7. Metadata and documentation is completed
 
@@ -77,8 +77,6 @@ OR SIP may be backed up to temporary storage until for further appraisal/process
 * The accession record is completed according to the [Accession record requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
 * The resource record is updated according to the [Born-digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
 * Copies of the file list and log (if appropriate) are uploaded to Google Drive and link from the resource record.  
-
-
 
 ### 8. Further processing is conducted, if required
 
