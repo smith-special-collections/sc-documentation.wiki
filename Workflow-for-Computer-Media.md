@@ -1,5 +1,5 @@
 ## Overview
-The following workflow applies to physical computer media (hard drives, flash drives, floppy disks, CDs, DVDs, etc.) found during accessioning or processing collections. This workflow does not address audiovisual content for which there is a separate workflow.  For optical media (CDs and DVDs) with unknown contents, you may send it to the Digital Preservation Archivist (DPA) who to identify. 
+The following workflow applies to physical computer media (hard drives, flash drives, floppy disks, CDs, DVDs, etc.) found during accessioning or processing collections. This workflow does not address audiovisual content for which there is a separate workflow.  If you are unsure if the contents is data or AV, send it to the Digital Preservation Archivist (DPA) to identify. 
 
 ## Workflow
 **When computer media, is found in a collection, the accessioning or processing Archivist will:**
