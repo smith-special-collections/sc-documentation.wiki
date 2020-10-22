@@ -15,22 +15,35 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
 ***
 ### 1. Acquisition: Digital content is received 
 
-### 2. Accession is recorded
-  * Collecting steward creates skeletal accession record and creates card in Accessioning workflow Trello board
-  * Accessioning Archivist:
-     * Enters accession in Digital Accessions Trello board  
+* Collection steward coordinates transfer of digital content to Special Collections via
+    * electronic transfer (file sharing service, email attachment, FTP)
+        * steward forwards email with attachment or link to Accessioning Archivist
+    * computer media with papers/records (drives, CD/DVDs, disks)
+    * individual hard drive
+  Digital Preservation Archivist may consulted or be asked to assist donor with transfer. 
 
-### 3. Accession physical papers/records (if any)
+  See [Workflow for Accessioning Manuscripts & Archive] (https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives) for details.
+
+### 2. Accession is recorded
+  * Collecting steward creates skeletal accession record and creates card in [Accessioning workflow Trello board](https://trello.com/b/v675VZgA)
+  * Accessioning Archivist creates card in [Digital Accessions Trello board](https://trello.com/b/D08zjalH)  
+
+### 3. Physical materials (if any) are accessioned
 * Flag computer media: see [Computer media workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
 * List media in Resource record--see [Describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media))
 
-### 4. Copy or download digital content to workstation
+### 4. Digital content is copied or downloaded to workstation
+
  Follow transfer workflow for type of material and transfer method:
-  * **Electronic transfers** (received via FTP or file-sharing service)
-     * Email with attachment or link is forwarded to Accessioning Archivist
-     * Content is downloaded to workstation
-     * Content is scanned for viruses (auto upon download; or manually after download)
+
+  * **Electronic transfers**: 
+     * Downloaded to workstation
+     * Content is scanned for viruses (automatically upon download; or manually after download)
         * If infected, quarantine content for 30 days and scan again
+     * File list created (after transfer)
+Log file started, if necessary (e.g., oral histories, hard drive with large amount of material)
+
+     *
     Note: e-transfers are considered high-priority since they may be online for a limited time.
  
   * **Physical media**:
