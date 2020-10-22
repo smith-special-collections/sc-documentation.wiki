@@ -20,7 +20,9 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
   * Accessioning Archivist:
      * Enters accession in Digital Accessions Trello board  
 
-### 3. Accession physical papers/records (if any), flag and list computer media in Resource record
+### 3. Accession physical papers/records (if any)
+* Flag computer media: see [Computer media workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
+* List media in Resource record--see [Describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media))
 
 ### 4. Copy or download digital content to workstation
  Follow transfer workflow for type of material and transfer method:
@@ -30,14 +32,13 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
      * Content is scanned for viruses (auto upon download; or manually after download)
         * If infected, quarantine content for 30 days and scan again
     Note: e-transfers are considered high-priority since they may be online for a limited time.
-
+ 
   * **Physical media**:
-    * Accessioning Archivist:
-      * Flag and describe physical computer media.  See [Describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media))
-      * Adds label: “Digital content” to Trello card and description of computer media, including format(s), number of items, and box location
-          * see also [Computer media workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
-      * Digital accession log started(if appropriate)
+      * Digital accession log started (if appropriate)
       * Computer media is copied according to [Protocols for computer media](https://docs.google.com/document/d/1tsLq5agUdAuhO1qCdSo_Lu4czeE6Z3DjRU7EGIxXkFM/edit?usp=sharing) (Draft) and [Instructions for Copying computer media](https://docs.google.com/document/d/1o7E6DcVWH2YU2fvpQOEgODKseCSnBmSBvuj6TWAUcRI/edit?usp=sharing).
+            * A human-readable file list is created
+    * If necessary, convert xml files to csv/xls
+    * Save a copy in the metadata subfolder of the AIP
 
 ### 5. Assess digital content
 * Initial assessment of content, visually inspecting contents and file list(s) without opening files.
