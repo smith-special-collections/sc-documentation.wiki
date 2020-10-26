@@ -14,7 +14,7 @@
 
 * [Share objects with multiple collections](#share-objects-with-multiple-collections)
 
-* [Managing Object Restrictions](#managing-object-restrictions)
+* [Managing object permissions](#managing-object-permissions)
 
 ***
 
@@ -195,6 +195,6 @@ Sharing objects with multiple collections ensures the objects are related to, fi
 
 9. Once processed, ensure that the sharing was effective.
 
-# Managing Object Restrictions 
+# Managing object permissions 
 
-   [instructions-draft](https://docs.google.com/document/d/1DMPUH94b4Q_XBisPzgpGaw8daE3WhrV23sRVOZY5cX0/edit?usp=sharing)
+  ## See [instructions-draft](https://docs.google.com/document/d/1DMPUH94b4Q_XBisPzgpGaw8daE3WhrV23sRVOZY5cX0/edit?usp=sharing)
