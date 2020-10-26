@@ -31,13 +31,19 @@ There is also an [IMI template designed specifically for Smith College](https://
 
 To use the IMI metadata spreadsheet:
 
-1. Make a copy of the IMI CSV fields. These fields must be entered as presented in the spreadsheet, e.g. Physical_Location. However, they can be put in any sequence and not all fields need be used.
+1. Make a copy of the IMI spreadsheet. 
 
-2. Determine which fields will be used for the project. (Note: The IMI spreadsheet will eventually not be the tool used for ingest of special collections archival or bibliographic metadata.)
+2. Determine which fields will be used for the project. 
+    * The field names must be entered exactly as they are in the template, however, they can be in any sequence and not all fields need be used.
 
-3. Copy metadata from ArchivesSpace into the IMI spreadsheet. Double-check entries to ensure it is formatted correctly. Many times ingest errors are because of metadata that is not well-formed.
+3. If only objects are being added and metadata will be added separately, then you only need to add the file information, parent and content model, identifier and title:
+    | PARENT | CMODEL	| SEQUENCE | OBJ_FILE | IDENTIFIER | TITLE |
+    | ------------- | ------------- | ------------- | ------------- | ------------- |
+	
 
-4. [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
+4. (optional) Add the metadata (exported from from ArchivesSpaceor catalog) into the IMI spreadsheet. Double-check entries to ensure it is formatted correctly. Many times ingest errors are because of metadata that is not well-formed.
+
+5. [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
 
 See also this workflow for [preparing IMI sheets for large projects](https://docs.google.com/document/d/19W7GyEvdLr16L5-Enoq0K9QH4Ny6YxKKD8l5wF70zTU/edit?usp=sharing) using metadata from the libraries catalog (ALEPH)
 
