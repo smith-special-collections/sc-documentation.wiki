@@ -1,4 +1,5 @@
-[NOTE: these workflows need updating.  See [revised workflow for batch ingest with IMI here](https://docs.google.com/document/d/1AaKry2Huk4Jxl58XZqeNznMCt3EIEZ5CqTjkcjPrDHE/edit?usp=sharing)]
+[NOTE: these workflows need updating.]
+
 ## Page Table of Contents
 
 * [Ingesting with IMI spreadsheet](#ingesting-with-imi-spreadsheet)
@@ -8,7 +9,7 @@
 
 ***
 
-## Ingesting with IMI spreadsheet (previous workflow)
+## Ingesting with IMI spreadsheet (previous workflow.  See [revised workflow for batch ingest with IMI here (draft)](https://docs.google.com/document/d/1AaKry2Huk4Jxl58XZqeNznMCt3EIEZ5CqTjkcjPrDHE/edit?usp=sharing)]
 
 ![compass-ingest-workflow-2018-01-31](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-ingest-workflow-2018-01-31.png)
 [Zoomable workflow visualization here](https://drive.google.com/a/smith.edu/file/d/19nkXG9yiM699U1wtEwCIlg73r14CY265/view?usp=sharing)
