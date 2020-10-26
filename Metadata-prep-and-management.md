@@ -48,7 +48,11 @@ To use the IMI metadata spreadsheet:
 
 5. Review the IMI data carefully to ensure it is formatted correctly. Often ingest errors are because of data that is not well-formed.
 
-6. Download the IMI sheet as CSV file to your desktop
+6. Download the IMI sheet as CSV file to your desktop:
+    * Download the IMI sheet(s) as “Comma-separated values (.csv, current sheet)” 
+    * IMI must be UTF-* encoded to preserve special characters. Google sheets downloaded as csv will automatically be saved with UTF-8 encoding to preserve non-ASCII characters.  If using Excel to create your IMI sheet, note that not all Excel versions will export spreadsheet with UTF-8 encoding. It's safest to copy and paste the contents from your Excel document to a blank Google spreadsheet, then download the file as a CSV document.
+   * Warning:  Once downloaded, do not open the csv file in Excel -- it will override the UTF-8 encoding and you will have to repeat the download process.
+
 
 7. See [Ingest instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
 
