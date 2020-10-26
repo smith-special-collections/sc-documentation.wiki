@@ -33,17 +33,24 @@ To use the IMI metadata spreadsheet:
 
 1. Make a copy of the IMI spreadsheet. 
 
-2. Determine which fields will be used for the project. 
-    * The field names must be entered exactly as they are in the template, however, they can be in any sequence and not all fields need be used.
+2. Determine which fields are needed for the project. 
+    * The field names must be entered exactly as they are in the template, however, not all fields need be used and they can be in any sequence.
 
-3. If only objects are being added and metadata will be added separately, then you only need to add the file information, parent and content model, identifier and title:
-    | PARENT | CMODEL	| SEQUENCE | OBJ_FILE | IDENTIFIER | TITLE |
-    | ------------- | ------------- | ------------- | ------------- | ------------- |
-	
+3. If only objects are being added in your ingest (and metadata will be added separately), then you only need to use the following fields:
+    * PARENT
+    * CMODEL
+    * SEQUENCE
+    * OBJ_FILE
+    * IDENTIFIER
+    * TITLE
 
-4. (optional) Add the metadata (exported from from ArchivesSpaceor catalog) into the IMI spreadsheet. Double-check entries to ensure it is formatted correctly. Many times ingest errors are because of metadata that is not well-formed.
+4. (optional) Incorporate the metadata exported from ArchivesSpace or catalog into the IMI spreadsheet. 
 
-5. [Ingest](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
+5. Review the IMI data carefully to ensure it is formatted correctly. Often ingest errors are because of data that is not well-formed.
+
+6. Download the IMI sheet as CSV file to your desktop
+
+7. See [Ingest instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
 
 See also this workflow for [preparing IMI sheets for large projects](https://docs.google.com/document/d/19W7GyEvdLr16L5-Enoq0K9QH4Ny6YxKKD8l5wF70zTU/edit?usp=sharing) using metadata from the libraries catalog (ALEPH)
 
@@ -52,8 +59,6 @@ See also this workflow for [preparing IMI sheets for large projects](https://doc
 The Compass Metadata Team have determined which fields are used by each of the three colleges (HC, MHC, and SC), and their decisions have coalesced in the fields implemented for the IMI spreadsheet. The fields listed below are all of the fields available for use in the IMI spreadsheet. However, some fields may only be in use for specific colleges. Where known, that has been indicated on the table. As always, staff should follow the rules of DACS and archival metadata practices outlined in the ArchivesSpace manual for [archival](https://github.com/smith-special-collections/sc-documentation/wiki/Resource-Records), [component](https://github.com/smith-special-collections/sc-documentation/wiki/Multilevel-resource-record-creation-and-management), or [digital object](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) records. or local bibliographic practices to determine which metadata fields should be available in the Compass digital object record. 
 
 IMI uses pipes **|** to delimit element and attribute values. If an attribute is optional and not entered, the pipes need to still be included, even if there is no value between them. IMI also uses semicolons **;** to delimit multiple values. Refer to the [IMI metadata spreadsheet template](https://docs.google.com/spreadsheets/d/1oRGLhqXcq4sFyL1xDcsnBYGRimgii4_0oSGS-Zk0Onk/edit?usp=sharing) to see how elements, attributes, and multiple values should be formatted, as well as for examples.
-
-
 
 
 | IMI field | Description | Delimiters | Pipe formatting? | Attribute values |
