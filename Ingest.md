@@ -11,7 +11,11 @@ Zip ingest is limited to zip files that are less than 4096 MB. If performing a l
 
 1. Prepare the IMI CSV as is outlined [here](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management).
 
-2. Prepare your zip file by 1) placing all files into a single directory; 2) selecting them all; 3) and then creating a zip archive from them. (_Note: Do not make the zip archive by selecting and compressing the parent directory. The files must be at the top level of the archive._)
+2. Prepare your zip file:
+    *  save all files in a single folder
+    *  select all files
+    *  Right-click and select Compress (Mac); or Send to > Compressed (zipped) folder (in Windows)
+  (_Note: Do not make the zip archive by selecting and compressing the parent folder. The files must be at the top level of the archive._)
 
 3. Once metadata and zip file are prepared, follow steps below under [Complete batch ingest in Compass](#complete-batch-ingest-in-compass)
 
