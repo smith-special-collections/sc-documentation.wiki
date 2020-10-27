@@ -129,7 +129,9 @@ How to connect to the Hampshire VPN:
 
 8.  Click "Ingest."
 
-9. (for zip file uploads only) On the next page, browse to your zip file on your computer, click "Upload," then, once uploaded, click "Ingest."
+For zip file ingests:
+
+9.  On the next page, browse to your zip file on your computer, click "Upload," then, once uploaded, click "Ingest."
 
 ![batch-zip-import-zip-upload](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-zip-upload.png)
 
