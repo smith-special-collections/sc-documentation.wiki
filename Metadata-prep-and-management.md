@@ -56,7 +56,7 @@ To use the IMI metadata spreadsheet:
 
 7. See [Ingest instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Ingest).
 
-See also this workflow for [preparing IMI sheets for large projects](https://docs.google.com/document/d/1NfWhAOXCqPEtg_eTZWTbmTrXGB5TnycuTRDm-fhYs8k/edit?usp=sharing)
+See also these instructions for [combining a file list with object-level metadata](https://docs.google.com/document/d/131teANiRMCs4ApVsD9R069QQJF7zUbbSG4QdO4Li8r0/edit?usp=sharing)
 
 ## IMI fields and formatting
 
