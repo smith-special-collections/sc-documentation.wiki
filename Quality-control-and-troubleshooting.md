@@ -24,9 +24,10 @@ To ensure that all files for each object have been ingested completely, that all
    * The last several pages of book are not displaying
    * Title and description in metadata do not match the image 
 
-Note:  when reviewing content that is restricted to logged-in (Smith) users, check objects while logged in and while NOT logged in, to be sure every image is restricted to the general public.
+  ![compass-no-image](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-no-image.png)
 
-![compass-no-image](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-no-image.png)
+  Note:  if derivatives are missing, images may display as "restricted" even if you are logged in.  When reviewing content that is restricted to logged-in (Smith) users, check objects while logged in and while NOT logged in, to be sure every image is restricted to the general public.
+
 
 ## Troubleshooting
 
