@@ -20,7 +20,7 @@ To ensure that all files for each object have been ingested completely, that all
 4. Record any issues found as instructed (usually in a project spreadsheet).
   QC note examples: 
 
-   * No images are displaying
+   * No images are displaying (image displays as a folder icon or says "Restricted access")
    * The last several pages of book are not displaying
    * Title and description in metadata do not match the image 
 
