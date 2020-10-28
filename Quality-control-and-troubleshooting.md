@@ -41,7 +41,7 @@ If it looks like the objects are ingested but no images appear, check:
  
 If some images or derivatives are missing, click on Manage - Datastreams and check if the OBJ is listed as a datastream? 
 
-* If yes, see [Managing objects- Regenerate derivatives](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects#regenerate-derivative-images)
+* If yes, see [Managing objects- Regenerate derivatives](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-objects)
 * If no, you will have to re-ingest that object
 
 To add, replace, or edit metadata, see [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
