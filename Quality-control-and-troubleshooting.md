@@ -16,18 +16,17 @@ To ensure that all files for each object have been ingested completely, that all
    * Scroll down the page to view the metadata -- check for typos, formatting errors, or missing data.
    * Verify that the title displayed at the top of the screen and in the metadata matches the title of the digitized object.
    * Verify that the large image(s) displays. For multi-page items, click through each page to ensure all images display
+   * When reviewing content that is restricted to logged-in (Smith) users, check objects while logged in and while NOT logged in, to be sure every image is restricted to the general public.
 
 4. Record any issues found as instructed (usually in a project spreadsheet).
   QC note examples: 
 
-   * No images are displaying (image displays as a folder icon or says "Restricted access")
+   * No images are displaying
    * The last several pages of book are not displaying
    * Title and description in metadata do not match the image 
 
-  ![compass-no-image](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-no-image.png)
-
-  Note:  if derivatives are missing, images may display as "restricted" even if you are logged in.  When reviewing content that is restricted to logged-in (Smith) users, check objects while logged in and while NOT logged in, to be sure every image is restricted to the general public.
-
+ Note: when derivative images are missing, images may display as a folder icon or as "restricted" even if you are logged in.  
+    ![compass-no-image](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-no-image.png)
 
 ## Troubleshooting
 
