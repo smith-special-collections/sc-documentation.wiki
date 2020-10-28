@@ -26,6 +26,7 @@ To ensure that all files for each object have been ingested completely, that all
 
 Note:  when reviewing content that is restricted to logged-in (Smith) users, check objects while logged in and while NOT logged in, to be sure every image is restricted to the general public.
 
+![compass-no-image](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/compass-no-image.png)
 
 ## Troubleshooting
 
