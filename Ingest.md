@@ -139,7 +139,7 @@ For zip file ingests:
 
 ![batch-zip-import-objects-queued](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-objects-queued.png)
 
-For large ingests, at this point you will let the Compass point person for back-end ingests know that the batch is ready for ingest (currently that is Rachel Leach at MHC).  Add the Set ID number to the [Islandora ingest queue](https://docs.google.com/spreadsheets/d/1jE0g1-Ah1PctEolIeaQPIztb_1SQK5EvDcRiv52aRWk/edit?usp=sharing) and send Rachel a message on Slack.   
+For large ingests (over ~50 objects), at this point you will let the Compass point person for back-end ingests know that the batch is ready for ingest (currently that is Rachel Leach at MHC).  Add the Set ID number to the [Islandora ingest queue](https://docs.google.com/spreadsheets/d/1jE0g1-Ah1PctEolIeaQPIztb_1SQK5EvDcRiv52aRWk/edit?usp=sharing) and send Rachel a message on Slack.   
 
 If you are performing the ingest from the front end, proceed to next step below: 
 
