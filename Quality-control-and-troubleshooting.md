@@ -31,7 +31,7 @@ Note: when derivative images are missing, images may display as a folder icon or
 
 ## Troubleshooting
 
-If an ingest is incomplete incorrect, first review the IMI spreadsheet: see [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing).  If the IMI data appears to be error-free, you may contact the Compass manager to help you do further troubleshooting.  You may need to rerun the ingest.
+If an ingest is incomplete or incorrect, first review the IMI spreadsheet: see [Islandora IMI ingest troubleshooting checklist](https://docs.google.com/document/d/1WaLK_umd1Nmo0OK_0oloVpE8GWEYlRi2xrGxo3mfPf8/edit?usp=sharing).  If the IMI data appears to be error-free, you may contact the Compass manager to help you do further troubleshooting.  You may need to rerun the ingest.
 
 If it looks like the objects are ingested but no images appear, check:
 
