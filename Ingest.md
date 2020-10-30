@@ -163,6 +163,7 @@ For zip file ingests:
 ![batch-zip-import-batch-ingest-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_batch_view_files.png)
 
 16. On the Batch Queue page for the set, you should see a list of your items with the State: "Ready to ingest. 
+
 Click "Process Set" at top, then, on the next page, click "Start Batch Processing" at the bottom. This will begin the ingest and object record creation process.
 
 ![batch-zip-import-process-set](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch_process-set.png)
