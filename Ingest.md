@@ -139,19 +139,30 @@ For zip file ingests:
 
 ![batch-zip-import-objects-queued](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-objects-queued.png)
 
-For large ingests (over ~50 objects), at this point you will let the Compass point person for back-end ingests know that the batch is ready for ingest (currently that is Rachel Leach at MHC).  Add the Set ID number to the [Islandora ingest queue](https://docs.google.com/spreadsheets/d/1jE0g1-Ah1PctEolIeaQPIztb_1SQK5EvDcRiv52aRWk/edit?usp=sharing) and send Rachel a message on Slack.   
+11. At this point the workflow depends on which type of ingest you're doing: 
 
-If you are performing the ingest from the front end, proceed to next step below: 
+ * For a larger ingest (~50 objects):
+    * Let the Compass Ingest Coordinator (IC) know that the batch is ready for ingest (currently this is Rachel Leach at MHC), by sending a direct message on Slack with the batch set number and urgency
+    * Fill out [Compass ingest manifest](https://docs.google.com/spreadsheets/d/1jE0g1-Ah1PctEolIeaQPIztb_1SQK5EvDcRiv52aRWk/edit?usp=sharing)  (a.k.a. Islandora ingest queue)
+    * skip to step 17 below (Quality control)
 
-11. To complete the ingest process, select "Islandora Batch Sets" in the Footer.
+ * For a smaller, front-end ingest (less than ~50 objects) follow the steps below:
+  
+12. Confirm that derivative generation is enabled in the platform (PROD or STAGE)
+    * Check Slack, #compass-announce for current status
+    * If disabled, ask IC to change
+
+13. Send a message on Slack channel #compass-announce, e.g.: "Running a 50-object front-end ingest on PROD"
+
+14. Select "Islandora Batch Sets" in the footer.
 
 ![batch-zip-import-reports-batch-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_footer_batch_sets.png)
 
-12. On the Islandora Batch Ingest Sets page, find the set that you just created. On the right, select "View Items in set." 
+15. On the Islandora Batch Ingest Sets page, find the set that you just created. On the right, select "View Items in set." 
 
 ![batch-zip-import-batch-ingest-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_batch_view_files.png)
 
-13. On the Batch Queue page for the set, you should see a list of your items with the State: "Ready to ingest. 
+16. On the Batch Queue page for the set, you should see a list of your items with the State: "Ready to ingest. 
 Click "Process Set" at top, then, on the next page, click "Start Batch Processing" at the bottom. This will begin the ingest and object record creation process.
 
 ![batch-zip-import-process-set](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch_process-set.png)
@@ -160,11 +171,11 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 ![batch-zip-import-ingest-in-process](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/batch-zip-import-ingest-in-process.png)
 
-14. Wait.... depending on the size of your ingest, processing may take some time. 
+(Wait.... depending on the size of your ingest and files, processing may take some time!) 
 
-15. See [Quality Control and troubleshooting](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control-and-troubleshooting).
+17.  Once you've completed the ingest, or received confirmation from the ingest coordinator that the ingest is completed, do [Quality Control and troubleshooting](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control-and-troubleshooting) on your objects. 
 
-16. After ingest and QC are completed, delete your batch set and remove files from the FTP server (if applicable). 
+18. After ingest and QC are completed, delete your batch set and remove files from the FTP server (if applicable):
 
   * Deleting a batch set from Compass: 
      * Go to “Islandora Batch sets” (in footer) 
@@ -228,6 +239,8 @@ This method is not recommended for archival collections, as metadata for archiva
 13. When ingest is complete, you will be taken to the object's record.
 
 ![one-off-ingest-complete](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-ingest-complete.png)
+
+14. Perform [Quality Control](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control-and-troubleshooting) on your objects. 
 
 
 
