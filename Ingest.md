@@ -144,25 +144,26 @@ For zip file ingests:
  * For a larger ingest (~50 objects):
     * Let the Compass Ingest Coordinator (IC) know that the batch is ready for ingest (currently this is Rachel Leach at MHC), by sending a direct message on Slack with the batch set number and urgency
     * Fill out [Compass ingest manifest](https://docs.google.com/spreadsheets/d/1jE0g1-Ah1PctEolIeaQPIztb_1SQK5EvDcRiv52aRWk/edit?usp=sharing)  (a.k.a. Islandora ingest queue)
-    * skip to step 17 below (Quality control)
+    * skip to step 16 below (Quality control)
 
  * For a smaller, front-end ingest (less than ~50 objects) follow the steps below:
   
-12. Confirm that derivative generation is enabled in the platform (PROD or STAGE)
-    * Check Slack, #compass-announce for current status
-    * If disabled, ask IC to change
+12. Before ingesting: 
+    * Confirm that derivative generation is enabled in the platform (PROD or STAGE)--check Slack, #compass-announce for current status. If disabled, ask IC to change
+    * Confirm that the content model you're using is enabled for the collection
+    * Send a message on Slack channel #compass-announce, e.g.: "Running a 50-object front-end ingest on PROD"
 
-13. Send a message on Slack channel #compass-announce, e.g.: "Running a 50-object front-end ingest on PROD"
+Run the ingest:
 
-14. Select "Islandora Batch Sets" in the footer.
+13. Select "Islandora Batch Sets" in the footer.
 
 ![batch-zip-import-reports-batch-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_footer_batch_sets.png)
 
-15. On the Islandora Batch Ingest Sets page, find the set that you just created. On the right, select "View Items in set." 
+14. On the Islandora Batch Ingest Sets page, find the set that you just created. On the right, select "View Items in set." 
 
 ![batch-zip-import-batch-ingest-sets](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/islandora_batch_view_files.png)
 
-16. On the Batch Queue page for the set, you should see a list of your items with the State: "Ready to ingest. 
+15. On the Batch Queue page for the set, you should see a list of your items with the State: "Ready to ingest. 
 
 Click "Process Set" at top, then, on the next page, click "Start Batch Processing" at the bottom. This will begin the ingest and object record creation process.
 
@@ -174,9 +175,9 @@ Click "Process Set" at top, then, on the next page, click "Start Batch Processin
 
 (Wait.... depending on the size of your ingest and files, processing may take some time!) 
 
-17.  Once you've completed the ingest, or received confirmation from the ingest coordinator that the ingest is completed, do [Quality Control and troubleshooting](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control-and-troubleshooting) on your objects. 
+16.  Once you've completed the ingest, or received confirmation from the ingest coordinator that the ingest is completed, do [Quality Control and troubleshooting](https://github.com/smith-special-collections/sc-documentation/wiki/Quality-control-and-troubleshooting) on your objects. 
 
-18. After ingest and QC are completed, delete your batch set and remove files from the FTP server (if applicable):
+17. After ingest and QC are completed, delete your batch set and remove files from the FTP server (if applicable):
 
   * Deleting a batch set from Compass: 
      * Go to “Islandora Batch sets” (in footer) 
