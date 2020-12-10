@@ -91,9 +91,9 @@ All manuscript collections and records will use their local manuscript numbers a
 
 | Collection name | Identifier | PID example |
 | ------------- | ------------- | ------------- |
-| Helle collection of Plath family photographs | MS 273 | smith:mrbc--ms0273 |
-| William Allan Neilson Personal Papers | MS 0082 | smith:sca--ms0082 |
-| Nkenge Toure papers | MS 563 | smith:ssc--ms0563 |
+| Helle collection of Plath family photographs | MS 00273 | smith:mrbc--ms00273 |
+| William Allan Neilson Personal Papers | MS 00082 | smith:sca--ms00082 |
+| Nkenge Toure papers | MS 00563 | smith:ssc--ms00563 |
 | Teatro Antiguo espanol | teatro | smith:mrbc--teatro |
 
 
