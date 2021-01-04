@@ -9,13 +9,12 @@ Assign barcodes, container profiles, and locations to boxes.
 
 ## Steps
 ### Part 1: Finding the boxes in ArchivesSpace and the project spreadsheet
-1. Pick boxes from the list ([example](https://docs.google.com/spreadsheets/d/1WAwdiZe8NGGarIBBtDyCN80pZUGtkRx4IXpZ3aqD9YE/edit#gid=473096264) of how the list will be formatted)
-2. Enter "in-progress" in the Status column
-3. In ArchivesSpace, click the gear icon on the upper right of the screen and select "Manage Top Containers"
-4. Begin typing in the collection name in the "Resource" field, then select the collection
-5. Click "Search"
-6. Scroll down
-7. Compare the box numbers in ArchivesSpace and the project spreadsheet to make sure they match up. **Box numbers in some collections restart at 1 for each accession.**
+1. Pick boxes from the [list](https://docs.google.com/spreadsheets/d/1nC3buhGwwcAq95x030TZviXASY8mE3As_EZYfOz-50k/edit#gid=579636877)
+2. In ArchivesSpace, click the gear icon on the upper right of the screen and select "Manage Top Containers"
+3. Begin typing in the collection name in the "Resource" field, then select the collection
+4. Click "Search"
+5. Scroll down
+6. Compare the box numbers in ArchivesSpace and the project spreadsheet to make sure they match up. **Box numbers in some collections restart at 1 for each accession.**
 
 ### Part 2: Barcoding
 1. Find the box(es) using the location recorded in the project spreadsheet
@@ -36,7 +35,7 @@ Assign barcodes, container profiles, and locations to boxes.
 8. Begin typing in the box type and select the appropriate container profile (see below for identifying box types)
 9. Click "Update"
 10. Repeat for each box type
-11. On the project list, enter "done" in the Status column
+11. On the project list, enter "done" in the Status column.  If you encounter a problem that cannot be resolved (e.g., box isn't in specified location), describe the problem in the Status column.
 
 ## Identifying Box Types
 ### Category 1: Standard Boxes
