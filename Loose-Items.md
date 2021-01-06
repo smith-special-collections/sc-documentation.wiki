@@ -24,7 +24,7 @@ All other types should be assigned to the appropriate nominal container profile 
 
 ## Physical Management
 ### Labeling and Barcoding
-* Volumes: Use book flags [instructions to come]
+* Volumes: Use book flags
 * Film reels: Use standard labels
 * Rolled items (tubes): Use standard labels
 * Rolled items (cores): Use standard labels if space allows, otherwise use tags
