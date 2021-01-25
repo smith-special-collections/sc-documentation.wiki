@@ -32,7 +32,7 @@ If you need to edit the label templates:
 
 Restricted Material Labels:
 Apply these to boxes in which all the material is restricted or just one folder is restricted. 
-1. On the Google Drive, go to: https://drive.google.com/drive/folders/0ACi__xtYocz5Uk9PVA 
+1. On the Google Drive, go to: https://drive.google.com/file/d/1yGVAB0VuXYBH7QijL8XUIOO2GbX2yZJ8/view?usp=sharing
 2. These will need to be printed in color, so the designated black-and-white label printer in West Street cannot be used. You can attempt to print them from the MFD in that room, or you can print them in Young on the 'You-2nd-M on ps2' printer.
 4. Follow steps 8 and 9 in the printing steps above.
 3. Once printed, cut out a label from the sheet, enter a 'Restricted Until:' date, and attach label next to or under the current box label.
