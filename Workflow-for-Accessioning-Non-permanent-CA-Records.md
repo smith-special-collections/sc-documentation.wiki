@@ -20,5 +20,5 @@ Part of the accessioning process must include physically and intellectually sepa
 | AS Field | Note | 
 | ------------- | ------------- |
 | CUI | Accession number. (Example: Accession 2020-A-0001) | 
-| Appraisal note with added label “Scheduled Destruction Date” | As directed in the Smith College Records Management Policy (2018), College Archives will retain [general record type] from [transferring office] for [retention period]. These records should be destroyed after [date]. |  
+| Appraisal note with added label <i>“Scheduled Destruction Date”</i> | As directed in the Smith College Records Management Policy (2018), College Archives will retain [general record type] from [transferring office] for [retention period]. These records should be destroyed after [date]. |  
 | Top container indicators | Accession number, box number. (Example: Accession 2020-A-0001, Box 45) | 
