@@ -44,7 +44,7 @@ An **enhanced resource record** in the Smith Special Collections will also conta
 * Resource type
 
 At the series level, the **minimum** elements required are:
-* Title
+* Title (Camel Case; exclude Series number in the title)
 * [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
