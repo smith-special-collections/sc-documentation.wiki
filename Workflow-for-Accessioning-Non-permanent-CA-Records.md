@@ -1,6 +1,6 @@
 Part of the accessioning process must include physically and intellectually separating permanent from non permanent (i.e. separate boxes and separate archival objects)
 
-* The following information must be included in all CA accession records as structured information (excluding CA purchases and donations from alumnae or nonaffiliated donors)
+* The following information must be included in all CA <b>accession records</b> as structured information (excluding CA purchases and donations from alumnae or nonaffiliated donors)
 
 | AS Field | Description | 
 | ------------- | ------------- |
@@ -8,11 +8,13 @@ Part of the accessioning process must include physically and intellectually sepa
 | Retention Rule | Retention period(according to the College [RMP](https://drive.google.com/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view)) |  
 | Access Restrictions Note | Restrictions (according to SC [CAAR](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit#heading=h.5exlxshnxgg5)) | 
 
-* The following information must be included in all CA resource records as structured information
+* The following information must be included in all CA <b>resource records</b> as structured information
 
-* For CA collections that include non-permanent records, one “Non-permanent records” series (archival object record) is created with a CUI of “Non-permanent records”
+    * For CA collections that include non-permanent records, one “Non-permanent records” series (archival object record) is 
+    created with a CUI of “Non-permanent records”
 
-* All description of non-permanent records should be nested under the “Non-permanent” series. Accessions can be nested as sub-series with file lists. Sub-series description must include:
+    * All description of non-permanent records should be nested under the “Non-permanent” series. Accessions can be nested as sub- 
+    series with file lists. Sub-series description must include:
 
 
 | AS Field | Note | 
