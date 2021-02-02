@@ -4,7 +4,7 @@ Loose items are all materials that are not in boxes and are stored directly on s
 
 There are five common types:
 * Volumes
-* Film reels
+* Reels
 * Rolls
 * Tubes
 * Artifacts
@@ -26,12 +26,10 @@ All other types should be assigned to the appropriate nominal container profile 
 ## Physical Management
 ### Labeling and Barcoding
 * Volumes: Use book flags
-* Film reels: Use standard labels
+* Reels: Use standard labels, taking care not to obscure any existing labels.  Applying barcodes to the edge of the housing is preferable, but may not be feasible depending on the style of the housing.
 * Tubes: Use standard labels
 * Rolls: Use standard labels if space allows, otherwise use tags
 * Artifacts: Use tags
 
 ### Storage
-**NOTE: Does not apply until move to Neilson**
-
-Items that use nominal container profiles (volumes, reels, rolls, and artifacts) must be stored on designated shelves.
+Items that use nominal container profiles (volumes, reels, rolls, and artifacts) must be stored on designated shelves in order to use ArchivesSpace space calculator for other shelving.
