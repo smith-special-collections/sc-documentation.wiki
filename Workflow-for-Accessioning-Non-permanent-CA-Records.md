@@ -4,8 +4,8 @@ Part of the accessioning process must include physically and intellectually sepa
 
 | AS Field | Description | 
 | ------------- | ------------- |
-| Retention Rule | Retention period (according to the College [RMP](https://drive.google.com/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view)) | 
-| Retention Rule | Retention period(according to the College [RMP](https://drive.google.com/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view)) |  
+| Retention Rule | General record type (according to the College [RMP](https://drive.google.com/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view)) | 
+| Retention Rule | Retention period (according to the College [RMP](https://drive.google.com/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view)) |  
 | Access Restrictions Note | Restrictions (according to SC [CAAR](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit#heading=h.5exlxshnxgg5)) | 
 
 * The following information must be included in all CA <b>resource records</b> as structured information
