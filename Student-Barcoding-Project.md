@@ -10,11 +10,12 @@ Assign barcodes, container profiles, and locations to boxes.
 ## Steps
 ### Part 1: Finding the boxes in ArchivesSpace and the project spreadsheet
 1. Pick boxes from the [list](https://docs.google.com/spreadsheets/d/1nC3buhGwwcAq95x030TZviXASY8mE3As_EZYfOz-50k/edit#gid=579636877)
-2. In ArchivesSpace, click the gear icon on the upper right of the screen and select "Manage Top Containers"
-3. Begin typing in the collection name in the "Resource" field, then select the collection
-4. Click "Search"
-5. Scroll down
-6. Compare the box numbers in ArchivesSpace and the project spreadsheet to make sure they match up. **Box numbers in some collections restart at 1 for each accession.**
+2. Login to [ArchivesSpace](https://archivesspace.smith.edu/) using the "Smith College Login" link on the top right
+3. In ArchivesSpace, click the gear icon on the upper right of the screen and select "Manage Top Containers"
+4. Begin typing in the collection name in the "Resource" field, then select the collection
+5. Click "Search"
+6. Scroll down
+7. Compare the box numbers in ArchivesSpace and the project spreadsheet to make sure they match up. **Box numbers in some collections restart at 1 for each accession.**
 
 ### Part 2: Barcoding
 1. Find the box(es) using the location recorded in the project spreadsheet
