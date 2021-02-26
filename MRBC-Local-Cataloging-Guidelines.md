@@ -14,7 +14,7 @@ Provenance of all materials, whether donated, purchased, or transferred, is note
 | 501 | ǂa SC/MRBC copy bound [first/second, etc.] with: [title] : ǂb [publication information] | Optional  | Use only for bound-withs. |
 | 541 | ǂc [Type of acquisition] ; ǂa [Name] (Class of [year]) OR ([name of fund]), ǂd [year accessioned]. ǂ5 MNS | Mandatory  | For the type of acquisition, use one of these terms: Gift, Purchase, or Transfer. |
 | 500 | ǂa SC/MRBC: [note]. ǂ5 MNS | Optional |   |
-| 650 #0 | ǂa Women [contribution type]. $2 local/mns | Mandatory when applicable | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, publishers, and binders. |
+| 650 #0 | ǂa Women [contribution type]. ǂ2 local/mns | Mandatory when applicable | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, publishers, and binders. |
 | 710 2# |  ǂa [Title of Named Book Collection]. ǂ5 MNS | Mandatory when applicable | When donors stipulate as part of their donation that their book collection must be called something specific, this field is used for the collection name as a means of collocating the titles in their donation. |
 | 949 | ǂc SNNR ǂa [accession record number] | Mandatory  |   |
 
