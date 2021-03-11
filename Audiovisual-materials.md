@@ -14,7 +14,7 @@ The following are examples of a/v formats, which should be included in titles. N
 * [sound recording](http://vocab.getty.edu/page/aat/300028633)
 
 ### Extent
-**Extent** should indicate the number of **items** being described, as well as a plain-English description of the carriers at a minimum. It may be helpful to review the information on [container summaries](https://github.com/smith-special-collections/sc-documentation/wiki/Extents). Examples:
+**Extent** should indicate the number of **items** being described, as well as a plain-English description of the carriers at a minimum. Examples:
 > _Number:_ 2 _Type:_ Items _Container Summary:_ Two Beta-SP videocassettes
 
 > _Number:_ 60 _Type:_ Items _Container Summary:_ 30 VHS cassette tapes and 30 DVDs
