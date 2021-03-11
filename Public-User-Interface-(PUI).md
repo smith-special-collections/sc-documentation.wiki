@@ -32,5 +32,5 @@ AppConfig[:oai_ead_options] = { :include_daos => true, :use_numbered_c_tags => t
 ## Search results
 Boosted Collection in results list.
 
-##User-defined fields
+## User-defined fields
 * Changed label on the user defined boolean 1 to "Do not sync metadata to Compass" - this information is in the locales file. This impacts the Berry Hill metadata synchronization workflow
