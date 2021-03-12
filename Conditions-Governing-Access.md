@@ -1,5 +1,10 @@
 ## Overview
-All resources must have a Conditions Governing Access note. In addition, restricted material should have notes at the most appropriate level of description.
+All resources must have a Conditions Governing Access note. In addition, restricted material should have a Conditions Governing Access note and machine-actionable restriction (restriction end date and/or Local Access Restriction Type) at the most appropriate level of description.
+
+We should always include and be transparent about
+* the cause of a restriction (e.g. donor agreement, FERPA, fragility, presence of PII)
+* when a restriction will or did end (if known)
+* how to contact special collections if the lifting of a restriction is something we can control, such as a need for screening or stabilization
 
 Restrictions on material due to technical requirements (playback equipment, etc.) should be documented in the [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements).
 
@@ -8,16 +13,26 @@ Copyright and other reproduction restrictions should be documented in the [Condi
 For interview-level oral history notes, see [Interview Level Oral History Access and Use Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
 
 ## Language
-### If there are no restriction on access to the collection, use the following text for the note:
+### No restrictions on access to the collection and never have been, use the following text for the note:
 > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
 
-### If the collection is open but there are access restrictions, use the following introductory text for the note:
-> This collection is open for use with following restrictions on access: 
+### Former restrictions on access to the collection/parts of the collection that have now been lifted. Be clear about when those restrictions ended:
+> This collection is open for research use without restriction beyond the standard terms and conditions of Smith College Special Collections. The collection was formerly closed due to confidential records until [date].
+
+> This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections. The diaries were formerly closed at the direction of the [donor/donating organization/department] until [date].
+
+> These diaries were formerly closed at the direction of the [donor/donating organization/department] until [date].
+
+### Open but there are access restrictions, use the following introductory text for the note:
+> This collection is open for research use with following restrictions on access: 
 
 ### Add one or more of the following possible restrictions, each as a new paragraph, as applicable:
 
+If the deed of gift specifies an access agreement: 
+> At the direction of the donor, this collection is available for research use with the condition that researchers must sign an access agreement prior to use. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to begin this process.
+
 If the collection is flagged as having student records, potential patient names, or other sensitive materials but it's not easily identifiable as to which boxes contain them, make the collection a "process on demand" collection and use the following language: 
-> This collection must be screened by an archivist for student records before being used by researchers. Please contact the archives a minimum of two weeks in advance of your visit for access.
+> This collection must be screened by an archivist for student records before being used by researchers. Please contact special collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` a minimum of two weeks in advance of your visit for access.
 
 If the collection is entirely closed, craft a note that explains why, for how long, and how to request access.
 
