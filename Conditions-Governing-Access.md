@@ -12,6 +12,12 @@ Copyright and other reproduction restrictions should be documented in the [Condi
 
 For interview-level oral history notes, see [Interview Level Oral History Access and Use Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
 
+Jump to language for various access statuses:
+- [No restrictions](#no-restrictions-on-access-to-the-collection-and-never-have-been-use-the-following-text-for-the-note)
+- [Former restrictions that have been lifted](#former-restrictions-on-access-to-the-collectionparts-of-the-collection-that-have-now-been-lifted-be-clear-about-when-those-restrictions-ended)
+- [Open with restrictions](#open-but-there-are-access-restrictions-use-the-following-introductory-text-for-the-note)
+- [Entirely closed](#if-the-collection-is-entirely-closed-craft-a-note-that-explains-why-for-how-long-and-how-to-request-access)
+
 ## Language
 ### No restrictions on access to the collection and never have been, use the following text for the note:
 > This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
@@ -34,8 +40,6 @@ If the deed of gift specifies an access agreement:
 If the collection is flagged as having student records, potential patient names, or other sensitive materials but it's not easily identifiable as to which boxes contain them, make the collection a "process on demand" collection and use the following language: 
 > This collection must be screened by an archivist for student records before being used by researchers. Please contact special collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` a minimum of two weeks in advance of your visit for access.
 
-If the collection is entirely closed, craft a note that explains why, for how long, and how to request access.
-
 The following are the general restrictions for the College Archives ([details here](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit?usp=sharing)). Include one or more of these bullet points as applicable to a particular collection:
 > Materials in the Smith College Archives are open for use, with the following exceptions:
 "Office Files," files of records created for the use of the administrative unit that created them, are closed to research for a period of 10 years following their creation. 
@@ -44,6 +48,8 @@ The following are the general restrictions for the College Archives ([details he
 > * Minutes of the Faculty Council are closed to all except current Smith College Faculty for a period of 75 years following their creation.
 > * Student academic records, student disciplinary records, and all records containing FERPA-covered student information are closed during the lifetime of the student. Student records created 100 years or more ago are assumed to be about deceased students.
 > * In all cases, the College Archives will continue to provide public access to materials that were intended to be public at the time of their creation (press releases, publications, etc.)
+
+### If the collection is entirely closed, craft a note that explains why, for how long, and how to request access.
 
 #### Oral histories (collection level)
 If some oral histories are closed:
