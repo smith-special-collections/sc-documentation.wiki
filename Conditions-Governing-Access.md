@@ -1,5 +1,5 @@
 ## Overview
-All resources must have a Conditions Governing Access note. In addition, restricted material should have a Conditions Governing Access note and machine-actionable restriction (restriction end date and/or Local Access Restriction Type) at the most appropriate level of description.
+All resources must have a Conditions Governing Access note. In addition, restricted material should have a Conditions Governing Access note at the most appropriate level of description.
 
 We should always include and be transparent about
 * the cause of a restriction (e.g. donor agreement, FERPA, fragility, presence of PII)
