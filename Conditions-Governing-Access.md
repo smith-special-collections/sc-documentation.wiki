@@ -1,5 +1,5 @@
 ## Overview
-All resources must have a Conditions Governing Access note. In addition, restricted material should have a Conditions Governing Access note at the most appropriate level of description.
+All resources must have a Conditions Governing Access note. In addition, restricted material should have a Conditions Governing Access note and [machine-actionable restriction](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access/_edit#machine-actionable-restrictions) (restriction end date and/or Local Access Restriction Type) at the most appropriate level of description.
 
 We should always include and be transparent about
 * the cause of a restriction (e.g. donor agreement, FERPA, fragility, presence of PII)
@@ -54,4 +54,16 @@ The following are the general restrictions for the College Archives ([details he
 #### Oral histories (collection level)
 If some oral histories are closed:
 > Some of the oral histories in this collection have restrictions on access. Please see the notes attached to an individual interview for information about restrictions that apply to it.
+
+## Machine Actionable Restrictions
+These restrictions allow staff to more easily see when containers are restricted, and allow for those restrictions to lift automatically when a date expires without intervention from a human.
+
+All restricted material should have a machine-actionable restriction at the highest level of description applicable. If a series of diaries in a collection is closed until a specific date, the machine-actionable restriction should be at the series level only. This will mark all containers within that series as “restricted”. 
+
+* Select the appropriate **Local Access Restriction Type**
+   * 1 for restrictions that come from the donor, college policy, or due to privacy concerns
+   * 2 for restrictions that come from SCSC, such as a need to screen contents before use or moldy material that must be treated
+   * 3 for fragile material that needs stabilization before use
+* If the restriction has a known end date, put that date in the **Restriction End** field
+* If/when restricted material without a known end date is opened, this restriction should be removed.
 
