@@ -1,4 +1,4 @@
-See [DACS 3.1](https://github.com/saa-ts-dacs/dacs/blob/master/part_I/chapter_3/1_scope_and_content.md) for general guidelines on the type of information that should be added to a Scope and Content note.
+See [DACS 3.1](https://saa-ts-dacs.github.io/dacs/06_part_I/04_chapter_03/01_scope_and_content.html) for general guidelines on the type of information that should be added to a Scope and Content note.
 
 Like [Biographical/Historical notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes), Scope and Content notes should be written in [inverted pyramid style](https://en.wikipedia.org/wiki/Inverted_pyramid_(journalism)), with the broadest and most relevant information at the top, drilling down into more detailed information in subsequent sentences and paragraphs.
 
