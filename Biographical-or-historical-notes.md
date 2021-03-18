@@ -1,4 +1,4 @@
-See [DACS 2.7](https://www2.archivists.org/standards/DACS/part_I/chapter_2/7_administrative_biographical_history)
+See [DACS 2.7](https://saa-ts-dacs.github.io/dacs/06_part_I/03_chapter_02/07_administrative_biographical_history.html)
 
 In general, these notes should:
 * be no more than a few paragraphs long
