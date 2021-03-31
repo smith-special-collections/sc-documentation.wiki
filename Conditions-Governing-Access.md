@@ -20,12 +20,12 @@ Jump to language for various access statuses:
 
 ## Language
 ### No restrictions on access to the collection and never have been, use the following text for the note:
-> This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections.
+> This collection is open for research use without restriction beyond the standard terms and conditions of Smith College Special Collections.
 
 ### Former restrictions on access to the collection/parts of the collection that have now been lifted. Be clear about when those restrictions ended:
 > This collection is open for research use without restriction beyond the standard terms and conditions of Smith College Special Collections. The collection was formerly closed due to confidential records until [date].
 
-> This collection is open for use without restriction beyond the standard terms and conditions of Smith College Special Collections. The diaries were formerly closed at the direction of the [donor/donating organization/department] until [date].
+> This collection is open for research use without restriction beyond the standard terms and conditions of Smith College Special Collections. The diaries were formerly closed at the direction of the [donor/donating organization/department] until [date].
 
 > These diaries were formerly closed at the direction of the [donor/donating organization/department] until [date].
 
