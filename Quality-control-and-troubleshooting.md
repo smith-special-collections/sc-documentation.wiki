@@ -5,9 +5,9 @@ To ensure that all files for each object have been ingested completely, that all
 ## Quality Control steps
 
 1. Open Compass (you do not need to login, unless you are reviewing restricted content)
-2. Search for the collection or object in the Compass search box, and click the search button. You can search by: 
-    * Identifier of the object (example:  SMT-14820328_270) 
-    * Compass PID (example: smith:1342095)
+2. Search for the collection or object in the Compass search box (making sure to put the ID in quotess), and click the search button. You can search by: 
+    * Identifier of the object (example: "SMT-14820328_270") 
+    * Compass PID (example: "smith:1342095")
 
 3. Review the object and metadata:
 
