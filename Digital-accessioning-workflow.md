@@ -88,7 +88,7 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
 * Update Trello boards
 
 ### Further appraisal and processing may happen immediately, or at a later date.  
-  _IMPORTANT: all processing should be performed on copies on your workstation, do not attempt to open the original files in preservation storage the AIP._
+  _IMPORTANT: all processing should be performed on copies on your workstation, do not attempt to open the original files in preservation storage._
 * Processing and appraisal activities may include:
    * identifying and removing duplicate files
    * weeding unwanted content (commercial files, software, system files, deleted content)
