@@ -30,7 +30,7 @@ See also general [Workflow for Accessioning Manuscripts & Archive](https://githu
 
 ### 3. Physical materials (if any) are accessioned
 * Flag computer media: see [Computer media workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
-* List media in Resource record--see [Describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media))
+* List media in Resource record--see [Describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
 
 ### 4. Digital content is copied or downloaded to workstation
 
