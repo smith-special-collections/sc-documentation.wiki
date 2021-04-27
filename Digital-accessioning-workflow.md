@@ -23,7 +23,7 @@ See also general [Workflow for Accessioning Manuscripts & Archives](https://gith
 
   Digital Preservation Archivist may be consulted or asked to assist donor with transfer. 
 
-  See [Workflow for Accessioning Manuscripts & Archive](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives) for details.
+  See [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives) for details.
 
 ### 2. Accession is recorded
   * Collecting steward creates skeletal accession record and creates card in [Accessioning workflow Trello board](https://trello.com/b/v675VZgA)
