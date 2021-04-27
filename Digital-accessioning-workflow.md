@@ -20,7 +20,8 @@ See also general [Workflow for Accessioning Manuscripts & Archives](https://gith
         * steward forwards email with attachment or link to Accessioning Archivist
     * computer media with papers/records (drives, CD/DVDs, disks)
     * individual hard drive
-  Digital Preservation Archivist may consulted or be asked to assist donor with transfer. 
+
+  Digital Preservation Archivist may be consulted or asked to assist donor with transfer. 
 
   See [Workflow for Accessioning Manuscripts & Archive](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives) for details.
 
