@@ -10,7 +10,7 @@
 * Access files are created if needed, and transferred to LibAccess
 * Metadata and documentation are completed
 
-See also general [Workflow for Accessioning Manuscripts & Archive](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
+See also general [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
 
 ***
 ### 1. Acquisition: Digital content is received 
