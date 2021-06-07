@@ -18,11 +18,6 @@ Optionally, in order to preserve italics during transformation, it's necessary t
 11. Press spacebar in the second box
 12. Click "Replace All"
 
-Smart quotes, while aesthetically pleasing, can cause serious problems, particularly with EAD tags.  They should always be replaced with straight quotes before importing.
-1. [Disable smart quotes in Word](https://support.office.com/en-us/article/change-curly-quotes-to-straight-quotes-and-vice-versa-017963a0-bc5f-486b-9c9d-0ec511a8fb8f) (you may wish to turn them back on after completing the import).
-2. Find and replace all quotation marks (") with quotation marks (")
-3. Find and replace all apostrophes (') with apostrophes (')
-
 ## Word Inventories with Tables
 Some Word inventories have data already in tables. This makes working with the data much easier.
 1. Launch OpenRefine
