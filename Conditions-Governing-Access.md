@@ -60,10 +60,10 @@ These restrictions allow staff to more easily see when containers are restricted
 
 All restricted material should have a machine-actionable restriction at the highest level of description applicable. If a series of diaries in a collection is closed until a specific date, the machine-actionable restriction should be at the series level only. This will mark all containers within that series as “restricted”. 
 
-* Select the appropriate **Local Access Restriction Type**
+* If the restriction has a known end date, put that date in the **Restriction End** field
+* If the restriction does not have a known end date, select the appropriate **Local Access Restriction Type**
    * 1 for restrictions that come from the donor, college policy, or due to FERPA
    * 2 for restrictions that come from SCSC, such as a need to screen contents before use or moldy material that must be treated
    * 3 for fragile material that needs stabilization before use
-* If the restriction has a known end date, put that date in the **Restriction End** field
 * If/when restricted material without a known end date is opened, this restriction should be removed.
 
