@@ -32,6 +32,4 @@ All other types should be assigned to the appropriate nominal container profile 
 * Artifacts: Use tags
 
 ### Storage
- **NOTE: Does not apply until move to Neilson**
-
-Items that use nominal container profiles (volumes, reels, rolls, and artifacts) must be stored on designated shelves in order to use ArchivesSpace space calculator for other shelving.
+Items that use nominal container profiles (volumes, reels, rolls, and artifacts) should be stored on designated shelves in order to use ArchivesSpace space calculator for other shelving.
