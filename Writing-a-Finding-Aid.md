@@ -34,7 +34,11 @@ How to input [date of materials](https://github.com/smith-special-collections/sc
 
 ### Extent of Material
 An extent explains how big a collection is.  We measure collections in linear feet, i.e. how many feet of shelf space does the collection take up.  This means that if there are two collections with ten boxes each, but one is made up of tiny boxes and the other large, we can still tell that one is a larger collection and takes up more shelf space than the other.
-How to format [extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents).
+* Portion- This clarifies whether you are talking about the whole collection or just part of it.  For example, if you had a collection with 1 linear foot of materials, which included 1 GB worth of CDs, you could have a "Whole" extent of 1 linear foot for the entire collection, and a "Part" extent of 1 GB that just describes the CDs.
+* Number- this refers to how many linear feet the collection takes up.  I.e. if the collection is 5 linear feet, write 5.
+* Type- this is the unit of measurement, which will usually be linear feet.
+* Container summary- we use this field to explain to researchers what we mean by the linear feet, by putting it into a measurement that is easier to understand, the number of boxes.  For example, if you had a collection that is 10 linear feet made up of 11 boxes, you would input "(11 containers)" into this field.  The researcher would then see "10 linear feet (11 containers)".
+It is possible to [auto-generate extents](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace) if you have already created/linked all the boxes in the collection.
 
 ### Finding Aid Data
 This section is data about the finding aid, not the collection.
