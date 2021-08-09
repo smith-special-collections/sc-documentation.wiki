@@ -6,8 +6,8 @@ To link a particular box or physical location to an archival object in ArchivesS
 4. This will open a new window that will look like this:
 ![Creating a new top container screenshot](https://8097583f-a-ab15346e-s-sites.googlegroups.com/a/umich.edu/bhl-archival-curation/utilities/archivesspace-container-management/container_form.PNG?attachauth=ANoY7co3yMksMI6qFgOcqePMPVyqXXtb2IXfrdL3P_Pk6KC_zkwieoU7LDZjNJMlZufE7y-7i1p6uegH5stYewndbS8iBmSRqo6GfhbRB6_Kc92cpNcf-r9qiilj6R69odLd9yw_21IgtNy4erx6bPnTs5fTEdJvfVuCJXnFcQst9WP9Ccg7UaSeEHz_PjgvifkDXuSr-kk0yEuYcX4yJPlZL6qj5z-s7rriKChJ0pRPqMFXbn385-W392IUdJljnpfpXhTx5-mGFcrN0z7y23HUo5MoMqXS2hV5HsDu4xJmTFOZl1axq30%3D&attredirects=0)
 5. Container profile describes the size of the box.  If you know the name of the box you can select it, or you can search boxes by their measurements.  If you type in the measurements and nothing comes up that matches, tell an archivist and we will create a new box for you.
-6. Container type is generally "box," but we occasionally use "roll" and "folder" (for oversize rolled material and folders, e.g. for posters) or "reel" (for film reels).
-7. Indicator is the box number.  Numbering restarts for every container type.  I.e. you can have box 1-4, reel 1-3, and folder 1.
+6. Container type is generally "box," but we occasionally use "roll" and "folder" (for oversize rolled material and flat file folders, e.g. for posters) or "reel" (for film reels).
+7. Indicator is the box number.  Numbering restarts for every container type.  I.e. you can have box 1-4, reel 1-3, and flat file folder 1.
 8. If you know it, you can also add a barcode and location now.
 9. You can now create and link to the top container.
 10. You can always edit the container once it is created by clicking on the blue top container and then clicking view.
