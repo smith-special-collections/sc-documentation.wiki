@@ -38,6 +38,7 @@ An extent explains how big a collection is.  We measure collections in linear fe
 * Number- this refers to how many linear feet the collection takes up.  I.e. if the collection is 5 linear feet, write 5.
 * Type- this is the unit of measurement, which will usually be linear feet.
 * Container summary- we use this field to explain to researchers what we mean by the linear feet, by putting it into a measurement that is easier to understand, the number of boxes.  For example, if you had a collection that is 10 linear feet made up of 11 boxes, you would input "(11 containers)" into this field.  The researcher would then see "10 linear feet (11 containers)".
+
 It is possible to [auto-generate extents](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace) if you have already created/linked all the boxes in the collection.
 
 ### Finding Aid Data
