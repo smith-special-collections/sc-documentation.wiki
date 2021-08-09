@@ -18,7 +18,7 @@ This section includes basic information about the collection.
 * Language- The languages in the collection.
 * Publish?- If the collection is open or partially open, we choose publish, so that researchers can see it online.
 * Restrictions Apply?- If there is any restricted material in the collection, select this box.  If you aren't sure, ask the processing archivist.
-* Resource type- This should match the title of the collection, so if the collection is called "Focus on Women, Inc. records", select records.
+* Resource type- This should match the title of the collection, so if the collection is called "Focus on Women, Inc. records", select records.  It is not possible to select multiple types.
    * Records refer to business or organizational records.
    * Papers refer to the materials of a person or family.  
    * Collection refers to a group of gathered/collected material, so if someone collects drafts of children's books, it is not her papers, but instead a collection of other peoples' materials.
