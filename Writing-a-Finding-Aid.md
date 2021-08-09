@@ -16,7 +16,7 @@ This section includes basic information about the collection.
 * Identifier- An identifier is made up of the collecting unit (Sophia Smith Collection, Smith College Archives, Mortimer Rare Book Collection), MS (short for manuscript, meaning an archival collection), and a unique number.  For example, SSC-MS-00458.  If the collection does not have a number, ask the processing archivist for help assigning one.
 * Level of Description- This should always be "collection"
 * Language- The languages in the collection.
-* Publish?- If the collection is open or partially open, we choose publish, so that researchers can see it online.
+* Publish?- Publishing a collection allows researchers to view it online. With rare exceptions, we publish finding aids for all collections, even if they are completely closed. The processing archivist will let you know if you work on a collection that is one of the rare unpublished exceptions.
 * Restrictions Apply?- If there is any restricted material in the collection, select this box.  If you aren't sure, ask the processing archivist.
 * Resource type- This should match the title of the collection, so if the collection is called "Focus on Women, Inc. records", select records.  It is not possible to select multiple types.
    * Records refer to business or organizational records.
@@ -42,7 +42,7 @@ This section is data about the finding aid, not the collection.
 * EADID- this is a unique number that keeps track of the finding aid.  This number never gets seen by researchers, so the number can be anything, as long as it is unique.  However, so that we can create unique numbers, we generally use the resource number as a guide if there is no EADID already assigned.  For example, resource SSC-MS-00458 will have the EADID SSC00458.  
 * Date- this is the current year, i.e. the year you are writing the finding aid.
 * Author- Your name, i.e. who is writing/editing the finding aid.
-* Language- "Finding aid is written in English."
+* Language- You do not need to edit this field; it should fill in automatically. 
 * Sponsor- if the material is being processed because we got grant money or a sponsor, we write a note naming them.  Ask the processing archivist if you aren't sure.
 * [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status)
 
@@ -78,7 +78,7 @@ This is where we keep most of the information about the collection, written in a
 * [Processing Note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)- What changes did we make while processing the collection?  Explain everything we did so that researchers understand what was altered from how the collection originally came to us.
 * Related materials note- Are there any other collections researchers should also view if they are interested in this one?
 * [Scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)- What is in the collection and what does it document?
-* [Separated materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)- Did we remove any materials while processing the collection?
+* [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)- Did we remove any materials while processing the collection?
 
 ### Series and Sub-Series Description
 Everything you have said about the collection as a whole is assumed to apply to everything under it, unless you specifically state otherwise.  I.e. you do not need to repeat any section you have already written for the collection.  This is commonly called the "law of inheritance," i.e. things inherit the traits of the sections they belong to. At the series level, the **minimum** elements required are:
