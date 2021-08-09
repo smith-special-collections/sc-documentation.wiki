@@ -8,7 +8,7 @@ For the papers and records of individuals and other organizations, we are intere
 * Evidential value- The quality of records that provides information about the origins, functions, and activities of their creator. The record is evidence of an event that happened in the real world.  For example, a receipt is evidence of a financial transaction.  Some materials are better evidence than others.
 * Informational value- The usefulness or significance of materials based on their content, independent of any intrinsic or evidential value.  For example, the document has a lot of interesting information that researchers will be interested in.
 * Associational value- The usefulness or significance of materials based on its relationship to an individual, family, organization, place, or event.  For example, a record can be connected to an important/influential person or organization.
-* Artifactual value- The usefulness or significance of an object based on its physical or aesthetic characteristics, rather than its intellectual content.  For example, a rare book can be valuable as an object that was created by an artist, even if the text/information inside is common (i.e. a handmade bible can be artificially valuable, even if you can find the text in every other bible).
+* Artefactual value- The usefulness or significance of an object based on its physical or aesthetic characteristics, rather than its intellectual content.  For example, a rare book can be valuable as an object that was created by an artist, even if the text/information inside is common (i.e. a handmade bible can be artificially valuable, even if you can find the text in every other bible).
 
 As a student, you will rarely need to make appraisal decisions.  However, in general here are some materials we commonly remove from collections:
 * Duplicates
@@ -17,13 +17,13 @@ As a student, you will rarely need to make appraisal decisions.  However, in gen
 * Published books and audiovisual recordings not produced by the donor/creator or their employer
 * Recordings of media broadcasts that do not feature the donor/creator
 * Facsimiles of extant original materials, including book galleys
-* Third-party medical records (e.g., a doctor’s chart or a therapist’s notes about her patients).  These are protected by HIPPA, so we legally cannot show this material to the researchers.
+* Third-party medical records (e.g., a doctor’s chart or a therapist’s notes about her patients).  Some medical information is protected by HIPPA, and we therefore cannot legally show this material to the researchers.  While some material falls outside of this legal protection, we are also ethically obligated to protect the medical privacy of all third parties, regardless of our legal responsibility to them.
 * Third-party educational records -- any evaluative material about a student within an official educational context (e.g., a teacher’s gradebook, marked-up copies of their students’ work, or recommendation letters).  [FERPA](https://www.smith.edu/about-smith/registrar/privacy-ferpa) should be used as a guideline, even when dealing with non-Smith College records.
 * Third-party employment records (e.g., resumes or letters of recommendation not written by or about donor/creator)
 * Detailed personal financial records (e.g., receipts, bank statements, or tax returns)
 * Souvenirs and other memorabilia (this has low informational value)
-* For only the SSC: Clippings from, or copies of, widely-distributed newspapers, magazines, and academic journals
-* For only the SSC: Reproductions of materials from other archives
+* Clippings from, or copies of, widely-distributed newspapers, magazines, and academic journals
+* Reproductions of materials from other archives
 
 If you see other materials that you think are low value or sensitive information, let the processing archivist know.
 
