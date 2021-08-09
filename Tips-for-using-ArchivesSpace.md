@@ -1,7 +1,6 @@
 Here are some pages and tips which speed up ArchivesSpace work:
 * [Italicizing](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks) titles in ASpace
 * Inputting multiple archival objects at once ([Rapid Data Entry](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE)))
-* Writing a [finding aid in excel](https://wiki.harvard.edu/confluence/pages/viewpage.action?pageId=219556568) and importing it to ASpace (we use a more [simplified version of the spreadsheet](https://github.com/smith-special-collections/a2c-tools/blob/master/aspace_import_excel_template%20(Smith%20version).xlsx) than Harvard uses in these instructions)
 * Mass editing box size, location, or barcodes with [Manage Top Containers](https://sites.google.com/a/umich.edu/bhl-archival-curation/utilities/archivesspace-container-management#manage)
 * Auto-generating dates and extents- If you have already input the box sizes and dates for children, you can auto-generate the dates and extents for parents.  In ASpace on the parent's edit page, go to the right upper corner and select "More," and then select either "Calculate Extent" or "Calculate Dates."  Calculate and then save to the record.  If you are calculating extent, you will need to specify that the  extent is in linear feet before saving.  Remember to delete any dates or extents that were there and are now obsolete.
 
