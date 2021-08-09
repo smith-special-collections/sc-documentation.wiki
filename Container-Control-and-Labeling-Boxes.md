@@ -1,6 +1,6 @@
 Container control refers to the archive knowing where their boxes are, how much space they take up, and what is in them.  In order to have container control at Smith, we barcode all our boxes and record information about them in ASpace.
 
-As we have covered in previous sections, for information on describing boxes see this [page](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance).  For information on mass editing boxes location, barcode, or size, see [here](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace).
+As we have covered in previous sections, for information on describing boxes see this [page](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Instance).  For information on mass editing boxes' location, barcode, or size, see [here](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace).
 
 For information about how to create and print box labels, see this [page](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes).
 
