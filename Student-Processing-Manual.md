@@ -1,4 +1,7 @@
-*  Smith College Special Collections
+* The Basics
+    * [Expectations of students](https://github.com/smith-special-collections/sc-documentation/wiki/Expectations-of-Students)
+    * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
+* Smith College Special Collections
     * [Our Repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [The Records Life Cycle and How Processing Fits In](https://github.com/smith-special-collections/sc-documentation/wiki/The-Records-Life-Cycle-and-How-Processing-Fits-In)
 * Processing Overview
@@ -9,7 +12,6 @@
     * [How to Read Processing Plans](https://github.com/smith-special-collections/sc-documentation/wiki/How-to-Read-Processing-Plans)
 * Arrangement
     * [Intellectual vs. physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-physical-arrangement)
-    * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
     * [Rehousing](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
     * [Restricting materials](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials)
 * Appraisal
@@ -21,7 +23,6 @@
     * [Tips for using ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace)
     * [Container control and labeling boxes](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Control-and-Labeling-Boxes)
 * [Post processing report and retrospective](https://github.com/smith-special-collections/sc-documentation/wiki/Post-processing-report-and-retrospective)
-* [Expectations of students](https://github.com/smith-special-collections/sc-documentation/wiki/Expectations-of-Students)
 * Appendices
     * [Processing checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Checklist)
     * [Examples](https://github.com/smith-special-collections/sc-documentation/wiki/Examples)
