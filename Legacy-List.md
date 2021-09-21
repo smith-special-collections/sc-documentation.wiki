@@ -10,6 +10,8 @@
 
 [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen-(legacy))
 
+[Workflow for Description QC project](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Description-QC-project)
+
 ### A2C Workflows
 * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
 * [Description Survey (SSC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(SSC))
@@ -19,3 +21,4 @@
 * [SSC Accession Inventories Importing Project](https://github.com/smith-special-collections/sc-documentation/wiki/SSC-Accession-Inventories-Importing-Project)
 * [Dyke TV Transcription Project](https://github.com/smith-special-collections/sc-documentation/wiki/Dyke-TV-Show-Logs-Transcription-Project)
 * [MRBC Catalog Record to Finding Aid Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Catalog-Record-to-Finding-Aid-Checklist)
+* [Student Barcoding Project](https://github.com/smith-special-collections/sc-documentation/wiki/Student-Barcoding-Project)
