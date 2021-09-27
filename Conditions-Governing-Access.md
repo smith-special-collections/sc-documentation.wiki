@@ -30,7 +30,7 @@ Jump to language for various access statuses:
 > These diaries were formerly closed at the direction of the [donor/donating organization/department] until [date].
 
 ### Open but there are access restrictions, use the following introductory text for the note:
-> This collection is open for research use with following restrictions on access: 
+> This collection is open for research use with the following restrictions on access: 
 
 ### Add one or more of the following possible restrictions, each as a new paragraph, as applicable:
 
