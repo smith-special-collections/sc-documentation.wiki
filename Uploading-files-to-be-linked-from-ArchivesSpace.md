@@ -28,7 +28,7 @@
 
 ## Adding contextual documents related to but not part of collections:
 
-1) If not done already, add the collection identifier to the end of the file name (example: "College Org Charts.pdf - CA-MS-00213").
+1) If not done already, add the collection identifier to the beginning of the file name (example: "mrbc_ms_00016_supplemental").
 
 2) Upload the file to this folder:
    - Google Drive > Special Collections General > Systems > ArchivesSpace > Documents linked to ASpace > [contextual_documents_for_collections](https://drive.google.com/drive/folders/1jxhIzHVkJhM0Y2HAiHF8cv26wNhOD-xw?usp=sharing)
