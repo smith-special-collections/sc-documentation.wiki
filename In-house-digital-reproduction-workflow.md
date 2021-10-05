@@ -1,5 +1,3 @@
-# OUT OF DATE
-
 ## Scope
 This workflow applies to the reproduction of Special Collections materials in formats that can be done in-house. The following reproduction services are provided in-house:
 
