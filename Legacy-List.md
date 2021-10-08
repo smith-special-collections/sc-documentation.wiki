@@ -6,6 +6,14 @@
 
 [Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers-(legacy))
 
+[Born Digital Access Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Access-Workflow-(legacy))
+
+[Digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart)
+
+[Digital reproduction order prep](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-reproduction-order-prep-(legacy))
+
+[Digital reproduction workflow (inhouse)](https://github.com/smith-special-collections/sc-documentation/wiki/In-house-digital-reproduction-workflow-(legacy))
+
 [Publishing a finding aid to Asteria](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid-(legacy))
 
 [Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen-(legacy))
