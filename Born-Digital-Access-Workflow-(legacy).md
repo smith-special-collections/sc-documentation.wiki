@@ -1,3 +1,5 @@
+# LEGACY PROCESS, FOR REFERENCE ONLY
+
 ## Workflow Overview
 
 **Researcher** completes an AV/Media request form in-house, or makes the request from distance via email, phone, or via [online request form](https://libraries.smith.edu/special-collections/services/rights-reproductions/av-media-requests).
