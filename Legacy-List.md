@@ -22,6 +22,8 @@
 
 ### A2C Workflows
 * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
+* [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
+* Sophia Smith Collection Legacy Finding Aid Update Checklist (A2C only)](https://github.com/smith-special-collections/sc-documentation/wiki/Sophia-Smith-Collection-Legacy-Finding-Aid-Update-Checklist-(A2C-only))
 * [Description Survey (SSC)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(SSC))
   * [Addressing SSC Description Survey Results](https://github.com/smith-special-collections/sc-documentation/wiki/Addressing-Results-of-SSC-Description-Survey)
 * [Description Survey (CA)](https://github.com/smith-special-collections/sc-documentation/wiki/Description-Survey-(CA))
