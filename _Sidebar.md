@@ -83,8 +83,6 @@
   * [Creating new flags (inventory)](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
   * [Transferring books from circulating](https://github.com/smith-special-collections/sc-documentation/wiki/Transferring-books-from-circulating-to-Special-Collecitons)
 * A2C Project Processes
-  * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
-  * [Sophia Smith Collection Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Sophia-Smith-Collection-Legacy-Finding-Aid-Update-Checklist-(A2C-only))
   * Born-Digital Description project
     * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
     * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
