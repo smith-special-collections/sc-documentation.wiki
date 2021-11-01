@@ -8,6 +8,8 @@
 
 [Born Digital Access Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Access-Workflow-(legacy))
 
+[Climate data collection](https://github.com/smith-special-collections/sc-documentation/wiki/Climate-data-collection-(legacy))
+
 [Digital production flowchart](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-production-flowchart)
 
 [Digital reproduction order prep](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-reproduction-order-prep-(legacy))
