@@ -46,7 +46,6 @@
     * [Metadata Requirements for Individual MRBC Bibliographic Records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-Requirements-for-Individual-MRBC-Bibliographic-Records)
     * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
   * [Bulk Changes Testing Workflow for ArchivesSpace API Projects](https://github.com/smith-special-collections/sc-documentation/wiki/Bulk-Changes-Testing-Workflow-for-ArchivesSpace-API-Projects)
-  * [Collecting Climate Data](https://github.com/smith-special-collections/sc-documentation/wiki/Climate-data-collection)
   * [Computer Media Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
   * [Deaccession Documentation](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
   * [Importing Legacy Inventories Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)
