@@ -1,6 +1,6 @@
 # Documenting Temporary Removals from Archival Collections
 
-When temporarily removing material from an archival collection for an extended period (loans, exhibits, outsourced digitization other than AV, etc.), create a physical location note at the archival object level in ArchivesSpace with the following information:
+When temporarily removing material from an archival collection for an extended period (loans, exhibits, outsourced digitization, etc.), create a physical location note at the archival object level in ArchivesSpace with the following information:
 
 * If only a portion of the material described by the archival object was removed, specify what was removed
 * Date removed
