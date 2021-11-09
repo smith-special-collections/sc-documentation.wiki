@@ -1,5 +1,5 @@
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
-* Description Guidelines
+* Archival Description Guidelines
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
   * [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
