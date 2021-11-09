@@ -6,10 +6,9 @@ For archival/manuscript boxes, labels should contain just enough information to 
 * Box Number
 * Series or accession number _if_ box numbers repeat in the collection (for example, there is a series 1 box 1 and a series 2 box 1, or if there are multiple "unprocessed" accessions that each restart numbering)
 
-
 To create labels in bulk (to manually create labels, download the appropriate [template](https://drive.google.com/drive/folders/1U443WwPGDbfZJALfVg__iPe6qtMvWpVX), edit the labels and start with step 6 below):
 1.   Open the appropriate Excel spreadsheet that corresponds to the repository for which you want to create labels. (S://LIB/Special Collections/Label Templates). _Each spreadsheet is tied to a specific template, so it is important to select the correct spreadsheet before you enter data.  You will need to repeat this process for each size of label._
-2. In the spreadsheet, enter the data in the appropriate columns. Save and then close the document. 
+2. In the spreadsheet, enter the data (either manually or using the [label generation script](https://github.com/smith-special-collections/a2c-tools/tree/master/labels_generator)). Save and then close the document. 
 3. Open the appropriate Publisher label template from the “Label Templates” folder you recently opened. 
 4. You will be asked if you want to access the data you entered into the Excel sheet. Select “Yes” and the mail merge function will be connected. Check that the label appears as you want it.  Any edits you make here will change all labels (not just the one that is displayed).
 5. Click the “Finish and merge” drop-down, then select “Merge to new publication”.
@@ -32,6 +31,6 @@ If you need to edit the label templates:
 Restricted Material Labels:
 Apply these to boxes in which all the material is restricted or just one folder is restricted. 
 1. On the Google Drive, go to: https://drive.google.com/file/d/1yGVAB0VuXYBH7QijL8XUIOO2GbX2yZJ8/view?usp=sharing
-2. These will need to be printed in color, so the designated black-and-white label printer in West Street cannot be used. You can attempt to print them from the MFD in that room, or you can print them in Young on the 'You-2nd-M on ps2' printer.
+2. These will need to be printed in color.
 4. Follow steps 8 and 9 in the printing steps above.
 3. Once printed, cut out a label from the sheet, enter a 'Restricted Until:' date, and attach label next to or under the current box label.
