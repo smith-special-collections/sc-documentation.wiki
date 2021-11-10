@@ -38,7 +38,6 @@ All other separations must be approved by the steward using the following proces
     * Manager makes a decision about what to do with the materials
 
 ## Documentation
-* Separations of entire accessions are subject to more rigorous documentation than below, see separate page on [documenting deaccessions](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions).
 * Appraisal note
   * Use at the most immediately relevant level of description.
     * For example, if material was only separated from a single series, the appraisal note should be used at the series level.
