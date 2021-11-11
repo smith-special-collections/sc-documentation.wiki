@@ -28,6 +28,7 @@ AppConfig[:oai_ead_options] = { :include_daos => true, :use_numbered_c_tags => t
 * Added informative text and search tips to home page
 * Added links to other Smith sites in footer
 * Changed "Dates" label to "Dates of Material" - this information is in the locales file
+* Suppressed the "Request" button
 
 ## Search results
 Boosted Collection in results list.
