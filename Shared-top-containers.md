@@ -10,4 +10,4 @@ However, if you have already added a top container to the record, the search box
 Shared boxes should be numbered in the style CA/MRBC/SSC Shared #.
 > SSC Shared 5
 
-To determine the next box number, enter the text "shared" (including the quotation marks) in the keyword box under "Manage Top Containers."
+To determine the next box number, enter the text "CA/MRBC/SSC shared" (including the quotation marks) in the keyword box under "Manage Top Containers."
