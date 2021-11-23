@@ -32,6 +32,8 @@ This section is outlines Smith-specific guidelines for working with objects in C
   * [Updating metadata datastreams for individual objects](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#update-metadata-datastreams-for-individual-objects)
   * [Manually editing metadata for one item](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management#editing-descriptive-metadata-for-one-item)
 * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
+* Policies
+  * Thumbnail images are considered part of an object's metadata. Therefore, any objects that are restricted should **not** have their thumbnail datastream restricted.
 
 
 Resources:
