@@ -34,3 +34,11 @@
 * [Dyke TV Transcription Project](https://github.com/smith-special-collections/sc-documentation/wiki/Dyke-TV-Show-Logs-Transcription-Project)
 * [MRBC Catalog Record to Finding Aid Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Catalog-Record-to-Finding-Aid-Checklist)
 * [Student Barcoding Project](https://github.com/smith-special-collections/sc-documentation/wiki/Student-Barcoding-Project)
+* Born-Digital Description project
+  * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
+  * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
+  * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
+  * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
+  * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
+* [College Archives Collection Control Project (CA CCP)](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Collection-Control-Project-(CA-CCP))
+* [Project Greylock](https://github.com/smith-special-collections/sc-documentation/wiki/Project-Greylock-Workflow)
