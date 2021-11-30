@@ -82,14 +82,5 @@
   * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
   * [Creating new flags (inventory)](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
   * [Transferring books from circulating](https://github.com/smith-special-collections/sc-documentation/wiki/Transferring-books-from-circulating-to-Special-Collecitons)
-* A2C Project Processes
-  * Born-Digital Description project
-    * [Project overview](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Description-Project-Overview)
-    * [Locations of digital assets and metadata](https://github.com/smith-special-collections/sc-documentation/wiki/locations-of-digital-assets-and-metadata)
-    * [Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-born-digital-description)
-    * [Description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
-    * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
-  * [College Archives Collection Control Project (CA CCP)](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Collection-Control-Project-(CA-CCP))
-  * [Project Greylock](https://github.com/smith-special-collections/sc-documentation/wiki/Project-Greylock-Workflow)
 * [Public User Interface](https://github.com/smith-special-collections/sc-documentation/wiki/Public-User-Interface-(PUI))
 * [Discontinued or never implemented (for reference only)](https://github.com/smith-special-collections/sc-documentation/wiki/Legacy-List)
