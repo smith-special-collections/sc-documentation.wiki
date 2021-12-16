@@ -1,6 +1,6 @@
 The accessioning process begins and ends with the collection steward. The collection steward, the accessioning archivist and/or the digital preservation archivist, and the head of technical services for special collections all have responsibilities in this process.
 
-The workflow is managed in a [dedicated Trello board](https://trello.com/b/v675VZgA/accessioning-work-flow).
+The workflow is managed in a dedicated AirTable base.
 
 1. As a courtesy, the collection steward should create a Trello card in the "what's on the horizon" column as soon as she is aware that an accession is likely to be coming in.
 
