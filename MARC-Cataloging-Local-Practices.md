@@ -13,7 +13,7 @@ _This page needs additional documentation added_
         * 856 41 |u[Link to PDF] |zConnect to digital version
 
     * If it can not be made publicly available, add only a 583 field, like so:
-        * 583 0# |adigitized $x[Link to Google Drive folder containing item] |zContact specialcollections@smith.edu for access to digital copies.
+        * 583 0# |adigitized $x[Link to Google Drive folder containing item] |zContact specialcollections@smith.edu for access to digital copies. |5MNS
 
 > Note that this is contrary to Five Colleges practice. In Five Colleges practice, a new MARC record would be created for the item **as an electronic resource**. However, from an archival perspective digitized archival material does not represent a new and distinct resource but instead is a **digital surrogate** of the existing resource. Therefore, Smith College Special Collections has elected to use the 856 with the second indicator 1 to clarify that the digital surrogate is a **version** of the existing resource.
 
