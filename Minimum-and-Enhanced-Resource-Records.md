@@ -47,7 +47,6 @@ At the series level, the **minimum** elements required are:
 * Title (Camel Case; exclude Series number in the title)
 * [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
-* [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
 * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
 * [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) (if needed to provide context particular to the series)
 * [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition) (if the series represents a different source than the rest of the collection)
