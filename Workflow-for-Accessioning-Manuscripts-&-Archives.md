@@ -2,27 +2,21 @@ The accessioning process begins and ends with the collection steward. The collec
 
 The workflow is managed in a dedicated AirTable base.
 
-1. As a courtesy, the collection steward should create a Trello card in the "what's on the horizon" column as soon as she is aware that an accession is likely to be coming in.
+1. The collection steward should notify the accessioning archivist of any "what's on the horizon" collections (accessions that are likely to be coming in). The accessioning archivist records this information as a record in AirTable.
 
 2. Before Special Collections takes possession of any newly acquired materials, whether physical or digital, the collection steward must have a completed deed of gift (if donation), transmittal form (for Smith College records), or receipt for sale (if purchase). Exceptions may be made in the very rare cases where property is effectively abandoned with us by an anonymous person and the collection steward wishes to add it to the collection. Whenever a source can be identified, though, a deed of gift should be sought.
 
 3. Once this documentation of ownership is in hand, the collection steward
-    * creates a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) that documents information they are in a privileged position to know
-    * creates a Trello card (if there is not one already)
-    * if an accession has been received but is pending appraisal and initial intake steps by Steward, the card is added to "Submission received" column
-    * once these initial steps are completed the steward moves the Trello card to  "initial intake by steward" column during this period which will alert the accessioning archivist
+    * creates a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) that documents information they are in a privileged position to know and alerts the accessioning archivist.
 
 4. The collection steward coordinates the delivery of physical materials to the accessioning archivist and/or of digital materials to the digital preservation archivist. 
     * accessions that are mixed physical and digital media should go first to the accessioning archivist (see [Workflow for computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)).
-    * there is a designated shelf in the Young basement for this purpose for small amounts of material that come directly to the steward
-    * When materials have been added to the shelf and are ready for accessioning, the Trello card may be moved to the "Queue for Accessioning" column. A note will be added to the card with the physical location.
+    * When materials have been added to the accessioning/processing swing space and are ready for accessioning, the AirTable record receives a "Queue for Accessioning" tag. 
 
-5. The accessioning archivist or digital preservation archivist is responsible for the completion of all activities on the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist), some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the Trello card is moved to the "In progress with Accessioning Archivist," "In progress with Digital Preservation Archivist" or "In progress with Student Assistant" column.
+5. The accessioning archivist or digital preservation archivist is responsible for the completion of all activities on the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist), some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the AirTable record is tagged with an "in progress" tag.
 
-6. If during this process the Accessioning Archivist or Digital Preservation Archivist realizes that some follow-up is needed with the donor before the accession can be completed, she puts the Trello card in the "With Steward pending donor follow-up" column, and adds an explanatory note about what is needed.
+6. If during this process the Accessioning Archivist or Digital Preservation Archivist realizes that some follow-up is needed with the donor before the accession can be completed, the steward is notified and the AirTable record is tagged with "With Steward pending donor follow-up".
 
-7. When all steps related to accessioning and minimal description are completed the accessioning archivist publishes the finding aid, moves the Trello card to the "Published/Completed" column, and adds a link to the public finding aid in the card. If, for some reason, the resource record is not to be be published at this time, add a note to the Description section of the Trello card: "Not published because (reason)."
+7. When all steps related to accessioning and minimal description are completed the accessioning archivist publishes the finding aid, tags the AirTable record as "Completed", and adds a link to the public finding aid in the record. If, for some reason, the resource record is not to be be published at this time, add a note to the Notes section of the AirTable record: "Not published because (reason)."
 
-8. At their discretion, the steward may review the accession and resource record at any point in the process. If the Steward would like additional work done, it is at the discretion of the Head of Technical Services to assign that work immediately or to add it to the [Tech Services backlog](https://trello.com/b/1z5RiQLK/tech-services-backlog).
-
-9. If there are no changes to be made the card is moved to the "Completed" column. 
+8. At their discretion, the steward may review the accession and resource record at any point in the process. If the Steward would like additional work done, the steward must submit a ticket to the SC TaDS issue tracker (an AirTable base). It is at the discretion of the Head of Technical Services to assign that work immediately or to add it to the Tech Services backlog.
