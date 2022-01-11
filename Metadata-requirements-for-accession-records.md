@@ -16,7 +16,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Condition Description | Accessioning Staff | Mandatory for archival materials if there are any condition issues. Do not use for bibliographic materials in the MRBC. | If a problem is noted in a condition description note, an assessment record with a Conservation Issue sub-record must also be created |
 | Disposition | Accessioning Archivist | Mandatory if the accession is dispersed to more than a single collection. | MRBC collections that contain both books and archival material must include this note. This is not required for a collection of books that will be individually cataloged in the MRBC. |
 | **Provenance** | **Collection Steward** | **Required**| |
-| **Retention Rule** | **Collection Steward or Accessioning Staff** | **Mandatory for records of Smith College covered by the records retention policy, strongly encouraged for all others. MRBC books are assumed to have been acquired to support curricular needs unless otherwise indicated in this field.** | |
+| **Retention Rule** | **Collection Steward or Accessioning Staff** | **Mandatory for records of Smith College covered by the records retention policy and MRBC books, strongly encouraged for all others. MRBC books are assumed to have been acquired to support curricular needs unless otherwise indicated in this field.** | |
 | **Acquisition Type** | **Collection Steward or Accessioning Staff** | **Mandatory** | |
 | Resource Type | Accessioning Staff | Mandatory | |
 | Restrictions Apply Checkbox | Accessioning Archivist | Mandatory if applicable | | 
