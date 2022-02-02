@@ -9,10 +9,10 @@ These workflows reflect the ad hoc implementation of access to Annex materials i
 5. Requester reviews boxes at Annex
 
 ## Retrieving Boxes at the Annex for Use at Neilson (draft)
-1. Requester [submits a TaDS ticket](https://airtable.com/shr8RH5LhKyJqiWNB) with the box information (ticket must include _either_ the barcode or full identifier for each box)
+1. Requester [submits a TaDS ticket](https://airtable.com/shr8RH5LhKyJqiWNB) with the box information (ticket must include _either_ the barcode or full identifier for each box).  _Note_: Boxes requested prior to Friday will be delivered on Friday.
 2. Dan e-mails box barcode to Josh Frankenstein
 3. Dan posts a message in the Reading Room slack channel on Friday morning alerting staff to anticipated delivery
-4. Boxes requested prior to Friday are delivered to the Reading Room late Friday afternoon by Josh and placed on the Reading Room hold shelves
+4. Boxes are delivered to the Reading Room late Friday afternoon by Josh and placed on the Reading Room hold shelves
 5. Staff person in Reading Room posts a message in the Reading Room slack channel when boxes arrive
 
 **Exception**: Requests made via the A/V digitization workflow do not need to have a separate Annex ticket created.
