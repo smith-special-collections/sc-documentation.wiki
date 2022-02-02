@@ -15,6 +15,8 @@ These workflows reflect the ad hoc implementation of access to Annex materials i
 4. Boxes requested prior to Friday are delivered to the Reading Room late Friday afternoon by Josh and placed on the Reading Room hold shelves
 5. Staff person in Reading Room posts a message in the Reading Room slack channel when boxes arrive
 
+**Exception**: Requests made via the A/V digitization workflow do not need to have a separate Annex ticket created.
+
 ## Returning Annex Boxes (no workflow created)
 
 ## Permanently Removing Boxes from Annex (no workflow created)
