@@ -18,19 +18,40 @@ Descriptive elements for oral histories like [biographical notes](https://github
 
 >If a collection or series includes oral history interviews with multiple narrators, the biographical note should go at the interview level.
 
-## Interview-level description of oral histories
+## Interview and instantiation level description of oral histories
 Ideally, we should describe an interview or series of interviews (for example, an extended interview conducted between the same two people over the course of several days) as a single logical entity that has different instantiations (for example, a tape recording, a digital recording, and a transcript).
 
-However, since many of our interviews have different rights or restrictions on different pieces of them (for example, the recording, the full transcript, and a redacted transcript may all have different restrictions), and we need to manage these pieces appropriately, we need to describe them at the highest aggregation for which the same rights or restrictions can be applied, without creating undue confusion.
+The way oral histories are described depend on use and access restrictions, which may be the same across all instantiations or different from one instantiation to the other.
+
+### Interview-level
+
+If all instantiations of a given interview share the same use and restrictions, these should be described and linked at the interview level. 
 
 **Example**
-An interview has no restrictions on access to any of its component parts. The title for this might be:
-> Lupita Blythe interviewed by Hazel Smith
+An interview that has no restrictions on access to any of its component parts is described at the file-level might have the following title and restriction notes: 
+> Title: Lupita Blythe interviewed by Hazel Smith
 
-In addition to describing the content of the interview (see examples below), the scope and content note for the interview should include a sentence like:
-> Documentation available from this interview are a transcript, a video recording, and a background file.
+> Conditions Governing Access: This interview is open for research use without restriction.
 
-At the same time, we want to provide direct access to digital materials whenever it is available and to maintain our practice of mirroring titles between archival and digital objects. This may necessitate creating a hierarchical structure for the interview description.
+> Conditions Governing Online Access: The interviewer and narrator for this interview have agreed that it may be placed on the web.
+
+> Conditions Governing Use: The interviewer and narrator have dedicated copyright of this interview to the public domain. This agreement is governed by a CC0 (Creative Commons 1.0 Universal) public domain dedication.
+
+For more information see [Interview Level Oral History Access and Use Notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes).
+
+In addition to access and use notes, the [scope and content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) for the interview should include a summary as well as information about the documentation available from the interview:
+
+>  In this interview, Lupita reflects on her early life in South Hadley, as well as her experiences of young adulthood in the Five College system. Interview recorded to the cloud over Zoom. Documentation available from this interview includes a transcript, a video recording, and a background file.
+
+If available, more detailed information about an oral history interview (such as an abstract, interviewer biography, and interviewee biography) may be gleaned from the transcript and repurposed for description in the finding aid.
+
+If there are no restrictions at the instantiation level, the interview level represents the highest aggregation and may be linked directly to its container and/or digital object instances. For ease of paging, it may still be worthwhile to include separate child objects for analog transcripts and recordings.
+
+### Instantiation-level
+
+If there are restrictions at the instantiation-level, these should be managed individually and added as children archival objects of the interview-level. 
+
+Although this might contradict our practice of providing direct access to digital materials by mirroring titles between archival and digital objects, this hierarchical structure helps to maintain a direct relationship between an instantiation and its specific restriction information. Additionally,, this offers a clear path for Public Services staff and others to find and deliver this material responsibly without having to navigate elsewhere in the finding aid.
 
 **Example**
 An interview for which we have digital records consisting of a full digital transcript which is restricted for 20 years, a redacted digital transcript which is unrestricted, an unedited video (both tape-based and digital) which is restricted for 20 years, and a digital version of a redacted video which is unrestricted, as well as a paper background file.
