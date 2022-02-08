@@ -13,6 +13,7 @@ These workflows reflect the ad hoc implementation of access to Annex materials i
 2. Dan e-mails box barcode to Josh Frankenstein
 3. Josh delivers boxes to Mail Room and notifies Dan and Mary
 4. Mary sends student to Mail Room to retrieve boxes
+5. Student brings boxes to Reading Room hold shelf
 
 **Exception**: Requests made via the A/V digitization workflow do not need to have a separate Annex ticket created.
 
