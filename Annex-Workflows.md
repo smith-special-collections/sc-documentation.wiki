@@ -17,11 +17,15 @@ These workflows reflect the ad hoc implementation of access to Annex materials i
 
 **Exception**: Requests made via the A/V digitization workflow do not need to have a separate Annex ticket created.
 
+**Note**: During periods without student workers, Josh will deliver boxes directly to Reading Room
+
 ## Returning Annex Boxes
 1. Requestor notifies Dan via e-mail or slack that the box(es) can be returned.
 2. Dan e-mails box barcode to Josh Frankenstein and Mary
 3. Mary sends student to Mail Room with boxes and notifies Josh and Dan
 4. Boxes are picked up from the Mail Room Friday morning and returned to the Annex
+
+**Note**: During periods without student workers, Josh will pick up boxes from the Reading Room
 
 ## Permanently Removing Boxes from Annex (no workflow created)
 
