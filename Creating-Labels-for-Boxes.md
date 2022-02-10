@@ -20,7 +20,7 @@ To create labels in bulk (to manually create labels, download the appropriate [t
       * Print One Sided
       * Portrait (for Oversize boxes) / Landscape (for Document boxes)
       * Adjust “Layout Options” 
-          * For Document and Half-Document box labels: Side margin -- 0.5” ; Top margin -- 0.25” ; Vertical gap -- 0.5”
+          * For Document and Half-Document box labels: Side margin -- 0.5” ; Top margin -- 0.25” ; Horizontal gap -- 0.5”
           * For Oversize labels: Side margin -- 0.25” ; Top margin -- 0.5” ; Vertical gap -- 0.5”  
 7. Print the document onto archival friendly labels. If the printer tries to print on regular paper, the work around is to take the paper out of the printer and go to the job status page on the printer menu to select the print job and select other paper source (i.e. tell the printer to print on the labels instead of on regular paper manually).
 
