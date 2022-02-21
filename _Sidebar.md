@@ -17,6 +17,7 @@
     * [Processing Note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
     * [Related Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
     * [Scope and Content](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
+    * [Born Digital data entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
   * [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status)
   * [Finding Aid Title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)
   * [Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
