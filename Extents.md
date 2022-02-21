@@ -10,3 +10,21 @@ Series level extents can be added at the discretion of the archivist.  They can 
 ## File level extents
 Extent sub-records should **only** be added at the file level for special formats ([A/V](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials), [born digital](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines), [computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media), and [websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)).
 
+## Recording digital extents
+The extent field must include unit of measure for data when known. This should always include both the size of the digital material in Gigabytes as well as the total number of files that have been preserved. Use "Gigabytes" instead of "GB" "Gbs", or any other variations thereof. Consult a [digital data storage conversion tool](https://www.thecalculatorsite.com/conversions/datastorage.php) if necessary.
+
+When calculating size, round to three decimal points only when content is less than 1 Gigabytes. If content is smaller than 1 MB, default to ".001 Gigabytes". Otherwise, round to two decimal points (e.x. 9.25 Gigabytes).
+
+In addition to recording size and quantity of files, include other units of measure in the container summary field that may help a researcher better gauge or contextualize the amount of digital material present in the collection. This could include, for instance, total runtime or duration (for audiovisual files), total number of disk images or total number of emails.
+
+**Examples**
+
+>985 Gigabytes (58,439 digital files)
+
+>18 Gigabytes (17 digital files, including 258,678 email messages and attachments)
+
+>3750 Gigabytes (58,439 digital files, including 20,879 WAV files that total approximately 75 hours in duration)
+
+
+
+
