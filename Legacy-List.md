@@ -24,6 +24,10 @@
 
 [Born digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
 
+[Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
+
+[Workflow for Computer Media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
+
 ### A2C Workflows
 * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
 * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
