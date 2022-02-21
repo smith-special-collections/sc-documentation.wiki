@@ -22,7 +22,8 @@
   * [Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
   * [Shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
-  * Special Formats
+  * [Principles of Born-digital Description](https://github.com/smith-special-collections/sc-documentation/wiki/Principles-of-born-digital-description)
+ * Special Formats
     * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
     * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
     * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
