@@ -30,7 +30,6 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Subjects | Accessioning Archivist | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
 | Related Resources | Accessioning Archivist | Mandatory if applicable | |
 | Related Accessions | Accessioning Archivist | Mandatory if applicable | Bibliographic accession lots in the MRBC are broken down to individual works in related accession records. | 
-| Digital Object Instance | Digital Preservation Archivist | Mandatory for digital accessions or portions |Create a digital object record for the whole digital accession--preservation and access files in storage |
 | Event | Digital Preservation Archivist |Mandatory if applicable |Record transfers, media reformatting and web captures |
 | **Classification** | **Collection Steward** | **Mandatory for CA, not used otherwise** | |
 | Payment | Accessioning Archivist | Mandatory for MRBC only, not used otherwise |
