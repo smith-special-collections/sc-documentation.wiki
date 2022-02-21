@@ -25,32 +25,7 @@ Examples:
 
 ### Extents
 
-Instructions:  
-* Add a new extent for the digital content, as a separate extent from the physical computer media. 
-* If the extent for the media items has not yet been added, see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
-* If the extent sub-records for an archival object describe the entirety of the archival object, the extent portion should be “whole.” If the extent sub-records describe only a portion of the archival object (such as when paper, media, and digital material are described together), the extent portion should be “part.”
-* In most cases the total extent of the Archival Information Package (AIP) can be found  in the project spreadsheet, or in the log file. 
-* If you are describing only a portion of the AIP you will need to find out the extent for that portion:
-   * In Windows Explorer: right click on the subfolder(s) containing the files you are describing, within the AIP (_Objects/Data/extracted-files_ folder); then click Properties to see size of folder and number of files.
-  * In Mac Finder: Rt-click on Objects/Data folder- Get Info
-  
-     _(note: for large amounts of data, ask Margy to calculate the extent; it can take a long time when connecting  remotely!)_
-
-* Enter the extent in gigabytes (GB).  If necessary, use an online calculator like [this one](https://goodcalculators.com/data-storage-conversion-calculator/) to convert to gigabytes.  Round to the nearest .05 or .005 GB when extent is very small.  
-* (optional) In the Container summary, enter the number of digital files.  If this information is not available in the project spreadsheet, you do not need to look it up, just leave the container summary empty.
-* Do not include disk images (.EO1 or .iso files) when calculating extent (they are just backups of the original disks and may not be saved).
-* Do not include unrecovered media in the total number of media items; partially recovered items should be counted (see Processing Information note below).  If disks could not be copied, the information is recorded in the log file.
-
-Example 1:
-  * Number: 15
-  * Type: Gigabytes
-  * Container summary: 5,439 digital files
-
-Example 2:
-  * Number: .065
-  * Type: Gigabytes
-  * Container summary: 12 digital files
-   (note: This object was 650 kilobyte (kB), or 0.0657 gigabyte (GB), which was rounded to 0.065 GB)
+See [Extents page](https://github.com/smith-special-collections/sc-documentation/wiki/Extents).
 
 ### Physical Characteristics & Tech Requirements note
 
