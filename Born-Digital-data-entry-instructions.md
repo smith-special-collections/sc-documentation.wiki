@@ -40,20 +40,8 @@ Examples:
 
 ### Processing information note
 
-Instructions:
+See [Processing Note page](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note).
 
-* Add brief processing statement about the digital files being copied from computer media and any issues.
-* Uncopied or unrecovered media should also be noted, with the reason given. 
-* This information can be found in the log and in the project spreadsheet ("Problem media notes"). 
-* You do not need to identify which items were not copied or had issues, you can refer to the log for details.
-
-Examples: 
-
-* The contents of the flash drive has been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
-
-* (for media in multiple locations, listed in one Archival Object): The contents of floppy disks in box 5 and 6 have been copied to networked storage for preservation and access;  the original directory and file structure was retained and file lists were created. 
-
-* The contents of 15 of 47 disks was copied to networked storage for preservation and access; and file lists were created. 30 disks were unreadable, although some disks were unlabeled and may not have contained any files. 2 commercial software disks were intentionally not copied. See attached log file for more information.  
 
 ### Scope and content note
 
