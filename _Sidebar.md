@@ -25,7 +25,6 @@
   * [Principles of Born-digital Description](https://github.com/smith-special-collections/sc-documentation/wiki/Principles-of-born-digital-description)
  * Special Formats
     * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
-    * [Computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media)
     * [Digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records)
     * [Digital surrogates](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-surrogates)
     * [Loose Items](https://github.com/smith-special-collections/sc-documentation/wiki/Loose-Items)
