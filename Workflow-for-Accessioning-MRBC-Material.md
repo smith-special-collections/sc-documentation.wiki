@@ -10,7 +10,7 @@
 
 4. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
-5. For purchases that include published books or codices, individual accession records are created, following [Metadata requirements for accession records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)). There should be a 1:1 ratio for an accession record and bibliographic record. Some of this work may be appropriate to assign to students under the staff member’s close supervision.
+5. For purchases that include published books or codices, individual accession records are created, following [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)). There should be a 1:1 ratio for an accession record and bibliographic record. Some of this work may be appropriate to assign to students under the staff member’s close supervision.
 
 6. For gifts that include multiple codices, the staff member responsible for accessioning creates a "parent" accession record following the [Metadata Requirements for Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) and describes the gift in bulk. Each book or codex will then receive an individual accession record and link the "parent" accession record in the Related accession sub-record field. Each book or codex will inherit the "parent" accession number with an additional 4th identifier component.
 
