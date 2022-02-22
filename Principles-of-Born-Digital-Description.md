@@ -4,7 +4,7 @@ In general, describing born-digital material should be no different from describ
 
 ## Information Packages: SIP, AIP, DIP
 
-Following the OAIS Reference Model, after accessioning or processing digital content, it is packaged for preservation and access into information packages. These information packages (i.e. bundles of information) should include: 
+Following the OAIS Reference Model, digital content should be packaged for preservation and access into information packages after accessioning or processing. These information packages (i.e. bundles of information) should include: 
 * context describing the relationship of the information to its environment
 * identifiers, or a way with which to reference the material
 * fixity: a wrapper over the information to verify data integrity 
