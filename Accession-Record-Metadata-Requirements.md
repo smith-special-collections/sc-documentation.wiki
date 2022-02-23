@@ -9,7 +9,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 ## Requirements for Accessions
 | ArchivesSpace Field  | Who Initially Responsible  | Mandatory/Optional  | Notes  |
 |---|---|---|---|
-| Title  | Accessioning Staff  | Mandatory  | Items transferred from general collections to MRBC should have "(transfer)" at end of title.  |   
+| Title  | Accessioning Staff  | Mandatory  | Items transferred from general collections to MRBC should have "(transfer)" at end of title. For  bibliographically controlled titles, enter the title as it appears on the title page (follow RDA rules; only capitalize the first letter of the first word and proper nouns). |   
 | **Identifier**  | **Collection Steward or Accessioning Staff**  | **Mandatory**  | [Instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers#accession-records) |   
 | Accession Date  | Accessioning Staff | Mandatory  | |  
 | Content Description | Accessioning Staff | Mandatory for archival materials. | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
