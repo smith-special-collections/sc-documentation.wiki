@@ -44,7 +44,6 @@
     * [Digital Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-accessioning-workflow)
     * [Workflow for Accessioning Non-permanent CA Records](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Non-permanent-CA-Records)
     * [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements)
-    * [Metadata Requirements for Individual MRBC Bibliographic Records](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-Requirements-for-Individual-MRBC-Bibliographic-Records)
     * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
   * [Annex Workflows](https://github.com/smith-special-collections/sc-documentation/wiki/Annex-Workflows)
   * [Bulk Changes Testing Workflow for ArchivesSpace API Projects](https://github.com/smith-special-collections/sc-documentation/wiki/Bulk-Changes-Testing-Workflow-for-ArchivesSpace-API-Projects)
