@@ -22,7 +22,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Restrictions Apply Checkbox | Accessioning Archivist | Mandatory if applicable | | 
 | Access Restrictions Checkbox and Note | Accessioning Archivist | Mandatory for all archival collections. Optional for published books in MRBC | It may be expedient to use boilerplate [conditions governing access language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) here so that it can be copied directly into the relevant resource record |
 | Use Restrictions Check Box and Note | Accessioning Archivist | Mandatory for gifts and purchases from archival creators | Note whether the creator/donor retained copyright, applied a CC license, etc. in the terms of the deed of gift. It may be expedient to enter [conditions governing use language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use) here so that it can be copied directly into the relevant resource record |
-| Creation Dates | Accessioning Archivist | Mandatory | |
+| Dates | Accessioning Archivist | Mandatory | Use "Creation" for archival collections and "Publication" for MRBC books. |
 | Extent | Accessioning Archivist | Mandatory | Use "volumes" for MRBC books at the collection lot level. |
 | **Agent: Source** | **Collection Steward or Accessioning Staff** | **Mandatory** | Should include relator term and contact information |
 | Agent: Creator | Accessioning Archivist | Mandatory | Should include relator term |
