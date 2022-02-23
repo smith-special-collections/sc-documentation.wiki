@@ -84,3 +84,15 @@ Events can be added to document digital preservation events, e.g. when content i
 |**Record Links** |||
 |Role|Select "Source" ||
 |Record|The linked accession record should already be listed here |Carole De Saram papers|
+
+## Payment summary sub-record
+This section is only used to track purchased books in the MRBC. 
+
+| Field | Description | Example |
+| ------------- | ------------- | ------------- |
+| Total price | Purchase price of the item being described.  | $2000.00 |
+| Payment date | Date item was billed. | 2019-10-16 |
+| Fund code | Use the drop-down list to select the fund used for purchasing the item. | General Fund |
+| Authorizer | Include the name of the MRBC curator or Special Collections Director who purchased the item for the MRBC. | |
+
+***
