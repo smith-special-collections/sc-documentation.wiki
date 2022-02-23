@@ -2,8 +2,6 @@
 
 **FOR REFERENCE ONLY, DO NOT USE**
 
-[Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records-(not-implemented))
-
 [Asteria numbers](https://github.com/smith-special-collections/sc-documentation/wiki/Asteria-numbers-(legacy))
 
 [Born Digital Access Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-Access-Workflow-(legacy))
