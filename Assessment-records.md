@@ -1,4 +1,4 @@
-Assessment records, in combination with a phystech note, should be used to record the state of materials needing potential conservation attention. The assessment record is a reportable way to note issues for staff follow-up; the phystech note provides needed information to researchers and reading room staff about the fragility of the item and any requirements for its use.
+Assessment records, in combination with a [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements), should be used to record the state of materials needing potential conservation attention. The assessment record is a reportable way to note issues for staff follow-up; the phystech note provides needed information to researchers and reading room staff about the fragility of the item and any requirements for its use.
 
 Assessment records should not be used for any other purpose at this time.
 
