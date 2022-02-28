@@ -1,3 +1,6 @@
+## Note
+_Originally written for a 2020 backlog project, use with caution._
+
 ## Page contents:
 
 [Archival object-level fields](#archival-object-level-fields-1)
@@ -25,7 +28,7 @@ Examples:
 
 ### Extents
 
-See [Extents page](https://github.com/smith-special-collections/sc-documentation/wiki/Extents).
+See [Extents page](https://github.com/smith-special-collections/sc-documentation/wiki/Extents#recording-digital-extents).
 
 ### Physical Characteristics & Tech Requirements note
 
@@ -48,7 +51,7 @@ See [Processing Note page](https://github.com/smith-special-collections/sc-docum
 Instructions: 
 * Generally, in the Smith College Special Collections we use Scope and Contents notes only at the resource- and series- level to describe meaningful aggregations of information. Exceptions include for significant amounts of digital content which may need to be described at the archival object level.
 * If they seem significant, include titles or descriptions from the log, or any information that you think should be discoverable by a keyword search (since the attached log files and file lists are not searchable in ArchivesSpace).  
-* For additional tips on writing a scope and content note, see general [Scope and content] guidelines (https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
+* For additional tips on writing a scope and content note, see general [Scope and content guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
 
 Example: 
 
@@ -59,8 +62,6 @@ Example:
 Instructions: 
 * Add an access note at archival object level only if there are restrictions specific to the digital content.
 * Digital content should generally fall under the same access conditions as the physical materials in a collection, unless content needs to be examined further and possibly weeded or otherwise processed before access can be provided.  
-* Alert the Digital Preservation Archivist if restricted or sensitive content is discovered that is not already noted in the log or spreadsheet.
-* For more information see [guidelines for restricted and sensitive content](https://github.com/smith-special-collections/sc-documentation/wiki/Backlog-digital-description-guidelines#a-note-about-restricted-or-sensitive-content)
 
 Example:  This digital content is closed until it can be processed.
 
@@ -80,7 +81,7 @@ Examples:
 * Follow the [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-object-records) for creating a Digital Object record.  
 * Look up the file path for the digital object [instructions](https://docs.google.com/document/d/1_6TX8i9zWcm2Hp2YMkyevSLMX8nNZi63mJZSEaW-KRE/edit?usp=sharing)
 * Digital objects records for files in LibPres should NOT be published, since those are the preservation copies, not accessible to the public. 
-* Add file lists and logs as separate digital objects linked to the same archival object. These should be located in a [Google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U) (if you don't see then there, ask Margy)
+* Add file lists and logs as separate digital objects linked to the same archival object. These should be located in a [Google drive folder](https://drive.google.com/open?id=1eUYCOllCwo-YZat_Kp69u1UKny6AXS3U)
 
 Examples:
 
@@ -111,9 +112,8 @@ Enter the following information at the top level of the resource record
 
 Instructions:  
 * At the Resource level, the total amount of all digital content for the collection should be entered as one part of the extent. This is calculated by adding all extents for the digital objects you’ve added, as well as any existing digital objects.
-* If the extent for computer media has not yet been entered in the resource record, see instructions for [describing computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Computer-Media).  
 * Add a new extent for the digital content, as Portion: “Part”
-* Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents-sub-record).  
+* Enter the extent in gigabytes as described in the [Extents guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Extents#recording-digital-extents).  
 * Round to three decimal points when content is less than 1 GB.   If necessary, use an online calculator to convert to GB like [this one](https://goodcalculators.com/data-storage-conversion-calculator/)
 * (optional) In the container summary provide the number of individual digital files.  Again, this will be the total number of digital files combined from all digital objects.
 
@@ -165,7 +165,7 @@ Examples:
 
 Instructions: 
 * Update the Scope and content at the Resource level if necessary, to reflect subject matter of digital materials if different from materials already described, or to call attention to significant digital content.  For small amounts of digital content this is not necessary.   More detail can be added at the series or archival object level.
-* For additional tips on writing a scope and content note, see general [Scope and content] guidelines (https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
+* For additional tips on writing a scope and content note, see general [Scope and content guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) 
 
 Example  (description added to an existing S&C note): 
 
