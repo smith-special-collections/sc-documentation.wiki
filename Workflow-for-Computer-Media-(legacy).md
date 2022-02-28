@@ -1,3 +1,5 @@
+# LEGACY, FOR REFERENCE ONLY
+
 ## Overview
 The following workflow applies to physical computer media (hard drives, flash drives, floppy disks, CDs, DVDs, etc.) found during accessioning or processing collections. This workflow does not address audiovisual content for which there is a separate workflow.  If you are unsure if the contents is data or AV, send it to the Digital Preservation Archivist (DPA) to identify. 
 
