@@ -31,6 +31,7 @@
     * [Loose Items](https://github.com/smith-special-collections/sc-documentation/wiki/Loose-Items)
     * [Oral Histories](https://github.com/smith-special-collections/sc-documentation/wiki/Describing-Oral-Histories)
       * [Interview level access and use notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
+    * [Single items added to College Archives collections](https://github.com/smith-special-collections/sc-documentation/wiki/Single-item-accessions-in-College-Archives-collections)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
   * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subjects)
   * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
