@@ -30,7 +30,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Subjects | Accessioning Staff | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
 | Related Resources | Accessioning Staff | Mandatory | |
 | Related Accessions | Accessioning Staff | Mandatory if applicable | Bibliographic accession lots in the MRBC are broken down to individual works in related accession records. | 
-| Event | Accessioning Staff |Mandatory for the following events: accession, transfer to preservation storage, and web captures  | Do not make accession events for MRBC bibliographic material|
+| Event | Accessioning Staff |Mandatory for accessioning archival materials | Do not make accession events for MRBC bibliographic material|
 | **Classification** | **Collection Steward** | **Mandatory for CA, not used otherwise** | |
 | Payment | Accessioning Staff | Mandatory for MRBC only, not used otherwise |
 
@@ -58,32 +58,6 @@ When an accession record has been checked for completeness by the Accessioning A
 |Role|Leave "Source" selected ||
 |Record|The linked accession record should already be listed here |Carole De Saram papers|
 
-## Event sub-record for digital preservation events
-
-Events can be added to document digital preservation events, e.g. when content is migrated from physical media; or a website is captured.  See also instructions for describing archived websites
-
-* Click Add Event in upper right corner of accession record
-
-* Select the Event type
-
-* Fill in the Event record fields.  
-
-| Field | Description | Example |
-| ------------- | ------------- | ------------- |
-| Type | Select "transfer to preservation storage" (or "Capture" for a website) | |
-| Outcome | Select from list: Pass, Fail, etc. | Pass|
-| Outcome note|Enter general description of the event.  |Content successfully migrated from flash drive to storage server|
-|**Event Date/Time** | ||
-|Label|Select "Event" ||
-|Expression |Enter date expression as YYYY Month Day |2018 May 25|
-|Type|Select Single ||
-|Begin|Enter date as YYYY-MM-DD|2018-05-25 |
-|**Agent Links** | ||
-|Role|Select "Implementer" ||
-|Agents|Browse or create agent record for name of staff who performed the event|Jessup, Margy|
-|**Record Links** |||
-|Role|Select "Source" ||
-|Record|The linked accession record should already be listed here |Carole De Saram papers|
 
 ## Payment summary sub-record
 This section is only used to track purchased books in the MRBC. 
