@@ -30,7 +30,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Subjects | Accessioning Staff | Mandatory genre/form terms in particular cases | The following terms must be added if applicable: Electronic records, Oral histories, Photographs, Publications, Sound recordings, Motion Pictures, Video Recordings |
 | Related Resources | Accessioning Staff | Mandatory | |
 | Related Accessions | Accessioning Staff | Mandatory if applicable | Bibliographic accession lots in the MRBC are broken down to individual works in related accession records. | 
-| Event | Accessioning Staff |Mandatory for the following events: accession, record transfers, media reformatting, and web captures  | |
+| Event | Accessioning Staff |Mandatory for the following events: accession, transfer to preservation storage, and web captures  | Do not make accession events for MRBC bibliographic material|
 | **Classification** | **Collection Steward** | **Mandatory for CA, not used otherwise** | |
 | Payment | Accessioning Staff | Mandatory for MRBC only, not used otherwise |
 
@@ -70,7 +70,7 @@ Events can be added to document digital preservation events, e.g. when content i
 
 | Field | Description | Example |
 | ------------- | ------------- | ------------- |
-| Type | Select "Media_reformatted" (or "Capture" for a website) | |
+| Type | Select "transfer to preservation storage" (or "Capture" for a website) | |
 | Outcome | Select from list: Pass, Fail, etc. | Pass|
 | Outcome note|Enter general description of the event.  |Content successfully migrated from flash drive to storage server|
 |**Event Date/Time** | ||
