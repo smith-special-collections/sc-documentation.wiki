@@ -34,6 +34,7 @@
     * [Single items added to College Archives collections](https://github.com/smith-special-collections/sc-documentation/wiki/Single-item-accessions-in-College-Archives-collections)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
   * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subjects)
+  * [Agents](https://github.com/smith-special-collections/sc-documentation/wiki/Agents)
   * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
   * ArchivesSpace Tips and Tricks
     * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
