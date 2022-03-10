@@ -11,7 +11,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 |---|---|---|---|
 | Title  | Accessioning Staff  | Mandatory  | Items transferred from general collections to MRBC should have "(transfer)" at end of title. For  bibliographically controlled titles, enter the title as it appears on the title page (follow RDA rules; only capitalize the first letter of the first word and proper nouns). |   
 | **Identifier**  | **Collection Steward or Accessioning Staff**  | **Mandatory**  | [Instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers#accession-records) |   
-| Accession Date  | Accessioning Staff | Mandatory  | |  
+| Accession Date  | Accessioning Staff | Mandatory  | Auto-populates with the date the accession record is started. |  
 | Content Description | Accessioning Staff | Mandatory for archival materials. | Follow guidance for [Scope and Content notes](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes) |
 | Condition Description | Accessioning Staff | Mandatory for archival materials if there are any condition issues. Do not use for bibliographic materials in the MRBC. | If a problem is noted in a condition description note, an [assessment record](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records) with a Conservation Issue sub-record must also be created in a the corresponding resource or component record |
 | Disposition | Accessioning Staff | Mandatory | Often used as a space to list appraisal, processing, and separations documentation. For archival materials, note if the accession is dispersed to more than a single collection and link each collection as a related resource. MRBC collections that contain both books and archival material must include this note. This is not required for a collection of books that will be individually cataloged in the MRBC. |
@@ -22,7 +22,8 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Restrictions Apply Checkbox | Accessioning Staff | Mandatory if applicable | | 
 | Access Restrictions Checkbox and Note | Accessioning Staff | Mandatory for all archival collections. | It may be expedient to use boilerplate [conditions governing access language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) here so that it can be copied directly into the relevant resource record |
 | Use Restrictions Check Box and Note | Accessioning Staff | Mandatory for gifts and purchases from archival creators | Note whether the creator/donor retained copyright, applied a CC license, etc. in the terms of the deed of gift. It may be expedient to enter [conditions governing use language](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use) here so that it can be copied directly into the relevant resource record |
-| Dates | Accessioning Staff | Mandatory | Use "Creation" for archival collections and "Publication" for MRBC books. |
+| Content Dates | Accessioning Staff | Mandatory | Use label "Creation" for archival collections and "Publication" for MRBC books. |
+| Receipt Date | **Collection Steward or Accessioning Staff** | Mandatory for SSC | Use label "Receipt" to record the date the materials being accessioned were received. Repeatable |
 | Extent | Accessioning Staff | Mandatory | For archival material, use "linear feet" or "gigabytes". Use "volumes" for MRBC books. |
 | **Agent: Source** | **Collection Steward or Accessioning Staff** | **Mandatory** | Should include relator term and contact information |
 | Agent: Creator | Accessioning Staff | Mandatory | Should include relator term |
