@@ -215,7 +215,7 @@ This method is not recommended for archival collections, as metadata for archiva
 
 8. On the next page, unless you are importing MARCxml, skip this step, click Next: 
 
-9. In the metadata form, enter the Title only (Title is required.) Click Next.
+9. In the metadata form, enter the Title (Title is required.) If using the PDF model, put the Digital Object identifier in the note field. If using the Book Object model, put it in the local identifier field. Click Next.
 
 ![one-off-metadata-form](https://github.com/smith-special-collections/sc-documentation/blob/master/compass-manual-images/one-off-metadata-form.png)
 
