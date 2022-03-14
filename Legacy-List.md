@@ -30,6 +30,8 @@
 
 [Updating a legacy finding aid](https://github.com/smith-special-collections/sc-documentation/wiki/Updating-a-legacy-finding-aid-(legacy,-for-reference-only))
 
+[Single item accessions in College Archives collections](https://github.com/smith-special-collections/sc-documentation/wiki/Single-item-accessions-in-College-Archives-collections-(legacy,-for-reference-only))
+
 ### A2C Workflows
 * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
 * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
