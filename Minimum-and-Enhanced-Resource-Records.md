@@ -1,4 +1,4 @@
-At the time of publishing, top-level resource records (usually collection records) must have the following minimum data elements. This is a **minimum resource record** for the Smith Special Collections.
+At the time of publishing, top-level resource records (usually collection records) must have the following minimum data elements. When accessions are added to existing resource record, several of the following data elements must be updated to include description of new collection materials. This is a **minimum resource record** for the Smith Special Collections
 
 * Basic Information
   * Title
