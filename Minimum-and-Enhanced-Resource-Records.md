@@ -26,10 +26,10 @@ At the time of publishing, top-level resource records (usually collection record
   * [Conditions governing access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access)
   * [Conditions governing use note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Use)
   * [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition)
-  * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note) (not required for College Archives)
+  * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
   * [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if AV materials or electronic records are present
   * [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
-  * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) if applicable
+  * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) if applicable (required for large accessions)
 * Classifications for College Archives only
 
 An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
