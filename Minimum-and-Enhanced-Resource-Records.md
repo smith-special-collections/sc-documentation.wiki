@@ -50,4 +50,11 @@ At the series level, the **minimum** elements required are:
 * [Immediate source of acquisition note](https://github.com/smith-special-collections/sc-documentation/wiki/Immediate-Source-of-Aquisition) (if the series represents a different source than the rest of the collection)
 * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) if applicable
 
+For donations of one or a few items that will be added to a collection in which the provenance of the items may or may not be obscured or lost (example: Class records). The following steps should be taken to record the origins of these items when they are described in resource records:
+* Title
+* [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
+* Add an immediate source of acquisition note at the Archival Object level with the name of the donor and the date of receipt
+* Add agents for the creator (if known) and source of the item at the Archival Object level in the finding aid
+* Do not add agents for the creator and source of a single item to the collection-level Archival Object
+* Do not add agents for creator and source to an archival object if they are the same as the creator/source for the entire collection. For example, don't add the department name to an item being added to the department's records.
 After the finding aid is published, change the [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status) as appropriate.
