@@ -32,16 +32,6 @@ At the time of publishing, top-level resource records (usually collection record
   * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) if applicable (required for large accessions)
 * Classifications for College Archives only
 
-An **enhanced resource record** in the Smith Special Collections will also contain the following elements:
-* Accruals note if applicable
-* [Arrangement note](https://github.com/smith-special-collections/sc-documentation/wiki/Arrangement-notes)
-* Custodial history note if applicable
-* [Related materials note](https://github.com/smith-special-collections/sc-documentation/wiki/Related-Materials)
-* A customized [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
-* Multiple [biographical or historical notes](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) if applicable, for example, an organizational history and a biography of a founder
-* Newly-imported controlled access terms taken from LCSH
-* Resource type
-
 At the series level, the **minimum** elements required are:
 * Title (Camel Case; exclude Series number in the title)
 * [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers) (not used for newly accessioned materials)
