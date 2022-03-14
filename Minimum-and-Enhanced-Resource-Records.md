@@ -6,7 +6,6 @@ At the time of publishing, top-level resource records (usually collection record
   * Level of Description
   * Language
   * Publish?
-  * Restrictions Apply?
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
 * Finding Aid Data
