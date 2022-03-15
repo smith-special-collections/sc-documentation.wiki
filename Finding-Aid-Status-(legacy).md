@@ -1,4 +1,4 @@
-# *DISCONTINUED*
+# DISCONTINUED
 
 The following entries are available from the drop-down Finding Aid Status and should be used consistently whenever one of these statuses applies:
 
