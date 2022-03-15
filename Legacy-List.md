@@ -32,6 +32,10 @@
 
 [Single item accessions in College Archives collections](https://github.com/smith-special-collections/sc-documentation/wiki/Single-item-accessions-in-College-Archives-collections-(legacy,-for-reference-only))
 
+[Managing and Describing Publications and Periodicals](https://github.com/smith-special-collections/sc-documentation/wiki/Managing-and-Describing-Publications-and-Periodicals-(legacy))
+
+[Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status-(legacy))
+
 ### A2C Workflows
 * [College Archives Survey](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey)
 * [College Archives Survey: Finding Aid Update Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/College-Archives-Survey:-Finding-Aid-Update-Checklist)
