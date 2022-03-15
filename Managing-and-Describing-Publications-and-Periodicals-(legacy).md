@@ -1,3 +1,5 @@
+# **NEVER IMPLEMENTED**
+
 Smith College Special Collections is in a period of transition from managing periodicals and other publications in collections described in finding aids to managing them in the library's online catalog according to bibliographic standards, and will likely remain in this state for some time.
 
 Historically in the SSC, periodicals received along with donations of manuscripts, papers, or records, were often separated from this provenance and moved into the Periodicals collection or one of several "topical collections," such as the Birth control collection. Effective in 2017, this process was ended, and the following procedures were put in place for all Special Collections:
