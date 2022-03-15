@@ -15,7 +15,7 @@ All of the following steps must be completed in order for an accession of archiv
      * Labeling boxes with the collection number, collection name, accession number (if relevant), and box numbers.
      * Barcoding boxes
 * A complete ArchivesSpace accession record: [Accession record metadata requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records)
-* A new resource record has been created or an existing resource record has been updated to include the new accession. For description requirements at the resource and component levels, see: []()
+* A new resource record has been created or an existing resource record has been updated to include the new accession. For description requirements at the resource and component levels, see: [Finding Aid Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Metadata-Requirements)
 * Top-level containers have been created and
   * Linked at the appropriate level of the resource record
   * Barcoded
