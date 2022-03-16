@@ -58,7 +58,7 @@
     * [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
     * [Student Processing Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Student-Processing-Manual)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
-  * [Resource Record Requirements (minimum and enhanced)](https://github.com/smith-special-collections/sc-documentation/wiki/Minimum-and-Enhanced-Resource-Records)
+  * [Finding Aid Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Metadata-Requirements)
   * [Temporary Removals from Archival Collections](https://github.com/smith-special-collections/sc-documentation/wiki/Temporary-Removals-from-Archival-Collections)
   * [Uploading files to be linked from ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Uploading-files-to-be-linked-from-ArchivesSpace)
   * [Web archiving workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Web-archiving-workflow)
