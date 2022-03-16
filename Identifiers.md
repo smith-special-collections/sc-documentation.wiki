@@ -21,7 +21,7 @@ Collection numbers (identifiers) are composed of four fields.
 ### Series Identifiers
 For series-level archival objects in "processed" collections (that is, in collections in which series are organized by a principle other than accessions), add a component unique identifier that is the series number expressed as an Arabic numeral (1, 2, 3, 4, 5, etc.). Do _not_ include the word "Series" or a dot after the number.
 
-Historically, for series-level archival objects that represent an accession, the component unique identifier included the word "Accession" followed by a space and the accession number. For example: "Accession 2018-S-0001". This practice is no longer necessary.
+Historically, for series-level archival objects that represent an accession, the component unique identifier included the word "Accession" followed by a space and the accession number. For example: "Accession 2018-S-0001". This practice is still necessary for non permanent records **only** (see: [Workflow for accessioning non permanent college archives records](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Non-permanent-CA-Records).
 
 ### Subseries Identifiers
 [ADD]
