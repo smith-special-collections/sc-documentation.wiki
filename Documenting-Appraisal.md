@@ -8,3 +8,7 @@ Appraisal notes should describe appraisal decisions, destruction actions, and di
 * A note when originals have been destroyed, such as with the originals used to create the YWCA microfilm. 
 
 For details, see [Separations Procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure#documentation).
+
+## A Note on Non permanent College Archives Records
+For non permanent records, Appraisal notes must be added to the appropriate archival object. The note should include a label of “Scheduled Destruction Date”. Use the following language:
+> As directed in the Smith College Records Management Policy (2018), College Archives will retain [general record type] from [transferring office] for [retention period]. These records should be destroyed after [date].
