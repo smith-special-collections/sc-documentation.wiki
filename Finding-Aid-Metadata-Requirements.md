@@ -32,12 +32,12 @@ For top level Resource records, the **minimum** elements required are
   * A minimal [processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
   * [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if AV materials or electronic records are present
   * [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
-  * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) if applicable (required for large accessions)
+  * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) if applicable (required for large accessions and non permanent College records)
 * Classifications for College Archives only
 
 At the series level, the **minimum** elements required are:
 * Title (Camel Case; exclude Series number in the title)
-* [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers) (not used for newly accessioned materials)
+* [Component unique identifier](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers) (Often used for "processed" series and non permanent College Archives records. Not often used for newly accessioned materials.)
 * [Date of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
 * [Scope and Content note](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes)
 * [Biographical/historical note](https://github.com/smith-special-collections/sc-documentation/wiki/Biographical-or-historical-notes) (if needed to provide context particular to the series)
