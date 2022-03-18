@@ -8,6 +8,13 @@ Legal agreements, once they're signed and countersigned, should be filed alphabe
 * The legal agreement should also be scanned (if originally in paper form) and filed in the Collection Development directory in Google Team Drive
 * Finally, the terms of the legal agreement (for acquisitions only -- not for deaccessions or other agreements) should be logged in the SSC Legal Agreements spreadsheet, also found in Google Drive. 
 
+### Mortimer Rare Book Collection legal agreements
+* MRBC source files are separated into two types: DONOR and VENDOR. (Booksellers and anyone else from whom we have purchased materials can be found in the Vendor category. Donors represent those who have given us materials, without financial compensation.)
+* For purchases of materials, invoices, receipts, and collection descriptions should be added to the MRBC Vendor files.
+* In addition to filing original donor legal agreements, deeds of gift should be copied and a copy of the agreement should be added to the MRBC Donor files.
+* The legal agreement should also be scanned (if originally in paper form) and filed in the Collection Development directory in Google Team Drive
+* New donor paper files and donor legal agreements should be logged in the MRBC legal agreements spreadsheet, also found in Google Team Drive.
+
 
 # Donor Files
 ## What they are
