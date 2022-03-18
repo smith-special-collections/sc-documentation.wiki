@@ -22,6 +22,6 @@ Legal agreements, once they're signed and countersigned, should be filed alphabe
 * Donor files are mostly records of donor communications and copies of legal agreements (usually sale agreements, deaccession records, or deeds of gift. Rarely, this may include non-disclosure agreements or discrete transfers of literary rights). Vendor files are mostly invoices, receipts, new supplier forms, W-9 forms, and collection descriptions.
 ## Filing rules
 * Donor (and Vendor) files should be labelled with the name of the collection (SSC) or source (MRBC). If the collection/source is created by a person, it should list surname first.
-* For SSC, a copy of each legal agreement should be placed in its own manila folder at the front of the red hanging file. For MRBC, place a copy of each legal agreement in the front of the appropriate MRBC Donor or Vendor folder.
+* A copy of each donor legal agreement should be placed in its own manila folder at the front of the red hanging file. (This is not necessary for Vendor files.)
 * Communications (letters, notes from phone calls, notes from donor trips) are filed in reverse chronological order, newest communications first.
 * Creator- or source-provided descriptions (biographies, inventories, collection descriptions, etc.) should be filed in Google Team Drive.
