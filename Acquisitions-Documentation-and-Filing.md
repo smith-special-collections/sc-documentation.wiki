@@ -10,10 +10,10 @@ Legal agreements, once they're signed and countersigned, should be filed alphabe
 
 ### Mortimer Rare Book Collection legal agreements
 * MRBC source files are separated into two types: DONOR and VENDOR. (Booksellers and anyone else from whom we have purchased materials can be found in the Vendor category. Donors represent those who have given us materials, without financial compensation.)
-* For purchases of materials, invoices, receipts, and collection descriptions should be added to the MRBC Vendor files.
-* In addition to filing original donor legal agreements, deeds of gift should be copied and a copy of the agreement should be added to the MRBC Donor files.
-* The legal agreement should also be scanned (if originally in paper form) and filed in the Collection Development directory in Google Team Drive
-* New donor paper files and donor legal agreements should be logged in the MRBC legal agreements spreadsheet, also found in Google Team Drive.
+* For collections purchases, add invoices, receipts, collection descriptions, W-9s, and Smith new supplier forms to the MRBC Vendor files.
+* For collection donations, file original donor legal agreements (deeds of gift) and make a copy and add it to the MRBC Donor files.
+* Donor and vendor legal agreements should also be scanned (if originally in paper form) and filed in the Collection Development directory in Google Team Drive.
+* Log new donor paper files and donor legal agreements in the MRBC legal agreements spreadsheet, also found in Google Team Drive.
 
 
 # Donor Files
