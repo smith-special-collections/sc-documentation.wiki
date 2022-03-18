@@ -1,6 +1,6 @@
 # Legal Agreements
 ## Types of legal agreements
-Legal agreements may include certificates of gift (pre-2016), acknowledgement letters (pre-2017), deeds of gift, sale agreements, deaccession records, non-disclosure agreements, or any other formal agreement between material creators and Smith College that must be honored over time.
+Legal agreements may include certificates of gift (pre-2016), acknowledgement letters (pre-2017), deeds of gift, sale agreements, deaccession records, non-disclosure agreements, or any other formal agreement between material creators (or other sources) and Smith College that must be honored over time.
 ## Filing legal agreements
 Legal agreements, once they're signed and countersigned, should be filed alphabetically by collection (SSC) or source (MRBC) name within the range for each repository in the secure SC workspace in 206.
 ### Sophia Smith Collection legal agreements
