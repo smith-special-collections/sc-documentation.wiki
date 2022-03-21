@@ -49,6 +49,7 @@
   * [Annex Workflows](https://github.com/smith-special-collections/sc-documentation/wiki/Annex-Workflows)
   * [Bulk Changes Testing Workflow for ArchivesSpace API Projects](https://github.com/smith-special-collections/sc-documentation/wiki/Bulk-Changes-Testing-Workflow-for-ArchivesSpace-API-Projects)
   * [Deaccession Documentation](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
+  * [Finding Aid Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Metadata-Requirements)
   * [Importing Legacy Inventories Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)
     * [OpenRefine: Importing Data](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
     * [OpenRefine: Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
