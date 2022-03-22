@@ -42,10 +42,11 @@ If the collection is flagged as having student records, potential patient names,
 
 The following are the general restrictions for the College Archives ([details here](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit?usp=sharing)). Include one or more of these bullet points as applicable to a particular collection:
 > Materials in the Smith College Archives are open for use, with the following exceptions:
-"Office Files," files of records created for the use of the administrative unit that created them, are closed to research for a period of 10 years following their creation. 
+> * "Office Files," files of records created for the use of the administrative unit that created them, are closed to research for a period of 10 years following their creation. 
 > * Faculty tenure and promotion files, as well as inactive faculty files are closed permanently.
 > * Board of Trustees' records are closed permanently.
 > * Minutes of the Faculty Council are closed to all except current Smith College Faculty for a period of 75 years following their creation.
+> * Academic department meeting minutes are closed for a period of 25 years following their creation.
 > * Student academic records, student disciplinary records, and all records containing FERPA-covered student information are closed during the lifetime of the student. Student records created 100 years or more ago are assumed to be about deceased students.
 > * In all cases, the College Archives will continue to provide public access to materials that were intended to be public at the time of their creation (press releases, publications, etc.)
 
