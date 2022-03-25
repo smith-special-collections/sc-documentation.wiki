@@ -3,7 +3,6 @@ All resources must have a Conditions Governing Access note. In addition, restric
 
 We should always include and be transparent about
 * the cause of a restriction (e.g. donor agreement, FERPA, fragility, presence of PII)
-* what specific material is restricted
 * when a restriction will or did end (if known)
 * how to contact special collections if the lifting of a restriction is something we can control, such as a need for screening or stabilization
 
