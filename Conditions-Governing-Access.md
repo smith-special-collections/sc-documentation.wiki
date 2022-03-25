@@ -41,7 +41,6 @@ If the collection is flagged as having student records, potential patient names,
 > This collection must be screened by an archivist for student records before being used by researchers. Please contact special collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` a minimum of two weeks in advance of your visit for access.
 
 The following are the general restrictions for the College Archives ([details here](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit?usp=sharing)). Include one or more of these bullet points as applicable to a particular collection:
-> Materials in the Smith College Archives are open for use, with the following exceptions:
 > * "Office Files," files of records created for the use of the administrative unit that created them, are closed to research for a period of 10 years following their creation. 
 > * Faculty tenure and promotion files, as well as inactive faculty files are closed permanently.
 > * Board of Trustees' records are closed permanently.
