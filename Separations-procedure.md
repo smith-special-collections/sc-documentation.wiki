@@ -61,7 +61,7 @@ All other separations must be approved by the steward using the following proces
 * If material is to be discarded
   * Put any paper materials into the recycling bin.  Any other discards can be placed in the metal recycling or trash.
   * Books and periodicals should be pulled aside to be reviewed by a bookseller, and should be put in Neilson 106.
-  * Materials that contain sensitive financial, medical, or student information should be shredded.  Paper may be placed into the InfoShred bin in Neilson 106 (notify Nichole if the bin is full and it will be picked up the following Tuesday).  AV and digital media (or items such as credit cards) must be handled differently. First, call Infoshred to inform them about this material. The service person will then bring a form to be signed during regular pick-up and the material will be removed.
+  * Materials that contain sensitive financial, medical, or student information should be shredded.  Paper may be placed into the InfoShred bin in Neilson 106.  AV and digital media (or items such as credit cards) must be handled differently. First, call Infoshred to inform them about this material. The service person will then bring a form to be signed during regular pick-up and the material will be removed.
   * Moldy materials should be sealed in a plastic bag and placed in the trash.
   * All non-sensitive AV materials and digital media should be sent to Richard Korzeniowski, Health and Safety Coordinator in Facilities Management.  You can contact him at 413- 585-2458 or rkorzeni@smith.edu
 * If material is to be returned to the donor
