@@ -41,7 +41,9 @@ The following are examples of a/v carriers, which should be included in extent c
 * LPs
 
 ### Subjects
-**Genre/Form terms** Use the "Subjects" functionality in ArchivesSpace to assign appropriate terms at the collection-, series- or accession-level
+**Genre/Form terms** Use the "Subjects" functionality in ArchivesSpace to assign appropriate terms at the collection-, series- or accession-level.
+
+The assignment of these genre headings is primarily to aid ourselves in collection control, rather than in aid of researchers. We assign the genre term at the lowest level of description it applies to in an effort to make finding this media easier for us to reformat, process, or digitize in the future.
 
 
 
