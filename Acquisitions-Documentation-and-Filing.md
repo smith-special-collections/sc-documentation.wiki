@@ -2,7 +2,7 @@
 ## Types of legal agreements
 Legal agreements may include certificates of gift (pre-2016), acknowledgement letters (pre-2017), deeds of gift, sale agreements, deaccession records, non-disclosure agreements, or any other formal agreement between material creators (or other sources) and Smith College that must be honored over time.
 ## Filing legal agreements
-Legal agreements, once they're signed and countersigned, should be filed alphabetically by collection (SSC) or source (MRBC) name within the range for each repository in the secure SC workspace in 206.
+Legal agreements, once they're signed and countersigned, should be filed alphabetically by collection (SSC) or source (MRBC, CA) name within the range for each repository in the secure SC workspace in 206.
 ### Sophia Smith Collection legal agreements
 * In addition to filing original legal agreements, agreements should be copied and a copy of the agreement should go into the donor file (see below)
 * The legal agreement should also be scanned (if originally in paper form) and filed in the Collection Development directory in Google Team Drive
@@ -15,6 +15,8 @@ Legal agreements, once they're signed and countersigned, should be filed alphabe
 * Scan donor and vendor legal agreements (if originally in paper form) and file them in the Collection Development directory in Google Team Drive.
 * Log new donor legal agreements in the MRBC legal agreements spreadsheet, also found in Google Team Drive.
 
+### College Archives legal agreements
+* In addition to filing the original legal agreement, the legal agreement should also be scanned (if originally in paper form) and filed in the Collection Development directory in Google Team Drive.
 
 # Donor (and Vendor) Files
 ## What they are
