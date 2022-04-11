@@ -3,8 +3,6 @@ Restrictions on access should be documented in the [Conditions Governing Access 
 
 Restrictions on material due to technical requirements (playback equipment, etc.) should be documented in the [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements).
 
-Use the Label "Conditions Governing Reproduction and Use" when creating a Conditions Governing Use note in ArchivesSpace.
-
 For interview-level oral history notes, see [separate page](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#conditions-governing-use-notes)
 
 ## Language
