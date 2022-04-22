@@ -17,3 +17,9 @@ Examples:
 >This content was received from the donor in digital form and is not currently available online. Please consult with Special Collections staff or email specialcollections@smith.edu to request access to this digital content. Note that Special Collections may not be able to provide the required software to read all files.
 
 >Contains email files that can only be accessed using special software. Please consult with Special Collections staff or email specialcollections@smith.edu to request access and instructions for viewing files.
+
+## Convservation issues
+Use this field to describe information related to special handling for material that is open but requires particular care to use.
+
+Example:
+>Note the scrolls are brittle and tightly wound, and may only be used with extreme care.
