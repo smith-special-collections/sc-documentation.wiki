@@ -51,7 +51,18 @@ The following are the general restrictions for the College Archives ([details he
 
 ### If the collection is entirely closed, craft a note that explains why, for how long, and how to request access.
 
-#### Oral histories (collection level)
+## Moldy materials
+A conditions governing access note should be added to the relevant level, stating:
+
+> * Due to mold, access is restricted until the affected materials have been digitized or cleaned.
+
+* Also add a Type 2 [Machine Actionable Restriction](#machine-actionable-restrictions) at this level.
+
+At the collection level, a conditions governing access note should state:
+
+> * Boxes [numbers] contain moldy materials. These boxes are closed to research, until the materials can be cleaned or digitized.
+
+## Oral histories (collection level)
 If some oral histories are closed:
 > Some of the oral histories in this collection have restrictions on access. Please see the notes attached to an individual interview for information about restrictions that apply to it.
 
