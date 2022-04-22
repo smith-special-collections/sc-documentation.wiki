@@ -11,11 +11,7 @@ When processing or accessioning and moldy materials are found, the Accessioning 
 If the material is remaining in the collection, how and when they will be cleaned/preserved/duplicated will be determined by the Head of Technical Services.  If they will be separated, discard or return to the donor following the [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure).
 
 ## Description of Moldy Materials
-Any materials that will stay in the collection, but are awaiting mold remediation, should be noted as moldy in the finding aid.  "Moldy" should appear in the title of the affected items, series, etc.  A conditions governing access note should be added to the relevant level, stating:
-> Due to mold, access is restricted until the affected materials have been digitized or cleaned.
-
-At the collection level, a conditions governing access note should state:
-> Boxes [numbers] contain moldy materials. These boxes are closed to research, until the materials can be cleaned or digitized.
+Any materials that will stay in the collection, but are awaiting mold remediation, should be noted as moldy in the finding aid. They require a Conditions Governing Access Note (see [Moldy Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access#moldy-materials) on that page for guidance) and an Assessment Record (see [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records) for guidance.
 
 ## Further information from Peter Brothers of SPECS BROS., LLC, on moldy AV tapes:
 “Depending on how much material you have, it is possible to seal tapes in large freezer bags with desiccant (note: never, ever, ever seal tapes in a plastic bag without a desiccant!).  The desiccant absorbs the moisture from the air in the bag, from the tape itself and from the fungus.  This doesn’t remove the fungus but, by creating a micro-environment that is dry, the fungus is driven into dormancy and is no longer “eating” your tape.  When you do get around to decontaminating the tapes, dry/dormant fungus is much easier to remove than active fungus. This approach also has the advantage of, over an extended time, countering possible hydrolysis (sticky shed) in your tapes.  Sealing tapes in a very dry micro-environment actually works as well as “baking” to counter “sticky shed”.  It is seldom used for “sticky shed” simply because the procedure takes months rather than days to be effective.
