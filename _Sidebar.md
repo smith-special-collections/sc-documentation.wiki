@@ -1,6 +1,6 @@
 * [Home](https://github.com/smith-special-collections/sc-documentation/wiki)
 * [Acquisitions Documentation and Filing](https://github.com/smith-special-collections/sc-documentation/wiki/Acquisitions-Documentation-and-Filing)
-  * [Making filing cabinet labels] (https://github.com/smith-special-collections/sc-documentation/wiki/Making-filing-cabinet-labels)
+  * [Making filing cabinet labels](https://github.com/smith-special-collections/sc-documentation/wiki/Making-filing-cabinet-labels)
 * Archival Description Guidelines
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
