@@ -23,7 +23,7 @@
   * [Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
   * [Shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
- * Special Formats
+  * Special Formats
     * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
     * [Born Digital data entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
     * [Born-digital principles](https://github.com/smith-special-collections/sc-documentation/wiki/Principles-of-born-digital-description)
@@ -39,7 +39,7 @@
   * ArchivesSpace Tips and Tricks
     * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
     * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
-* Workflows & Minimum Record requirements
+* Workflows
   * Accessioning
     * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
     * [Workflow for Accessioning MRBC Material](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material)
