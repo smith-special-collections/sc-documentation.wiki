@@ -48,7 +48,7 @@ All other separations must be approved by the steward using the following proces
     * Extent of material (approximate)
     * Optionally, provide specific examples of material that researchers may find useful to know existed
     * If a detailed listing of separated material is available, it can be uploaded to the Team Drive and linked to (see [instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Uploading-files-to-be-linked-from-ArchivesSpace))
-* Deaccession sub-record (current practice is subject to revision)
+* Deaccession sub-record
   * Create sub-records at the collection level documenting disposal.
 
 ## Disposal
