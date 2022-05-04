@@ -19,8 +19,8 @@ Examples:
 >Contains email files that can only be accessed using special software. Please consult with Special Collections staff or email `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to request access and instructions for viewing files.
 
 ## Audiovisual material and computer media appraised as being open for use in original format
-Materials that have been appraised as being available for use in the original format should have the following note attached at the collection-level and, if relevant, at the lowest common level if it applies only to a portion of the collection:
->[Description of materials] may be used in the Reading Room, assuming that Special Collections has the equipment to play them. Contact `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` for information about what types of equipment is available
+Materials that have been [appraised](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal#appraisal-of-audiovisual-materials-and-computer-media) as being available for use in the original format should have the following note attached at the collection-level and, if relevant, at the lowest common level if it applies only to a portion of the collection:
+>[Description of materials] may be used in the Reading Room, assuming that Special Collections has the equipment to play them. Contact `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` for information about what types of equipment is available.
 
 ## Conservation issues
 Use this field to describe information related to special handling for material that is open but requires particular care to use.
