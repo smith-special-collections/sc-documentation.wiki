@@ -69,7 +69,7 @@ If some oral histories are closed:
 ## Machine Actionable Restrictions
 These restrictions allow staff to more easily see when containers are restricted, and allow for those restrictions to lift automatically when a date expires without intervention from a human.
 
-All restricted material should have a machine-actionable restriction at the highest level of description applicable. If a series of diaries in a collection is closed until a specific date, the machine-actionable restriction should be at the series level only. This will mark all containers within that series as “restricted”. 
+All restricted material should have a machine-actionable restriction at the highest level of description applicable to ALL material below. If a series of diaries in a collection is closed until a specific date, the machine-actionable restriction should be at the series level only. This will mark all containers within that series as “restricted”. If only a few diaries are restricted, the machine-actionable restriction should be on the restricted diaries only, NOT at the broader series level.
 
 * If the restriction has a known end date, put that date in the **Restriction End** field
 * If the restriction does not have a known end date, select the appropriate **Local Access Restriction Type**
