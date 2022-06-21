@@ -26,7 +26,7 @@ Enter the following information in these fields, for both the accession and reso
 | Field | Instructions | Example |
 | ------------- | ------------- | ------------- | 
 |Title|Use the same title as for the archival object|Mary Mackey website |
-|Identifier|Enter the URL of the landing page for the seed in Archive-It|https://wayback.archive-it.org/6150/*/https://marymackey.com/|
+|Identifier|create a Digital Object identifier using standard guidelines |smith_ssc_ms00288_as495999_001|
 |**File version** | | |
 | File URI | Enter the URL of the landing page for the seed in Archive-It|https://wayback.archive-it.org/6150/*/https://marymackey.com/|
 | Publish? | Check if the archived website can be made public (note: ensure that the setting for the website in Archive-It is also "Public" | Y |
