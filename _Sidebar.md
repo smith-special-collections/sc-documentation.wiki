@@ -2,6 +2,8 @@
 * [Acquisitions Documentation and Filing](https://github.com/smith-special-collections/sc-documentation/wiki/Acquisitions-Documentation-and-Filing)
   * [Making filing cabinet labels](https://github.com/smith-special-collections/sc-documentation/wiki/Making-filing-cabinet-labels)
 * Archival Description Guidelines
+  * [Agents](https://github.com/smith-special-collections/sc-documentation/wiki/Agents)
+  * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
   * [Container profile measurements](https://github.com/smith-special-collections/sc-documentation/wiki/Container-profile-measurements)
   * [Dates](https://github.com/smith-special-collections/sc-documentation/wiki/Dates)
   * [Extents](https://github.com/smith-special-collections/sc-documentation/wiki/Extents)
@@ -34,8 +36,6 @@
       * [Interview level access and use notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
   * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subjects)
-  * [Agents](https://github.com/smith-special-collections/sc-documentation/wiki/Agents)
-  * [Assessment records](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records)
   * ArchivesSpace Tips and Tricks
     * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
     * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
