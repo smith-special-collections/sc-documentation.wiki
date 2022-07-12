@@ -6,7 +6,7 @@ There are three key fields we use to track A/V materials, and to clearly describ
 **Title** should include a word or brief phrase that identifies the form of communication that the material takes (but not the carrier) as well as its content. For example: 
 > Video recordings of episodes 1-210
 
-> "You and your mother" audio recording
+> "You and your mother" sound recording
 
 The following are examples of a/v formats, which should be included in titles. Note that these would still apply when the materials were transferred to different media, or digitized:
 * [video recording](http://vocab.getty.edu/page/aat/300028682)
