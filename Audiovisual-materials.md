@@ -1,9 +1,11 @@
+**This page provides guidance on describing audiovisual material in both analog and born-digital form.**
+
 It is particularly important to separate description of the content from description of the carrier with audiovisual materials. Use terms from the [Art & Architecture Thesaurus](http://www.getty.edu/research/tools/vocabularies/aat/) to describe a/v materials whenever possible.
 
-There are three key fields we use to track A/V materials, and to clearly describe them to users: Titles, Extents, and Subjects
+There are three key fields we use to track A/V materials, and to clearly describe them to users: Titles and Extents
 
 ### Title
-**Title** should include a word or brief phrase that identifies the form of communication that the material takes (but not the carrier) as well as its content. For example: 
+**Title** should include a word or brief phrase that identifies the form of communication that the material takes (but not the carrier) as well as its content. Including the form of communication is not required at the item level if the series/sub-series the item is part of consists of one form, and the series/sub-series title reflects that form. Using archivists' judgment, you may choose to include this information at the item-level regardless. For example: 
 > Video recordings of episodes 1-210
 
 > "You and your mother" sound recording
@@ -12,6 +14,8 @@ The following are examples of a/v formats, which should be included in titles. N
 * [video recording](http://vocab.getty.edu/page/aat/300028682)
 * [motion picture](http://vocab.getty.edu/page/aat/300136900)
 * [sound recording](http://vocab.getty.edu/page/aat/300028633)
+
+_The **why** behind this practice: Users need to know the form of communication to understand whether a resource fits their research needs. Interacting with ArchivesSpace via the PUI rather than via a traditional finding aid can make users miss hierarchical context._
 
 ### Extent
 **Extent** should indicate the number of **items** being described, as well as a plain-English description of the carriers at a minimum. Examples:
@@ -40,11 +44,7 @@ The following are examples of a/v carriers, which should be included in extent c
 * Audiocassettes
 * LPs
 
-### Subjects
-**Genre/Form terms** Use the "Subjects" functionality in ArchivesSpace to assign appropriate terms at the collection-, series- or accession-level.
-
-The assignment of these genre headings is primarily to aid ourselves in collection control, rather than in aid of researchers. We assign the genre term at the lowest level of description it applies to in an effort to make finding this media easier for us to reformat, process, or digitize in the future.
-
+_The **why** behind this practice: We can report out on number and carriers of our audiovisual content to better understand what we have and to know where material that may need reformatting is in our collections._
 
 
 
