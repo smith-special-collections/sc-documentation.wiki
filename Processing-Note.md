@@ -5,7 +5,7 @@ Processing notes should describe any change to the collection carried out by arc
 * A description of any changes made to the collection that may affect a researcher's understanding of the material in question
 * Note if original order has been maintained (that is, if no rearrangement has occurred)
 * Note if the container listing or other metadata was provided by the donor
-Note whether files have been reformatted and/or normalized for preservation or access. In addition, note tool, process or application used to transcode files, as well as the types changed
+* Note whether files have been reformatted and/or normalized for preservation or access. In addition, note tool, process or application used to transcode files, as well as the types changed
 * Uncopied or unrecovered media should also be noted, with the reason given (e.g. a technological error such as an unrecognized files system, physical degradation that prevents an item from being oread, or a combination thereof)
 
 Examples:
