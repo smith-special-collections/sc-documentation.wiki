@@ -24,7 +24,7 @@ For series-level archival objects in "processed" collections (that is, in collec
 Historically, for series-level archival objects that represent an accession, the component unique identifier included the word "Accession" followed by a space and the accession number. For example: "Accession 2018-S-0001". This practice is still necessary for non permanent records **only** (see: [Workflow for accessioning non permanent college archives records](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Non-permanent-CA-Records)).
 
 ### Subseries Identifiers
-[ADD]
+Use capital letters (A, B, C, etc.) for the first level of subseries.  If there are multiple levels of subseries, alternate Arabic numerals and capital letters at each level.
 
 ### File or Item Identifiers
 Except in very rare cases (such as the Smith College Archives artifact collection), do not use component unique identifiers for file or item level archival objects. If appropriate, an immediate source of acquisition note can be used.
