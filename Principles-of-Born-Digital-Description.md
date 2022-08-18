@@ -1,3 +1,4 @@
+# May not be accurate, use with caution
 ## Overview
 
 In general, describing born-digital material should be no different from describing physical or analog material. For some fields, however, the guidelines will differ for digital content. See the specific element under "Finding aid notes" in the page tree for guidance. The following digital preservation principles show how information packages translate to archival objects in a finding aid.
