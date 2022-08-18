@@ -1,4 +1,4 @@
-**May not be accurate, use with caution**
+# May not be accurate, use with caution
 
 * Open the [project spreadsheet](https://docs.google.com/spreadsheets/d/1ON5mPBT00JuctNB6LBfy9CouH5Ve_SuBmQkQ7IgtHbg/edit?usp=sharing) and identify the next collection to be described.  Enter your name under the "Person claiming work" column.
 * Identify all of the entries for the collection; note the identifiers for each digital object.
