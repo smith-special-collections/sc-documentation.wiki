@@ -15,7 +15,7 @@ These workflows reflect the ad hoc implementation of access to Annex materials i
 4. Dan sends student to Receiving Room to retrieve boxes
 5. Student brings boxes to Reading Room hold shelf
 
-**Exception**: Requests made via the A/V digitization workflow do not need to have a separate Annex ticket created.
+**Exception**: Requests made via the A/V digitization workflow do not need a separate Annex request.
 
 **Note**: During periods without student workers, Josh will deliver boxes directly to Reading Room
 
