@@ -8,7 +8,7 @@ Enter the following information in these fields, for both the accession and reso
 
 | Field | Instructions | Example |
 | --- | --- | --- |
-|Title|Title of website as displayed on the website itself. If there is no title, or it is not sufficient then use creator's name followed by "website"  | Mary Mackey website |
+|Title|Title of website as displayed on the website itself **or** a constructed title using the creator's name followed by "website"  | Mary Mackey website |
 | Unique identifier | Leave blank to auto generate |   |
 | Level of description  (in Resource record) | In most cases an archived website is added as a File, or an Item within a series if there are multiple websites listed in one resource. An archived website may also be entered as a Series if it represents an entire accession | For example, in the [Roberta Cantow papers](https://findingaids.smith.edu/repositories/2/archival_objects/158112), the series, "Roberta Cantow's websites" includes 4 different archived websites as items. |
 |Accession date |Enter the date of first capture of the website |2017-10-09 |
@@ -30,18 +30,7 @@ Enter the following information in these fields, for both the accession and reso
 |**File version** | | |
 | File URI | Enter the URL of the landing page for the seed in Archive-It|https://wayback.archive-it.org/6150/*/https://marymackey.com/|
 | Publish? | Check if the archived website can be made public (note: ensure that the setting for the website in Archive-It is also "Public" | Y |
-| XLink Actuate Attribute | Select "onRequest" from dropdown list (for online public access file only) | Y/N |
-| XLink Show Attribute | Select "new" from dropdown list (for online public access file only) | Y/N |
-| Caption |Description of what this link goes to--becomes the text of a link to the file URI in EAD exports|"Link to archived website of Mary Mackey"|
-
-### Event record (Accessions only)
-
-Add an Event record to the accession record for the archived website: see [instructions for creating Events](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
- 
-
-[Sample accession record for archived website](https://archivesspace.smith.edu/accessions/5056)
-
-[Sample resource record with archived website](https://findingaids.smith.edu/repositories/2/resources/968)
+| Caption |Description of what this link goes to--becomes the text of a link to the file URI in EAD exports|"Link to archived website"|
 
 
 [For more information see  [Descriptive Metadata for Web Archiving](https://www.oclc.org/content/dam/research/publications/2018/oclcresearch-wam-recommendations.pdf) (OCLC report, 2018)]
