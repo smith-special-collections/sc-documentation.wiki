@@ -39,6 +39,7 @@ Be clear about when those restrictions ended
 ### Open but there are access restrictions, use the following introductory text for the note:
 #### Collection Level Language
 > This collection is open for research with the following restrictions on access:
+
 For the collection level note, add one or more of the following possible restrictions, each as a new paragraph, as applicable:
 #### If the deed of gift specifies an access agreement:
 ##### Collection Level Example
