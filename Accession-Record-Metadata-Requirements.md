@@ -17,6 +17,7 @@ The term "Accessioning Staff" below is used to refer to the archivist or librari
 | Disposition | Accessioning Staff | Mandatory | Often used as a space to list appraisal, processing, and separations documentation. For archival materials, note if the accession is dispersed to more than a single collection and link each collection as a related resource. MRBC collections that contain both books and archival material must include this note. This is not required for a collection of books that will be individually cataloged in the MRBC. |
 | **Provenance** | **Collection Steward** | **Mandatory**| Provide source of accession and the date it came in to the collection: "Received on yyyy-mm-dd." Indicate if the source is unknown.|
 | **Retention Rule** | **Collection Steward or Accessioning Staff** | **Mandatory** |  For CA, only record retention if retention is non-permanent. For SSC material, include the reason for acquisition. MRBC books are assumed to have been acquired to support curricular needs unless otherwise indicated in this field. |
+|**General Note** | **Collection Steward or Accessioning Staff** | **Mandatory if there is no deed or transfer form** | Note there is no deed or transfer form. |
 | **Acquisition Type** | **Collection Steward or Accessioning Staff** | **Mandatory** | |
 | Resource Type | Accessioning Staff | Mandatory | |
 | Restrictions Apply Checkbox | Accessioning Staff | Mandatory if applicable | | 
