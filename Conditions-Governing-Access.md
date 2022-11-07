@@ -33,7 +33,7 @@ Copyright and other reproduction restrictions should be documented in the [Condi
 ### Former restrictions on access to the collection/parts of the collection that have now been lifted
 Be clear about when those restrictions ended
 #### Collection Level Examples
-> This collection is open for research use without restriction beyond the standard terms and conditions of Smith College Special Collections. The diaries were formerly closed at the direction of the donor until 2019.
+> This collection is open for research. The diaries were formerly closed at the direction of the donor until 2019.
 #### Archival Object Level Example
 > These diaries were formerly closed at the direction of the donor until 2019.
 ### Open but there are access restrictions, use the following introductory text for the note:
