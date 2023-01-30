@@ -1,3 +1,5 @@
+**Somewhat outdated, particularly in examples**
+
 A digital object record indicates whether an archival object has a digital instantiation and where it is located in a network- or web-accessible location, such as a file server or digital asset management system. In most cases, a digital object record does not provide descriptive metadata about a digital object, as that is recorded and managed in the digital object record's parent archival object record. Digital object records should always be associated with a resource record or archival object record (and accession record, if applicable), never standing alone.  
 
 Only minimal metadata is added to the Digital Object Record. Descriptive and administrative metadata should be entered in the accession level and resource record or archival object record.
