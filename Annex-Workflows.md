@@ -1,7 +1,6 @@
 # Annex Workflows
-These workflows reflect the ad hoc implementation of access to Annex materials in Fall 2021 and require revision, expansion, or creation.
 
-## Accessing Material at the Annex (ad hoc workflow, to be revised)
+## Accessing Material at the Annex (inactive, may be out of date)
 1. Requester sends box information to Dan
 2. Dan e-mails box information, including SC and SIS barcodes to Jason Fuller at Five Colleges and copies requester
 3. Requester e-mails fc-libraryannex@fivecolleges.edu to reserve conference room (required due to Covid restrictions)
@@ -9,7 +8,7 @@ These workflows reflect the ad hoc implementation of access to Annex materials i
 5. Requester reviews boxes at Annex
 
 ## Retrieving Boxes at the Annex for Use at Neilson
-1. Requester e-mails Dan with the box information (ticket must include _either_ the barcode or full identifier for each box).  _Note_: Boxes requested prior to Friday will be delivered on Friday.
+1. Requester e-mails Dan with the box information (e-mail must include _either_ the barcode or full identifier for each box).  _Note_: Boxes requested prior to Friday will be delivered on Friday.
 2. Dan e-mails box barcode to Josh Frankenstein
 3. Josh delivers boxes to Special Collections Receiving Room and notifies Dan
 4. Dan sends student to Receiving Room to retrieve boxes
@@ -19,17 +18,23 @@ These workflows reflect the ad hoc implementation of access to Annex materials i
 
 **Note**: During periods without student workers, Josh will deliver boxes directly to Reading Room
 
-## Returning Annex Boxes (to be revised)
+## Returning Annex Boxes
 1. Requestor notifies Dan via e-mail or slack that the box(es) can be returned.
-2. Dan e-mails box barcode to Josh Frankenstein and Mary
-3. Mary sends student to Special Collections Receiving Room with boxes and notifies Josh and Dan
+2. Dan sends student to Special Collections Receiving Room with boxes
+3. Dan notifies Josh Frankenstein that boxes can be returned during next pickup
 4. Boxes are picked up from the Receiving Room Friday morning and returned to the Annex
 
 **Note**: During periods without student workers, Josh will pick up boxes from the Reading Room
 
-## Permanently Removing Boxes from Annex (no workflow created)
+## Permanently Removing Boxes from Annex
+1. Dan notifies DADE staff (Andrew Kretschmar, Scott Biddle, and Josh Frankenstein) of the boxes to be removed and their destination
+2. If Facilities or a vendor (usually InfoShred) is involved, Teah coordinates
+3. DADE staff determine best method of carrying out removal and handle deletion of boxes from SIS
+4. Dan updates ArchivesSpace as necessary
 
-## Sending Additional Boxes for Permanent Storage at Annex (no workflow created)
-
-## Finding Annex Boxes without Known Locations (no workflow created)
-See [listing](https://docs.google.com/spreadsheets/d/1Junb52axwW8hm6EBpelDypzgH1hMfyvY5YObqqmdgIk/edit#gid=0)
+## Sending Additional Boxes for Permanent Storage at Annex (currently must be a one-to-one match with boxes being permanently removed)
+1. Dan notifies DADE staff (Andrew Kretschmar, Scott Biddle, and Josh Frankenstein) of number of boxes to be sent and requests SIS barcodes
+2. DADE staff send SIS barcodes to Dan, who adds them to boxes
+3. Dan follows normal return process to send new boxes to Annex (in batches depending if requested by Josh)
+4. DADE staff updates SIS
+5. Dan updates ArchivesSpace
