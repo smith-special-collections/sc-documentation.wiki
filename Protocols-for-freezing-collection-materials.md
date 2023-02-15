@@ -25,7 +25,7 @@ Any collection materials found to have active mold on them can be frozen at the 
 The following types of materials should not be frozen, as they have been found to suffer damage from this treatment:
 * oil and acrylic paintings
 * photographic materials other than acetate film and modern photographic prints. For example, cased photographs (daguerreotypes, ambrotypes, tintypes) and glass archival materials including plates negatives, glass color transparencies (autochromes), lantern slides, mounted glass slides should not be frozen.
-* audio-visual items including computer media (tapes, discs, optical), magnetic media (reel to reel, cassettes, VHS, Beta), audio grooved media (cylinders, discs)
+* audio-visual items (other than film) including computer media (tapes, discs, optical), magnetic media (reel to reel, cassettes, VHS, Beta), audio grooved media (cylinders, discs)
 
 ## How to freeze materials
 1. If freezing to eliminate insects, allow the materials to come up to room temperature fully before freezing. This should be done in the quarantine room. This is particularly important during winter, when the materials may have gotten cold enough to allow insects to acclimatize to low temperatures during shipment.
