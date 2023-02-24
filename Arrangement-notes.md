@@ -12,4 +12,4 @@ Arrangement notes are optional. They should be included when it is not immediate
 
 #### All collections that contain material arranged by accession should have the following note at the resource level:
 
-> This collection has been added to over time in multiple "accessions." An accession is a group of materials received from the same source at approximately the same time. Note that in most cases, container numbers start over at 1 with each new accession. 
+> This collection has been added to over time in multiple "accessions." An accession is a group of materials received from the same source at approximately the same time.
