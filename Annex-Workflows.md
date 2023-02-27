@@ -13,6 +13,7 @@
 3. Josh delivers boxes to Special Collections Receiving Room and notifies Dan
 4. Dan sends student to Receiving Room to retrieve boxes
 5. Student brings boxes to Reading Room hold shelf
+6. Dan replaces box labels (if necessary) and alerts requester
 
 **Exception**: Requests made via the A/V digitization workflow do not need a separate Annex request.
 
