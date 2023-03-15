@@ -17,7 +17,7 @@ For top level Resource records, the **minimum** elements required are
   * Author
   * Language (should always be English)
   * Sponsor if applicable
-* [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) (mandatory anytime an accession is added to the collection)
+* [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement) (mandatory for significant changes)
 * Agent links for: creator, source (if known), subject of materials
 * Subjects
   * At least one pre-existing controlled access term (subject heading).  Not required for College Archives, which use classifications.  
