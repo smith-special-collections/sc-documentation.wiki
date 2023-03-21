@@ -5,7 +5,7 @@ For archival/manuscript boxes, labels should contain just enough information to 
 * Collection Name
 * Box Number
 
-To create labels in bulk (to manually create labels, download the appropriate [template](https://drive.google.com/drive/folders/1U443WwPGDbfZJALfVg__iPe6qtMvWpVX), edit the labels and start with step 6 below):
+To create labels in bulk:
 1.   Open the appropriate Excel spreadsheet that corresponds to the size for which you want to create labels. (S:\LIB\Special Collections\Label Templates\Label generator script). _Each spreadsheet is tied to a specific template, so it is important to select the correct spreadsheet before you enter data.  You will need to repeat this process for each size of label_.
 2. In the spreadsheet, enter the data (either manually or using the [label generation script](https://github.com/smith-special-collections/a2c-tools/tree/master/labels_generator)). Save and then close the document. 
 3. Open the appropriate Publisher label template from the “Label Templates” folder you recently opened. 
