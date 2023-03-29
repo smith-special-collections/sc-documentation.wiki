@@ -1,4 +1,4 @@
-Below is pretty old and in need of revision (March 2023)
+_Below is pretty old and in need of revision (March 2023)_
 
 At the time of publishing, resource and component records must have the following metadata requirements. 
 
