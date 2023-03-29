@@ -1,3 +1,5 @@
+Below is pretty old and in need of revision (March 2023)
+
 At the time of publishing, resource and component records must have the following metadata requirements. 
 
 Note: When accessions are added to an existing resource record, several of the following data elements must be updated to include description of new collection materials.
