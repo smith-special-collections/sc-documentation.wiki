@@ -14,6 +14,7 @@
 4. Dan sends student to Receiving Room to retrieve boxes
 5. Student brings boxes to Reading Room hold shelf
 6. Dan replaces box labels (if necessary) and alerts requester
+7. Dan updates [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1b39si7VkZAfbMM0H4HfnI55UQa6Qgxk0F0mqfjqFmV4/edit#gid=0)
 
 **Exception**: Requests made via the A/V digitization workflow do not need a separate Annex request.
 
@@ -24,6 +25,7 @@
 2. Dan sends student to Special Collections Receiving Room with boxes
 3. Dan notifies Josh Frankenstein that boxes can be returned during next pickup
 4. Boxes are picked up from the Receiving Room Friday morning and returned to the Annex
+5. Dan updates [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1b39si7VkZAfbMM0H4HfnI55UQa6Qgxk0F0mqfjqFmV4/edit#gid=0)
 
 **Note**: During periods without student workers, Josh will pick up boxes from the Reading Room
 
