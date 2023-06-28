@@ -43,9 +43,9 @@ Be clear about when those restrictions ended
 For the collection level note, add one or more of the following possible restrictions, each as a new paragraph, as applicable:
 #### If the deed of gift specifies an access agreement:
 ##### Collection Level Example
-> At the direction of the donor, researchers must sign an access agreement form agreeing to not identify any living persons without their permission prior to accessing material in Series II. Programs. Please consult with special collections staff at <extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref> to begin this process.
+> At the direction of the donor, researchers must sign an access agreement form agreeing to not identify any living persons without their permission prior to accessing material in Series II. Programs. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to begin this process.
 ##### Archival Object Level Language
-> At the direction of the donor, this material is available for research use with the condition that researchers must sign an access agreement prior to use. Please consult with special collections staff at <extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref> to begin this process.
+> At the direction of the donor, this material is available for research use with the condition that researchers must sign an access agreement prior to use. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to begin this process.
 #### General College Archives Restrictions
 ##### Collection Level Language
 The following are the general restrictions for the College Archives ([details here](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit?usp=sharing)). Include one or more of these bullet points as applicable to a particular collection:
@@ -75,7 +75,7 @@ see [Interview Level Oral History Access and Use Notes](https://github.com/smith
 ### Screen on Demand
 If it is not feasible to identify what portion of a particular group of materials (collection, series, box, etc.), make the note for the appropriate level of description specify that the material is “screen on demand.”
 #### Archival Object Level Example
-> This box must be screened by an archivist for student records before being used by researchers. Please contact special collections staff at <extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref> a minimum of two weeks in advance of your visit for access.
+> This box must be screened by an archivist for student records before being used by researchers. Please contact special collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` a minimum of two weeks in advance of your visit for access.
 
 ## Machine Actionable Restrictions
 These restrictions allow staff to more easily see when containers are restricted, and allow for those restrictions to lift automatically when a date expires without intervention from a human.
