@@ -3,6 +3,8 @@
 ## Storage Procedure
 Any handling of moldy materials should be done outside or in a vent hood.  Protective gloves and mask should be worn.  When mold is discovered and is awaiting rehousing, place it inside a trash bag and tie it closed.
 
+Most items with active mold should be [frozen](https://github.com/smith-special-collections/sc-documentation/wiki/Protocols-for-freezing-collection-materials) to inactive the mold prior to moving to permanent storage.
+
 For more permanent storage, put moldy materials into Ziploc-type bags that can be sealed. Put a silica gel desiccant pack into the bag, and squeeze out excess air. Do not bag entire cardboard boxes containing materials- cardboard absorbs moisture and you want the desiccant to work to dry the materials, not the cardboard.  Moldy materials should be placed in the Quarantine Room.  Boxes should be well labelled, and the label should state that the box is restricted due to mold.
 
 ## Disposition
