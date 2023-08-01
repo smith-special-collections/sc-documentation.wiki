@@ -1,12 +1,13 @@
 # DRAFT
 
 ## Overview
-Only in rare circumstances do we intentionally refrain from publishing resources or archival objects (aside from those currently being worked on).  This page covers the cases in which we do this and the method of documenting.
+Only in special circumstances do we intentionally refrain from publishing resources or archival objects (aside from those currently being worked on).  This page covers the cases in which we do this and the method of documenting.
 
 ## Scenarios
 1. The deed or release for a collection or a portion of a collection contractually require us to keep metadata from being published for a specified period of time.
-2. A person has requested that their name be removed from online description for a specified period of time and the request has been approved by **[Beth? Stewards? Head of TS? Any of the above?].**
-3. An entire collection has been deaccessioned.
+2. Detailed inventories of student records, personnel records, and certain other restricted material in Smith College Archives as directed by the College Archivist.
+3. A person has requested that their name be removed from online description for a specified period of time and the request has been approved by **[Beth? Stewards? Head of TS? Any of the above?].**
+4. An entire collection has been deaccessioned.
 
 ## Documentation
 ### Entire Resource
