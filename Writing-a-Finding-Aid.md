@@ -17,13 +17,6 @@ This section includes basic information about the collection.
 * Level of Description- This should always be "collection"
 * Language- The languages in the collection.
 * Publish?- Publishing a collection allows researchers to view it online. With rare exceptions, we publish finding aids for all collections, even if they are completely closed. The processing archivist will let you know if you work on a collection that is one of the rare unpublished exceptions.
-* Restrictions Apply?- If there is any restricted material in the collection, select this box.  If you aren't sure, ask the processing archivist.
-* Resource type- This should match the title of the collection, so if the collection is called "Focus on Women, Inc. records", select records.  It is not possible to select multiple types.
-   * Records refer to business or organizational records.
-   * Papers refer to the materials of a person or family.  
-   * Collection refers to a group of gathered/collected material, so if someone collects drafts of children's books, it is not her papers, but instead a collection of other peoples' materials.
-   * Publications apply to materials that are all published and widely available.  We rarely have publications as archival resources at Smith.
-   * One resource can be multiple  types.
 
 ### Date of Material
 This section tells the researcher what dates the collection covers.  If they are interested in material from the 1920s, we want a collection from 1900-1987 to come up in their search, so the dates are written in a way that is understandable to humans and to our computer database that helps with searching.
@@ -44,12 +37,10 @@ It is possible to [auto-generate extents](https://github.com/smith-special-colle
 ### Finding Aid Data
 This section is data about the finding aid, not the collection.
 * [Finding aid title](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Title)- This is the title that will appear on our website.
-* EADID- this is a unique number that keeps track of the finding aid.  This number never gets seen by researchers, so the number can be anything, as long as it is unique.  However, so that we can create unique numbers, we generally use the resource number as a guide if there is no EADID already assigned.  For example, resource SSC-MS-00458 will have the EADID SSC00458.  
 * Date- this is the current year, i.e. the year you are writing the finding aid.
 * Author- Your name, i.e. who is writing/editing the finding aid.
 * Language- You do not need to edit this field; it should fill in automatically. 
 * Sponsor- if the material is being processed because we got grant money or a sponsor, we write a note naming them.  Ask the processing archivist if you aren't sure.
-* [Finding Aid Status](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Status)
 
 ### Agents
 Agents are the people or organizations involved in creating the collection.  Types of agents are:
