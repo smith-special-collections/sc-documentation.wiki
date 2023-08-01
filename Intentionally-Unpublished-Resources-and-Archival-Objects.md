@@ -9,7 +9,6 @@ Only in rare circumstances do we intentionally refrain from publishing resources
 3. An entire collection has been deaccessioned.
 
 ## Documentation
-The following documentation does not specify the standard practices for the given scenario (e.g., creation of deaccession records, adding standard conditions governing access notes, etc.)
 ### Entire Resource
 In the repository process note, indicate that the resource is intentionally unpublished and why.
 > Intentionally unpublished: Deaccessioned in 2018.
