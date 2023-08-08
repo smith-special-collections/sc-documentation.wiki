@@ -23,6 +23,6 @@ At the collection level, indicate in the repository processing note that the col
 In order to avoid confusion, Public Services staff should be notified when any new description for material falling under scenarios 1 or 3 is created.
 
 ## Future Work/Decisions
-Handling agent links for oral histories, since even unpublished material is indexed and it could be used to link a person with a collection.  Based on the decisions made with pseudonyms draft oral history program, it seems we are willing to accept that risk.
+Handling agent links for oral histories, since even unpublished material is indexed and it could be used to link a person with a collection.  Based on the decisions made with pseudonyms in the draft oral history program, it seems we are willing to accept that risk.
 
 Dealing with cases in which a collection steward has directed that the material not be published, but it doesn't fit in one of the above scenarios.  Those usually just linger indefinitely.
