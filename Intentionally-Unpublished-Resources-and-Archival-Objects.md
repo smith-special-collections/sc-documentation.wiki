@@ -1,5 +1,3 @@
-# DRAFT
-
 ## Overview
 Only in special circumstances do we intentionally refrain from publishing resources or archival objects (aside from those currently being worked on).  This page covers the cases in which we do this and the method of documenting.
 
