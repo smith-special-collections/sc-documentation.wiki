@@ -32,4 +32,4 @@ Finding aids under review should be titled “Draft finding aid to the ... paper
 
 5. Finalized resources are announced at the SCSC staff meeting.
 
-Currently, new accessions to existing resources will be addressed by TS on a case-by-case basis. For example, some may require a significant overhaul of scope or bioghist notes, and a specific review of the revised notes may be necessary, but a review of the expanded container list by the supervising archivist may be sufficient in most cases. Please consult with your supervisor or Head of TS SC for further guidance.
+Currently, new accessions to existing resources will be addressed by TS staff on a case-by-case basis. For example, some may require a significant overhaul of scope or bioghist notes, and a specific review of the revised notes may be necessary, but a review of the expanded container list by the supervising archivist may be sufficient in most cases. Please consult with your supervisor or Head of TS SC for further guidance.
