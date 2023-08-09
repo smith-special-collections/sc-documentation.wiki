@@ -17,8 +17,8 @@ Finding aids under review should be titled “Draft finding aid to the ... paper
 
 2. Revised draft is distributed to TS staff and PS staff.
    - Send to: Dan, Michelle, Megan, Leslie, Miriam, Kate, Bena, and all TS student/post-bacc workers.
-   - Generate a PDF in ASpace and post to Google Drive [Special Collections\Technical Services for Special Collections\Collection Management\Draft Finding Aids for Review]:(https://drive.google.com/drive/folders/1Ved6l3-yjORJLkaBRFvVsH7Rg2oxbepR?usp=drive_link).
-   - When sending the PDF, provide the ASpace PUI URL to provide “live” view.
+   - Generate a PDF in ASpace and post to Google Drive [Special Collections\Technical Services for Special Collections\Collection Management\Draft Finding Aids for Review](https://drive.google.com/drive/folders/1Ved6l3-yjORJLkaBRFvVsH7Rg2oxbepR?usp=drive_link).
+   - When sending the PDF, include the ASpace PUI URL to provide “live” view.
 
    - Reading Room/Public Services staff will be reviewing with an eye toward issues that impact user experience, e.g. missing information, hierarchy, confusing or unclear description. TS staff will be reviewing for compliance with DACS and local standards, clear and cohesive writing, and inclusive/reparative description. There will be overlap in these areas and all readers are encouraged to weigh in with any concerns. The PUI version is necessary to emulate the user experience, but a PDF is more efficient for providing line edits and looking at the finding aid holistically, as inline comments can be made directly to the document. Readers can refer either to the PDF or ASpace PUI depending on their needs or preferences. All comments should be made on the same PDF in order to prevent redundant suggestions, and because the commentary may be helpful to others.
 
@@ -31,3 +31,5 @@ Finding aids under review should be titled “Draft finding aid to the ... paper
    - Feedback must be provided to the supervising archivist within 1 week.
 
 5. Finalized resources are announced at the SCSC staff meeting.
+
+Currently, new accessions to existing resources will be addressed by TS on a case-by-case basis. For example, some may require a significant overhaul of scope or bioghist notes, and a specific review of the revised notes may be necessary, but a review of the expanded container list by the supervising archivist may be sufficient in most cases. Please consult with your supervisor or Head of TS SC for further guidance.
