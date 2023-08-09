@@ -1,4 +1,4 @@
-The proposed finding aid review process serves a number of purposes:
+The finding aid review process serves a number of purposes:
 - Special Collections staff in all areas will benefit from increased familiarity with new and recently-processed collections.
 - Public Services staff will be able to identify issues that may impact use and access as soon as a collection is available to researchers.
 - Archivists, and particularly student workers, will continue to develop their writing and archival description skills by reading the work of others and from receiving constructive feedback.
