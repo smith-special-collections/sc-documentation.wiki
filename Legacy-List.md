@@ -16,8 +16,6 @@
 
 [Publishing a finding aid to Asteria](https://github.com/smith-special-collections/sc-documentation/wiki/Publishing-a-Finding-Aid-(legacy))
 
-[Setting up oXygen](https://github.com/smith-special-collections/sc-documentation/wiki/Setting-up-oXygen-(legacy))
-
 [Workflow for Description QC project](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Description-QC-project)
 
 [Born digital description guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/Born-digital-description-guidelines)
