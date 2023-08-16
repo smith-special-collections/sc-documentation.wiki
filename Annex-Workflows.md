@@ -23,7 +23,7 @@
 ## Returning Annex Boxes
 1. Requestor notifies Miriam via e-mail or slack that the box(es) can be returned.
 2. Miriam sends student to Special Collections Receiving Room with boxes
-3. Miriam notifies Josh Frankenstein that boxes can be returned during next pickup
+3. Miriam e-mails box barcodes to Josh Frankenstein
 4. Boxes are picked up from the Receiving Room Friday morning and returned to the Annex
 5. Miriam updates [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1b39si7VkZAfbMM0H4HfnI55UQa6Qgxk0F0mqfjqFmV4/edit#gid=0)
 
