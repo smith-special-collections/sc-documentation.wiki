@@ -12,7 +12,7 @@ When the donor of a collection conveys copyright to the college and they are the
 When the donor of a collection conveys copyright to the college and they are **not** the creator, use the following statement:
 > To the extent that they own copyright, [donor] has assigned to Smith College all intellectual property rights in these materials created by [creator]; however, copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by [creator], researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
 
-For College Archives transfers or materials whose provenance is unknown, use the following statement:
+For College Archives transfers (including from student clubs) or materials whose provenance is unknown, use the following statement:
 > Smith College retains copyright of materials created as part of its business operations; however, copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by Smith College, researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
 
 When the donor of a collection explicitly retains copyright [for a period of time], use the following statement:
@@ -20,7 +20,6 @@ When the donor of a collection explicitly retains copyright [for a period of tim
 
 When copyright to a collection has been licensed for use with a Creative Commons CC-BY license, use the following statement:
 > To the extent that they own copyright, [donor] has licensed these materials to be freely used, so long as the user attributes materials' original authorship. This agreement is governed by a CC-BY (Creative Commons Attribution 4.0 International) license. Copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by [donor], researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
-
 
 When a collection is known to be entirely out of copyright, generally due to age, use the following statement:
 > Many materials in this collection are in the public domain due to the expiration of the term of copyright. Researchers need not seek or secure permission to re-use or reproduce materials in the public domain.
