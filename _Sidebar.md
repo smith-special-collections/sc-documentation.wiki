@@ -39,7 +39,6 @@
   * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subjects)
   * ArchivesSpace Tips and Tricks
     * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
-    * [Rapid Data Entry (RDE)](https://github.com/smith-special-collections/sc-documentation/wiki/Rapid-Data-Entry-(RDE))
     * [Viewing Container Restrictions](https://github.com/smith-special-collections/sc-documentation/wiki/Viewing-Restrictions) 
 * Workflows and Metadata Requirements
   * Accessioning
