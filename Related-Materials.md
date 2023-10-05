@@ -1,3 +1,5 @@
+See [DACS 6.3](https://saa-ts-dacs.github.io/dacs/06_part_I/07_chapter_06/03_related_archival_materials.html)
+
 When a collection is related to other collections in the Smith College Special Collections, provide the name of the collection, a link to the finding aid to the related collection, and a brief explanation of how the materials are related, if it is not readily apparent.  If a collection was split between multiple repositories, especially if some of the collection is not at the Smith College Special Collections, this should also be noted.
 
 Collections should be closely related in some way, for example by having the same source, creator, or subject.  The collection could also be about the same family, organization, or department. 
