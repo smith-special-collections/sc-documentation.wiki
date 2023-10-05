@@ -1,3 +1,5 @@
+See [DACS 4.2](https://saa-ts-dacs.github.io/dacs/06_part_I/05_chapter_04/02_physical_access.html) and [4.3](https://saa-ts-dacs.github.io/dacs/06_part_I/05_chapter_04/03_technical_access.html)
+
 ## Analog audiovisual materials
 Collections containing AV materials that have not been transferred to digital use copies should have the following note attached at the collection-level:
 > As a preservation measure, researchers must use digital copies of audiovisual materials in this collection. Please consult with Special Collections staff or email `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to request the creation of and access to digital copies.
