@@ -1,3 +1,5 @@
+See [DACS 7.1.8](https://saa-ts-dacs.github.io/dacs/06_part_I/08_chapter_07/01_notes.html#processing-information)
+
 Processing notes should describe any change to the collection carried out by archives staff, as well as intentional maintenance of original order.  The note should include:
 * The state of the collection when it came to the archive
 * The year processing or accessioning took place
