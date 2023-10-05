@@ -1,3 +1,5 @@
+See [DACS 5.2](https://saa-ts-dacs.github.io/dacs/06_part_I/06_chapter_05/02_immediate_source_of_acquisition.html)
+
 For collections with known source use the following text:
 > [Donated by/Transferred from] [source], [year].
 
