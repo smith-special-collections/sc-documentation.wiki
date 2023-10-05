@@ -1,6 +1,8 @@
 ## Overview
 All resource records must have a Conditions Governing Access note at the collection level. In addition, restricted material should have Conditions Governing Access notes and[ machine-actionable restrictions](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access#machine-actionable-restrictions) (restriction end dates or Local Access Restriction Types) at the most appropriate level of description (the highest level of description where the restriction is applicable to ALL material below).
 
+See also [DACS 4.1](https://saa-ts-dacs.github.io/dacs/06_part_I/05_chapter_04/01_conditions_governing_access.html)
+
 ### Examples of appropriate levels of description:
 Example 1: A collection is entirely restricted
 * Collection Level: Conditions Governing Access note (including machine-actionable restrictions)
