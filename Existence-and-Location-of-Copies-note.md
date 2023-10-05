@@ -1,3 +1,5 @@
+See [DACS 6.2](https://saa-ts-dacs.github.io/dacs/06_part_I/07_chapter_06/02_existence_and_location_of_copies.html)
+
 Use the following basic text for Existence and Location of Copies notes for cases where material from a collection has been digitized and may be used by researchers, but may or may not be available online. Put the note at relevant aggregate level and at collection level. Include this note at the archival object level only when the digital content is available for use but not online.
 
 ## Material is available online
