@@ -5,6 +5,8 @@ Restrictions on material due to technical requirements (playback equipment, etc.
 
 For interview-level oral history notes, see [separate page](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes#conditions-governing-use-notes)
 
+See also [DACS 4.4](https://saa-ts-dacs.github.io/dacs/06_part_I/05_chapter_04/04_conditions_governing_reproduction_and_use.html)
+
 ## Language
 When the donor of a collection conveys copyright to the college and they are the creator, use the following statement:
 > To the extent that they own copyright, [donor] has assigned to Smith College all intellectual property rights in these materials; however, copyright in other items in this collection may be held by their respective creators. For reproductions of materials that are governed by fair use as defined under U. S. Copyright Law, no permission to cite or publish is required. For instances which may regard materials in the collection not created by [donor/creator], researchers are responsible for determining who may hold materials' copyrights and obtaining approval from them. Researchers do not need anything further from Smith College Special Collections to move forward with their use.
