@@ -38,9 +38,9 @@ Be clear about when those restrictions ended
 > This collection is open for research. The diaries were formerly closed at the direction of the donor until 2019.
 #### Archival Object Level Example
 > These diaries were formerly closed at the direction of the donor until 2019.
-### Open but there are access restrictions, use the following introductory text for the note:
+### Open but there are access restrictions, use the following text and structure for the note:
 #### Collection Level Language
-> This collection is open for research with the following restrictions on access:
+> This collection is open for research with the following restrictions on access: [list the restrictions, see below for examples]. These restrictions are noted at lower levels of description where appropriate.
 
 For the collection level note, add one or more of the following possible restrictions, each as a new paragraph, as applicable:
 #### If the deed of gift specifies an access agreement:
