@@ -2,6 +2,8 @@
 
 When adding subjects in ArchivesSpace, you must always select the Source. If the Source is a controlled vocabulary, also add the Authority ID. For all subjects except Homosaurus, this is the full URI. For subjects from Homosaurus, this is the ID only.
 
+When adding AAT terms, capitalize the first letter.
+
 This page contains two sections on subject analysis; click on the links below to jump to either section.
 
 [Introduction to the SSC categorization process](#introduction-to-the-ssc-categorization-process)
