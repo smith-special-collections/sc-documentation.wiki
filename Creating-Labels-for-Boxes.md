@@ -10,7 +10,7 @@ To create labels in bulk:
 2. In the spreadsheet, enter the data (either manually or using the [label generation script](https://github.com/smith-special-collections/a2c-tools/tree/master/labels_generator)). Save and then close the document. 
 3. Open the appropriate Publisher label template from the “Label Templates” folder you recently opened. 
 4. You will be asked if you want to access the data you entered into the Excel sheet. Select “Yes” and the mail merge function will be connected. Check that the label appears as you want it.  Any edits you make here will change all labels (not just the one that is displayed).
-5. Click the “Finish and merge” drop-down, then select “Merge to new publication”.
+5. If you need to modify the labels (such as changing the container type to something other than Box), click the “Finish and merge” drop-down, then select “Merge to new publication”.
       * Doing this will allow you to proofread the labels before they are printed. You can make edits to individual labels now.
 6. Prepare to print the labels. When you want to print, remember to select the following options:  
       * Print all pages  
