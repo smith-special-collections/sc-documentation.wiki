@@ -1,6 +1,6 @@
 See [DACS 3.2](https://saa-ts-dacs.github.io/dacs/06_part_I/04_chapter_03/02_system_of_arrangement.html)
 
-Describe the current organization of the unit being described. At the collection-level, an arrangement note should explain the series or other structure in the collection, but does not list all of the series in the arrangement note. For example, a note may say that "materials are organized in series by document genre," but need not list all of them.
+Describe the current organization of the unit being described. At the collection-level, an arrangement note should explain the series or other structure in the collection, but does not list all of the series in the arrangement note. For example, a note may say that "materials are organized in series by document genre," but need not list all of them, since ArchivesSpace provides that listing as part of the sidebar.
 
 An arrangement note does not entail information about rearrangement of materials or maintenance of original order, which would be described in the Processing Information note.
 
