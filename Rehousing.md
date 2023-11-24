@@ -1,19 +1,43 @@
-In processing, we want all the materials to be well preserved and stabilized.  Sometimes collections come to us in good shape and don't need rehousing.  If folders and boxes are clean, not beat up, and the title/labels are legible, they can generally be kept.  However, most collections do have at least some issues, and here are some of the rehousing things we do at Smith:
+# Types of rehousing
+We want all the materials to be well preserved and stabilized. Sometimes collections come to us in good shape and don't need rehousing. If folders and boxes are clean, not beat up, and the title/labels are legible, they can generally be kept. However, most collections do have at least some issues, and here are some of the rehousing things we do at Smith:
+* Unfolding materials. If oversize materials have been shoved into small boxes they should be moved into larger boxes. 
+* Likewise, if material in a letter sized folder is hanging out or scraping against the box, it should be moved to a legal size folder.
+* Adding a spacer. If there is space left in a box and the folders cannot be moved to a smaller container, add a spacer.
+* Moving materials to another container if the current container is overfilled. 
+* Not all archival material is made of paper. If you have abnormally sized items, find the container that best fits those object(s). 
+* Posters and other paper items with a length or width greater than 32 inches should be stored in a flat file folder. 
+* Removing materials from frames. Frames are bulky in storage, and often the materials used for matting are acidic and can damage the materials.
+* Bubble wrapping or padding objects. We typically only do this when rehousing artifacts. 
+* Placing books upright or binding down in boxes. This makes it harder to see what a book is in a box, but it puts less weight on the binding which can break easily. 
+* Videocassettes should also be placed upright.
+# Refoldering
+New folders should include a legible title and the dates of the material inside. Folder titles should be descriptive so that they let people know what is inside, so avoid descriptions like "miscellaneous". Be as specific as is feasible.
+* Remove hanging file folders and replace them with an archival folder. If the hanging file folder had a label, transcribe that label on a new folder. Alternatively, you may staple the hanging file label to the archival folder, if this is possible and practical.
+* In most cases, remove binder contents and place them in a new folder, and transcribe the binder label onto the new folder. If the binder fits comfortably in the box and does not take up a lot of additional space, it does not need to be rehoused.
+* If adhesive labels are falling off, staple them to the folder.
+* If handwritten labels are illegible, transcribe the original labels onto new folders and move its contents. 
+* Move any loose materials into folder(s) and devise a brief but descriptive title for those papers.
+* Make sure no folders are overfilled. Split the papers into two or more folders and number them. Example: (Business correspondence 1 of 2) and (Business correspondence 2 of 2) 
+* Make sure to adjust folders’ depth using the score lines on the folders
+* Limitations when rehousing materials
+* Only remove staples and paper clips if they are already rusty and damaging the paper
+* Re-use as much of the existing description as possible—don’t spend time providing more detailed file descriptions unless told otherwise
+* Only replace folders if they are dirty, illegible, or damaged
 
-* Unfolding materials.  If oversize materials have been shoved into small boxes they should be moved into larger boxes.
-* Removing materials from frames.  Frames are bulky in storage, and often the materials used for matting are acidic and can damage the materials.
-* Bubble wrapping or padding objects.
-* Placing books upright or binding down in boxes.  This makes it harder to see what a book is in a box, but it puts less weight on the binding which can break easily. VHS and U-Matic tapes should also be placed upright.
-* Refoldering, in the following circumstances.  New folders should include a legible title, the name of the collection, and the dates of the material inside.
-   * Hanging file folders or pocket folders are present: remove and discard the hanging file folder. If the hanging file folder had a label, transcribe that label on a new folder.
-   * Binders are present: if possible, remove the binder contents and place in a new folder, and transcribe the binder label onto the new folder. Alternatively, you may photocopy the binder cover if it contains too much information to quickly transcribe, place the photocopy in the front of the new folder, and write a shortened version of the label at the top of the folder.
-   * Adhesive labels are falling off or handwritten labels are illegible: transcribe original labels onto new folders and move contents to new folder.  Folder titles should be descriptive so that they let people know what is inside, so avoid descriptions like "miscellaneous".  Be as specific as possible.
-   * Papers are loose in the box: place loose papers in one or more new folders and devise a brief but descriptive title for those papers.
-   * Folders are over-stuffed: split papers into two or more folders if the depth exceeds the space created by folding the folder along the widest fold-line.
-* Adding a spacer to any boxes where folders are slumping.
-![Box with a spacer](https://66.media.tumblr.com/27ca102c7ac887c844d50530affcb684/tumblr_inline_ot3lmbCMSM1r4zr0j_500.jpg)
+# Common types of containers
 
-Mold can be difficult to identify, but if you suspect you see mold tell one of the archivists.  DO NOT handle or move the material, even if it is inactive mold.
+# Container control and box labels
+Container control refers to the archive knowing where their boxes are, how much space they take up, and what is in them. In order to have container control at Smith, we barcode all our boxes and record information about them in ArchivesSpace.
+
+All boxes, as well as flat file folders, should have a box label, a barcode sticker, and a restricted label if any materials in the container are restricted. If a container does not yet have a label, put a sticky note on the box with the collection name, the resource number (for example CA-MS-09865), and the box number. Make sure that both the barcode and the location is added to ArchivesSpace so a proper box label can be added later.
+
+## Barcodes
+* Every container on a shelf or flat file drawer in Smith Special Collections should have its own unique barcode. Additionally, every specific location (for example row 193, bay E, shelf 3 193-E-3) will have its own unique barcode. 
+* To scan barcodes you will need a scanner and its corresponding USB dongle. You may also need to use an adaptor to plug the dongle into your computer if it does not have a USB-A port. 
+
+## Shared boxes
+* Some containers have materials from multiple collections, these are known as shared boxes. Boxes are not shared between repositories, so College Archives, the Sophia Smith Collection, and the Mortimer Rare Book Collection all have separate shared boxes. These containers will be labeled as “CA shared box 30” rather than “box 30” and they will not have collection names or resource numbers. If a shared box has additional space, it will be stored in row 160 in 1 cube until it is full.
+* When adding materials to shared-boxes make sure to write the collection name and resource number on each folder.
 
 ***
 ## CONTENTS
