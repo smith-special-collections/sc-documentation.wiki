@@ -28,14 +28,14 @@ New folders should include a legible title and the dates of the material inside.
 | Container name  | Dimensions | Folders used | Labels used | Container type | Notes |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
 | Record carton  | 16 inches deep, 10.5 inches tall, 13 inches wide  | Letter or legal, depending on orientation | Standard size | Box | Avoid putting these boxes on the top shelves, Do not store heavy items like glass slides in these boxes |
-| Letter size document box  | 12.5 inches deep, 10.5 inches tall, 5.25 inches wide  | Letter | Standard size | Box | — |
-| Half letter size document box | 12.5 inches deep, 10.5 inches tall, 2.75 inches wide | Letter | Half size |  Box | — |
-| Legal size document box | 15.5 inches deep, 10.5 inches tall, 5.25 inches wide | Legal | Standard size | Box | — |
-| Half legal size document box | 15.5 inches deep, 10.5 inches tall, 2.75 inches wide | Legal | Half size| Box | — |
+| Letter size document box  | 12.5 inches deep, 10.5 inches tall, 5.25 inches wide  | Letter | Standard size | Box |  |
+| Half letter size document box | 12.5 inches deep, 10.5 inches tall, 2.75 inches wide | Letter | Half size |  Box |  |
+| Legal size document box | 15.5 inches deep, 10.5 inches tall, 5.25 inches wide | Legal | Standard size | Box |  |
+| Half legal size document box | 15.5 inches deep, 10.5 inches tall, 2.75 inches wide | Legal | Half size| Box |  |
 | Tall legal box | 15.5 inches deep, 12 inches tall, 5.25 inches wide | Legal | Standard size| Box | Primarily used for long-playing records (LPs). If possible, house items in a flat box instead |
-| Flat file folder | — | — | Standard size| Flat file folder | Used for items with a length or width greater than 32 inches; The extent should always be .01 feet per folder; These are stored in the cabinets in 003 |
+| Flat file folder |  |  | Standard size| Flat file folder | Used for items with a length or width greater than 32 inches; The extent should always be .01 feet per folder; These are stored in the cabinets in 003 |
 | Flat box | Many sizes | Use folders that fill the container, even if the folder is larger than its contents | Flat/short size | Box | Any box with a depth between 16 and 32 inches must be stored in the “passthrough” area of third cube|
-| Card file box and other boxes | Many sizes | — | Anything less than 5 inches tall uses a flat/short size label | Box | These containers are typically used to store items that cannot be kept in folders (AV, index cards, t-shirts) |
+| Card file box and other boxes | Many sizes |  | Anything less than 5 inches tall uses a flat/short size label | Box | These containers are typically used to store items that cannot be kept in folders (AV, index cards, t-shirts) |
 
 
 # Container control and box labels
@@ -52,31 +52,35 @@ All boxes, as well as flat file folders, should have a box label, a barcode stic
 * When adding materials to shared-boxes make sure to write the collection name and resource number on each folder.
 
 ***
-## CONTENTS
-*  Smith College Special Collections
-    * [Our Repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
-    * [The Records Life Cycle and How Processing Fits In](https://github.com/smith-special-collections/sc-documentation/wiki/The-Records-Life-Cycle-and-How-Processing-Fits-In)
-* Processing Overview
-    * [Glossary of Archival Terms](https://github.com/smith-special-collections/sc-documentation/wiki/Glossary-of-Archival-Terms)
-    * [Structure of Collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-Collections)
-    * [Traditional vs MPLP Processing](https://github.com/smith-special-collections/sc-documentation/wiki/Traditional-vs-MPLP-Processing)
-    * [Overview of the Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-Processing-Workflow)
-* [How to Read Processing Plans](https://github.com/smith-special-collections/sc-documentation/wiki/How-to-Read-Processing-Plans)
-* Arrangement
-    * [Intellectual vs. physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-physical-arrangement)
-    * [Handling Archival Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Handling-Archival-Materials)
-    * [Rehousing](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
-    * [Restricting materials](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials)
+## Contents
+* Smith College Special Collections
+    * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
+    * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
+    * [Student expectations](https://github.com/smith-special-collections/sc-documentation/wiki/Student-expectations)
+* Overview
+    * [The records life cycle](https://github.com/smith-special-collections/sc-documentation/wiki/The-records-life-cycle)
+    * [Structure of collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-collections)
+    * [How much time to spend](https://github.com/smith-special-collections/sc-documentation/wiki/How-much-time-to-spend)
+* Accessioning 
+    * [Adding to an existing collection (two options)](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-to-an-existing-collection-(two-options))
+    * [Creating a new collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-a-new-collection)
+    * [Small CA (College Archives) accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Small-CA-(College-Archives)-accessions)
+* Processing
+    * [Overview of processing workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-processing-workflow)
 * Appraisal
-    * [Kinds of Value](https://github.com/smith-special-collections/sc-documentation/wiki/Kinds-of-Value)
-    * [Getting rid of material](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
-    * [Records Retention](https://github.com/smith-special-collections/sc-documentation/wiki/Records-Retention)
-* Description
-    * [Writing a Finding Aid](https://github.com/smith-special-collections/sc-documentation/wiki/Writing-a-Finding-Aid)
-    * [Tips for using ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Tips-for-using-ArchivesSpace)
-    * [Container control and labeling boxes](https://github.com/smith-special-collections/sc-documentation/wiki/Container-Control-and-Labeling-Boxes)
-* [Post processing report and retrospective](https://github.com/smith-special-collections/sc-documentation/wiki/Post-processing-report-and-retrospective)
-* [Expectations of students](https://github.com/smith-special-collections/sc-documentation/wiki/Expectations-of-Students)
+    * [Restricted materials](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials)
+    * [Deaccessioning](https://github.com/smith-special-collections/sc-documentation/wiki/Deaccessioning)
+* Arrangement
+    * [Intellectual vs physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-physical-arrangement)
+    * [Rehousing](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
+
+* Description 
+     * [Collection level description](https://github.com/smith-special-collections/sc-documentation/wiki/Collection-level-description)
+     * [Series and sub series level description](https://github.com/smith-special-collections/sc-documentation/wiki/Series-and-sub-series-level-description)
+     * [File level description](https://github.com/smith-special-collections/sc-documentation/wiki/File-level-description)
+     * [Finding aid notes](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-aid-notes)
+
 * Appendices
-    * [Processing checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Checklist)
-    * [Examples](https://github.com/smith-special-collections/sc-documentation/wiki/Examples)
+    * [CD and DVD ripping](https://github.com/smith-special-collections/sc-documentation/wiki/CD-and-DVD-ripping)  
+    * [How to read a processing plan](https://github.com/smith-special-collections/sc-documentation/wiki/How-to-read-a-processing-plan)
+    * [Record values](https://github.com/smith-special-collections/sc-documentation/wiki/Record-values)
