@@ -25,6 +25,18 @@ New folders should include a legible title and the dates of the material inside.
 * Only replace folders if they are dirty, illegible, or damaged
 
 # Common types of containers
+| Container name  | Dimensions | Folders used | Labels used | Container type | Notes |
+| ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
+| Record carton  | 16 inches deep, 10.5 inches tall, 13 inches wide  | Letter or legal, depending on orientation | Standard size | Box | Avoid putting these boxes on the top shelves, Do not store heavy items like glass slides in these boxes |
+| Letter size document box  | 12.5 inches deep, 10.5 inches tall, 5.25 inches wide  | Letter | Standard size | Box | — |
+| Half letter size document box | 12.5 inches deep, 10.5 inches tall, 2.75 inches wide | Letter | Half size |  Box | — |
+| Legal size document box | 15.5 inches deep, 10.5 inches tall, 5.25 inches wide | Legal | Standard size | Box | — |
+| Half legal size document box | 15.5 inches deep, 10.5 inches tall, 2.75 inches wide | Legal | Half size| Box | — |
+| Tall legal box | 15.5 inches deep, 12 inches tall, 5.25 inches wide | Legal | Standard size| Box | Primarily used for long-playing records (LPs). If possible, house items in a flat box instead |
+| Flat file folder | — | — | Standard size| Flat file folder | Used for items with a length or width greater than 32 inches; The extent should always be .01 feet per folder; These are stored in the cabinets in 003 |
+| Flat box | Many sizes | Use folders that fill the container, even if the folder is larger than its contents | Flat/short size | Box | Any box with a depth between 16 and 32 inches must be stored in the “passthrough” area of third cube|
+| Card file box and other boxes | Many sizes | — | Anything less than 5 inches tall uses a flat/short size label | Box | These containers are typically used to store items that cannot be kept in folders (AV, index cards, t-shirts) |
+
 
 # Container control and box labels
 Container control refers to the archive knowing where their boxes are, how much space they take up, and what is in them. In order to have container control at Smith, we barcode all our boxes and record information about them in ArchivesSpace.
