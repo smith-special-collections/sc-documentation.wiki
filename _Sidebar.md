@@ -62,7 +62,7 @@
   * [Moldy Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Moldy-Materials)
   * [Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Processing)
     * [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
-    * [Student Processing Manual](https://github.com/smith-special-collections/sc-documentation/wiki/Student-Processing-Manual)
+    * [Student manual](https://github.com/smith-special-collections/sc-documentation/wiki/Student-manual)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Temporary Removals from Archival Collections](https://github.com/smith-special-collections/sc-documentation/wiki/Temporary-Removals-from-Archival-Collections)
   * [Uploading files to be linked from ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Uploading-files-to-be-linked-from-ArchivesSpace)
