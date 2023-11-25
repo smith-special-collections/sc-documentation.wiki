@@ -23,3 +23,37 @@ Note for accessioning assistants: When adding an accession to an existing collec
 | Processing information note | Always | Sometimes, if an accession is added to an existing collection in the form of a new series or a single file. Put the note at the lowest common level applicable | 
 | Related materials note | Optional, if there are other collections in Smith College Special Collections or other repositories that relate to the collection in some way. Add this note to the lowest common level. |
 | Scope and contents note | Always | Always | Optional, only if there is something to note about an individual file that does not pertain to the series or collection as a whole. |
+
+***
+## Contents
+* Smith College Special Collections
+    * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
+    * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
+    * [Student expectations](https://github.com/smith-special-collections/sc-documentation/wiki/Student-expectations)
+* Overview
+    * [The records life cycle](https://github.com/smith-special-collections/sc-documentation/wiki/The-records-life-cycle)
+    * [Structure of collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-collections)
+    * [How much time to spend](https://github.com/smith-special-collections/sc-documentation/wiki/How-much-time-to-spend)
+* Accessioning 
+    * [Adding to an existing collection (two options)](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-to-an-existing-collection-(two-options))
+    * [Creating a new collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-a-new-collection)
+    * [Small CA (College Archives) accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Small-CA-(College-Archives)-accessions)
+* Processing
+    * [Overview of processing workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-processing-workflow)
+* Appraisal
+    * [Restricted materials](https://github.com/smith-special-collections/sc-documentation/wiki/Restricting-Materials)
+    * [Deaccessioning](https://github.com/smith-special-collections/sc-documentation/wiki/Deaccessioning)
+* Arrangement
+    * [Intellectual vs physical arrangement](https://github.com/smith-special-collections/sc-documentation/wiki/Intellectual-vs.-physical-arrangement)
+    * [Rehousing](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
+
+* Description 
+     * [Collection level description](https://github.com/smith-special-collections/sc-documentation/wiki/Collection-level-description)
+     * [Series and sub series level description](https://github.com/smith-special-collections/sc-documentation/wiki/Series-and-sub-series-level-description)
+     * [File level description](https://github.com/smith-special-collections/sc-documentation/wiki/File-level-description)
+     * [Finding aid notes](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-aid-notes)
+
+* Appendices
+    * [CD and DVD ripping](https://github.com/smith-special-collections/sc-documentation/wiki/CD-and-DVD-ripping)  
+    * [How to read a processing plan](https://github.com/smith-special-collections/sc-documentation/wiki/How-to-read-a-processing-plan)
+    * [Record values](https://github.com/smith-special-collections/sc-documentation/wiki/Record-values)
