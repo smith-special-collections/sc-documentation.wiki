@@ -2,7 +2,7 @@
 
 Smith College Special Collections (SCSC) is located in Neilson Library, with storage areas and workspaces on four of the five levels of the library, as well as supplemental storage areas in Alumnae Gym and the Five College Annex.
 
-| Level | Storage space(s) “the stacks | SCSC workspaces |
+| Level | Storage space(s) “the stacks" | SCSC workspaces |
 |------------- | ------------- | ------------- |
 | Ground floor | G cube—primarily rare books, some archival material; Room 003—archival material |  |
 | First floor | First cube—archival material | Room 106, technical services and scanning rooms |
