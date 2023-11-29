@@ -1,4 +1,4 @@
-# Student Processing Manual
+# Student Manual
 ## Background
 This student manual started as a student processing manual written by Processing Archivist Madison White during the 2018-2021 Access to Collections (A2C) Project.  It was heavily revised and expanded to include all student archival accessioning and processing by Archival Processing Assistant Grace Phippard (Class of 2024) as part of a Fall 2023 Special Studies project, with substantial assistance from Archival Accessioning Assistant Claire Clusin (AC 2024) and other student assistants.
 
