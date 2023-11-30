@@ -52,7 +52,7 @@ All boxes, as well as flat file folders, should have a box label, a barcode stic
 * When adding materials to shared-boxes make sure to write the collection name and resource number on each folder.
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
