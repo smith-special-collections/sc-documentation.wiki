@@ -14,7 +14,11 @@ This process will take a playable CD or DVD, and generate WAV or MOV files that 
 * Log in to the MacBook Pro in Neilson 106B using the SCSC generic login
 * Connect to LibStaging
      * Once logged in, open Finder, and select “Connect to Server” under the “Go” menu
-     * Connect to smb://ad.smith.edu/files/Resources/libstaging
+<img width="331" alt="Screenshot 2023-11-30 at 1 22 52 PM" src="https://github.com/smith-special-collections/sc-documentation/assets/150961434/544a5092-0823-407e-bc7e-6731723a702d">
+
+* Connect to smb://ad.smith.edu/files/Resources/libstaging
+
+<img width="453" alt="Screenshot 2023-11-30 at 1 23 43 PM" src="https://github.com/smith-special-collections/sc-documentation/assets/150961434/cdfbde70-f148-4c67-9c33-174aab5ab722">
 
 * Set up a folder on /Volumes/libstaging/CD_DVD_ripping where you will temporarily store the files from the CDs and DVDs you rip. Follow the instructions in the [Digital Ingests Workflow](https://docs.google.com/document/d/1-L0PVhqq_ElU7O9zrHJ3VOi7HdZ5h2QtdyUhWHd6gaY/edit#heading=h.1dn18drfigp4) for setting up this working directory. 
 * Look at the disc(s) to see if they have had identifiers applied to them yet. If they are not yet numbered, you will need to assign each one an identifier based on the relevant Archival Object identifier or Digital Object identifier, depending on [how the description is set up](https://docs.google.com/document/d/1-L0PVhqq_ElU7O9zrHJ3VOi7HdZ5h2QtdyUhWHd6gaY/edit#heading=h.rblcokf2fqmy) and how many discs you have
@@ -32,27 +36,31 @@ NOTE: This method does not work for BluRay. We do not currently have a method fo
 
 1. Insert DVD into disc drive and open WinX. Close out of the DVD viewer if it opens, so the rip will go faster. 
 
-1. Make sure the Output Profile is MOV. This is under “General Profiles.” Once selected, click Done
+2. Make sure the Output Profile is MOV. This is under “General Profiles.” Once selected, click Done
 .
+<img width="853" alt="Screenshot 2023-11-30 at 1 24 37 PM" src="https://github.com/smith-special-collections/sc-documentation/assets/150961434/acb8232f-b360-4068-a3b8-95c07d298528">
 
 
 
-1. Select DVD disc in the top left corner. The DVD will automatically populate. Keep the default settings and click OK. 
+3. Select DVD disc in the top left corner. The DVD will automatically populate. Keep the default settings and click OK. 
 
 
+<img width="912" alt="Screenshot 2023-11-30 at 1 24 59 PM" src="https://github.com/smith-special-collections/sc-documentation/assets/150961434/08615d35-64d2-47db-bad1-670f3080c2ca">
 
 
-1. Select the track you want to rip. It’s usually the track with the longest runtime, but you can double click to make sure. You can rip multiple tracks at a time, which is helpful for TV shows. Make sure you have the preferred audio and subtitle tracks selected. 
+4. Select the track you want to rip. It’s usually the track with the longest runtime, but you can double click to make sure. You can rip multiple tracks at a time, which is helpful for TV shows. Make sure you have the preferred audio and subtitle tracks selected. 
 
-1. Change the Destination Folder to the folder you previously set up for this project on LibStaging. Click Browse to select the folder.
+5. Change the Destination Folder to the folder you previously set up for this project on LibStaging. Click Browse to select the folder.
 
-1. Check Deinterlacing on the bottom right. Click Run. 
+6. Check Deinterlacing on the bottom right. Click Run. 
 
-
-
-1. If you leave the check box checked, the folder where the file(s) are saved will automatically open once the DVD is done ripping. 
+<img width="858" alt="Screenshot 2023-11-30 at 1 25 26 PM" src="https://github.com/smith-special-collections/sc-documentation/assets/150961434/667a8963-c039-4e26-802e-7aab4a7a10b3">
 
 
+7. If you leave the check box checked, the folder where the file(s) are saved will automatically open once the DVD is done ripping. 
+
+
+<img width="852" alt="Screenshot 2023-11-30 at 1 25 56 PM" src="https://github.com/smith-special-collections/sc-documentation/assets/150961434/ea956c0f-2bdd-4467-aaf0-0500f0e757a4">
 
 ## How to Rip Audio CDs using Audacity
 
