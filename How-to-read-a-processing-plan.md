@@ -57,7 +57,7 @@ Processing is never considered done forever and there is always more detail or w
 This is a section where other archivists can make comments on the processing plan.  By the time you see a processing plan, any issues or edits should have been resolved, but this section often has questions and things to look out for from the rest of the staff.
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
