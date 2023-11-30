@@ -5,7 +5,7 @@ At the file level, the minimum elements required are:
 * [Extent of materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials#extent) Only if there is computer or audiovisual media. See this page for more information.
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
