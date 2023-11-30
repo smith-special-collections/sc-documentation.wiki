@@ -86,7 +86,7 @@ Create container profiles (type of box), give containers barcodes, and shelve th
 Make sure to publish all the archival object(s) you added and the notes you added or updated. You can do this by using the “publish all” function at the appropriate level.  For example, if you added a new series, you can publish all on the series level archival object. Use caution when publishing all at the collection level, as there may be intentionally unpublished description. Once everything else is complete, add an accession event to the accession record and change the status of the Airtable record to “complete.”
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
