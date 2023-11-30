@@ -31,7 +31,7 @@ See the general staff page on the separation procedure for more information. Dea
 Set aside any material that you think should be deaccessioned. Keep duplicates in one pile, restricted materials (medical records, educational records, employment records) in another pile, and all other materials in a third pile. Make sure to check with your supervisor about deaccessions.
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
