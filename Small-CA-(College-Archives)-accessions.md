@@ -22,7 +22,7 @@
 Student makes sure that Archival Object is in the correct place in the Collection organization
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
