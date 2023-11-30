@@ -5,7 +5,7 @@ We strive to make our collections as widely available as possible, but there can
 The most straightforward type of restrictions are those set by the donor in a deed of gift.  These are explicitly laid out in a legal document and we follow them exactly as written.  For example, a donor may want their diaries to be closed until after their death.
 
 ## Required by law or institutional policy for Smith College records
-Much more complex are the records of Smith College and its employees, including faculty.  Many types of student records are protected by FERPA (Family Educational Rights and Privacy Act) and other laws.  These include grades and other evaluations, recommendations, financial information, disciplinary information, class lists, and other information that identifies individual students by name.
+[Much](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access#general-college-archives-restrictions) more complex are the records of Smith College and its employees, including faculty.  Many types of student records are protected by FERPA (Family Educational Rights and Privacy Act) and other laws.  These include grades and other evaluations, recommendations, financial information, disciplinary information, class lists, and other information that identifies individual students by name.
 
 In addition to legal restrictions, Smith College policy strictly limits access to certain types of material, primarily faculty and staff employment records (including tenure and promotion), Board of Trustees records, and faculty meeting records.
 
