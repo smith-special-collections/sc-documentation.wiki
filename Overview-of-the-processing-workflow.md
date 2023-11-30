@@ -11,7 +11,7 @@ Here is the overall processing workflow. Students are involved in steps 3-11.
 1. DISCARDING DEACCESSIONS We record any material that was removed from the collection, including how much was removed, why, and what was done with the material. We then remove the materials, by discarding it (shredding if appropriate) or returning it to the donor.
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
