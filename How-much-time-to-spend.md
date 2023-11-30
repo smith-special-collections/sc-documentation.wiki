@@ -14,7 +14,7 @@ Before processing a collection, a supervising archivist will review the material
 Just as some collections need more work than others, we decide if there are particular parts of the collection that require more work than others. We assess the current state of the organization and what each section would ideally look like. We do the minimum amount of work to get to that point. Sometimes, this means that we just divide the collection into series and do a really solid series description explaining what is in that series. Sometimes we are more thorough, especially if there is a lot of restricted material mixed in or if the collection is very well used by researchers. Before you ever work on a collection, your supervisor will already have consulted with staff, surveyed and assessed the collection, and decided how thoroughly the collection will be described.
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
