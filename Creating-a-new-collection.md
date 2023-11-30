@@ -52,7 +52,7 @@ Create container profiles (type of box), give containers barcodes, and shelve th
 Hit “publish all” at the collection level, unless told otherwise by your supervisor. Once everything else is complete, add an accession event to the accession record and change the status of the Airtable record to “Complete.”
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
