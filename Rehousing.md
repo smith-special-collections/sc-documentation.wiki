@@ -44,7 +44,7 @@ Container control refers to the archive knowing where their boxes are, how much 
 All boxes, as well as flat file folders, should have a box label, a barcode sticker, and a restricted label if any materials in the container are restricted. If a container does not yet have a label, put a sticky note on the box with the collection name, the resource number (for example CA-MS-09865), and the box number. Make sure that both the barcode and the location is added to ArchivesSpace so a proper box label can be added later.
 
 ## Barcodes
-* Every container on a shelf or flat file drawer in Smith Special Collections should have its own unique barcode. Additionally, every specific location (for example row 193, bay E, shelf 3 193-E-3) will have its own unique barcode. 
+* Every container on a shelf or flat file drawer in Smith Special Collections should have its own unique barcode. Additionally, [every specific location](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces) (for example row 193, bay E, shelf 3 193-E-3) will have its own unique barcode. 
 * To scan barcodes you will need a scanner and its corresponding USB dongle. You may also need to use an adaptor to plug the dongle into your computer if it does not have a USB-A port. 
 
 ## Shared boxes
