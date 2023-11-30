@@ -13,6 +13,7 @@ This is where we keep most of the information about the collection, written in a
 
 Note for accessioning assistants: When adding an accession to an existing collection, you are only expected to update the relevant notes. If there is no collection-level historical note, for example, you are not expected to write one.
 
+
 {| class="wikitable" 
 |-
 ! 
@@ -56,6 +57,14 @@ Note for accessioning assistants: When adding an accession to an existing collec
 | Always
 | Optional, only if there is something to note about an individual file that does not pertain to the series or collection as a whole.
 |}
+
+Always—always add a note on the level indicated; read contingencies 
+
+Sometimes—add a note on the level indicated if you meet the conditions described 
+
+Optional—add a note on the level indicated only if you and your supervisor deem it necessary
+
+Never—do not add a note on the level indicated; read contingencies 
 
 ----
 
