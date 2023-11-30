@@ -70,7 +70,7 @@ NOTE: This method does not work for BluRay. We do not currently have a method fo
 1. Eject the disc by dragging and dropping the CD icon on the desktop to the Trash bin
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
