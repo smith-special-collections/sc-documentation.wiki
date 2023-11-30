@@ -10,7 +10,7 @@ As an example, think of the papers of a Smith College professor. It might be mad
 ![Collection strucutre](https://github.com/smith-special-collections/sc-documentation/assets/150961434/25332a29-a020-4244-aad0-8977c7a43105)
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
