@@ -10,7 +10,7 @@ Archival material has a whole life cycle before it comes to us for processing. T
 ![The records life cycle](https://raw.githubusercontent.com/smith-special-collections/a2c-tools/master/photo%20examples/MPLP.png)
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
