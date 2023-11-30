@@ -62,7 +62,7 @@ _Figure 7: Each location in row 193 labeled, with the location 193-E-3 highlight
 Every location shown in figure 7 will be labeled with a sticker naming the location (ex. 193 E 3) and a barcode. 
 
 ***
-## Contents
+## Contents for Tech Services student manual 
 * Smith College Special Collections
     * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
     * [Workspaces](https://github.com/smith-special-collections/sc-documentation/wiki/Workspaces)
