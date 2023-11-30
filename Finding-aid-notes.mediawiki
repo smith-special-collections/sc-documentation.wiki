@@ -59,7 +59,7 @@ Note for accessioning assistants: When adding an accession to an existing collec
 
 ----
 
-== Contents ==
+== Contents for Tech Services student manual  ==
 
 * Smith College Special Collections
 ** [https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories Our repositories]
