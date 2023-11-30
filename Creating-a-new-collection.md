@@ -1,10 +1,11 @@
 ### Rehouse materials (if necessary)
-See this page for more information on rehousing (replacing folders, replacing boxes, etc.)
+See [this page](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing) for more information on rehousing (replacing folders, replacing boxes, etc.)
 ### Describe accession
 Create archival object(s) in the ArchivesSpace resource record following standard practices for description. 
 ### Container control 
-Create container profiles (type of box), give containers barcodes, and shelve the containers. For more information on container control see this page. 
+Create container profiles (type of box), give containers barcodes, and shelve the containers. For more information on container control see [this page](https://github.com/smith-special-collections/sc-documentation/wiki/Scope-and-Content-notes). 
 ### Enter the following information in the resource record at the collection level
+See [this page](https://github.com/smith-special-collections/sc-documentation/wiki/Collection-level-description) for more information on collection level description
 * Title
      * Example: “Martha Tolles papers”
      * Level of Description: Collection
@@ -29,6 +30,7 @@ Create container profiles (type of box), give containers barcodes, and shelve th
      * Genre/Form: denoted by a floppy disc icon, this is the type of material in the collection
      * Topical: denoted by a tag icon, this is what/who the collection is about. When creating an SSC collection us at least one subject from this [Category list](https://docs.google.com/spreadsheets/d/1hev8VxrayJESuvbVLg2EBXCpOyoALen7NQGS9SqGn08/edit#gid=0)
 ### Add the following notes to the Collection level
+See [this page](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-aid-notes) for more information on finding aid notes.
 * Immediate Source of Acquisition note - reference provenance in accession record
      * Example: “Donated by Joe Schmo, 2023.”
 * Processing Information note
