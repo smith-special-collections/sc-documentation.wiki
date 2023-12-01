@@ -4,8 +4,8 @@ Part of the accessioning process must include physically and intellectually sepa
 
 | AS Field | Description | 
 | ------------- | ------------- |
-| Retention Rule | General record type (according to the College [RMP](https://drive.google.com/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view)) | 
-| Retention Rule | Retention period (according to the College [RMP](https://drive.google.com/file/d/1xmBtsboHXsoRe7RatfLEorWCZkxj5ign/view)) |  
+| Retention Rule | General record type (according to the College [RMP](https://libraries.smith.edu/sites/default/files/docs/records_management_smith_college_rev_2023.pdf)) | 
+| Retention Rule | Retention period (according to the College [RMP](https://libraries.smith.edu/sites/default/files/docs/records_management_smith_college_rev_2023.pdf)) |  
 | Access Restrictions Note | Restrictions (according to SC [CAAR](https://docs.google.com/document/d/1qgHlZmrzVRnPlE0cefjnU_McekZclDrDAwTpbrSLQPw/edit#heading=h.5exlxshnxgg5)) | 
 
 * The following information must be included in all CA <b>resource records</b> as structured information
@@ -20,5 +20,5 @@ Part of the accessioning process must include physically and intellectually sepa
 | AS Field | Note | 
 | ------------- | ------------- |
 | CUI | Accession number. (Example: Accession 2020-A-0001) | 
-| Appraisal note with added label <i>“Scheduled Destruction Date”</i> | As directed in the Smith College Records Management Policy (2018), College Archives will retain [general record type] from [transferring office] for [retention period]. These records should be destroyed after [date]. |  
+| Appraisal note with added label <i>“Scheduled Destruction Date”</i> | As directed in the Smith College Records Management Policy, College Archives will retain [general record type] from [transferring office] for [retention period]. These records should be destroyed after [date]. |  
 | Top container indicators | Accession number, box number. (Example: Accession 2020-A-0001, Box 45) | 
