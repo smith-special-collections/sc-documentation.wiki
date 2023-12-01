@@ -13,19 +13,19 @@ Smith College Special Collections (SCSC) is located in Neilson Library, with sto
 # Call slips
 We use call slips anytime we pull a box from the stacks. Note that you do not need to use call slips when pulling materials from swing spaces (primarily  row 109 or row 160 in first cube). 
 
-As an example, let’s say that you need to pull box 67 in the collection “Libraries records”. Figure 1 shows what a completed call slip for this box should look like. In the first two boxes, simply write your name and the date. Next write the collection title and the identifier (collection number). 
+As an example, let’s say that you need to pull box 67 in the collection “Libraries records”. Figure 1 shows what a completed call slip for this box should look like. In the first two boxes, simply write your name and the date. Next write the collection title and the collection number. 
 
-![Figure 1](https://github.com/smith-special-collections/sc-documentation/assets/150961434/9cd50cfa-da9d-489e-bb42-ed56ebb3dc77)
+![Figure 1](https://github.com/smith-special-collections/sc-documentation/assets/150961434/4439334f-82d6-4a6d-9787-ca6d88ed988b)
 
 _Figure 1: completed call slip_
 
-Figure 2 shows the resource record (collection-level) on the staff interface of ArchivesSpace. Here you can find the full collection title and the identifier.
+Figure 2 shows the resource record (collection-level) on the staff interface of ArchivesSpace. Here you can find the full collection title and the collection number. In the "collection #" field, check off the repository (CA, SSC, or MRBC) then write down the last five digits of the collection number.
 
 <img width="1216" alt="Screenshot 2023-11-24 at 7 51 33 PM" src="https://github.com/smith-special-collections/sc-documentation/assets/150961434/694efd87-5207-4373-aab9-cace85cf020e">
 
 _Figure 2: Resource record for the Libraries records_
 
-Next write the box number and the location on the call slip. Figure 3 shows an instance record for box 67 of the Libraries records. Here you can find the location of the box—Neilson Library, Second Cube, Row 193, Bay E, Shelf 3. Check off cube 2 on the call slip and write below the row number, bay letter, and shelf number. 
+Next write the box number and the location on the call slip. Figure 3 shows an instance record for box 67 of the Libraries records. Here you can find the location of the box, Neilson Library, Second Cube, Row 193, Bay E, Shelf 3. Check off cube 2 on the call slip and write below the row number, bay letter, and shelf number. 
 
 <img width="1218" alt="Screenshot 2023-11-24 at 7 53 53 PM" src="https://github.com/smith-special-collections/sc-documentation/assets/150961434/d95f0f25-3534-4310-a83d-6962106db9c5">
 
