@@ -18,7 +18,7 @@ If you are ever uncertain of what to do, ask your supervisor! You are always wel
 * For [AV and digital materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials), touch the data as little as possible, i.e. do not touch magnetic tape, film reels, or the insides of any broken disks or tape. However, most of the AV you will come across will be audiocassettes and videocassettes, which do not typically require any additional caution. 
 * Do not place any materials on the floor, even if it is in boxes. 
 * If you are handling oversize or heavy materials, ask for help carrying them to avoid dropping or damaging materials. Always ask for help if you need it! 
-* Always use carts (aka hand trucks) to move containers between the stacks and workspaces
+* Always use carts (aka book trucks) to move containers between the stacks and workspaces
 * Use step stools to reach the top shelves in the stacks
 * When moving the compact shelving in the stacks, make sure no one is in the gap you are closing
 * Don’t move more than three rows of the compact shelving at a time
