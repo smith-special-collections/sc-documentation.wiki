@@ -10,7 +10,7 @@
 1. Enter date begin and (if applicable) date end and/or date certainty
 1. In extent column use 0.01 for each folder
      1. E.g. 2 folders, enter 0.02
-1. Physically rehouse and mark folders with collection name and number
+1. Physically rehouse and mark folders with collection name, collection identifier, and file title
 1. For shared boxes
      1. If new shared box
           1. Find next shared box number
@@ -19,7 +19,7 @@
 1. Mark as ‘ready for ASpace’
 
 ## Part II: after importation 
-Student makes sure that Archival Object is in the correct place in the Collection organization
+Student makes sure that Archival Object is in the correct place in the Collection organization using "enable reorder mode"
 
 ***
 ## Contents for Tech Services student manual 
