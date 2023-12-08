@@ -2,7 +2,7 @@
 If you are ever uncertain of what to do, ask your supervisor! You are always welcome to disagree with proposed workflows and to discuss changing plans when we actually start working on a collection. Ask questions.
 # General expectations
 * If you cannot come into work, let your supervisor know. Take time off whenever you need, just don't claim the hours in Workday. We expect you will take time off around exam periods and we plan around this. Nothing is an emergency in an archive, so we can always work around schedule changes.
-* If you have a disability that you need an accommodation for, let your supervisor know. We have made many accommodations before, but if we don't know how to handle it in the archives we will ask disability services for help.
+* If you have a disability that you need an accommodation for, let your supervisor know. We have made many accommodations before, but if we don't know how to handle it in the archives we will ask [disability services](https://www.smith.edu/your-campus/offices-services/disability-services) for help.
 * Sometimes collections deal with serious or triggering subjects. Your supervisor will try to warn you if there is an especially difficult collection. You absolutely have the right to request to either take a break from a collection or stop working on it altogether. There are plenty of projects, so that you can be shifted to something else as needed.
 # General rules
 * No food and drink in the workroom (except for water bottles, which should be kept clear of any collection materials). 
