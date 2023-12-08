@@ -4,7 +4,7 @@ Smith College Special Collections (SCSC) is located in Neilson Library, with sto
 
 | Level | Storage space(s) “the stacks" | SCSC workspaces |
 |------------- | ------------- | ------------- |
-| Ground floor | G cube—primarily rare books, some archival material; Room 003—archival material |  |
+| Ground floor | G cube—primarily rare books, some archival material; Room 003—archival material, including flat files and other oversized materials |  |
 | First floor | First cube—archival material | Room 106, technical services and scanning rooms |
 | Second floor | Second cube—archival material | Room 206, reference services and staff offices |
 | Third floor | Third cube—archival material, including passthrough space | Room 306, reading room and staff offices |
