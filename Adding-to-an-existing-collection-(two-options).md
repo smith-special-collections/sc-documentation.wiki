@@ -4,7 +4,7 @@ Evaluate material to decide whether **adding as standalone series/file** or **in
 ### Rehouse materials (if necessary)
 See [this page](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing) for more information on rehousing (replacing folders, replacing boxes, etc.)
 ### Describe accession
-Create archival object(s) in the ArchivesSpace resource record following standard practices for description. 
+Create archival object(s) in the ArchivesSpace resource record following [standard practices for description](https://github.com/smith-special-collections/sc-documentation/wiki/Series-and-sub-series-level-description). 
 ### Container control 
 Create container profiles (type of box), give containers barcodes, and shelve the containers. For more information on container control see [this page](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing#container-control-and-box-labels). 
 ### Enter the following information from the accession record to new archival object:
