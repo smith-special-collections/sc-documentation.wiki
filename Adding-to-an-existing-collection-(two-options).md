@@ -36,7 +36,7 @@ The following collection level subrecords or parent archival object(s) may need 
           * Parent archival object(s) (if added to one or more existing series)
           * Collection level
 * Extent subrecords
-     * Use the extent calculator to generate new extent (if the generator displays “NO PROFILE,” you need to add all missing container profiles first). Then delete the old extent subrecord that is in linear feet (some resource records have digital extents that should not be deleted). Update the following levels:
+     * Use the extent calculator to generate new extent (if the generator displays “NO PROFILE,” you need to add all missing container profiles first). Then delete the old extent subrecord that is in linear feet (some resource records have digital extents that should not be deleted). Do not update the extent record if you only used a shared boxes. Update the following levels:
           * Collection level
 * Add or update an existing [Processing Information note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note) identifying who accessioned the material and when
      * Levels to update
