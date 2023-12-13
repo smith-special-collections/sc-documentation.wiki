@@ -1,5 +1,3 @@
-# Ask your supervisor
-If you are ever uncertain of what to do, ask your supervisor! You are always welcome to disagree with proposed workflows and to discuss changing plans when we actually start working on a collection. Ask questions.
 # General expectations
 * If you cannot come into work, let your supervisor know. Take time off whenever you need, just don't claim the hours in Workday. We expect you will take time off around exam periods and we plan around this. Nothing is an emergency in an archive, so we can always work around schedule changes.
 * If you have a disability that you need an accommodation for, let your supervisor know. We have made many accommodations before, but if we don't know how to handle it in the archives we will ask [disability services](https://www.smith.edu/your-campus/offices-services/disability-services) for help.
@@ -27,6 +25,8 @@ If you are ever uncertain of what to do, ask your supervisor! You are always wel
 Always follow these rules, but also be aware that with fragile historical materials it is unavoidable that at some point you will tear or break something. Be cautious, but also understand that it is not a huge issue if something gets damaged in the course of processing. Archivists are always balancing the preservation risks of damaging materials and the rewards of providing access to it.
 For more information on rehousing materials see [this page.](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
 
+# Ask your supervisor
+If you are ever uncertain of what to do, ask your supervisor! You are always welcome to discuss changes to plans and workflows we actually start working on a collection. Ask questions.
 
 ***
 ## Contents for Tech Services student manual 
