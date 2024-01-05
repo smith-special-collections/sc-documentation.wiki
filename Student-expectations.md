@@ -9,7 +9,7 @@
 # When handling archival materials
 * Make sure that your hands are clean
 * Only use pencils, never use pens
-* If you are handling photos and metal objects, you should wear gloves
+* If you are handling photos and metal objects, wear nitrile gloves
 * Do not lean on (or drape computer cords over) items.
 * Avoid touching fragile surfaces like flaking ink.
 * Be very cautious and careful attempting to unfold items or unfurl rolled items. Unfurling items can cause creases and tear paper, especially with rolled photographic prints. Use two hands to unfold one crease at a time.
