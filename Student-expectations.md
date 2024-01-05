@@ -22,7 +22,7 @@
 * Don’t move more than three rows of the compact shelving at a time
 
 
-Always follow these rules, but also be aware that with fragile historical materials it is unavoidable that at some point you will tear or break something. Be cautious, but also understand that it is not a huge issue if something gets damaged in the course of processing. Archivists are always balancing the preservation risks of damaging materials and the rewards of providing access to it.
+Always follow these rules, but also be aware that with fragile historical materials it is unavoidable that at some point you may tear or break something. Be cautious, but also understand that it is not a huge issue if something gets damaged in the course of processing. Archivists are always balancing the preservation risks of damaging materials and the rewards of providing access to it.
 For more information on rehousing materials see [this page.](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing)
 
 # Ask your supervisor
