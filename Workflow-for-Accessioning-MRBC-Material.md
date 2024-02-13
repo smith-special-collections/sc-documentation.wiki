@@ -6,11 +6,11 @@
 
 2. Curator places the new material on the accession shelf, along with either a copy of the invoice and any bookseller’s description present, or the deed of gift and any correspondence with the donor. 
 
-3. The staff member accessioning new acquisitions assigns a new sequential accession number and uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
+3. The staff member accessioning new acquisitions uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
 
 4. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
-5. For purchases that include published books or codices, individual accession records are created, following [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements). There should be a 1:1 ratio for an accession record and bibliographic record. Some of this work may be appropriate to assign to students under the staff member’s close supervision.
+5. For purchases that include published books or codices, individual accession records are created, following [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements). Accession numbers are assigned sequentially in ASpace. There should be a 1:1 ratio for an accession record and bibliographic record. Some of this work may be appropriate to assign to students under the staff member’s close supervision.
 
 6. For gifts that include multiple codices, the staff member responsible for accessioning creates a "parent" accession record following the [Metadata Requirements for Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements) and describes the gift in bulk. Each book or codex will then receive an individual accession record and link the "parent" accession record in the Related accession sub-record field. Each book or codex will inherit the "parent" accession number with an additional 4th identifier component.
 
