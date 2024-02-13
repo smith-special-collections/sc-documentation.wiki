@@ -6,7 +6,7 @@
 
 2. Curator places the new material on the accession shelf, along with either a copy of the invoice and any bookseller’s description present, or the deed of gift and any correspondence with the donor. 
 
-3. The staff member accessioning new acquisitions uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
+3. The staff member accessioning new acquisitions assigns a new sequential accession number and uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
 
 4. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
