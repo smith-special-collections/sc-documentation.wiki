@@ -3,6 +3,7 @@ Add a revision statement only when making a significant change to a published fi
 > 2023-12-08: In 2023 the collection was reprocessed and new description was added. See Processing Information for full details.
 
 or
+
 > 2016-11-20: Changed creator pronouns to reflect preference as communicated by email on 2016-11-17
 
-*_For example, new accessions for one-offs are associated at the component level, so a revision statement is not needed; deaccessions are documented in the Processing Info, so a revision statement is not needed; When collections that were closed are now open we put that information in the access note, so a revision statement is not needed._
+*_For example, new accessions for one-offs are associated at the component level, so a revision statement is not needed; deaccessions are documented in the appraisal note, so a revision statement is not needed; When collections that were closed are now open we put that information in the access note, so a revision statement is not needed._
