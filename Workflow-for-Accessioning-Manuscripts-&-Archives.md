@@ -7,7 +7,7 @@ The workflow is managed in a dedicated AirTable base.
 2. Before Special Collections takes possession of any newly acquired materials, whether physical or digital, the collection steward must have a completed deed of gift (if donation), transmittal form (for Smith College records), or receipt for sale (if purchase). Exceptions may be made in the very rare cases where property is effectively abandoned with us by an anonymous person and the collection steward wishes to add it to the collection. Whenever a source can be identified, though, a deed of gift should be sought.
 
 3. Once this documentation of ownership is in hand, the collection steward
-    * creates a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-requirements-for-accession-records) that documents information they are in a privileged position to know and alerts the accessioning archivist.
+    * creates a [minimal accession record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements) that documents information they are in a privileged position to know and alerts the accessioning archivist.
 
 4. The collection steward coordinates the delivery of physical materials to the accessioning archivist and/or of digital materials to the digital preservation archivist. 
     * accessions that are mixed physical and digital media should go first to the accessioning archivist (see [Workflow for computer media](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)).
