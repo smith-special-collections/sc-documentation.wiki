@@ -5,19 +5,22 @@ Processing notes should describe any change to the collection carried out by arc
 * The year processing or accessioning took place
 * The names of staff and student workers who processed or accessioned the collection
 * A description of any changes made to the collection that may affect a researcher's understanding of the material in question
-* Note if original order has been maintained (that is, if no rearrangement has occurred)
 * Note if the container listing or other metadata was provided by the donor
 * Note whether files have been reformatted and/or normalized for preservation or access. In addition, note tool, process or application used to transcode files, as well as the types changed
 * Uncopied or unrecovered media should also be noted, with the reason given (e.g. a technological error such as an unrecognized files system, physical degradation that prevents an item from being oread, or a combination thereof)
 
-Examples:
-> In 1995, the collection was processed. The papers were arranged into three subgroups: Dean/Provost, Associate Dean, and Associate Dean for Faculty Appointments. There was further arrangement done within the Dean/Provost subgroup to create series and subseries. We continued to recieve materials after this point which were not incorporated into this arrangement. In 2020, Madison White, the Processing Archivist, did further arrangement and description on the collection. She rearranged the order of the series and subseries, and added a Dean of the Faculty Office individuals series and several subseries. At the end of this rearrangement there were a total of 17 series. Some of the new subseries were created in order to put permanently restricted materials into their own sections, especially for the Grievance Committee and Tenure and Promotion Committee files in series 3. Rearrangement was done by moving and rearranging the description, so material is still in the original boxes they were received in. After this arrangement was complete, she rearranged the accessions that had been added to the collection after the 1995 processing and sorted them into these series and sub-series. While most accessions could just be placed at the end of a series, some had to be broken up to fit into multiple series. Most of the description from the accession content lists or from the processed materials' finding aid was imported and simply moved into the new structure. Some material had no existing description, so description was created from scratch. After arrangement and description was complete, boxes were renumbered to create a full run of boxes and the finding aid was updated.
+Example from the Bechdel papers:
+> Initial processing of the collection was undertaken soon after the first donation arrived in 2008. Bechdel's sketches, which arrived in large plastic tubs, were rehoused in boxes while maintaining their original chronological order. About half of the sketches were foldered and described during this process (boxes 7-10B).
+
+> From February to April 2022, the collection was processed by Collections Archivist Dan Michelson and student assistants Vivian DeRosa, Beata Knecht, and Grace Hartley. Processing was based on a plan written by former Processing Archivist Madison White in 2019. The remaining sketches were foldered and described (still maintaining original intellectual order, with minor adjustments to the physical order for preservation) and the rest of the collection was physically and intellectually arranged into six series based largely on how Bechdel grouped them and described.
+
+> One floppy disk was copied to networked storage for preservation; the original directory and file structure was retained. Two floppy disks (labeled as containing mailing lists) were unable to be copied.
+
+Other examples:
 
 > When transferring her email to Special Collections, Cindy Pearson created labels to categorize her messages by year (e.g. SSC 2020) and used Google Takeout Service to download the files in mbox format. The files were received on a flash drive, copied, and viewed using Mozilla Thunderbird. Due to some technical issues with the Google Takeout Service, some of the mbox files cover additional years not represented by the label or filename. For example, "SSC 2007" includes emails from 2007 as well emails from 2006 and 2009. A file list was created with date ranges per mbox file.
 
 > The contents of 15 of 47 disks was copied to networked storage for preservation and access; and file lists were created. 30 disks were unreadable, although some disks were unlabeled and may not have contained any files. 2 commercial software disks were intentionally not copied. See attached log file for more information.  
-
-> Materials in this collection remain arranged in the original order in which they were received from the donor.
 
 
 
