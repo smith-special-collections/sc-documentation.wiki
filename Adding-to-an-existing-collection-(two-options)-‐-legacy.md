@@ -1,3 +1,5 @@
+
+LEGACY PROCESS, FOR REFERENCE ONLY
 Evaluate material to decide whether **adding as standalone series/file** or **integrating into existing collection** organization. Sometimes a new accession will have material which can belong in several different sections of an existing collection. For example, it might have letters that would be added to an existing Correspondence series and photographs which would be added to an existing Photographs series. In this case you will follow the workflow to Integrate the accession into an existing collection. Other times, new accessions do not logically integrate into the collection’s preexisting intellectual organization. For example, you might add a new accession to a collection that consists only of meeting minutes; in this case you would not divide the accession into multiple series or files, but add it to an existing collection as a standalone series or file.
 
 # Adding to an existing collection as a standalone series or file
