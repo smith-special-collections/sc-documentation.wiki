@@ -13,7 +13,8 @@ This student manual started as a student processing manual written by Processing
     * [The records life cycle](https://github.com/smith-special-collections/sc-documentation/wiki/The-records-life-cycle)
     * [Structure of collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-collections)
     * [How much time to spend](https://github.com/smith-special-collections/sc-documentation/wiki/How-much-time-to-spend)
-* Accessioning 
+* Accessioning
+    * [Accessioning workflow for students](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-workflow-for-student-workers) 
     * [Adding to an existing collection (two options)](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-to-an-existing-collection-(two-options))
     * [Creating a new collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-a-new-collection)
     * [Small CA (College Archives) accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Small-CA-(College-Archives)-accessions)
