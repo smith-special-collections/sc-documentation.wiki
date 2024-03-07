@@ -1,3 +1,4 @@
+LEGACY PROCESS, FOR REFERENCE ONLY
 ## Part I: pre-import
 1. Find material in ‘Not Yet in ASpace’ section of ‘CA small accessions’ spreadsheet in Airtable
 1. Confirm accuracy of title and that it doesn’t include information belonging in other fields
