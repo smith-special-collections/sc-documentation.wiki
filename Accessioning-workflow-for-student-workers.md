@@ -1,4 +1,4 @@
-* Check the Airtable [Accessioning queue](https://airtable.com/appmF6cE7kDHoZ0uj/tblvoLitwDwUG2IsM/viwn7xAC8h9LDoXU5?blocks=hide), specifically the Accessions (SSC/CA) tab.  [You can create your own personal view for the Airtable base or you can use the collaborative view, but do not change the filter or sort settings.  You can change these in your own personal view.  Follow the how-to instructions in the Help section.]
+* Check the Airtable Accessioning queue, specifically the Accessions (SSC/CA) tab.  [You can create your own personal view for the Airtable base or you can use the collaborative view, but do not change the filter or sort settings.  You can change these in your own personal view.  Follow the how-to instructions in the Help section.]
   * Check the Status column for items labeled “up next in the queue” - any of those are set for students to accession.
   * Switch the status to “in progress with student”.
   * The AS Accession Record field will link you to the stub accession record created by the Accessioning Archivist. 
