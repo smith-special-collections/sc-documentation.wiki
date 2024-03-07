@@ -1,4 +1,4 @@
-LEGACY PROCESS, FOR REFERENCE ONLY
+# LEGACY PROCESS, FOR REFERENCE ONLY
 ### Rehouse materials (if necessary)
 See [this page](https://github.com/smith-special-collections/sc-documentation/wiki/Rehousing) for more information on rehousing (replacing folders, replacing boxes, etc.)
 ### Describe accession
