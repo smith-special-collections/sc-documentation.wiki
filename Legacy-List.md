@@ -55,8 +55,8 @@
 * [College Archives Collection Control Project (CA CCP)](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Collection-Control-Project-(CA-CCP))
 * [Project Greylock](https://github.com/smith-special-collections/sc-documentation/wiki/Project-Greylock-Workflow)
 ### Tech Services student manual accessioning sections
-[Adding to an existing collection](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-to-an-existing-collection-(two-options))
+[Adding to an existing collection](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-to-an-existing-collection-(two-options)-(legacy))
 
-[Creating a new collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-a-new-collection)
+[Creating a new collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-a-new-collection-(legacy))
 
-[Small CA (College Archives) accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Small-CA-(College-Archives)-accessions)
+[Small CA (College Archives) accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Small-CA-(College-Archives)-accessions-(legacy))
