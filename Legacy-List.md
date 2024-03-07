@@ -54,3 +54,4 @@
   * [Data-entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
 * [College Archives Collection Control Project (CA CCP)](https://github.com/smith-special-collections/sc-documentation/wiki/CA-Collection-Control-Project-(CA-CCP))
 * [Project Greylock](https://github.com/smith-special-collections/sc-documentation/wiki/Project-Greylock-Workflow)
+### Tech Services student manual accessioning sections
