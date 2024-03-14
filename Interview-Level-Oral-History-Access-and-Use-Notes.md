@@ -110,8 +110,10 @@ This is a subtype of Conditions Governing Access note.  To create one, add a Con
 
 In cases where a condition applies to just a part of the interview (like the transcript), include a statement for the recording and a statement for the transcript and replace the word “interview” with either “recording of this interview” or “transcript of this interview” as appropriate.
 
-### We do have an explicit web access agreement.
+### We do have an explicit web access agreement, and the interview is open.
 > The interviewer and narrator for this interview have agreed that it may be placed on the web.
+### We do have an explicit web access agreement, but the interview is closed for some period of time.
+> The interviewer and narrator for this interview have agreed that it may be placed on the web following its embargo period.
 ### We do not have an explicit web access agreement. 
 > This interview may not be placed on the web because there was no formal web access agreement signed. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 ### Interviewer or narrator requested that we restrict online access to the “Smith community only”. Others contact us for access.
