@@ -28,7 +28,7 @@ See also general [Workflow for Accessioning Manuscripts & Archives](https://gith
 
 ### 2. Accession is recorded
   * Collecting steward creates skeletal accession record and creates card in [Accessioning workflow Trello board](https://trello.com/b/v675VZgA)
-  * Accessioning Archivist creates card in [Digital Accessions Trello board](https://trello.com/b/D08zjalH)  
+  * Accessioning Archivist creates card in [Digital Accessions Airtable base](https://airtable.com/appmF6cE7kDHoZ0uj/tblvoLitwDwUG2IsM/viwn7xAC8h9LDoXU5?blocks=hide)  
 
 ### 3. Physical materials (if any) are accessioned
 * Flag computer media: see [Computer media workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-computer-media)
