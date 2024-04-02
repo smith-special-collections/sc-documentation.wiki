@@ -1,4 +1,4 @@
-The accessioning process begins and ends with the collection steward. The collection steward, the accessioning archivist and/or the digital preservation archivist, and the head of technical services for special collections all have responsibilities in this process.
+The collection steward, the accessioning archivist and/or the digital archivist, and the head of technical services for special collections all have responsibilities in this process.
 
 The workflow is managed in a dedicated AirTable base.
 
@@ -15,7 +15,7 @@ The workflow is managed in a dedicated AirTable base.
 
 5. The accessioning archivist or digital preservation archivist is responsible for the completion of all activities on the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist), some of which may be appropriate to assign to students under the archivist's close supervision. While this work is being done, the AirTable record is tagged with an "in progress" tag.
 
-6. If during this process the Accessioning Archivist or Digital Preservation Archivist realizes that some follow-up is needed with the donor before the accession can be completed, the steward is notified and the AirTable record is tagged with "With Steward pending donor follow-up".
+6. If during this process the Accessioning Archivist or Digital Archivist realizes that some follow-up is needed with the donor before the accession can be completed, the steward is notified and the AirTable record is tagged with "With Steward pending donor follow-up".
 
 7. When all steps related to accessioning and minimal description are completed the accessioning archivist publishes the finding aid, tags the AirTable record as "Completed", and adds a link to the public finding aid in the record. If, for some reason, the resource record is not to be be published at this time, add a note to the Notes section of the AirTable record: "Not published because (reason)."
 
