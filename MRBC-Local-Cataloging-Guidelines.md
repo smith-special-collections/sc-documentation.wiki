@@ -16,13 +16,21 @@ Provenance of all materials, whether donated, purchased, or transferred, is note
 | 500 | ǂa SC/MRBC: [note]. ǂ5 MNS | Optional |   |
 | 650 #0 | ǂa Women [contribution type]. ǂ2 local/mns | Mandatory when applicable | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, publishers, and binders. |
 | 710 2# |  ǂa [Title of Named Book Collection]. ǂ5 MNS | Mandatory when applicable | When donors stipulate as part of their donation that their book collection must be called something specific, this field is used for the collection name as a means of collocating the titles in their donation. |
-| 949 | ǂc SNNR ǂa [accession record number] | Mandatory  |   |
 
 
 ## Local Holdings Records Information
-| MARC field | Entry | Mandatory/Optional | Notes |
-|---|---|---|---| 
-| 852 [#] _ | ǂb SCSPC ǂC SRBR ǂh [Classification number] ǂi [Cutter number] ǂk [size]  | Mandatory  | When applicable note the size of the book as: Mini, Oversize, or Flat.
+Holdings records in FOLIO require the following fields to be filled in:
+* Location > Permanent : SC Rare Book Collection
+* Location > Call number type: Library of Congress classification
+* Location > Call number
+* Location > Call number prefix: If book is Oversize, Flat, or Mini, put that prefix here.
+
+## Item Records Information
+Item records in FOLIO require the following fields to be filled in:
+* Administrative data > Item barcode
+* Administrative data > Accession number
+* Loan and availability > Permanent loan type: Non-circulating
+
 
 
 ##  Determining the location of a book on the basis of its size
@@ -41,7 +49,7 @@ Occasionally, there will be books too fragile to stand upright that may be under
 
 ## Named Book Collections
 
-As of January 2020 there are 18 distinct named book collections in the MRBC. These include:
+As of April 2024 there are 19 distinct named book collections in the MRBC. These include:
 * Beatrice Oenslager Chace Collection of Ernest Hemingway
 * Beatrice Oenslager Chace Collection of Willa Cather
 * Beatrice Oenslager Chace Collection of William Faulkner
@@ -57,6 +65,7 @@ As of January 2020 there are 18 distinct named book collections in the MRBC. The
 * Mortimer Frankenstein Collection
 * Myrtle and Harvey Finison Collection
 * Professor Stone Class Selections
+* Sally Taft Duplaix Collection
 * Susan Silliman Pearson Collection
 * Willard A. Baldwin Collection of George Bernard Shaw
 * Robert and Judith Raymo Chaucer Collection at Smith College
