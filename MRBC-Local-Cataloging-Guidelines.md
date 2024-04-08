@@ -1,10 +1,12 @@
 New bibliographic material accessioned into the Mortimer Rare Book Collection must be entered into Smith’s catalog. Individual manuscripts and objects, such as games, are also entered into the catalog. 
  
-The majority of editing is done in OCLC's Connexion. Records should either be updated (or created) to meet RDA and DCRM(B) standards. See [the RBMS website](http://rbms.info/dcrm/rda/) for further guidance.
+Some editing may be done in OCLC's Connexion or in Worldshare Record Manager. Records should either be updated (or created) to meet RDA and DCRM(B) standards. See [the RBMS website](http://rbms.info/dcrm/rda/) for further guidance.
  
 Local notes receive a “ǂ5 MNS” at the end of their field. 
 
-Provenance of all materials, whether donated, purchased, or transferred, is noted in each record. 
+Provenance of all materials, whether donated, purchased, or transferred, is noted in each record.
+
+Once you've found the record that matches the item in hand, or created an original record in OCLC, update the holdings to show that it's held by Smith, then copy the OCLC number. In FOLIO Inventory, go to Actions > Import to bring in the newly found/created record.
 
 ## Local Information Provided in Catalog Records
 | MARC field | Entry | Mandatory/Optional | Notes |
