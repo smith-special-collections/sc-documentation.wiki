@@ -23,7 +23,7 @@ Holdings records in FOLIO require the following fields to be filled in:
 * Location > Permanent : SC Rare Book Collection
 * Location > Call number type: Library of Congress classification
 * Location > Call number
-* Location > Call number prefix: If book is Oversize, Flat, or Mini, put that prefix here.
+* _If applicable_ Location > Call number prefix: If book is Oversize, Flat, or Mini, put that prefix here.
 
 ## Item Records Information
 Item records in FOLIO require the following fields to be filled in:
