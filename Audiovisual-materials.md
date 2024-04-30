@@ -9,7 +9,7 @@ There are three key fields we use to track A/V materials, and to clearly describ
 
 > "You and your mother" sound recording
 
-The following are examples of a/v formats, which should be included in titles. Note that these would still apply when the materials were transferred to different media, or digitized:
+The following are examples of a/v formats, which should be included in titles:
 * [video recording](http://vocab.getty.edu/page/aat/300028682)
 * film recording 
 * [sound recording](http://vocab.getty.edu/page/aat/300028633)
