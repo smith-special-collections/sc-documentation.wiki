@@ -12,7 +12,7 @@ There are three key fields we use to track A/V materials, and to clearly describ
 
 The following are examples of a/v formats, which should be included in titles. Note that these would still apply when the materials were transferred to different media, or digitized:
 * [video recording](http://vocab.getty.edu/page/aat/300028682)
-* [motion picture](http://vocab.getty.edu/page/aat/300136900)
+* film recording _Note that the preferred AAT term is motion picture, but we find that term too ambiguous. Laypeople understand that term differently._
 * [sound recording](http://vocab.getty.edu/page/aat/300028633)
 
 _The **why** behind this practice: Users need to know the form of communication to understand whether a resource fits their research needs. Interacting with ArchivesSpace via the PUI rather than via a traditional finding aid can make users miss hierarchical context._
