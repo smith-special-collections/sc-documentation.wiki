@@ -15,7 +15,9 @@ Finding aids under review should be titled “Draft finding aid to the ... paper
 1. TS supervising archivist completes the first pass of work done by student worker(s) under their supervision. TS archivists are responsible for a thorough review of their own work before circulating.
    - Corrections/edits suggested by supervising archivist are made (or discussed with supervising archivist) as necessary. This is an opportunity for supervising archivists to discuss any recurring issues, to strengthen student writing, and to make sure all expected notes, description, etc. are in place.
 
-2. Revised draft is distributed to TS staff and PS staff.
+2. Revised draft is sent to Kit. 
+
+3. After issues identified during the review with Kit are resolved, the revised draft distributed to TS staff and PS staff.
    - Send to: Dan, Michelle, Megan, Leslie, Miriam, Kate, Bena, and all TS student/post-bacc workers.
    - Create a Google Document for comments in [Special Collections\Technical Services for Special Collections\Collection Management\Comments on Draft Finding Aids for Review](https://drive.google.com/drive/folders/1Ved6l3-yjORJLkaBRFvVsH7Rg2oxbepR?usp=drive_link).
 
@@ -25,7 +27,7 @@ Finding aids under review should be titled “Draft finding aid to the ... paper
 
 3. Issues identified during the TS/PS review are addressed.
 
-4. Final draft is sent to Kit and the appropriate Steward for final notes and feedback. Kit will provide the final approval. Remove “Draft of…” from the finding aid title once approval has been granted. Google Documents should be deleted from the shared drive after final approval.
+4. Final draft is sent to Kit and the appropriate Steward for final notes and feedback. Kit will provide the final approval. Remove “Draft of…” from the finding aid title once approval has been granted. Google Documents may be deleted from the shared drive after final approval.
 
    - Feedback must be provided to the supervising archivist within 1 week.
 
