@@ -1,5 +1,7 @@
 # Moldy Materials
 
+**Needs revision to match current procedures (May 1, 2024).**
+
 ## Storage Procedure
 Any handling of moldy materials should be done outside or in a vent hood.  Protective gloves and mask should be worn.  When mold is discovered and is awaiting rehousing, place it inside a trash bag and tie it closed.
 
