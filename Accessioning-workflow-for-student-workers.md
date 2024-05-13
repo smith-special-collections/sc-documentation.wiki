@@ -5,7 +5,7 @@
 
 * The Accessioning Archivist will provide you with any pertinent information regarding the material that has not been provided in the Airtable record or the accession record.  This includes whether a new resource record will be created from the accession record or if the accession will be added into an existing resource record.
 
-* Review the material with an eye to the following, but **do not rearrange materials**!  In rehousing the materials, there will naturally be some change in the arrangement - oversize materials, audiovisual materials, etc. will be moved to appropriate housing.  We do not want to impose any physical arrangement on the materials in accessioning retaining material in the order in which it arrived is appropriate. 
+* Review the material with an eye to the following, but **do not rearrange materials**!  In rehousing the materials, there will naturally be some change in the arrangement - oversize materials, audiovisual materials, etc. will be moved to appropriate housing.  We do not want to impose any physical arrangement on the materials in accessioning; retaining material in the order in which it arrived is appropriate. 
 
     * **Physical work**
       * If your accession contains photographs or metal objects, wear nitrile gloves while handling the materials.  This is not necessary if you come across a single photograph.
