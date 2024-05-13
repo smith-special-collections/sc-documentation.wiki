@@ -22,14 +22,14 @@ This process will take a playable CD or DVD, and generate WAV or MOV files that 
 
 * Set up a folder on /Volumes/libstaging/CD_DVD_ripping where you will temporarily store the files from the CDs and DVDs you rip. Follow the instructions in the [Digital Ingests Workflow](https://docs.google.com/document/d/1-L0PVhqq_ElU7O9zrHJ3VOi7HdZ5h2QtdyUhWHd6gaY/edit#heading=h.1dn18drfigp4) for setting up this working directory. 
 * Look at the disc(s) to see if they have had identifiers applied to them yet. If they are not yet numbered, you will need to assign each one an identifier based on the relevant Archival Object identifier or Digital Object identifier, depending on [how the description is set up](https://docs.google.com/document/d/1-L0PVhqq_ElU7O9zrHJ3VOi7HdZ5h2QtdyUhWHd6gaY/edit#heading=h.rblcokf2fqmy) and how many discs you have
-    * For processing/accessioning student assistants, the identifier can be generated as follows (unless you’ve specifically been told otherwise):
-          *smith_[repository]_ms[collection #]_as[archival object ID]_001
-          * repository is ca, mrbc, or ssc
-          * collection # is the 5 digit number at the end of the full collection identifier
+  * For processing/accessioning student assistants, the identifier can be generated as follows (unless you’ve specifically been told otherwise):
+    * smith_[repository]_ms[collection #]_as[archival object ID]_001
+    * repository is ca, mrbc, or ssc
+    * collection # is the 5 digit number at the end of the full collection identifier
 archival object ID is the number at the end of the URL (or URI) of the archival object
-          * So for [this example](https://findingaids.smith.edu/repositories/3/archival_objects/164147) in ArchivesSpace, the identifier is smith_mrbc_ms00045_as164147_001
-          * Physically mark the discs with the identifiers you have assigned them. 
-          * For optical media, write on the small interior hub of the disc or on the envelope/case it came in. [Avoid writing on the big, main space of the disc, as this can cause damage over time.](https://tapeonline.com/using-permanent-ink-markers-on-cds-dvds)
+    * So for [this example](https://findingaids.smith.edu/repositories/3/archival_objects/164147) in ArchivesSpace, the identifier is smith_mrbc_ms00045_as164147_001
+    * Physically mark the discs with the identifiers you have assigned them. 
+    * For optical media, write on the small interior hub of the disc or on the envelope/case it came in. [Avoid writing on the big, main space of the disc, as this can cause damage over time.](https://tapeonline.com/using-permanent-ink-markers-on-cds-dvds)
 ## How to Rip DVDs Using WinX
 
 NOTE: This method does not work for BluRay. We do not currently have a method for ripping BluRay. 
@@ -69,7 +69,6 @@ NOTE: This method does not work for BluRay. We do not currently have a method fo
 1. Click on File > Open. Select the CD and audio track(s) to rip, and click Open. 
 1. A popup that says “Importing AIFF” will appear while the tracks are imported.
 1. For each track that was imported, Click on File > Export > Export as WAV. 
-     1. In the Save As: field, name the file according to our file naming conventions,
      1. File type: WAV (Microsoft)
      1. Encoding: Signed 16-bit PCM 
      1. Save in the folder you set up previously on Libstaging.
