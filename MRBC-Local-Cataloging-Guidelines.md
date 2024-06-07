@@ -63,6 +63,7 @@ As of April 2024 there are 19 distinct named book collections in the MRBC. These
 * George Salter Collection
 * Gundersheimer Collection of Italian Travel
 * Isabel Bruce Baldwin Nichols deKay Collection of J. Ross Browne
+* Judith Raymo Collection of Sylvia Plath at Smith College
 * Leonore Lane Paneyko Collection of Vladimir Nabokov
 * Mortimer Frankenstein Collection
 * Myrtle and Harvey Finison Collection
