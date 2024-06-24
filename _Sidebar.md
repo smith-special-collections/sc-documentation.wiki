@@ -53,6 +53,7 @@
     * [Annex Workflows](https://github.com/smith-special-collections/sc-documentation/wiki/Annex-Workflows)
     * [Deaccession Documentation](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
     * [Freezing Collection Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Protocols-for-freezing-collection-materials)
+    * [In‐House Digitizing for Disposal](https://github.com/smith-special-collections/sc-documentation/wiki/In%E2%80%90House-Digitizing-for-Disposal)
     * [Label Creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
     * [Moldy Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Moldy-Materials)
     * [Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Processing)
