@@ -63,7 +63,11 @@ All other separations must be approved by the steward using the following proces
   * Books and periodicals should be pulled aside to be reviewed by a bookseller, and should be put in Neilson 106.
   * Materials that contain sensitive financial, medical, or student information should be shredded.  Paper may be placed into the InfoShred bin in Neilson 106.  AV and digital media (or items such as credit cards) must be handled differently. First, call Infoshred to inform them about this material. The service person will then bring a form to be signed during regular pick-up and the material will be removed.
   * Moldy materials should be sealed in a plastic bag and placed in the trash.
-  * All non-sensitive AV materials and digital media should be sent to Richard Korzeniowski, Health and Safety Coordinator in Facilities Management.  You can contact him at 413- 585-2458 or rkorzeni@smith.edu
+  * For non-sensitive AV materials and digital media
+    * Discard or reuse cases or other containers
+    * Place optical media, tape recordings, and computer media in the appropriate record cartons on Dan's shelving
+    * Consolidate any film in 003 and manage location in ArchivesSpace (this is to avoid making Dan smell vinegar all the time)
+    * Once multiple boxes are full, submit a work order for them to be removed by Facilities.
 * If material is to be returned to the donor
   * This process will be coordinated by the steward.
 * If material is to be transferred to another collection
