@@ -42,12 +42,13 @@
     * [Viewing Container Restrictions](https://github.com/smith-special-collections/sc-documentation/wiki/Viewing-Restrictions) 
 * Workflows and Metadata Requirements
   * Accessioning
+    * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
+    * [Accession Record Metadata Requirements for Sophia Smith Collection and College Archives Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements-for-Sophia-Smith-Collection-and-College-Archives-Accessions)
+    * [Digital Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-accessioning-workflow)
     * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
     * [Workflow for Accessioning MRBC Material](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material)
-    * [Digital Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-accessioning-workflow)
-    * [Workflow for Accessioning Non-permanent CA Records](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Non-permanent-CA-Records)
-    * [Accession Record Metadata Requirements for Sophia Smith Collection and College Archives Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements-for-Sophia-Smith-Collection-and-College-Archives-Accessions)
-    * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
+     * [Workflow for Accessioning Non-permanent CA Records](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Non-permanent-CA-Records)   
+    
   * [Bulk Changes Testing Workflow for ArchivesSpace API Projects](https://github.com/smith-special-collections/sc-documentation/wiki/Bulk-Changes-Testing-Workflow-for-ArchivesSpace-API-Projects)
   * Collection Management
     * [Annex Workflows](https://github.com/smith-special-collections/sc-documentation/wiki/Annex-Workflows)
