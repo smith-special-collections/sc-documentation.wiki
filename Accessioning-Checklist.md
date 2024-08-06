@@ -1,25 +1,25 @@
-All of the following steps must be completed in order for an accession of archival material to be "done." The Accessioning Archivist or Digital Preservation Archivist is responsible for verifying that all of these have been done, even though completing some steps may have been the responsibility of other team members (stewards, student workers, etc.).
+The following steps must be completed in order for an accession of archival material to be considered complete. 
 
+* Completed deed of gift, records transfer form, or sale agreement obtained
 
-* Completed Deed of Gift, Records Transfer form, or sale agreement obtained
-* The materials received have been examined and verified to be what the collection steward expected
-* The materials in the accession have received appropriate, but usually minimal, physical processing such as:
-     * Examining the materials for mold, pests, digital viruses, malware, or other similar things that could endanger existing collection materials if they were collocated, and segregating contaminated materials
-     * Re-housing in standard boxes, if needed
-     * Foldering un-foldered materials if needed, particularly those stacked vertically
-     * Re-foldering only if the current folders physically endanger the materials, for example, they are grossly overstuffed and causing physical damage
-     * Adding box spacers to partially-filled boxes, condensing boxes if done easily
-     * Housing oversize materials appropriately
-     * Identifying materials with specific preservation or conservation needs
-     * Arranging materials at the folder level or higher, but only if this is done easily and would significantly improve accessibility of the collection. Whenever it exists, retaining meaningful original order is preferred.
-     * Labeling boxes with the collection number, collection name, and box numbers.
-     * Barcoding boxes
-* A complete ArchivesSpace accession record: [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/accession-record-metadata-requirements)
+* The collection steward has reviewed the materials and verified they are what the steward expected
+
+* Materials have been surveyed for content and format and an [Accession Record](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements-for-Sophia-Smith-Collection-and-College-Archives-Accessions) has been created in ArchivesSpace.
+
+* Physical work to be done with materials:
+
+   * Materials have been checked for mold, pests, and/or dirt.  Any contaminated materials have been separated and removed to the Quarantine Room.
+
+   * All materials housed in sturdy boxes
+
+   * All materials foldered.  Re-foldering only if the current folders physically endanger the materials, for example, they are grossly overstuffed and causing physical damage
+
+   * Adding box spacers to partially-filled boxes, condensing boxes if done easily
+
+* Boxes have been labeled and barcoded
+
 * A new resource record has been created or an existing resource record has been updated to include the new accession. For description requirements at the resource and component levels, see: [Finding Aid Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Metadata-Requirements)
-* Top-level containers have been created and
-  * Linked at the appropriate level of the resource record
-  * Barcoded
-  * Container profiles added
-  * Locations added in ArchivesSpace
-* The new or revised finding aid has been published
-* An Accession "Event" has been added to the accession record
+
+* Top-level containers have been created and linked at the appropriate level of the resource record, with container profiles and locations
+
+* A new or revised finding aid has been published
