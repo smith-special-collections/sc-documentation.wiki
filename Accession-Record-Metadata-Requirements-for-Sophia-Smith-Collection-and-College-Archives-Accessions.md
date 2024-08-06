@@ -2,9 +2,9 @@
 	
 The title of the accession should include the name of the creator and the contents of the accession.  For new collections, the name of the accession and the collection (resource record in ASpace) should be the same and will likely be the name of the creator and “papers” or “records”.  Accruals to collections can have the same name or be specific to the type of material being donated.
 
-> **Examples:** _Accession title: Rosalind Petchesky photograph at Jewish Voice for Peace action, added to Rosalind Petchesky papers_
+> **Examples:** _Accession title: Rosalind Petchesky photograph at Jewish Voice for Peace action (added to Rosalind Petchesky papers)_
 
-> _Accession title: Linda Stout materials related to Spirit in Action and other professional activities, added to Linda Stout papers_
+> _Accession title: Linda Stout materials related to Spirit in Action and other professional activities (added to Linda Stout papers)_
 
 
 ## **Identifier**
