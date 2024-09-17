@@ -5,9 +5,15 @@ Processing notes should describe any change to the collection carried out by arc
 * The year processing or accessioning took place
 * The names of staff and student workers who processed or accessioned the collection
 * A description of any changes made to the collection that may affect a researcher's understanding of the material in question
-* Note if the container listing or other metadata was provided by the donor
+* Note if the container listing or other metadata was provided by the donor.*
 * Note whether files have been reformatted and/or normalized for preservation or access. In addition, note tool, process or application used to transcode files, as well as the types changed
 * Uncopied or unrecovered media should also be noted, with the reason given (e.g. a technological error such as an unrecognized files system, physical degradation that prevents an item from being oread, or a combination thereof)
+
+*When titles for materials are transcribed from donor listings, material housing, etc., a processing note should also be added at the appropriate series or sub-series level that explicitly states where material titles originate from.
+Examples:
+> “All titles in this series were taken directly from a donor-provided inventory.”
+
+> “Titles in quotations in this series are derived directly from labels on the materials’ housing. All other titles in this series are archivist-supplied.”
 
 Example from the Bechdel papers:
 > Initial processing of the collection was undertaken soon after the first donation arrived in 2008. Bechdel's sketches, which arrived in large plastic tubs, were rehoused in boxes while maintaining their original chronological order. About half of the sketches were foldered and described during this process (boxes 7-10B).
