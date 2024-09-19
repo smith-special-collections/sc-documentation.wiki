@@ -37,6 +37,7 @@
       * [Interview level access and use notes](https://github.com/smith-special-collections/sc-documentation/wiki/Interview-Level-Oral-History-Access-and-Use-Notes)
     * [Websites](https://github.com/smith-special-collections/sc-documentation/wiki/Websites)
   * [Subjects](https://github.com/smith-special-collections/sc-documentation/wiki/Subjects)
+  * [Titles](https://github.com/smith-special-collections/sc-documentation/wiki/Titles)
   * ArchivesSpace Tips and Tricks
     * [Italicizing titles and hyperlinks](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks)
     * [Viewing Container Restrictions](https://github.com/smith-special-collections/sc-documentation/wiki/Viewing-Restrictions) 
