@@ -1,3 +1,16 @@
+# Acetate film testing
+## Purpose
+Recording results of testing acetate film using A-D strips to determine level of deterioration and help with digitization prioritization.
+
+## Manual workflow
+1. From the archival object in ArchivesSpace, click on "More" and then "Create Assessment."
+2. Enter your name in **Surveyed by**
+3. Put the date the A-D strip was placed in **Survey Begin Date**
+4. Put the date the A-D strip was read in **Survey Completed Date**
+5. In the **Conservation Note** record the A-D strip value as “A-D strip rating: [#].” If there are multiple items with different results represented by the same archival object, distinguish them in this note.
+6. If the A-D strip result is not 0, check the **Deteriorating Film Base** box
+
+# Legacy instructions, never implemented
 Assessment records, in combination with either a [Physical Characteristics and Technical Requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) if the material is open or a [Conditions Governing Access note](https://github.com/smith-special-collections/sc-documentation/wiki/Conditions-Governing-Access) if the material is closed, should be used to record the state of materials needing potential conservation attention. The assessment record is a reportable way to note issues for staff follow-up; the phystech note provides needed information to researchers and reading room staff about the fragility of the item and any requirements for its use.
 
 Assessment records should not be used for any other purpose at this time.
