@@ -2,7 +2,7 @@ New bibliographic material accessioned into the Mortimer Rare Book Collection mu
  
 Some editing may be done in OCLC's Connexion or in Worldshare Record Manager. Records should either be updated (or created) to meet RDA and DCRM(B) standards. See [the RBMS website](http://rbms.info/dcrm/rda/) for further guidance.
  
-Local notes receive a “ǂ5 MNS” at the end of their field. 
+Local notes receive a “$5 MNS” at the end of their field. 
 
 Provenance of all materials, whether donated, purchased, or transferred, is noted in each record.
 
@@ -11,13 +11,13 @@ Once you've found the record that matches the item in hand, or created an origin
 ## Local Information Provided in Catalog Records
 | MARC field | Entry | Mandatory/Optional | Notes |
 |---|---|---|---|
-| 040 | \[creator\] ǂb eng ǂe rda ǂe dcrmb ǂc \[system supplied\] | Mandatory  |   |   
-| 300 | ǂc [size] (format) | Optional | Records pertaining to books before 1801 should note the book's bibliographic format. Follow DCRM(B) 5D1.3 for noting this appropriately in the 300 field. |
-| 501 | ǂa SC/MRBC copy bound [first/second, etc.] with: [title] : ǂb [publication information] | Optional  | Use only for bound-withs. |
-| 541 | ǂc [Type of acquisition]; ǂa [Name] (Class of [year]) OR ([name of vendor]); ǂd [year accessioned]; ǂe Accession [accession #]. ǂ5 MNS | Mandatory  | For the type of acquisition, use one of these terms: Gift, Purchase, or Transfer. |
-| 500 | ǂa SC/MRBC: [note]. ǂ5 MNS | Optional |   |
-| 650 #0 | ǂa Women [contribution type]. ǂ2 local/mns | Mandatory when applicable | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, publishers, and binders. |
-| 710 2# |  ǂa [Title of Named Book Collection]. ǂ5 MNS | Mandatory when applicable | When donors stipulate as part of their donation that their book collection must be called something specific, this field is used for the collection name as a means of collocating the titles in their donation. |
+| 040 | \[creator\] $b eng $e rda $e dcrmb $c \[system supplied\] | Mandatory  |   |   
+| 300 | $c [size] (format) | Optional | Records pertaining to books before 1801 should note the book's bibliographic format. Follow DCRM(B) 5D1.3 for noting this appropriately in the 300 field. |
+| 501 | $a SC/MRBC copy bound [first/second, etc.] with: [title] : $b [publication information] | Optional  | Use only for bound-withs. |
+| 541 | $c [Type of acquisition]; $a [Name] (Class of [year]) OR ([name of vendor]); $d [year accessioned]; $e Accession [accession #]. $5 MNS | Mandatory  | For the type of acquisition, use one of these terms: Gift, Purchase, or Transfer. |
+| 500 | $a SC/MRBC: [note]. $5 MNS | Optional |   |
+| 650 \0 | $a Women [contribution type]. $2 local/mns | Mandatory when applicable | Women who have contributed to the creation of the work or previously owned the work are credited in this field. Contribution types could include: booksellers, book artists, collectors, publishers, and binders. |
+| 710 2\ |  $a [Title of Named Book Collection]. $5 MNS | Mandatory when applicable | When donors stipulate as part of their donation that their book collection must be called something specific, this field is used for the collection name as a means of collocating the titles in their donation. |
 
 
 ## Local Holdings Records Information
@@ -81,5 +81,5 @@ Books selected by students in Professor Andrea Stone's class must contain the fo
 
 | MARC field | Entry |
 |---|---|
-| 500 | ǂa SC/MRBC: This item was selected by Smith College students in a course taught by Professor Andrea Stone ([Semester] [Year]). ǂ5 MNS |
-| 710 2# |  ǂa Professor Stone Class Selections. ǂ5 MNS |
+| 500 | $a SC/MRBC: This item was selected by Smith College students in a course taught by Professor Andrea Stone ([Semester] [Year]). $5 MNS |
+| 710 2\ |  $a Professor Stone Class Selections. $5 MNS |
