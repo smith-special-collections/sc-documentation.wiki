@@ -13,3 +13,7 @@ For example:
 > "APB Data"
 
 > "Kalendar, A Medley", 1892
+
+If the information you would put in quotations would **not** be particularly helpful for researchers to understand the material, please consider a compromise of a devised title that uses the material's label. For example: 
+
+> [Notebook labeled "Experimental musings"](https://findingaids.smith.edu/repositories/4/archival_objects/353884)
