@@ -1,6 +1,6 @@
 See [DACS 5.3](https://saa-ts-dacs.github.io/dacs/06_part_I/06_chapter_05/03_appraisal_destruction_and_scheduling_information.html)
 
-Appraisal notes should describe appraisal decisions, destruction actions, and disposition schedules that are relevant to the understanding and use of the materials being described. They should cover decisions made during acquisition and accessioning, including material that was not accessioned or were sampled.
+Appraisal notes should describe appraisal decisions, destruction actions, and disposition schedules that are relevant to the understanding and use of the materials being described. They should cover decisions made during acquisition and accessioning, including material that was not accessioned or was sampled.
 
 The note should include:
 
