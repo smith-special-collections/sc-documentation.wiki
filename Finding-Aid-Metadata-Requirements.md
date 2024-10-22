@@ -34,7 +34,7 @@ For top level Resource records, the **minimum** elements required are
   * [Processing note](https://github.com/smith-special-collections/sc-documentation/wiki/Processing-Note)
   * [Physical characteristics and technical requirements note](https://github.com/smith-special-collections/sc-documentation/wiki/Physical-characteristics-and-technical-requirements) using boilerplate language, if AV materials or electronic records are present
   * [Preferred citation note](https://github.com/smith-special-collections/sc-documentation/wiki/Preferred-citation)
-  * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) if applicable (required for large accessions and non permanent College records)
+  * [Appraisal note](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Appraisal) if applicable
 * Classifications for College Archives only
 
 At the series level, the **minimum** elements required are:
