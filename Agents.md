@@ -3,6 +3,11 @@ For specific help on adding names in ArchivesSpace with guidance on what informa
 # Creating new agents
 Check for the agent in the [LC Name Authority File](https://id.loc.gov/authorities/names.html). If the agent is not represented in LCNAF, you can check VIAF, ULAN, Wikidata, or another authorized source. If you can't find the agent in any of these, add the agent to ArchivesSpace with a Source of "Local sources".
 
+If using a name from LCNAF, use the full URI for the Authority ID. This aligns with our practice for subject headings.
+_(Ex. http://id.loc.gov/authorities/names/n88040980)_
+
+Do **not** use the LCNAF importer plug-in as this brings in data inconsistent with Smith practices.
+
 Use Dates of Existence to record birth and death dates, even if it's already part of the authorized name form. If a death date is not known but we know someone is deceased, add "Deceased" to the bio note.
 
 # Adding Class information for Smith Alumnae
