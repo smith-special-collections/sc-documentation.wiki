@@ -1,7 +1,7 @@
 **This page provides guidance on describing audiovisual material in both analog and born-digital form.**
 
 
-There are three key fields we use to track A/V materials, and to clearly describe them to users: Titles and Extents
+There are two key fields we use to track A/V materials, and to clearly describe them to users: Titles and Extents
 
 ### Title
 **Title** should include a word or brief phrase that identifies the form of communication that the material takes (but not the exact carrier) as well as its content. Including the form of communication is not required at the item level if the series/sub-series the item is part of consists of one form, and the series/sub-series title reflects that form. Using archivists' judgment, you may choose to include this information at the item-level regardless. For example: 
