@@ -28,8 +28,7 @@ If you need to edit the label templates:
 2. If fields need to be added, select the "Mailings" tab and then click the drop-down button "Insert Merge Field." (To delete a field, simply highlight and click "Delete".) 
 
 Restricted Material Labels:
-Apply these to boxes in which all the material is restricted or just one folder is restricted. 
+Apply these to boxes in which any material is restricted. 
 1. On the Google Drive, go to: https://drive.google.com/file/d/1yGVAB0VuXYBH7QijL8XUIOO2GbX2yZJ8/view?usp=sharing
 2. These will need to be printed in color.
-4. Follow steps 8 and 9 in the printing steps above.
-3. Once printed, cut out a label from the sheet, enter a 'Restricted Until:' date, and attach label next to or under the current box label.
+4. Follow steps 6 and 7 in the printing steps above.
