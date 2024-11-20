@@ -7,9 +7,15 @@ Folders will be numbered in processing, accessioning, and inventorying projects 
 Bound volumes or other non-folder items in boxes with folders will not receive a folder number.
 
 # Method
-Write the folder number on the top right corner of the lower tab of the folder.  Do not write the word "folder."
+If there is sufficient space, write the folder number on the top right corner of the upper tab of the folder.
 
-![](https://github.com/smith-special-collections/sc-documentation/blob/master/aspace-manual-images/Folder%20numbering.jpg)
+ADD IMAGE
+
+If there is not sufficient space, write the folder number on the top right corner of the lower tab of the folder.
+
+ADD IMAGE
+
+Do not write the word "folder."
 
 Numbering starts at 1 for all boxes, including shared boxes.
 
