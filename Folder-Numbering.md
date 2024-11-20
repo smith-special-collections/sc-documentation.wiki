@@ -9,11 +9,11 @@ Bound volumes or other non-folder items in boxes with folders will not receive a
 # Method
 If there is sufficient space, write the folder number on the top right corner of the upper tab of the folder.
 
-ADD IMAGE
+![](https://github.com/smith-special-collections/sc-documentation/blob/master/folder_numbering_1.jpg)
 
 If there is not sufficient space, write the folder number on the top right corner of the lower tab of the folder.
 
-ADD IMAGE
+![](https://github.com/smith-special-collections/sc-documentation/blob/master/folder_numbering_2.jpg)
 
 Do not write the word "folder."
 
