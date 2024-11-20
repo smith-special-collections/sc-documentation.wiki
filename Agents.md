@@ -13,6 +13,8 @@ Use Dates of Existence to record birth and death dates, even if it's already par
 # Adding Class information for Smith Alumnae
 For individuals who are Smith alumnae, indicate their class year by adding it as a related agent. The General Relationship Type should be set to "Associative Relationship".
 
+If they are Ada Comstock scholars, add a second related agent with the same relationship type for "Smith College. Ada Comstock Scholars Program"
+
 # Organization name changes
 If an organization changes its name make the following updates to the existing agent record:
 * Create a new name form with the new name
