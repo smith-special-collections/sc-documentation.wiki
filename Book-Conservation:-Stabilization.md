@@ -11,7 +11,7 @@ Preservation materials are stored at the student workstation and in the basement
 
 ### Cotton Tape:
 
-Cotton tape is used to stabilize some books with loose, damaged, or detached spines and covers. This method helps reduce further damage to the book and keeps all parts of the book together. Using a single piece of cotton tape, lay the tape horizontally, then wrap it around vertically, as if you were wrapping a Christmas present. Tie the book at its head (i.e. top) snugly, but without causing additional stress to the boards. Some books need more than one piece of cotton tape if the spine is loose in multiple places or if the item is oversized. 
+Cotton tape is used to stabilize some books with loose, damaged, or detached spines and covers. This method helps reduce further damage to the book and keeps all parts of the book together. Using a single piece of cotton tape, lay the tape horizontally, then wrap it around vertically, as if you were wrapping a present. Tie the book at its head (i.e. top) snugly, but without causing additional stress to the boards. Some books need more than one piece of cotton tape if the spine is loose in multiple places or if the item is oversized. 
 
 
 ## Books that have weak or delicate covers 
