@@ -62,7 +62,7 @@
     * [Temporary Removals from Archival Collections](https://github.com/smith-special-collections/sc-documentation/wiki/Temporary-Removals-from-Archival-Collections)
   * [Finding Aid Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Metadata-Requirements)
   * [Finding Aid Review Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Review-Workflow)
-  * [Folder numbering](https://github.com/smith-special-collections/sc-documentation/wiki/Folder-Numbering)
+  * [Folder Numbering](https://github.com/smith-special-collections/sc-documentation/wiki/Folder-Numbering)
   * [Importing Legacy Inventories Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Importing-Legacy-Container-Inventories)
     * [OpenRefine: Importing Data](https://github.com/smith-special-collections/sc-documentation/wiki/Importing-Data-in-OpenRefine)
     * [OpenRefine: Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
