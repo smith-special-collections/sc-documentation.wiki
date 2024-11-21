@@ -25,7 +25,7 @@
   * [Identifiers](https://github.com/smith-special-collections/sc-documentation/wiki/Identifiers)
   * [Intentionally Unpublished Resources and Archival Objects](https://github.com/smith-special-collections/sc-documentation/wiki/Intentionally-Unpublished-Resources-and-Archival-Objects)
   * [Revision Statement](https://github.com/smith-special-collections/sc-documentation/wiki/Revision-Statement)
-  * [Shared top containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
+  * [Shared Top Containers](https://github.com/smith-special-collections/sc-documentation/wiki/Shared-top-containers)
   * Special Formats
     * [Audiovisual materials](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials)
     * [Born Digital data entry instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
