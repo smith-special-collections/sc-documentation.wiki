@@ -9,6 +9,9 @@ Only in special circumstances do we intentionally refrain from publishing resour
 
 ## Documentation
 ### Entire Resource
+Add "OBSOLETE" to the start of the collection title.
+> OBSOLETE Music collection
+
 In the repository process note, indicate that the resource is intentionally unpublished and why.
 > Intentionally unpublished: Deaccessioned in 2018.
 
