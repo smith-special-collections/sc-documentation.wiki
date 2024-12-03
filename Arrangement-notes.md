@@ -13,3 +13,6 @@ Arrangement notes are optional. They should be included when it is not immediate
 #### All collections that contain material arranged by accession should have the following note at the resource level:
 
 > This collection has been added to over time in multiple "accessions." An accession is a group of materials received from the same source at approximately the same time.
+
+#### Generic text for collections that do not appear to have been arranged:
+> The collection has not been arranged since it was accessioned and is most likely in the order in which it was received from the donor.
