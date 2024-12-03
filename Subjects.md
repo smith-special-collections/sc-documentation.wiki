@@ -1,10 +1,12 @@
 # Subjects 
 
-When adding subjects in ArchivesSpace, you must always select the Source. If the Source is a controlled vocabulary, also add the Authority ID. For all subjects except Homosaurus, this is the full URI. For subjects from Homosaurus, this is the ID only.
+## When creating a new subject entry in ArchivesSpace, you must always select the Source.
 
-When adding AAT terms, capitalize the first letter.
+* If the source is a controlled vocabulary, such as Library of Congress Subject Headings, a Getty thesaurus, etc. also add the authority ID.  The ID has a different name across vocabularies, but is generally at the top of the entry, with ID or identifier somewhere in the name.  For all controlled vocabularies except Homosaurus, this is the full URI.  For subjects from Homosaurus, this is the ID only.
 
-This page contains two sections on subject analysis; click on the links below to jump to either section.
+* When adding terms from Getty’s Art & Architecture Thesaurus (AAT), capitalize the first letter of the first word of the term when creating the subject entry in ArchivesSpace.
+
+## This page contains two sections on subject analysis; click on the links below to jump to either section.
 
 [Introduction to the SSC categorization process](#introduction-to-the-ssc-categorization-process)
 
