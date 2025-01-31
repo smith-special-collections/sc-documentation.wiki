@@ -87,8 +87,8 @@ All restricted material should have a machine-actionable restriction at the high
 * If the restriction has a known end date, put that date in the **Restriction End** field
    * _A note about dates: If a restriction is something like "10 years from the date of creation" and you do **not** know the exact date of creation, the end date is December 31 of that year plus 10. Thus something created in 2015 would have a restriction end date of 2025-12-31._
 * If the restriction does not have a known end date, select the appropriate **Local Access Restriction Type**
-   * 1 for restrictions that come from the donor, college policy, or due to FERPA
-   * 2 for restrictions that come from SCSC, such as a need to screen contents before use or moldy material that must be treated
+   * 1 for restrictions that come from the donor, college policy, or due to law (e.g. FERPA)
+   * 2 for restrictions that come from SCSC, such as a steward decision or material closed pending closer review
    * 3 for fragile material that needs stabilization before use
 * If/when restricted material without a known end date is opened, this restriction should be removed.
 
