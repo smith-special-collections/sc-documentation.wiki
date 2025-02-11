@@ -56,6 +56,7 @@
     * [Book Flag Creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
     * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
     * [Deaccession Documentation](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
+    * [Deaccessioning Bibliographic Material Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Checklist-for-Deaccessioning-Bibliographic-Material)
     * [Freezing Collection Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Protocols-for-freezing-collection-materials)
     * [In‐House Digitizing for Disposal](https://github.com/smith-special-collections/sc-documentation/wiki/In%E2%80%90House-Digitizing-for-Disposal)
     * [Label Creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-Labels-for-Boxes)
