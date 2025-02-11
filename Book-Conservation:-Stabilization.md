@@ -44,4 +44,4 @@ There are two varieties of book boxes: adjustable phase boxes and clamshell boxe
 
 ### Object Boxes:
 
-Some items acquired are not books and can be damaged by books if they are not properly separated. These objects include items such as woodblocks and games. Object boxes are helpful containers into which items can be placed. Place the item into an appropriately sized box (West Street has more boxes) and support it as needed with archival-friendly tissue paper. 
+Some items acquired are not books and can be damaged by books if they are not properly separated. These objects include items such as woodblocks and games. Object boxes are helpful containers into which items can be placed. Place the item into an appropriately sized box and support it as needed with archival-friendly tissue paper. 
