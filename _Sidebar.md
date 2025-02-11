@@ -50,8 +50,11 @@
     * [Workflow for Accessioning MRBC Material](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material)
      * [Workflow for Accessioning Non-permanent CA Records](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Non-permanent-CA-Records)    
   * [Bulk Changes Testing Workflow for ArchivesSpace API Projects](https://github.com/smith-special-collections/sc-documentation/wiki/Bulk-Changes-Testing-Workflow-for-ArchivesSpace-API-Projects)
+  * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
   * Collection Management
     * [Annex Workflows](https://github.com/smith-special-collections/sc-documentation/wiki/Annex-Workflows)
+    * [Book flag creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
+    * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
     * [Deaccession Documentation](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
     * [Freezing Collection Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Protocols-for-freezing-collection-materials)
     * [In‐House Digitizing for Disposal](https://github.com/smith-special-collections/sc-documentation/wiki/In%E2%80%90House-Digitizing-for-Disposal)
@@ -84,10 +87,5 @@
   * [Metadata prep and management](https://github.com/smith-special-collections/sc-documentation/wiki/Metadata-prep-and-management)
   * [Rules for description inheritance for digital object records](https://github.com/smith-special-collections/sc-documentation/wiki/Rules-for-description-inheritance-for-digital-object-records)
 * [MARC Cataloging Local Practices](https://github.com/smith-special-collections/sc-documentation/wiki/MARC-Cataloging-Local-Practices)
-* MRBC Cataloging and Conservation Documentation
-  * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
-  * [Cataloging Guidelines](https://github.com/smith-special-collections/sc-documentation/wiki/MRBC-Local-Cataloging-Guidelines)
-  * [Creating new flags (inventory)](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
-  * [Transferring books from circulating](https://github.com/smith-special-collections/sc-documentation/wiki/Transferring-books-from-circulating-to-Special-Collecitons)
-* [Public User Interface](https://github.com/smith-special-collections/sc-documentation/wiki/Public-User-Interface-(PUI))
+* [ArchivesSpace Configuration](https://github.com/smith-special-collections/sc-documentation/wiki/ArchivesSpace-Configuration)
 * [Discontinued or never implemented (for reference only)](https://github.com/smith-special-collections/sc-documentation/wiki/Legacy-List)
