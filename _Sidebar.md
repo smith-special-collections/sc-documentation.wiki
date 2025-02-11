@@ -53,7 +53,7 @@
   * [Bulk Changes Testing Workflow for ArchivesSpace API Projects](https://github.com/smith-special-collections/sc-documentation/wiki/Bulk-Changes-Testing-Workflow-for-ArchivesSpace-API-Projects)
   * Collection Management
     * [Annex Workflows](https://github.com/smith-special-collections/sc-documentation/wiki/Annex-Workflows)
-    * [Book flag creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
+    * [Book Flag Creation](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-new-MRBC-Flags-(inventory))
     * [Book Stabilization](https://github.com/smith-special-collections/sc-documentation/wiki/Book-Conservation:-Stabilization)
     * [Deaccession Documentation](https://github.com/smith-special-collections/sc-documentation/wiki/Documenting-Deaccessions)
     * [Freezing Collection Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Protocols-for-freezing-collection-materials)
