@@ -23,7 +23,7 @@ AppConfig[:oai_ead_options] = { :include_daos => true, :use_numbered_c_tags => t
 * Disallow: /repositories/*/resources/*/tree/*
 
 ## Cosmetic
-* Remove "Unprocessed material" from the top menu
+* Remove "Unprocessed material" and "Digital Objects" from the top menu
 * Changed text of "Collection Organization" tab to "Finding Aid View"
 * Added informative text and search tips to home page
 * Added links to other Smith sites in footer
