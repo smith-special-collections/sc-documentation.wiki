@@ -4,7 +4,7 @@ When determining what type of stabilization is needed for a book, assess if the 
 
 You will also need to consider how much stress the book is placing on its neighbors. For example, is there a piece of the book, such as a metal decoration, pressing into the book beside it? If the book is creating problems to other books, then it may be a candidate for additional support or an enclosure. 
               
-Preservation materials are stored at the student workstation and in the basement (Young 010). Boxes of different shapes and sizes are stored at West Street. Any materials placed in an enclosure should have relevant identifying information included on an outside label (author, title, call number, etc.) for easy identification on the shelf. 
+Any materials placed in an enclosure should have relevant identifying information included on an outside label (author, title, call number, etc.) for easy identification on the shelf. 
 
 
 ## Books that need a little bit of support
