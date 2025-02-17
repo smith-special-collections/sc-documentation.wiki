@@ -6,5 +6,4 @@ Note: Running scripts using the API is currently the only way we make bulk chang
 ## Steps
 * Prior to running the script on the test server, the reviewer will review the logic used in the code with the developer (_required for new scripts, optional for modified scripts_).
 * Prior to running the script on the production server, the reviewer and (when appropriate) other stakeholders will check a sample of modified or newly created records on the test server.
-* As a final step before running the script, the person running the script will submit a ticket to Lyrasis requesting the server be backed up.
 * The reviewer and (when appropriate) other stakeholders will check a sample of modified or newly created records on the production server.
