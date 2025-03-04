@@ -29,3 +29,7 @@ Use this field to describe information related to special handling for material 
 
 Example:
 >Note the scrolls are brittle and tightly wound, and may only be used with extreme care.
+
+## Use copies
+For designated use copies add a note at the highest common level.  Example:
+>The audiocassette is a use copy and may be used in the Reading Room, assuming that Special Collections has the equipment to play it. Contact `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` for information about what types of equipment is available.
