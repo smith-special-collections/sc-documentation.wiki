@@ -31,7 +31,9 @@ Example:
 >Note the scrolls are brittle and tightly wound, and may only be used with extreme care.
 
 ## Use copies
-For designated use copies add a note at the highest common level.  Examples:
+For designated use copies add a note at the highest common level.
+
+Examples:
 >The audiocassette is a use copy and may be used in the Reading Room, assuming that Special Collections has the equipment to play it. Contact `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` for information about what types of equipment is available.
 
 >All recordings have use copies on CD and may be used in the Reading Room, assuming that Special Collections has the equipment to play them. Contact `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` for information about what types of equipment is available.
