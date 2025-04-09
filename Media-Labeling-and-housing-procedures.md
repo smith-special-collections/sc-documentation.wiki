@@ -1,3 +1,5 @@
+**Note that these procedures apply only to newly accessioning collections until there is a process for identifying the last used ID.**
+
 All audiovisual and computer materials (e.g. sound recordings, videos, films, microforms, floppies) should be assigned a material designation and item number, and labeled during accessioning.
 
 * Include the collection identifier on all media labels. An item without an identifier may be difficult to repatriate if it gets separated.
