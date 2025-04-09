@@ -1,4 +1,5 @@
 **This page provides guidance on describing audiovisual material in both analog and born-digital form.**
+For information on labeling and housing audiovisual material upon receipt, see the [Media Labeling and housing procedures](https://github.com/smith-special-collections/sc-documentation/wiki/Media-Labeling-and-housing-procedures)
 
 
 There are two key fields we use to track A/V materials, and to clearly describe them to users: Titles and Extents
