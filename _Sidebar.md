@@ -47,6 +47,7 @@
     * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
     * [Accession Record Metadata Requirements for Sophia Smith Collection and College Archives Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements-for-Sophia-Smith-Collection-and-College-Archives-Accessions)
     * [Digital Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-accessioning-workflow)
+    * [Media Labeling and housing procedures](https://github.com/smith-special-collections/sc-documentation/wiki/Media-Labeling-and-housing-procedures)
     * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
     * [Workflow for Accessioning MRBC Material](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material)
      * [Workflow for Accessioning Non-permanent CA Records](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Non-permanent-CA-Records)    
