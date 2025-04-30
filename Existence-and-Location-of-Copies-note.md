@@ -7,16 +7,16 @@ Use this note at the **archival object** level to record the details of digitiza
 
 ## All material from the AO was digitized and is available online
 
-> This material was digitized by [vendor name/Smith College Special Collections staff] in [YYYY-MM] and is available online.
+> This material was digitized by [vendor name/Smith College Special Collections staff] in [Month YYYY] and is available online.
 
 
 ## All material from the AO was digitized but is not available online
 Be sure to include the "specialcollections@smith.edu" portion as a mailto link.
-> This material was digitized by [vendor name/Smith College Special Collections staff] in [YYYY-MM] but is not available online. Please consult with Special Collections staff  or email `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to request access to digital copies.
+> This material was digitized by [vendor name/Smith College Special Collections staff] in [Month YYYY] but is not available online. Please consult with Special Collections staff  or email `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to request access to digital copies.
 
 ## Some material was digitized and is available online and some is not
 Be sure to include the "specialcollections@smith.edu" portion as a mailto link.
-> Select material in this file was digitized by [vendor name/Smith College Special Collections staff] in [YYYY-MM] and is available online. Note that the digital content does not reflect the entire contents of this file.
+> Select material in this file was digitized by [vendor name/Smith College Special Collections staff] in [Month YYYY] and is available online. Note that the digital content does not reflect the entire contents of this file.
 
 ## Born-digital material
 For born-digital material that is available online, see [Born-Digital-Description-Project-data-entry-instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
