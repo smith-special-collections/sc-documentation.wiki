@@ -31,10 +31,11 @@ This workflow covers the process for digitizing and disposal of moldy or otherwi
 1. MA or assistant uploads the scans to Compass for access (if appropriate).
 1. MA moves the original scans and derivatives to libpres.
 1. MA or assistant creates a digital object attached to the item’s Archival Object with the link to both Compass (published) and libpres (unpublished). (2-4 weeks from QA to available).
+1. MA or assistant creates [Existence and Location of Copies note](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note) to the archival object.
 1. MA notifies submitter that post-processing is complete and remainder of the workflow can be carried out
 ## Disposal
 Once QA is complete, safely dispose of originals in a sealed garbage bag.  As this process replaces the historical process of photocopying for preservation purposes, no permission from donors is required for disposal unless a specific exception is in the deed of gift (extremely rare).
 ## Documentation
 * Delete references to moldy material from conditions governing access notes
-* Add processing notes at the most appropriate level of description (usually the same as where the conditions governing access notes were) stating
-  * In [month/year], this material was digitized due to mold and the originals were discarded.
+* Add appraisal notes at the most appropriate level of description (usually the same as where the conditions governing access notes were) stating
+  * In [month/year], this material was discarded due to mold after being digitized.
