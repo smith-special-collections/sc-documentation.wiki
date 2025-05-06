@@ -16,7 +16,7 @@ Be sure to include the "specialcollections@smith.edu" portion as a mailto link.
 
 ## Some material was digitized and is available online and some is not
 Be sure to include the "specialcollections@smith.edu" portion as a mailto link.
-> Select material in this file was digitized by [vendor name/Smith College Special Collections staff] in [Month YYYY] and is available online. Note that the digital content does not reflect the entire contents of this file.
+> Select material was digitized by [vendor name/Smith College Special Collections staff] in [Month YYYY] and is available online. Note that the digital content does not reflect the entire contents.
 
 ## Born-digital material
 For born-digital material that is available online, see [Born-Digital-Description-Project-data-entry-instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Born-Digital-data-entry-instructions)
