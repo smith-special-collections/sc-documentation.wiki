@@ -6,9 +6,9 @@
 
 * The supervising archivist will determine their capacity to label items and create inventories on their own and when this work will be done by a student worker.  
 
-* * Once materials have been labeled, enter them into ASpace in the most appropriate manner.  This could be item level or file level, depending.  The Accessioning Archivist, the Head of Technical Services, and the relevant collection steward will make these determinations for accessions.  For inventories carried out by other archivists, these decisions will be made in consultation with other stakeholders.
+  * Once materials have been labeled, enter them into ASpace in the most appropriate manner.  This could be item level or file level, depending.  The Accessioning Archivist, the Head of Technical Services, and the relevant collection steward will make these determinations for accessions.  For inventories carried out by other archivists, these decisions will be made in consultation with other stakeholders.
 
-* * When entering into ASpace, enter the item title, date, box number, and the item number (in the child indicator field).  If there is further information you think should be added, add it in the relevant note field at the item level.
+  * When entering into ASpace, enter the item title, date, box number, and the item number (in the child indicator field).  If there is further information you think should be added, add it in the relevant note field at the item level.
 
 * Items should be eparated from paper materials as warranted, but do not need to be grouped, sorted, or arranged in any way before labeling and numbering.  
 
@@ -28,65 +28,65 @@
 
 * For large collections of media, it is expedient to use a printer template (see the [Physical media numbers folder](https://drive.google.com/drive/folders/1qs9YsIsIVz5LEb-uJ7utvJpVTR2enSR3?usp=drive_link) in the Google Drive for instructions and Word and Excel templates). Don’t forget to create two labels for each item!
 
-* * Audio recordings - audio cassettes:
-* * * Place a label on the spine of the case.
+  * Audio recordings - audio cassettes:
+    * Place a label on the spine of the case.
 
-* * * Place a label on the cassette in an area where it will not come in contact with the magnetic tape, reels, or write-protect notches.
+    * Place a label on the cassette in an area where it will not come in contact with the magnetic tape, reels, or write-protect notches.
 
-* * * Store individual audio cassettes vertically.
+    * Store individual audio cassettes vertically.
 
-* * Audio recordings - reel-to-reel tapes
-* * * House each reel in a size-appropriate acid-free box or polypropylene case.
+  * Audio recordings - reel-to-reel tapes
+    * House each reel in a size-appropriate acid-free box or polypropylene case.
 
-* * * Place a label on the box or case.
+    * Place a label on the box or case.
 
-* * * Place a label on the reel in an area where it will not come in contact with the magnetic tape. Cut down the label if necessary.
+    * Place a label on the reel in an area where it will not come in contact with the magnetic tape. Cut down the label if necessary.
 
-* * * Store boxed reels vertically (spine up).
+    * Store boxed reels vertically (spine up).
 
-* * Sound recordings - LPs
-* * * Place a label on the upper left corner of the cover for ease of viewing when boxed.
+  * Sound recordings - LPs
+    * Place a label on the upper left corner of the cover for ease of viewing when boxed.
 
-* * * Place a label on the paper label of the record so that it does not cover the hole.
+    * Place a label on the paper label of the record so that it does not cover the hole.
 
-* * * House in an archival sleeve if the original sleeve is missing. No naked vinyl!
+    * House in an archival sleeve if the original sleeve is missing. No naked vinyl!
 
-* * * Store vertically with opening at the side.
+    * Store vertically with opening at the side.
 
-* * CDs and DVDs
-* * * Place a label on the back of the jewel case in case the lid becomes detached.
+  * CDs and DVDs
+    * Place a label on the back of the jewel case in case the lid becomes detached.
 
-* * * Use the Staedtler Lumocolor permanent CD/DVD pens (housed with the media labels and media cases) to record the item number on the innermost band of the CD/DVD.
+    * Use the Staedtler Lumocolor permanent CD/DVD pens (housed with the media labels and media cases) to record the item number on the innermost band of the CD/DVD.
 
-* * * Discs may be stored flat or spine up.
+    * Discs may be stored flat or spine up.
 
-* * Floppy disks
-* * * Use the Staedtler Lumocolor permanent CD/DVD pens (housed with the media labels and media cases) to record the item number on the disk label, without obscuring other information on the label.  If there is no label on the back, use pencil to write the number. 
+  * Floppy disks
+    * Use the Staedtler Lumocolor permanent CD/DVD pens (housed with the media labels and media cases) to record the item number on the disk label, without obscuring other information on the label.  If there is no label on the back, use pencil to write the number. 
 
-* * Video - all cassette formats
-* * * Place a label on the short spine for ease of viewing when boxed.
+  * Video - all cassette formats
+    * Place a label on the short spine for ease of viewing when boxed.
 
-* * * Place a label on the top of the cassette in an area where it will not come in contact with the magnetic tape or write-protect notches.
+    * Place a label on the top of the cassette in an area where it will not come in contact with the magnetic tape or write-protect notches.
 
-* * * House in original case if in good condition, rehouse in polypropylene case if original is missing or heavily damaged.
+    * House in original case if in good condition, rehouse in polypropylene case if original is missing or heavily damaged.
 
-* * * Video cassette formats should be stored vertically, short end up.
+    * Video cassette formats should be stored vertically, short end up.
 
-* * Motion picture film
-* * * Use an A-D strip on each reel to assess degradation. Supervising archivist should [record and track results](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records). Scores over 1.5 require urgent action.
+  * Motion picture film
+    * Use an A-D strip on each reel to assess degradation. Supervising archivist should [record and track results](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records). Scores over 1.5 require urgent action.
 
-* * * Place a label on the box or can.
+    * Place a label on the box or can.
 
-* * * Place a label on the reel in an area where it will not come in contact with the film. Cut down the label if necessary.
+    * Place a label on the reel in an area where it will not come in contact with the film. Cut down the label if necessary.
 
-* * * Leave film on reels until reformatted.
+    * Leave film on reels until reformatted.
 
-* * * Tape down end with film tape (do not use any office-grade tapes)
+    * Tape down end with film tape (do not use any office-grade tapes)
 
-* * * If original film is being retained after reformatting, request that the vendor wind on polypropylene cores for long-term storage.
+    * If original film is being retained after reformatting, request that the vendor wind on polypropylene cores for long-term storage.
 
-* * * House in acid free containers or polypropylene cans. Metal cans can accelerate decay.
+    * House in acid free containers or polypropylene cans. Metal cans can accelerate decay.
 
-* * * Several small rolls of related material may be housed in one small container.
+    * Several small rolls of related material may be housed in one small container.
 
-* * * Film must be stored flat, like a pancake.
+    * Film must be stored flat, like a pancake.
