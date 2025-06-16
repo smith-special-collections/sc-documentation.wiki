@@ -18,7 +18,7 @@ This page covers physical handling of media. For instructions on describing audi
 
 * Follow the wiki guidelines for [documenting AV extent](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials).
 
-### * **Housing and labeling physical materials**
+### **Housing and labeling physical materials**
 
 * Label BOTH the item and its individual container – this is important in case the item gets separated from its housing, especially when outsourced for reformatting.
 
