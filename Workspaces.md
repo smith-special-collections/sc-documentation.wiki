@@ -73,8 +73,6 @@ Every location shown in figure 7 will be labeled with a sticker naming the locat
     * [How much time to spend](https://github.com/smith-special-collections/sc-documentation/wiki/How-much-time-to-spend)
 * Accessioning 
     * [Accessioning workflow for students](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-workflow-for-student-workers)
-    * [Creating a new collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-a-new-collection)
-    * [Small CA (College Archives) accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Small-CA-(College-Archives)-accessions)
 * Processing
     * [Overview of processing workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-processing-workflow)
 * Appraisal
