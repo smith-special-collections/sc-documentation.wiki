@@ -1,11 +1,11 @@
 **This page provides guidance on describing audiovisual material in both analog and born-digital form.**
-For information on labeling and housing audiovisual material upon receipt, see the [Media Labeling and housing procedures](https://github.com/smith-special-collections/sc-documentation/wiki/Media-Labeling-and-housing-procedures)
+For information on physical handing (including labeling and housing), see the [Media Labeling and housing procedures](https://github.com/smith-special-collections/sc-documentation/wiki/Media-Labeling-and-housing-procedures)
 
 
 There are two key fields we use to track A/V materials, and to clearly describe them to users: Titles and Extents
 
 ### Title
-**Title** should include a word or brief phrase that identifies the form of communication that the material takes (but not the exact carrier) as well as its content. Including the form of communication is not required at the item level if the series/sub-series the item is part of consists of one form, and the series/sub-series title reflects that form. Using archivists' judgment, you may choose to include this information at the item-level regardless. For example: 
+**Title** should always include a word or brief phrase that identifies the form of communication (e.g., video recording) that the material takes, but not the exact carrier (e.g., VHS).  It also should describe the content. For example: 
 > Video recordings of episodes 1-210
 
 > "You and your mother" sound recording
@@ -15,8 +15,13 @@ The following are examples of a/v formats, which should be included in titles:
 * film recording 
 * [sound recording](http://vocab.getty.edu/page/aat/300028633)
 
-_The **why** behind this practice: Users need to know the form of communication to understand whether a resource fits their research needs. Interacting with ArchivesSpace via the PUI rather than via a traditional finding aid can make users miss hierarchical context._
+_The **why** behind this practice: Users need to know the form of communication to understand whether a resource fits their research needs. Interacting with ArchivesSpace via the PUI rather than via a traditional finding aid can make users miss hierarchical context. Although repeating communication form through lower hierarchical levels is not required by DACS, it follows AMIA and FIAF descriptive standards. This allows finding aid metadata to be more easily repurposed for outsourced reformatting._
 _The **why** behind using the term film recording rather than the AAT term motion picture: but we find that term too ambiguous. Laypeople understand that term mostly to mean feature films rather than anything recorded on film._
+
+Formal titles should be italicized and capitalized.
+> __The Sound of Music__ video recording
+Creator devised, informal titles taken from item labels should be in quotation marks.
+> "Jane's dance recital" film recording
 
 ### Extent
 **Extent** should indicate the number of **items** being described, as well as a plain-English description of the carriers at a minimum. Examples:
@@ -47,6 +52,4 @@ The following are examples of a/v carriers, which should be included in extent c
 
 _The **why** behind this practice: We can report out on number and carriers of our audiovisual content to better understand what we have and to know where material that may need reformatting is in our collections._
 
-
-
-
+If all lower-level data follows current practices for extents, add aggregate higher level extent records (subseries, series, collection). To avoid misleading researchers, do not create aggregate extent statements if you are unsure whether all audiovisual material was given extent records.
