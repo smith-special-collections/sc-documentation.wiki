@@ -1,3 +1,5 @@
+This page covers physical handling of media. For instructions on describing audiovisual material, see the [archival description guidelines for audiovisual material](https://github.com/smith-special-collections/sc-documentation/wiki/Audiovisual-materials).
+
 ## **All audiovisual and computer materials (e.g. sound recordings, videos, films, optical discs, floppies) should be assigned an item number and labeled during accessioning and physical processing.**
 
 * Numbers are assigned by repository across collections.  Use the [Physical media numbers](https://docs.google.com/spreadsheets/d/1Stveq0aKND_5Ib6waFwdc2Mk57geJgcw-a_gnvHtg8k/edit?usp=sharing) Google sheet to determine what the next number is in a repository.  The sheet has columns for the item number, the accession or collection title, the link to the resource record in ASpace, and any issues.  The item number is mandatory, other columns are strongly recommended, but are ultimately at the discretion of the supervising archivist. Each repository will start at .000001 with the initial designator for the repository: CA.000001, MRBC.000001, and SSC.000001.  Number all items consecutively - format does not matter.
