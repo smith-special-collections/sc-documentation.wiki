@@ -19,7 +19,8 @@ _The **why** behind this practice: Users need to know the form of communication 
 _The **why** behind using the term film recording rather than the AAT term motion picture: but we find that term too ambiguous. Laypeople understand that term mostly to mean feature films rather than anything recorded on film._
 
 Formal titles should be italicized and capitalized.
-> __The Sound of Music__ video recording
+> _The Sound of Music_ video recording
+
 Creator devised, informal titles taken from item labels should be in quotation marks.
 > "Jane's dance recital" film recording
 
