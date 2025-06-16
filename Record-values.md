@@ -22,9 +22,7 @@ For the papers and records of individuals and other organizations, we are intere
     * [Structure of collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-collections)
     * [How much time to spend](https://github.com/smith-special-collections/sc-documentation/wiki/How-much-time-to-spend)
 * Accessioning 
-    * [Adding to an existing collection (two options)](https://github.com/smith-special-collections/sc-documentation/wiki/Adding-to-an-existing-collection-(two-options))
-    * [Creating a new collection](https://github.com/smith-special-collections/sc-documentation/wiki/Creating-a-new-collection)
-    * [Small CA (College Archives) accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Small-CA-(College-Archives)-accessions)
+    * [Accessioning workflow for students](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-workflow-for-student-workers)
 * Processing
     * [Overview of processing workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Overview-of-the-processing-workflow)
 * Appraisal
