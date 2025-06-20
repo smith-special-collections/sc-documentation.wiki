@@ -8,8 +8,6 @@
 5. Dan replaces box labels (if necessary)
 6. Dan updates [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1b39si7VkZAfbMM0H4HfnI55UQa6Qgxk0F0mqfjqFmV4/edit#gid=0)
 
-**Exception**: Requests made via the A/V digitization workflow do not need a separate Annex request.
-
 ## Returning Annex Boxes
 1. Requestor returns boxes to designated "Annex return" shelves
 2. Dan e-mails box barcodes to Josh Frankenstein
