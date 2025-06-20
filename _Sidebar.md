@@ -72,7 +72,7 @@
     * [OpenRefine: Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
     * [OpenRefine: Other Helpful Resources and Functions](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
   * [Media Labeling and housing procedures](https://github.com/smith-special-collections/sc-documentation/wiki/Media-Labeling-and-housing-procedures)
-  * [Button boards instructions] (https://github.com/smith-special-collections/sc-documentation/wiki/Button-board-instructions)
+  * [Button boards instructions](https://github.com/smith-special-collections/sc-documentation/wiki/Button-board-instructions)
   * [Pseudonym Management](https://github.com/smith-special-collections/sc-documentation/wiki/Pseudonyms)
   * [Tech Services student manual](https://github.com/smith-special-collections/sc-documentation/wiki/Tech-Services-student-manual)
   * [Uploading files to be linked from ArchivesSpace](https://github.com/smith-special-collections/sc-documentation/wiki/Uploading-files-to-be-linked-from-ArchivesSpace)
