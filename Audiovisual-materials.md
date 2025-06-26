@@ -18,7 +18,7 @@ The following are examples of a/v formats, which should be included in titles:
 _The **why** behind this practice: Users need to know the form of communication to understand whether a resource fits their research needs. Interacting with ArchivesSpace via the PUI rather than via a traditional finding aid can make users miss hierarchical context. Although repeating communication form through lower hierarchical levels is not required by DACS, it follows AMIA and FIAF descriptive standards. This allows finding aid metadata to be more easily repurposed for outsourced reformatting._
 _The **why** behind using the term film recording rather than the AAT term motion picture: but we find that term too ambiguous. Laypeople understand that term mostly to mean feature films rather than anything recorded on film._
 
-Formal titles should be italicized and capitalized.
+Formal titles should be [italicized](https://github.com/smith-special-collections/sc-documentation/wiki/Italicizing-titles-and-creating-hyperlinks) and capitalized.
 > _The Sound of Music_ video recording
 
 Creator devised, informal titles taken from item labels should be in quotation marks.
