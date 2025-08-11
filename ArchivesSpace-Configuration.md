@@ -2,6 +2,10 @@
 
 As part of our ArchivesSpace PUI Implementation Project we requested Lyrasis do several update/changes to our look and configuration.
 
+## Plugins
+* [aspace-oauth](https://github.com/lyrasis/aspace-oauth)
+* [payments module](https://github.com/hudmol/payments_module)
+
 ## Inheritance Rules
 * Disable Inheritance Rules on:
    * Component ID
