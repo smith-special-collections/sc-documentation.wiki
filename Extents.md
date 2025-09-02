@@ -25,6 +25,13 @@ In addition to recording size and quantity of files, include other units of meas
 
 >3750 Gigabytes (58,439 digital files, including 20,879 WAV files that total approximately 75 hours in duration)
 
+## Recording A/V extents at the Collection level
+Do not add separate extents for different formats (e.g. cassettes, DVDs, VHS) at the collection level. Instead, combine different formats into a single extent, using the type of "items" and specifying the amount of each type in the container summary.
+
+**Example**
+
+>224 items (168 Betacam cassettes, 3 VHS-C cassettes, 15 U-matic cassettes, 6 Video 8 cassettes, 7 VHS cassettes, 22 Hi-8 cassettes, 1 DAT cassette, 1 8mm cassette, 1 ¼” audio reel)
+
 
 
 
