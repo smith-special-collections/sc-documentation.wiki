@@ -42,5 +42,5 @@ Boosted Collection in results list.
 * Changed label on the user defined boolean 1 to "Do not sync metadata to Compass" - this information is in the locales file. This impacts the Berry Hill metadata synchronization workflow
 
 ## Other changes
-Allowed admins access to systems info
-Set bulk archival object updater to create missing top containers
+* Allowed admins access to systems info
+* Set bulk archival object updater to create missing top containers
