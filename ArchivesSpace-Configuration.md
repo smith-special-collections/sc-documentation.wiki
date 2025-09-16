@@ -33,9 +33,14 @@ AppConfig[:oai_ead_options] = { :include_daos => true, :use_numbered_c_tags => t
 * Added links to other Smith sites in footer
 * Changed "Dates" label to "Dates of Material" - this information is in the locales file
 * Suppressed the "Request" button
+* Moved navigation tree to the left
 
 ## Search results
 Boosted Collection in results list.
 
 ## User-defined fields
 * Changed label on the user defined boolean 1 to "Do not sync metadata to Compass" - this information is in the locales file. This impacts the Berry Hill metadata synchronization workflow
+
+## Other changes
+Allowed admins access to systems info
+Set bulk archival object updater to create missing top containers
