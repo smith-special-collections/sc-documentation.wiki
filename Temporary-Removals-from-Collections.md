@@ -13,6 +13,7 @@ Once the material is returned, delete the note.
 
 # Documenting Temporary Removals from Bibliographically Controlled Collections
 
-Add a temporary location of "SC Special Collections Exhibit (SCSPX) to the holdings record in FOLIO.
+Add a temporary location of "SC Special Collections Exhibit (SCSPX) to the item record in FOLIO.
+Change the status of the item to "Unavailable".
 
-Once material is returned, remove the temporary location.
+Once material is returned, remove the temporary location and send the barcode to the Metadata Archivist to check the material back in.
