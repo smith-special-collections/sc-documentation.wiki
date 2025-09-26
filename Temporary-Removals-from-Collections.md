@@ -16,4 +16,4 @@ Once the material is returned, delete the note.
 Add a temporary location of "SC Special Collections Exhibit (SCSPX) to the item record in FOLIO.
 Change the status of the item to "Unavailable".
 
-Once material is returned, remove the temporary location and send the barcode to the Metadata Archivist to check the material back in.
+Once material is returned, remove the temporary location and send the barcode to the Metadata Archivist to check the material back in, or check it in yourself if you have the appropriate FOLIO permissions.
