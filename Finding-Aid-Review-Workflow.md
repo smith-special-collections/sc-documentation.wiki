@@ -18,7 +18,7 @@ Finding aids under review should be titled “Draft finding aid to the ... paper
 2. Revised draft is sent to Kit. 
 
 3. After issues identified during the review with Kit are resolved, the revised draft distributed to TS staff and PS staff.
-   - Send to: Dan, Michelle, Megan, Leslie, Miriam, Kate, Bena, and all TS student/post-bacc workers.
+   - Send to: All TS and PS staff (excluding Kit)
    - Create a Google Document for comments in [Special Collections\Technical Services for Special Collections\Collection Management\Comments on Draft Finding Aids for Review](https://drive.google.com/drive/folders/1Ved6l3-yjORJLkaBRFvVsH7Rg2oxbepR?usp=drive_link).
 
    - Reading Room/Public Services staff will be reviewing with an eye toward issues that impact user experience, e.g. missing information, hierarchy, confusing or unclear description. TS staff will be reviewing for compliance with DACS and local standards, clear and cohesive writing, and inclusive/reparative description. There will be overlap in these areas and all readers are encouraged to weigh in with any concerns. All comments should be made on the Google Document in order to prevent redundant suggestions, and because the commentary may be helpful to others.
