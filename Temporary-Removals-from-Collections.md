@@ -11,6 +11,9 @@ Example for Biren slideshow: `Removed for digitization, November 1, 2021.  Antic
 
 Once the material is returned, delete the note.
 
+If significant portions of the accessible collection are being removed, additionally notify staff (via email, Slack, or at a meeting) and update the collection level Conditions Governing Access note to include the text:
+> `<emph render="bold">[Significant portions of] this collection will be unavailable due to [reason] starting on [date].  The anticipated date of return is [date].  Contact Special Collections for details.</emph>`
+
 # Documenting Temporary Removals from Bibliographically Controlled Collections
 
 Add a temporary location of "SC Special Collections Exhibit (SCSPX) to the item record in FOLIO.
