@@ -63,6 +63,7 @@
     * [Moldy Materials](https://github.com/smith-special-collections/sc-documentation/wiki/Moldy-Materials)
     * [Processing Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Processing)
       * [Separations procedure](https://github.com/smith-special-collections/sc-documentation/wiki/Separations-procedure)
+    * [Redactions](https://github.com/smith-special-collections/sc-documentation/wiki/Redactions)
     * [Temporary Removals from Collections](https://github.com/smith-special-collections/sc-documentation/wiki/Temporary-Removals-from-Collections)
   * [Finding Aid Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Metadata-Requirements)
   * [Finding Aid Review Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Finding-Aid-Review-Workflow)
