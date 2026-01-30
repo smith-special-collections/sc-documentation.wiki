@@ -75,11 +75,10 @@ As of April 2024 there are 19 distinct named book collections in the MRBC. These
 
 For details on the Summer 2019 Named Book Collections Project see the [detailed documentation](https://docs.google.com/document/d/19KEp3W5naxVAIloC68W4bVtLMk_J8k0KzcNVplacWgc).
 
-### Professor Stone Class Selections
+### Class Selections from a specific professor
 
-Books selected by students in Professor Andrea Stone's class must contain the following specific fields:
-
+Certain classes select books or other materials for addition to the MRBC, and they must contain specific notes and subject headings:
 | MARC field | Entry |
 |---|---|
-| 500 | $a SC/MRBC: This item was selected by Smith College students in a course taught by Professor Andrea Stone ([Semester] [Year]). $5 MNS |
-| 710 2\ |  $a Professor Stone Class Selections. $5 MNS |
+| 500 | $a SC/MRBC: This item was selected by Smith College students in a course taught by Professor [name] ([Semester] [Year]). $5 MNS |
+| 710 2\ |  $a Professor [LastName] Class Selections. $5 MNS |
