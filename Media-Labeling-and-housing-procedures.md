@@ -75,7 +75,7 @@ This page covers physical handling of media. For instructions on describing audi
     * Video cassette formats should be stored vertically, short end up.
 
   * Motion picture film
-    * Use an A-D strip on each reel to assess degradation. Supervising archivist should [record and track results](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records). Scores over 1.5 require urgent action.
+    * Use an A-D strip on each reel to assess degradation. Check the A-D strip two weeks after placing them on the reel(s). Supervising archivist should [record and track results](https://github.com/smith-special-collections/sc-documentation/wiki/Assessment-records). Scores over 1.5 require urgent action.
 
     * Place a label on the box or can.
 
