@@ -5,12 +5,12 @@
 * * For donations, the curator works with the donor to sign a deed of gift, which is complete when countersigned by the Special Collections Director.
 
 2.  MRBC curator submits [MRBC Acquisition Submission Form](https://airtable.com/appWf4rGbH6bIXXV1/pagHWHlUfaMNPdtrp/form) to record acquisition in Airtable.
-* * When known/available, the submission form should include OCLC# of desired master record, suggested access points, and other notes to assist in cataloging. Note it an item should be prioritized for cataloging or assigned to a specific cataloger.
+* * When known/available, the submission form should include OCLC# of desired master record, suggested access points, and other notes to assist in cataloging. Note if an item should be prioritized for cataloging or assigned to a specific cataloger.
 * * Administrative Assistant will track purchases and logistics, and will update the airtable record accordingly.
 
 3. Curator places the new material on the accession shelf, along with either a copy of the invoice and any bookseller’s description present, or the deed of gift and any correspondence with the donor. 
 
-4. The Accessioning Archivist uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
+4. The Administrative Assistant uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
 
 5. The Accessioning Archivist will import the selected master record from OCLC Worldshare into FOLIO. Using a template, the Accessioning Archivist adds specific fields requested by the Curator, and adds the following local note:
 500 _ _ $a SC/MRBC: This material has been accessioned but not yet cataloged. It can still be requested and used in Special Collections. $5 MNS
@@ -29,7 +29,7 @@
    * The book is also marked with the MRBC security markings. (See documentation for this in Team Drive/Technical Services/Processing.)
    * The book is placed in additional housing or support if needed (e.g. binder’s boards, container, cotton tape).
 
-11. The book is placed on the cataloging shelf, along with the supporting materials from the curator.
+11. The book is placed on the cataloging shelf, along with the supporting materials from the curator. The Accessioning Archivist adds the location to the bib record according to the instructions in the [Looking Up and Adding Locations in FOLIO document](https://docs.google.com/document/d/1TtHi7eeQyQrImdrYL2BY3e1oOOWOuge1zHw9BJrHIEQ/edit?usp=sharing).
  
 
 
