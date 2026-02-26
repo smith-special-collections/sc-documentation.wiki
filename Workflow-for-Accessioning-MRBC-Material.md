@@ -14,7 +14,7 @@
 
 5. The Accessioning Archivist will import the selected master record from OCLC Worldshare into FOLIO. Using a template, the Accessioning Archivist adds specific fields requested by the Curator, and adds the following local note:
 
-> 500 _ _ $a SC/MRBC: This material has been accessioned but not yet cataloged. It can still be requested and used in Special Collections.  MNS
+> 500 _ _ $a SC/MRBC: This material has been accessioned but not yet cataloged. It can still be requested and used in Special Collections.  $5 MNS
 
 6. The Accessioning Archivist creates basic holdings and item records in FOLIO.
 
