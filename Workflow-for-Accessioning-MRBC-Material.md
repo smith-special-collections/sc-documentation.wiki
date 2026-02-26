@@ -2,11 +2,20 @@
 
 1. MRBC curator acquires new material and reviews it. 
    * For purchases, she sends the Administrative Assistant the invoice and the Administrative Assistant completes the purchase.
-   * For donations, the curator works with the donor to sign a deed of gift, which is complete when countersigned by the Special Collections Director.  
+   * For donations, the curator works with the donor to sign a deed of gift, which is complete when countersigned by the Special Collections Director.
+
+2.  MRBC curator submits [MRBC Acquisition Submission Form](https://airtable.com/appWf4rGbH6bIXXV1/pagHWHlUfaMNPdtrp/form) to record acquisition in Airtable.
+   * When known/available, the submission form should include OCLC# of desired master record, suggested access points, and other notes to assist in cataloging. Note it an item should be prioritized for cataloging or assigned to a specific cataloger.
+   * Administrative Assistant will track purchases and logistics, and will update the airtable record accordingly.
 
 2. Curator places the new material on the accession shelf, along with either a copy of the invoice and any bookseller’s description present, or the deed of gift and any correspondence with the donor. 
 
-3. The staff member accessioning new acquisitions uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
+3. The Accessioning Archivist uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
+
+4. The Accessioning Archivist will import the selected master record from OCLC Worldshare into FOLIO. Using a template, the Accessioning Archivist adds specific fields requested by the Curator, and adds the following local note:
+500 _ _ $a SC/MRBC: This material has been accessioned but not yet cataloged. It can still be requested and used in Special Collections. $5 MNS
+
+5. The Accessioning Archivist creates basic holdings and item records in FOLIO.
 
 4. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
