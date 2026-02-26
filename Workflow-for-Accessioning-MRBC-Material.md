@@ -20,17 +20,15 @@
 
 7. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
-8. For purchases that include published books or codices, individual accession records are created, following [Accession Record Metadata Requirements](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements). Accession numbers are assigned sequentially in ASpace. There should be a 1:1 ratio for an accession record and bibliographic record. Some of this work may be appropriate to assign to students under the staff member’s close supervision.
+8. For gifts that include multiple codices, the staff Accessioning Archivist creates a "parent" accession record following the [Metadata Requirements for Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements) and describes the gift in bulk. Each book or codex will then receive an individual accession record and link the "parent" accession record in the Related accession sub-record field. Each book or codex will inherit the "parent" accession number with an additional 4th identifier component.
 
-9. For gifts that include multiple codices, the staff member responsible for accessioning creates a "parent" accession record following the [Metadata Requirements for Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements) and describes the gift in bulk. Each book or codex will then receive an individual accession record and link the "parent" accession record in the Related accession sub-record field. Each book or codex will inherit the "parent" accession number with an additional 4th identifier component.
-
-10. The book is marked with the following information on the top right verso of the final printed page:
-   * Accession number (e.g. #2019-M-0002-0003)
+9. The book is marked with the following information on the top right verso of the final printed page:
+   * Accession number (e.g. #2019-M-0002 for a single accession, #2019-M-0002-0003 for the 3rd book in an accession with multiple items such as the Raymo Chaucer collection)
    * Name of source of acquisition (e.g., donor, bookseller, artist). For donations, write “g.” in front of the name. Donors who are alumnae should also have the year of their graduation at the end. (ABC Bookseller) ; (g. Minnie Mouse, 1928)
    * The book is also marked with the MRBC security markings. (See documentation for this in Team Drive/Technical Services/Processing.)
    * The book is placed in additional housing or support if needed (e.g. binder’s boards, container, cotton tape).
 
-11. The book is placed on the cataloging shelf, along with the supporting materials from the curator. The Accessioning Archivist adds the location to the bib record according to the instructions in the [Looking Up and Adding Locations in FOLIO document](https://docs.google.com/document/d/1TtHi7eeQyQrImdrYL2BY3e1oOOWOuge1zHw9BJrHIEQ/edit?usp=sharing).
+10. The book is placed on the cataloging shelf, along with the supporting materials from the curator. The Accessioning Archivist adds the location to the bib record according to the instructions in the [Looking Up and Adding Locations in FOLIO document](https://docs.google.com/document/d/1TtHi7eeQyQrImdrYL2BY3e1oOOWOuge1zHw9BJrHIEQ/edit?usp=sharing).
  
 
 
