@@ -1,17 +1,17 @@
 # Overview
-This workflow covers the process for digitizing and disposal of moldy or otherwise contaminated materials that have been appraised as being of sufficient permanent _informational_ value to require special treatment.
+This workflow covers the process for digitizing and disposal of excessively large or moldy materials that have been appraised as being of sufficient permanent _informational_ value to require special treatment.
 # Exclusions
-* Material where exact reproduction is desirable (e.g., original photographic material and other visual works): May create parallel process for this in the future
 * Bibliographically controlled material: Unlikely to arise, but process can easily be modified to accommodate should that happen
 * Audiovisual material and other outsourced work
 # Process
 ## Preparation and Planning
 * Determine who will be responsible for scanning and overall management of process
-  * Scanning must be done by staff, students should never be responsible for working with moldy materials
+  * The Imaging Center is ideal for handling banners or other very large items
+  * Scanning of moldy materials must be done by staff, students should never be responsible for working with moldy materials
   * For accessioning or processing projects, the responsible person should be the staff member in charge of the project
   * In all other cases, the Collections Archivist is responsible 
-* If necessary, create new archival objects for undescribed material or to break up archival objects that are only partially impacted by mold
-## Scanning
+* If necessary, create new archival objects for undescribed material or to break up archival objects that are only partially impacted
+## Scanning for moldy materials
 * Use Epson Scan 2 with following settings
   * TIFF
   * Resolution: 400 dpi
@@ -34,8 +34,9 @@ This workflow covers the process for digitizing and disposal of moldy or otherwi
 1. MA or assistant creates [Existence and Location of Copies note](https://github.com/smith-special-collections/sc-documentation/wiki/Existence-and-Location-of-Copies-note) to the archival object.
 1. MA notifies submitter that post-processing is complete and remainder of the workflow can be carried out
 ## Disposal
-Once QA is complete, safely dispose of originals in a sealed garbage bag.  As this process replaces the historical process of photocopying for preservation purposes, no permission from donors is required for disposal unless a specific exception is in the deed of gift (extremely rare).
+Once QA is complete, safely dispose of moldy originals in a sealed garbage bag.  As this process replaces the historical process of photocopying for preservation purposes, no permission from donors is required for disposal unless a specific exception is in the deed of gift (extremely rare).
 ## Documentation
-* Delete references to moldy material from conditions governing access notes
+* If relevant, delete references to moldy material from conditions governing access notes
 * Add appraisal notes at the most appropriate level of description (usually the same as where the conditions governing access notes were) stating
   * In [month/year], this material was discarded due to mold after being digitized.
+  * In [month/year], this material was photographed and the originals discarded.
