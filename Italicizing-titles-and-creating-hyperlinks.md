@@ -13,3 +13,6 @@ The same mechanism can also be used for titles in notes, for example a scope and
 
 For example: 
     `<extref href="http://libraries.smith.edu/libs/ssc/lives-intro.html">Full transcripts</extref> of many interviews are available online.`
+
+These can be combined by wrapping title tags around an external link tag.
+> `<title><extref href="URL">TEXT</extref></title>`
