@@ -13,7 +13,7 @@ Identify approach based on cost/benefit considerations (factors include file for
 [TO ADD]
 
 ## Approach 3: Re-key or copy/paste legacy inventory
-1. Retype or copy-paste data into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools) (for very short inventories, directly entering into ArchivesSpace may be even easier)
+1. Retype or copy-paste data into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/sc-workflow-scripts/blob/master/bulk_import_template_smith_version.xlsx) (for very short inventories, directly entering into ArchivesSpace may be even easier)
 2. Import into ArchivesSpace
 
 ## Approach 4: Data cleanup and transformation
