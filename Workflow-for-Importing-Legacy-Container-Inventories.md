@@ -22,6 +22,6 @@ Identify approach based on cost/benefit considerations (factors include file for
     * [Data Cleanup Scripts](https://github.com/smith-special-collections/sc-documentation/wiki/Data-Cleanup-in-OpenRefine)
     * [Other Helpful Resources and Functions](https://github.com/smith-special-collections/sc-documentation/wiki/OpenRefine-Cheat-Sheet)
 2. Download as Excel spreadsheet
-3. Copy and paste (make sure to paste values only) into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/a2c-tools)
+3. Copy and paste (make sure to paste values only) into template for the [Excel import spreadsheet](https://github.com/smith-special-collections/sc-workflow-scripts/blob/master/bulk_import_template_smith_version.xlsx)
 4. If appropriate, add additional data.
 5. Import into ArchivesSpace
