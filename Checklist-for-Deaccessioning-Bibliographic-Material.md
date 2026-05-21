@@ -1,7 +1,7 @@
 This is the work carried out after the normal deaccessioning process results in a signed deaccession authorization form filed in the applicable electronic donor file(s) and the appropriate catalog record(s) have been deleted from FOLIO (and OCLC if applicable).
 
 1. Recordkeeping
-   1. For pre-2018 MRBC accessions: Look up the item in the paper accession books and cross out the entry.
+   1. For pre-2018 MRBC accessions: No additional action needed.
    1. For MRBC accessions from 2018 to mid-2024 (ending with 2024-M-0108): Find the accession record in ArchivesSpace and delete it. 
    1. For all subsequent bibliographic accessions: No additional action needed.
 1. In the item, stamp the withdrawn stamp over any Smith College bookplate or accession information.  If neither is present, stamp over any repository stamp.
