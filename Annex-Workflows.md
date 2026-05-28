@@ -13,13 +13,13 @@
 3. Boxes are picked up from the Reading Room and returned to the Annex
 4. Dan updates [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1b39si7VkZAfbMM0H4HfnI55UQa6Qgxk0F0mqfjqFmV4/edit#gid=0)
 
-## Permanently Removing Boxes from Annex [OUT OF DATE]
+## Permanently Removing Boxes from Annex [OUT OF DATE?]
 1. Dan notifies DADE staff (Andrew Kretschmar, Micah Walter, and Josh Frankenstein) of the boxes to be removed and their destination
 2. If Facilities or a vendor (usually InfoShred) is involved, Teah coordinates
 3. DADE staff determine best method of carrying out removal and handle deletion of boxes from SIS
 4. Dan updates ArchivesSpace as necessary
 
-## Sending Additional Boxes for Permanent Storage at Annex (currently must be a one-to-one match with boxes being permanently removed) [OUT OF DATE]
+## Sending Additional Boxes for Permanent Storage at Annex (currently must be a one-to-one match with boxes being permanently removed) [OUT OF DATE?]
 1. Dan notifies DADE staff (Andrew Kretschmar, Micah Walter, and Josh Frankenstein) of number of boxes to be sent and requests SIS barcodes
 2. DADE staff send SIS barcodes to Dan, who adds them to boxes
 3. Dan follows normal return process to send new boxes to Annex (in batches depending if requested by Josh)
