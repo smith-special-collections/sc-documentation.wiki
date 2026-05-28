@@ -20,9 +20,9 @@ New folders should include a legible title and the dates of the material inside.
 * Make sure no folders are overfilled. Split the papers into two or more folders and number them. Example: (Business correspondence 1 of 2) and (Business correspondence 2 of 2) 
 * Make sure to adjust folders’ depth using the score lines on the folders
 * Limitations when rehousing materials
-* Only remove staples and paper clips if they are already rusty and damaging the paper
-* Re-use as much of the existing description as possible—don’t spend time providing more detailed file descriptions unless told otherwise
-* Only replace folders if they are dirty, illegible, or damaged
+  * Only remove staples and paper clips if they are already rusty and damaging the paper
+  * Re-use as much of the existing description as possible—don’t spend time providing more detailed file descriptions unless told otherwise
+  * Only replace folders if they are dirty, illegible, or damaged
 
 # Common types of containers
 | Container name  | Dimensions | Folders used | Labels used | Container type | Notes |
