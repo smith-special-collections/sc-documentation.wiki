@@ -38,7 +38,7 @@ This page covers physical handling of media. For instructions on describing audi
     * Store individual audio cassettes vertically.
 
   * Audio recordings - reel-to-reel tapes
-    * House each reel in a size-appropriate acid-free box or polypropylene case.
+    * House in original case if in good condition, rehouse in acid free or polypropylene case if original is missing or heavily damaged.
 
     * Place a label on the box or case.
 
