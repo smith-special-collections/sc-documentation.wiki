@@ -16,7 +16,7 @@
 
 > 500 _ _ $a SC/MRBC: This material has been accessioned but not yet cataloged. It can still be requested and used in Special Collections.  $5 MNS
 
-6. The Accessioning Archivist creates basic holdings and item records in FOLIO.
+6. The Accessioning Archivist creates basic holdings and item records in FOLIO, following the [Bibliographic Accessioning in FOLIO workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Bibliographic-Accessioning-in-FOLIO).
 
 7. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
