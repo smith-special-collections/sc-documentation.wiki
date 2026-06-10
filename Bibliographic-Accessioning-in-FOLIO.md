@@ -93,6 +93,6 @@
 
 14. Click back into the item record by clicking on the carat left of the Holdings information to see the item.  Click on “No barcode” to access the item record and choose “Edit” from the “Actions” menu.
 
-    * Click on “Add administrative note” in the “Administrative data” section and add “Location: 1 Cube, 161 D 4.”  Click “Save & close.”
+    * Click on “Add administrative note” in the “Administrative data” section and add the location of the item once shelved in the Cube.  Click “Save & close.”
 <img width="319" height="165" alt="Screenshot 2026-06-10 at 3 23 56 PM" src="https://github.com/user-attachments/assets/485dbc33-0410-47d9-bfe5-0e41ade5e81d" />
 
