@@ -11,7 +11,7 @@ Archival material has a whole life cycle before it comes to us for accessioning 
 ***
 ## Contents for Tech Services student manual 
 * Smith College Special Collections
-    * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)    *
+    * [Our repositories](https://github.com/smith-special-collections/sc-documentation/wiki/Our-Repositories)
 * Overview
     * [The records life cycle](https://github.com/smith-special-collections/sc-documentation/wiki/The-records-life-cycle)
     * [Structure of collections](https://github.com/smith-special-collections/sc-documentation/wiki/Structure-of-collections)
