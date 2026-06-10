@@ -12,23 +12,27 @@
 
 4. The Administrative Assistant uploads the corresponding documentation (invoice, bookseller's description, or deed of gift) to the shared drive.
 
-5. The Accessioning Archivist will import the selected master record from OCLC Worldshare into FOLIO. Using a template, the Accessioning Archivist adds specific fields requested by the Curator, and adds the following local note:
+1. Take the next number in the Accession numbers spreadsheet for the correct calendar year in the [Annual Accession Numbers](https://drive.google.com/drive/folders/13E1GLF4MgpgbHlB5lZde8NpB3V3r5aZ4?usp=drive_link) folder in the G Drive.  Enter the book title in the Accession or Collection title column.
 
-> 500 _ _ $a SC/MRBC: This material has been accessioned but not yet cataloged. It can still be requested and used in Special Collections.  $5 MNS
+1. The Accessioning Archivist creates basic holdings and item records in FOLIO, following the [Bibliographic Accessioning in FOLIO workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Bibliographic-Accessioning-in-FOLIO).
 
-6. The Accessioning Archivist creates basic holdings and item records in FOLIO, following the [Bibliographic Accessioning in FOLIO workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Bibliographic-Accessioning-in-FOLIO).
+1. Add the URL to the Instance record in FOLIO to the ASpace/FOLIO link column of the  Accession numbers spreadsheet.  In the [MRBC Acquisitions Tracking Airtable base](https://airtable.com/invite/l?inviteId=invY7e8HkkGgp8NVj&inviteToken=69dc1f568c19f0199d2e9e84d4c69b9900430d54d24a53fd52a097d654ee3168&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts), complete the following fields:
+    * "Accessioned!"
+    * "Accessioned date"
+    * "Accession number"
+    * "Location after accessioning"
 
-7. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
+1. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
-8. For gifts that include multiple codices, the staff Accessioning Archivist creates a "parent" accession record following the [Metadata Requirements for Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements) and describes the gift in bulk. Each book or codex will then receive an individual accession record and link the "parent" accession record in the Related accession sub-record field. Each book or codex will inherit the "parent" accession number with an additional 4th identifier component.
+1. For gifts that include multiple codices, the staff Accessioning Archivist creates a "parent" accession record following the [Metadata Requirements for Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements) and describes the gift in bulk. Each book or codex will then receive an individual accession record and link the "parent" accession record in the Related accession sub-record field. Each book or codex will inherit the "parent" accession number with an additional 4th identifier component.
 
-9. The book is marked with the following information on the top right verso of the final printed page:
+1. The book is marked with the following information on the top right verso of the final printed page:
    * Accession number (e.g. #2019-M-0002 for a single accession, #2019-M-0002-0003 for the 3rd book in an accession with multiple items such as the Raymo Chaucer collection)
    * Name of source of acquisition (e.g., donor, bookseller, artist). For donations, write “g.” in front of the name. Donors who are alumnae should also have the year of their graduation at the end. (ABC Bookseller) ; (g. Minnie Mouse, 1928)
    * The book is also marked with the MRBC security markings. (See documentation for this in Team Drive/Technical Services/Processing.)
    * The book is placed in additional housing or support if needed (e.g. binder’s boards, container, cotton tape).
 
-10. The book is placed on the cataloging shelf, along with the supporting materials from the curator. The Accessioning Archivist adds the location to the bib record according to the instructions in the [Looking Up and Adding Locations in FOLIO document](https://docs.google.com/document/d/1TtHi7eeQyQrImdrYL2BY3e1oOOWOuge1zHw9BJrHIEQ/edit?usp=sharing).
+1. The book is placed on the cataloging shelf, along with the supporting materials from the curator. The Accessioning Archivist adds the location to the bib record according to the instructions in the [Looking Up and Adding Locations in FOLIO document](https://docs.google.com/document/d/1TtHi7eeQyQrImdrYL2BY3e1oOOWOuge1zHw9BJrHIEQ/edit?usp=sharing).
  
 
 
