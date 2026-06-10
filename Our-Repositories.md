@@ -1,6 +1,6 @@
 The Smith College Special Collections is made up of three repositories: College Archives, Sophia Smith Collection, and the Mortimer Rare Book Collection.
 
-# [Smith College Archives(https://libraries.smith.edu/special-collections/college-archivesl)]
+# [Smith College Archives](https://libraries.smith.edu/special-collections/college-archivesl)
 The College Archives collects materials that document the life of the College, its faculty, students, alumnae, and staff. Materials range from documents produced by employees of the College in the course of College business; materials documenting the support of academic enterprises of faculty and students; and unpublished material produced by undergraduate and graduate students during the course of their academic careers at Smith, including material that was produced during off-campus academic programs, such as Smith’s Junior Year Abroad programs.
 # [Sophia Smith Collection of Women’s History](https://libraries.smith.edu/special-collections/sophia-smith-collection-womens-history)
 The Sophia Smith Collection is a repository of manuscripts, archives, photographs, periodicals and other primary sources in women's history. It was founded in 1942 to be the library's distinctive contribution to the college's mission of educating women. Today, the Collection consists of over 700 collections (over 10,700 linear feet) of material in manuscript, print, and audiovisual formats. The holdings document the historical experience of women in the United States and abroad from the colonial era to the present.
