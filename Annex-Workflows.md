@@ -4,13 +4,15 @@
 1. Requester contacts Dan with the box information (must include _either_ the barcode or full identifier for each box).
 2. Dan submits [FCI form](https://docs.google.com/forms/d/e/1FAIpQLSeSrYqsH2egwtK92astGhW2cK8vmEJr59SjoMi1EUbLh6k_cQ/viewform)
 3. Randy delivers boxes to Special Collections Reading Room
+4. Reading Room staff person notifies Dan
 5. Dan replaces box labels (if necessary)
 6. Dan updates [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1b39si7VkZAfbMM0H4HfnI55UQa6Qgxk0F0mqfjqFmV4/edit#gid=0)
+7. Dan notifies requester
 
 ## Returning Annex Boxes
 1. Requestor returns boxes to designated "Annex return" shelves
 2. Dan submits [FCI form](https://docs.google.com/forms/d/e/1FAIpQLSeSrYqsH2egwtK92astGhW2cK8vmEJr59SjoMi1EUbLh6k_cQ/viewform)
-3. Boxes are picked up from the Reading Room and returned to the Annex
+3. Randy picks up boxes from the Reading Room
 4. Dan updates [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1b39si7VkZAfbMM0H4HfnI55UQa6Qgxk0F0mqfjqFmV4/edit#gid=0)
 
 ## Permanently Removing Boxes from Annex [OUT OF DATE?]
