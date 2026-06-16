@@ -46,13 +46,13 @@
 <img width="400" height="139" alt="Screenshot 2026-06-10 at 3 16 06 PM" src="https://github.com/user-attachments/assets/65c604c8-9e22-4e05-a0e5-704c845203f8" />
 
 * In “Location” section
-        * “Permanent” should be one of the following, as appropriate:
-            * SC Rare Book Collection (SRBC)
-            * SC College Archives (SCA)
-            * SC Rare Book Collection Reference (SCBCR)
-            * SC Sophia Smith Collection (SCSSC)
-            * SC Special Collections browsing (SPBRO)
-        * Type in the acronyms in parentheses above to find the correct repository.  The example below is for MRBC items or SC Rare Book Collection (SRBC).
+    * “Permanent” should be one of the following, as appropriate:
+        * SC Rare Book Collection (SRBC)
+        * SC College Archives (SCA)
+        * SC Rare Book Collection Reference (SCBCR)
+        * SC Sophia Smith Collection (SCSSC)
+        * SC Special Collections browsing (SPBRO)
+    * Type in the acronyms in parentheses above to find the correct repository.  The example below is for MRBC items or SC Rare Book Collection (SRBC).
 
 <img width="471" height="176" alt="Screenshot 2026-06-10 at 3 20 09 PM" src="https://github.com/user-attachments/assets/959a23d7-93b9-4497-9afa-e6b7f3d3e283" />
 
