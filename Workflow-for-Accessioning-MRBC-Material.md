@@ -24,7 +24,7 @@
 
 1. For manuscript collections, complete the remainder of the [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist) at this point.
 
-1. For gifts that include multiple codices, the staff Accessioning Archivist creates a "parent" accession record following the [Metadata Requirements for Accession Records](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements) and describes the gift in bulk. Each book or codex will then receive an individual accession record and link the "parent" accession record in the Related accession sub-record field. Each book or codex will inherit the "parent" accession number with an additional 4th identifier component.
+1. For gifts that include multiple codices, add a fourth identifier component, starting at 0001, for each item.  Example: 2026-M-0072-0001.
 
 1. The book is marked with the following information on the top right verso of the final printed page:
    * Accession number (e.g. #2019-M-0002 for a single accession, #2019-M-0002-0003 for the 3rd book in an accession with multiple items such as the Raymo Chaucer collection)
