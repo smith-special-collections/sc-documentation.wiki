@@ -105,11 +105,7 @@
 <p align="center">
 <img width="630" height="100" alt="Screenshot 2026-06-10 at 3 22 41 PM" src="https://github.com/user-attachments/assets/46bd1e0a-0e26-4359-86d8-2d77738bc071" />
 </p>
-* Click on “Add administrative note” in the “Administrative data” section and add "Location: 1 Cube, 161 D 4".  
-* Click “Save & close.”
-
-<p align="center">
-<img width="319" height="165" alt="Screenshot 2026-06-10 at 3 23 56 PM" src="https://github.com/user-attachments/assets/485dbc33-0410-47d9-bfe5-0e41ade5e81d" />
+  * Click on “Add administrative note” in the “Administrative data” section and add "Location: 1 Cube, 161 D 4".
 
 * Under “Item data”
     * In Material type field, select Book from the drop-down menu.
