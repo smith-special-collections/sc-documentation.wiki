@@ -44,7 +44,6 @@ Provide source of material, the date it came to the collection, and the type of 
 
 Use for CA if retention is non-permanent.  Follow guidance for [accessioning non-permanent CA records](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Non-permanent-CA-Records).
 
-Use for SSC to document the reason for acquisition.
 
 
 ## **Acquisition type**
