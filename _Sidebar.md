@@ -45,7 +45,7 @@
 * Workflows and Metadata Requirements
   * Accessioning
     * [Accessioning Checklist](https://github.com/smith-special-collections/sc-documentation/wiki/Accessioning-Checklist)
-    * [Accession Record Metadata Requirements for Sophia Smith Collection and College Archives Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements-for-Sophia-Smith-Collection-and-College-Archives-Accessions)
+    * [Accession Record Metadata Requirements for Archival Accessions](https://github.com/smith-special-collections/sc-documentation/wiki/Accession-Record-Metadata-Requirements-for-Archival-Accessions)
     * [Digital Accessioning Workflow](https://github.com/smith-special-collections/sc-documentation/wiki/Digital-accessioning-workflow)
     * [Workflow for Accessioning Manuscripts & Archives](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-Manuscripts-&-Archives)
     * [Workflow for Accessioning MRBC Material](https://github.com/smith-special-collections/sc-documentation/wiki/Workflow-for-Accessioning-MRBC-Material)
