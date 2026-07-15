@@ -92,19 +92,24 @@
 * Click Save and close.
 
 13. Add item
-    * Click “Add item” next to holdings.
+*   Click “Add item” next to holdings.
 
 <p align="center">
 <img width="418" height="208" alt="Screenshot 2026-06-10 at 3 22 17 PM" src="https://github.com/user-attachments/assets/331c7425-8fd8-497a-8199-e2db8706efaf" />
 </p>
 
 * If we have multiple copies of the same volume, you’ll need to add 2 items, each with its own barcode.
-    * Under “Administrative data”
-        * In Accession number field, put the accession number.
+  * Under “Administrative data”
+      * In Accession number field, put the accession number.
 
 <p align="center">
 <img width="630" height="100" alt="Screenshot 2026-06-10 at 3 22 41 PM" src="https://github.com/user-attachments/assets/46bd1e0a-0e26-4359-86d8-2d77738bc071" />
 </p>
+* Click on “Add administrative note” in the “Administrative data” section and add "Location: 1 Cube, 161 D 4".  
+* Click “Save & close.”
+
+<p align="center">
+<img width="319" height="165" alt="Screenshot 2026-06-10 at 3 23 56 PM" src="https://github.com/user-attachments/assets/485dbc33-0410-47d9-bfe5-0e41ade5e81d" />
 
 * Under “Item data”
     * In Material type field, select Book from the drop-down menu.
@@ -124,8 +129,4 @@
 
 14. Click back into the item record by clicking on the carat left of the Holdings information to see the item.  Click on “No barcode” to access the item record and choose “Edit” from the “Actions” menu.
 
-    * Click on “Add administrative note” in the “Administrative data” section and add the location of the item once shelved in the Cube.  Click “Save & close.”
-
-<p align="center">
-<img width="319" height="165" alt="Screenshot 2026-06-10 at 3 23 56 PM" src="https://github.com/user-attachments/assets/485dbc33-0410-47d9-bfe5-0e41ade5e81d" />
 </p>
