@@ -43,4 +43,4 @@ Boosted Collection in results list.
 
 ## Other changes
 * Allowed admins access to systems info
-* Set bulk archival object updater to create missing top containers
+* Set bulk archival object updater to default to creating missing top containers
