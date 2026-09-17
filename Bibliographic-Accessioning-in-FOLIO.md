@@ -26,7 +26,7 @@
 <img width="313" height="211" alt="Screenshot 2026-06-10 at 3 14 43 PM" src="https://github.com/user-attachments/assets/62bad278-92c3-48fc-93ab-61e020c34b0c" />
 </p>
 
-7. If the record in the [MRBC Acquisitions Airtable base](https://airtable.com/invite/l?inviteId=invY7e8HkkGgp8NVj&inviteToken=69dc1f568c19f0199d2e9e84d4c69b9900430d54d24a53fd52a097d654ee3168&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts) has an OCLC number in the “OCLC number/other useful info” field, only replace the text in field 541 in the subfields c, a, d, and e as appropriate.  (For student workers, this is usually the only field you will fill in in the Instance record.). Click "Save & Close."
+7. If the record in the [MRBC Acquisitions Airtable base](https://airtable.com/invite/l?inviteId=invY7e8HkkGgp8NVj&inviteToken=69dc1f568c19f0199d2e9e84d4c69b9900430d54d24a53fd52a097d654ee3168&utm_medium=email&utm_source=product_team&utm_content=transactional-alerts) has an OCLC number in the “OCLC number/other useful info” field, replace the text in field 541 in the subfields c, a, d, and e as appropriate and change the 500 field to read "$a SC/MRBC: This material has received basic copy cataloging but has not yet been reviewed for expanded description. It can still be requested and used in Special Collections. $5 MNS."  (For student workers, this is usually the only field you will fill in in the Instance record.). Click "Save & Close."
 
 <p align="center">
 <img width="631" height="49" alt="Screenshot 2026-06-10 at 3 15 04 PM" src="https://github.com/user-attachments/assets/5d66f9c3-4d2d-4cec-b16a-b167a7e495cc" />
