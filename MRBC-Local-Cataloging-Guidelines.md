@@ -51,7 +51,7 @@ Occasionally, there will be books too fragile to stand upright that may be under
 
 ## Named Book Collections
 
-As of April 2024 there are 19 distinct named book collections in the MRBC. These include:
+As of April 2026 there are 20 distinct named book collections in the MRBC. These include:
 * Beatrice Oenslager Chace Collection of Ernest Hemingway
 * Beatrice Oenslager Chace Collection of Willa Cather
 * Beatrice Oenslager Chace Collection of William Faulkner
@@ -68,6 +68,7 @@ As of April 2024 there are 19 distinct named book collections in the MRBC. These
 * Mortimer Frankenstein Collection
 * Myrtle and Harvey Finison Collection
 * Professor Stone Class Selections
+* Robert and Judith Raymo Chaucer Collection at Smith College
 * Sally Taft Duplaix Collection
 * Susan Silliman Pearson Collection
 * Willard A. Baldwin Collection of George Bernard Shaw
