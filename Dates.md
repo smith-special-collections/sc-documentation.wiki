@@ -2,16 +2,12 @@
 The normalized date fields (**Type**, **Begin**, **End**, and **Certainty**) are the primary way of recording dates.  Except as described below, only these fields should be filled in (the **Label**, **Era**, and **Calendar** are set by default and should not be changed).
 
 ## Date Expression Field
-The Date Expression field should only be used when the normalized date fields cannot provide sufficient information.
+The Date Expression field should only be used when the normalized date fields cannot provide sufficient information.  It is preferable to use multiple date subrecords, rather than using the date expression field if you need to indicate a gap (e.g., 1945-1947, 1982).
 
-Examples:
+Example:
 * Spring 1950
   * Date Expression: Spring 1950
   * Date Begin: 1950
-* 1945-1947, 1982
-  * Date Expression: 1945-1947, 1982
-  * Date Begin: 1945
-  * Date End: 1982
 
 ## Undated Material
 When describing undated materials, always endeavor to assign an approximate date using contextual clues and educated guessing. An approximate date that turns out to be wrong is more useful than no date, both to us and to researchers.
@@ -30,3 +26,5 @@ Do not be afraid to use your knowledge of fashion, pop culture, and format to as
 > approximately 1965-1979
 
 External research that can be conducted quickly and from your desktop (e.g., when were tintypes invented?) may also help assign an approximate date. However, do not spend significant time attempting to narrow a date range based on outside research. An educated guess spanning less than 50 years is the standard we are striving for in most cases.
+
+If you must use undated, do not capitalize it.
