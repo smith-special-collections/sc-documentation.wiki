@@ -5,7 +5,7 @@ Only in special circumstances do we intentionally refrain from publishing resour
 1. The deed or release for a collection or a portion of a collection contractually require us to keep metadata from being published for a specified period of time.
 2. Detailed inventories of student records, personnel records, and certain other restricted material in Smith College Archives as directed by the College Archivist.
 3. A person has requested that their name be removed from online description for a specified period of time and the request has been approved by the Director of Special Collections, the Head of Technical Services, or the responsible collection steward.
-4. An entire collection has been deaccessioned or otherwise dissolved.
+4. An entire collection has been deaccessioned or otherwise dissolved (as of 2026, these remain published with information about its dissolution unless this is likely to create more confusion).
 
 ## Documentation
 ### Entire Resource
