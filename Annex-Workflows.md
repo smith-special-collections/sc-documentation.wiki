@@ -16,7 +16,7 @@
 4. Dan updates [tracking spreadsheet](https://docs.google.com/spreadsheets/d/1b39si7VkZAfbMM0H4HfnI55UQa6Qgxk0F0mqfjqFmV4/edit#gid=0)
 
 ## Permanently Removing Boxes Already Pulled from Annex
-1. Dan directly updates [SIS](https://libtools2.smith.edu/sis/search-items) by changing the status to withdrawn and then deleting the record
+1. Dan directly updates [SIS](https://libtools2.smith.edu/sis/search-items) by changing the item status to withdrawn and then deleting the tray record
 4. Dan updates ArchivesSpace as necessary
 
 ## Sending Additional Boxes for Permanent Storage at Annex (currently must be a one-to-one match with boxes being permanently removed) [OUT OF DATE]
