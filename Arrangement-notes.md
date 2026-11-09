@@ -16,3 +16,6 @@ Arrangement notes are optional. They should be included when it is not immediate
 
 #### Generic text for collections that do not appear to have been arranged:
 > The collection has not been arranged since it was accessioned and is most likely in the order in which it was received from the donor.
+
+#### Text for new collections that have not been arranged.
+> This collection has not been arranged by an archivist. It is in the order in which it was received from the donor.
