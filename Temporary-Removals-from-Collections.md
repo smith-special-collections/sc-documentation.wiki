@@ -14,7 +14,7 @@ Once the material is returned, delete the note.
 If significant portions of the accessible collection are being removed, additionally notify staff (via email, Slack, or at a meeting) and update the collection level Conditions Governing Access note to include the text:
 > `<emph render="bold">[Significant portions of] this collection will be unavailable due to [reason] starting on [date].  The anticipated date of return is [date].  Contact Special Collections for details.</emph>`
 
-If an entire box is being removed, change the location of the box to the "On loan or with vendor" location. Do not use call slips to avoid unnecessary work and holding space that can be used for other material.  When the boxes are returned they can receive new locations.
+If an entire box is being removed, change the location of the box to the "On loan or with vendor" location. Do not use call slips to avoid unnecessary work and reserving space that can be used for other material.  When the boxes are returned they can receive new locations.
 
 # Documenting Temporary Removals from Bibliographically Controlled Collections
 
