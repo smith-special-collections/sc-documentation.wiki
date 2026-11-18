@@ -61,7 +61,7 @@ The following are the general restrictions for the College Archives ([details he
 * Personnel records are closed permanently.
 * Records of individual financial donations to Smith College are closed permanently if made anonymously. Otherwise closed for 75 years. 
 ##### Archival Object Level Examples
-> These academic department meeting minutes are closed for a period of 25 years following their creation.
+> These academic department meeting records are closed for a period of 25 years following their creation.
 
 > These student records are closed during the lifetime of the student.  All student records created prior to 1938 or about the Class of 1941 or earlier are open.
 ### Moldy materials
