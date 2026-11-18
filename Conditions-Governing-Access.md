@@ -54,10 +54,10 @@ The following are the general restrictions for the College Archives ([details he
 * "Office Files," files of records created for the use of the administrative unit that created them, are closed to research for a period of 10 years following their creation.
 * Faculty tenure and promotion files, as well as inactive faculty files are closed permanently.
 * Board of Trustees' records are closed permanently.
-* Minutes of faculty meetings and of the Faculty Council are closed to all except current Smith College Faculty for a period of 75 years following their creation.
-* Academic department meeting minutes are closed for a period of 25 years following their creation.
+* Records of faculty meetings and of the Faculty Council are closed to all except current Smith College Faculty for a period of 75 years following their creation.
+* Academic department meeting records are closed for a period of 25 years following their creation.
 * Student academic records, student disciplinary records, and all records containing FERPA-covered student information are closed during the lifetime of the student.  All student records created prior to 1938 or about the Class of 1941 or earlier are open.
-* Campus School student academic records, student disciplinary records, and all records containing FERPA-covered student information are closed to all but Campus School adminstrative staff during the lifetime of the student. Students are assumed deceased 100 years after creation of record.
+* Campus School student academic records, student disciplinary records, and all records containing FERPA-covered student information are closed to all but Campus School administrative staff during the lifetime of the student. Students are assumed deceased 100 years after creation of record.
 * Personnel records are closed permanently.
 * Records of individual financial donations to Smith College are closed permanently if made anonymously. Otherwise closed for 75 years. 
 ##### Archival Object Level Examples
