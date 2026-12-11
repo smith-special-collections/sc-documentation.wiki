@@ -24,7 +24,7 @@
     * [Oral history was redacted and is open, unedited version requires permission](#oral-history-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open)
     * [Oral history needs to be redacted, not sure if this was done, oral history closed](#oral-history-needed-to-be-redacted-we-are-not-sure-this-was-done-contact-us-for-access)
   * [Access restricted to Smith community only](#smith-community-only-when-the-whole-oral-history-is-restricted-this-way----not-just-online-access)
-  * [No information about oral history may be put online](#interviewer-or-narrator-does-not-want-oral-history-metadata-online-at-all)
+  * [No information about oral history may be put online](#interviewer-or-interviewee-does-not-want-oral-history-metadata-online-at-all)
   * [Oral history closed permanently](#closed-permanently-all-or-part)
   * [No off-campus access allowed](#interviewer-or-interviewee-requested-in-the-release-that-we-do-not-make-it-accessible-off-campus-contact-us-for-access)
   * Other conditions-based restrictions
