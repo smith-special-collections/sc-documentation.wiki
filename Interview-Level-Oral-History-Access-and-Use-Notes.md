@@ -111,13 +111,13 @@ This is a subtype of Conditions Governing Access note.  To create one, add a Con
 In cases where a condition applies to just a part of the interview (like the transcript), include a statement for the recording and a statement for the transcript and replace the word “interview” with either “recording of this interview” or “transcript of this interview” as appropriate.
 
 ### We do have an explicit web access agreement, and the interview is open.
-> The interviewer and narrator for this interview have agreed that it may be placed on the web.
+> The interviewer and interviewee for this interview have agreed that it may be placed on the web.
 ### We do have an explicit web access agreement, but the interview is closed for some period of time.
-> The interviewer and narrator for this interview have agreed that it may be placed on the web following its embargo period.
+> The interviewer and interviewee for this interview have agreed that it may be placed on the web following its embargo period.
 ### We do not have an explicit web access agreement. 
 > This interview may not be placed on the web because there was no formal web access agreement signed. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
-### Interviewer or narrator requested that we restrict online access to the “Smith community only”. Others contact us for access.
-> At the direction of the [_interviewer and/or narrator_], this interview may only be placed on the web if access is restricted to the Smith College community. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
+### Interviewer or interviewee requested that we restrict online access to the “Smith community only”. Others contact us for access.
+> At the direction of the [_interviewer and/or interviewee_], this interview may only be placed on the web if access is restricted to the Smith College community. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 ### Interviewer or narrator requested in the release that we do not place it online; contact us for access
 > At the direction of the [_interviewer and/or narrator_], this interview may not be placed on the web. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
 
@@ -129,18 +129,18 @@ In cases where a condition applies to just a part of the interview (like the tra
 * [Interview placed in the public domain](#interview-placed-in-the-public-domain)
 * [Creative Commons license granted](#creative-commons-license-granted)
 * [Copyright unknown](#copyright-unknown)
-* [In release, narrator requires researchers to get their permission to quote](#in-release-narrator-requires-researchers-to-get-their-permission-to-quote-contact-us)
-### Copyright retained by interviewer and/or narrator
-> The [_interviewer and/or narrator has/have_] retained copyright of this interview.
-### Copyright retained by interviewer and or narrator until specific date or event
-> The [_interviewer and/or narrator has/have_] retained copyright of this interview until [_date/event_], at which point [_quote from release_].
-### Copyright transferred to Smith by interviewer and narrator
-> The interviewer and narrator have transferred copyright of this interview to Smith College.
+* [In release, interviewee requires researchers to get their permission to quote](#in-release-interviewee-requires-researchers-to-get-their-permission-to-quote-contact-us)
+### Copyright retained by interviewer and/or interviewee
+> The [_interviewer and/or interviewee has/have_] retained copyright of this interview.
+### Copyright retained by interviewer and or interviewee until specific date or event
+> The [_interviewer and/or interviewee has/have_] retained copyright of this interview until [_date/event_], at which point [_quote from release_].
+### Copyright transferred to Smith by interviewer and interviewee
+> The interviewer and interviewee have transferred copyright of this interview to Smith College.
 ### Interview placed in the public domain
-> The interviewer and narrator have dedicated copyright of this interview to the public domain. This agreement is governed by a CC0 (Creative Commons 1.0 Universal) public domain dedication.
+> The interviewer and interviewee have dedicated copyright of this interview to the public domain. This agreement is governed by a CC0 (Creative Commons 1.0 Universal) public domain dedication.
 ### Creative Commons license granted
-> The interviewer and narrator have licensed this interview to be freely used, so long as the user attributes original authorship to them. This agreement is governed by a CC-BY (Creative Commons Attribution 4.0 International) license.
+> The interviewer and interviewee have licensed this interview to be freely used, so long as the user attributes original authorship to them. This agreement is governed by a CC-BY (Creative Commons Attribution 4.0 International) license.
 ### Copyright unknown
 > The copyright status of this interview is unknown.
-### In release, narrator requires researchers to get their permission to quote; contact us
-> At the direction of the narrator, this interview may not be quoted without their permission. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` for more information.
+### In release, interviewee requires researchers to get their permission to quote; contact us
+> At the direction of the interviewee, this interview may not be quoted without their permission. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` for more information.
