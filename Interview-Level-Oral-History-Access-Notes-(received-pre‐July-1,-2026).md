@@ -16,7 +16,7 @@
     * [Oral history is closed until a certain time in the future](#oral-history-closed-for-a-period-time-that-time-has-not-passed-oral-history-remains-closed)
   * Time or condition limited redactions
     * [Oral history was redacted, unedited oral history was closed until a certain time, is now open](#oral-history-needed-to-be-redacted-unedited-versions-were-closed-for-a-period-of-time-that-time-is-now-passed-unedited-oral-history-is-now-open)
-    * [Oral history was redacted, unedited oral history is closed until a certain time in the future](#oral-history-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open-unedited-oral-history-closed-for-a-period-of-time-that-time-has-not-passed-unedited-oral-history-remains-closed)
+    * [Oral history was redacted, unedited oral history is closed until a certain time in the future](#oral-history-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open-oral-history-closed-for-a-period-of-time-that-time-has-not-passed-unedited-oral-history-remains-closed)
     * [Oral history was redacted, unedited oral history was closed until certain conditions, now open](#oral-history-needed-to-be-redacted-unedited-oral-history-was-closed-until-specific-conditions-we-know-conditions-have-been-met-unedited-oral-history-open)
     * [Oral history was redacted, unedited oral history is closed until certain conditions](#oral-history-needed-to-be-redacted-we-are-sure-this-was-done-redacted-versions-are-now-open-unedited-oral-history-closed-until-specific-conditions-we-do-not-know-if-those-conditions-have-been-met-contact-us)
   * [Access agreement required](#oral-history-requires-a-completed-access-agreement-contact-us-for-access)
