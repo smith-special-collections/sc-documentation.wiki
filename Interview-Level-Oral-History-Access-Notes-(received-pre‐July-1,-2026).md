@@ -58,7 +58,7 @@ In cases where this applies to just a part of the oral history (like the transcr
 > This oral history is not available for research because it is closed at the direction of the [_interviewer and/or interviewee_] until [_date_]. 
 #### Oral history needed to be redacted, unedited versions were closed for a period of time, that time is now passed, unedited oral history is now open
 > This oral history is open for research without restriction. [_Specify redactions_] of this oral history was formerly closed at the direction of the [_interviewer and/or interviewee_] until [_date_]. 
-#### Oral history needed to be redacted, we are sure this was done, redacted versions are now open. Oral history interview closed for a period of time, that time has not passed, unedited oral history remains closed
+#### Oral history needed to be redacted, we are sure this was done, redacted versions are now open. Oral history closed for a period of time, that time has not passed, unedited oral history remains closed
 > At the direction of the [_interviewer and/or interviewee_], a redacted version of this oral history is open for research. [_Specify redactions_] of the oral history is not available for research until [_date_].
 #### Oral history needed to be redacted. Unedited oral history was closed until [specific conditions], we know conditions have been met, unedited oral history open
 > This oral history is open for research without restriction. [_Specify redactions_] of this oral history was formerly closed at the direction of the [_interviewer and/or interviewee_] until [_specific condition(s)_], which has since occurred. 
