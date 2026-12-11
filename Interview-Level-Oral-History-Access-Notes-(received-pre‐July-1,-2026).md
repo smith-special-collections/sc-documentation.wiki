@@ -85,7 +85,7 @@ In cases where this applies to just a part of the oral history (like the transcr
 ### Interviewer or interviewee requested in the release that we do not make it accessible off campus; contact us for access
 > At the direction of the [_interviewer and/or interviewee_], this oral history is available for research only in the Special Collections reading room. Special Collections staff will seek a renegotiation of these terms. Please consult with Special Collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to begin this process.  
 ### Other conditions-based restriction [e.g., death of interviewee, will likely be unique to each agreement]
-#### Interview was closed until [specific conditions], we know conditions have been met, interview open
+#### Oral history was closed until [specific conditions], we know conditions have been met, oral history open
 > This oral history is open for research without restriction. This oral history was formerly closed at the direction of the [_interviewer and/or interviewee_] until [_specific condition(s)_], which has since occurred, so this oral history was opened on [_date_]. 
 #### Oral history closed until [specific conditions], we do not know if those conditions have been met, contact us
 > At the direction of the [_interviewer and/or interviewee_], this oral history is not available for research until [_specific condition(s)_], which may or may not have occurred.
