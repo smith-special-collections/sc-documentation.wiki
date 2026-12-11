@@ -5,8 +5,8 @@
 
 # Conditions Governing Use Notes
 ## Contents
-* [Copyright retained by interviewer and/or interviewee](#copyright-retained-by-interviewer-and-or-interviewee)
-* [Copyright retained by interviewer and/or interviewee until specific date or event](#copyright-retained-by-interviewer-and-or-interviewee-until-specific-date-or-event)
+* [Copyright retained by interviewer and/or interviewee](#copyright-retained-by-interviewer-andor-interviewee)
+* [Copyright retained by interviewer and/or interviewee until specific date or event](#copyright-retained-by-interviewer-andor-interviewee-until-specific-date-or-event)
 * [Copyright transferred to Smith by interviewer and interviewee](#copyright-transferred-to-smith-by-interviewer-and-interviewee)
 * [Interview placed in the public domain](#interview-placed-in-the-public-domain)
 * [Creative Commons license granted](#creative-commons-license-granted)
