@@ -104,15 +104,23 @@ Then quote directly from release.
 # Conditions Governing Web Access Notes
 This is a subtype of Conditions Governing Access note.  To create one, add a Conditions Governing Access note and add the text "Conditions Governing Web Access" to the _Label_ field.
 
-In cases where a condition applies to just a part of the interview (like the transcript), include a statement for the recording and a statement for the transcript and replace the word “interview” with either “recording of this interview” or “transcript of this interview” as appropriate.
+In cases where a condition applies to just a part of the oral history (like the transcript), include a statement for the recording and a statement for the transcript and replace the word “oral history” with either “recording of this oral history” or “transcript of this oral history” as appropriate.
 
-### We do have an explicit web access agreement, and the interview is open.
-> The interviewer and narrator for this interview have agreed that it may be placed on the web.
-### We do have an explicit web access agreement, but the interview is closed for some period of time.
-> The interviewer and narrator for this interview have agreed that it may be placed on the web following its embargo period.
+### We do have an explicit web access agreement, and the oral history is open.
+> The interviewer and interviewee for this oral history have agreed that it may be placed on the web. 
+### We do have an explicit web access agreement, but the oral history is closed for some period of time.
+> The interviewer and interviewee for this oral history have agreed that it may be placed on the web once other access restrictions expire. 
+### We do have an explicit web access agreement, but the oral history  is restricted in a way in which there is not an expiration on the restrictions.
+> The interviewee for this oral history has agreed that it may be placed on the web as long as the oral history is otherwise available for research.
 ### We do not have an explicit web access agreement. 
-> This interview may not be placed on the web because there was no formal web access agreement signed. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
-### Interviewer or narrator requested that we restrict online access to the “Smith community only”. Others contact us for access.
-> At the direction of the [_interviewer and/or narrator_], this interview may only be placed on the web if access is restricted to the Smith College community. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
-### Interviewer or narrator requested in the release that we do not place it online; contact us for access
-> At the direction of the [_interviewer and/or narrator_], this interview may not be placed on the web. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` to inquire about the existence of or access to digital copies.
+> This oral history may not be placed on the web because there was no formal web access agreement signed. However, it may be shared electronically with researchers as long as the oral history is otherwise available for research.  Please consult with Special Collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to begin this process.
+>
+> 50 years after the date of the oral history ([_date_]), it may be placed on the web as long as the oral history is otherwise available for research.
+### We do not have an explicit web access agreement, but 50 years have passed.
+> This oral history may be placed on the web. While no formal web access agreement was signed for this oral history, 50 years have passed, therefore it may be put on the web as long as the oral history is otherwise available for research.
+### Interviewer or interviewee requested that we restrict online access to the “Smith community only”. Others contact us for access.
+> At the direction of the [_interviewer and/or interviewee_], this oral history may only be placed on the web if access is restricted to the Smith College community. However, it may be shared electronically with researchers as long as the oral history is otherwise available for research.  Please consult with Special Collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to begin this process.
+>
+> If the interviewee is deceased, this oral history may be placed on the web as long as the oral history is otherwise available for research.
+### Interviewer or interviewee requested in the release that we do not place it online; contact us for access
+> At the direction of the [_interviewer and/or interviewee_], this oral history may not be placed on the web. However, it may be shared electronically with researchers as long as the oral history is otherwise available for research.  Please consult with Special Collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` to begin this process.
