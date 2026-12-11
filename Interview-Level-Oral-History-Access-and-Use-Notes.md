@@ -5,8 +5,8 @@
 
 # Conditions Governing Use Notes
 ## Contents
-* [Copyright retained by interviewer and or interviewee](#copyright-retained-by-interviewer-and-or-interviewee)
-* [Copyright retained by interviewer and or interviewee until specific date or event](#copyright-retained-by-interviewer-and-or-interviewee-until-specific-date-or-event)
+* [Copyright retained by interviewer and/or interviewee](#copyright-retained-by-interviewer-and-or-interviewee)
+* [Copyright retained by interviewer and/or interviewee until specific date or event](#copyright-retained-by-interviewer-and-or-interviewee-until-specific-date-or-event)
 * [Copyright transferred to Smith by interviewer and interviewee](#copyright-transferred-to-smith-by-interviewer-and-interviewee)
 * [Interview placed in the public domain](#interview-placed-in-the-public-domain)
 * [Creative Commons license granted](#creative-commons-license-granted)
@@ -14,7 +14,7 @@
 * [In release, interviewee requires researchers to get their permission to quote](#in-release-interviewee-requires-researchers-to-get-their-permission-to-quote-contact-us)
 ### Copyright retained by interviewer and/or interviewee
 > The [_interviewer and/or interviewee has/have_] retained copyright of this interview.
-### Copyright retained by interviewer and or interviewee until specific date or event
+### Copyright retained by interviewer and/or interviewee until specific date or event
 > The [_interviewer and/or interviewee has/have_] retained copyright of this interview until [_date/event_], at which point [_quote from release_].
 ### Copyright transferred to Smith by interviewer and interviewee
 > The interviewer and interviewee have transferred copyright of this interview to Smith College.
