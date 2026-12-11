@@ -28,7 +28,7 @@
   * [Oral history closed permanently](#closed-permanently-all-or-part)
   * [No off-campus access allowed](#interviewer-or-interviewee-requested-in-the-release-that-we-do-not-make-it-accessible-off-campus-contact-us-for-access)
   * Other conditions-based restrictions
-    * [Oral history was closed until certain conditions, now open](#oral-history-was-closed-until-specific-conditions-we-know-conditions-have-been-met-interview-open)
+    * [Oral history was closed until certain conditions, now open](#oral-history-was-closed-until-specific-conditions-we-know-conditions-have-been-met-oral-history-open)
     * [Oral history is closed until certain conditions](#oral-history-closed-until-specific-conditions-we-do-not-know-if-those-conditions-have-been-met-contact-us)
   * [Any other restrictions](#any-other-restrictions)
 
