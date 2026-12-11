@@ -25,4 +25,4 @@
 ### Copyright unknown
 > The copyright status of this interview is unknown.
 ### In release, interviewee requires researchers to get their permission to quote; contact us
-> At the direction of the interviewee, this interview may not be quoted without their permission. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">`specialcollections@smith.edu`</extref>` for more information.
+> At the direction of the interviewee, this interview may not be quoted without their permission. Please consult with special collections staff at `<extref href="mailto:specialcollections@smith.edu">specialcollections@smith.edu</extref>` for more information.
