@@ -21,7 +21,7 @@ In cases where this applies to just a part of the oral history (like the transcr
 > This oral history is not available for research because it is closed at the direction of the interviewee until [_date_]. 
 
 # Conditions Governing Web Access Notes
-This is a subtype of Conditions Governing Access note.  To create one, add a Conditions Governing Access note and add the text "Conditions Governing Web Access" to the _Label_ field.
+This is a subtype of Conditions Governing Access note.  To create one, add a Conditions Governing Access note and add the text "Conditions Governing Web Access" to the _Label_ field.  **Do not enter machine actionable end dates or local access restrictions**, as this will flag the material as restricted.
 
 In cases where a condition applies to just a part of the oral history (like the transcript), include a statement for the recording and a statement for the transcript and replace the word “oral history” with either “recording of this oral history” or “transcript of this oral history” as appropriate.
 
